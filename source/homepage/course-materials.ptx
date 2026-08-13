@@ -27,7 +27,7 @@
 	deployed GitHub Pages site (each target is a sibling directory of
 	homepage/), not in a local output/ preview.
 -->
-<section xml:id="course-materials" label="course-materials">
+<chapter xml:id="course-materials" label="course-materials">
 	<title>Course Materials</title>
 
 	<introduction>
@@ -37,7 +37,7 @@
 		</p>
 	</introduction>
 
-	<subsection xml:id="materials-guided-notes" label="materials-guided-notes">
+	<section xml:id="materials-guided-notes" label="materials-guided-notes">
 		<title>Guided Lecture Notes</title>
 
 		<p>
@@ -70,18 +70,18 @@
 				</li>
 			</dl>
 		</p>
-	</subsection>
+	</section>
 
 	<!-- Coursebook card: mirror of the disabled card in site/index.html.
-	     Re-enable this subsection together with the deploy-dir="book"
+	     Re-enable this section together with the deploy-dir="book"
 	     attribute in project.ptx and the site/index.html card once the
 	     book target is marked for deploy (see the note in project.ptx).
-	<subsection xml:id="materials-coursebook" label="materials-coursebook">
+	<section xml:id="materials-coursebook" label="materials-coursebook">
 		<title>Coursebook</title>
 		<p>
 			The course textbook, adapted from <em>APEX Calculus</em>
 			(CC BY-NC 4.0): <url href="../book/">Coursebook</url>.
 		</p>
-	</subsection>
+	</section>
 	-->
-</section>
+</chapter>

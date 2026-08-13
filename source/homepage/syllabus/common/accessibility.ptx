@@ -1,4 +1,4 @@
-<subsection label="vmi-accessibility">
+<section xml:id="vmi-accessibility">
 	<title>Accessibility</title>
 	<p>
 		VMI abides by Section 504 of the Rehabilitation Act of 1973 and the Americans 
@@ -15,4 +15,4 @@
     the semester so that we can provide or facilitate provision of the accommodations 
     you may need.
 	</p>
-</subsection>
+</section>

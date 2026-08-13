@@ -3,7 +3,7 @@
 
 	<xi:include href="./homepage/bookends/docinfo.ptx" />
 
-	<article xml:id="ma301-homepage">
+	<book xml:id="ma301-homepage">
 		<title>MA 301</title>
 		<subtitle>Advanced Mathematics for Scientists and Engineers</subtitle>
 
@@ -11,5 +11,5 @@
 		<xi:include href="./homepage/course-materials.ptx"/>
 		<xi:include href="./homepage/syllabus.ptx"/>
 
-	</article>
+	</book>
 </pretext>
