@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 	ws-review-multivariable-functions.ptx
-	Section 0 (Multivariable Calculus Review), worksheet R1:
-	Graphs and Level Sets — graphs as surfaces, level curves, level
+	Section 0 (Multivariable Calculus Review), worksheet R1,
+	Graphs and Level Sets: graphs as surfaces, level curves, level
 	surfaces, and contour maps.
 
 	Authored to the SHARED worksheet conventions
@@ -144,7 +144,7 @@
 					they are wide, growing outward as <m>c</m> increases. The
 					surface is an elliptic paraboloid opening upward; it steepens as
 					we climb, so evenly-spaced heights would give ellipses that
-					crowd closer together — the contour-spacing idea we return to
+					crowd closer together. The contour-spacing idea we return to
 					below.
 				</p>
 				<image width="52%">
@@ -201,7 +201,7 @@
 						<li><m>c=-4</m>: <m>y^2-x^2=4</m>, a hyperbola opening
 							up/down through <m>(0,\pm 2)</m>.</li>
 						<li><m>c=0</m>: <m>x^2=y^2</m>, i.e. the pair of lines
-							<m>y=x</m> and <m>y=-x</m> — the level set degenerates to
+							<m>y=x</m> and <m>y=-x</m>. The level set degenerates to
 							two lines that intersect at the origin.</li>
 					</ul>
 					The surface is a saddle; the crossing lines at <m>c=0</m> pass
@@ -234,9 +234,8 @@
 		<p><alert>III. Level surfaces.</alert></p>
 
 		<p>
-			We cannot graph a function <m>F(x,y,z)</m> of three variables — that
-			would need four dimensions. The substitute for the graph is the
-			<term>level surface</term> at value <m>c</m>,
+			We cannot graph a function <m>F(x,y,z)</m> of three variables that would need four dimensions. The substitute for the graph
+			is the <term>level surface</term> at value <m>c</m>,
 			<md>
 				\{(x,y,z) : F(x,y,z) = c\},
 			</md>
@@ -353,9 +352,7 @@
 			pressure on a weather chart, or output in economics. A
 			<term>Cobb&#8211;Douglas</term> production model
 			<m>P(L,K) = L^{1/2}K^{1/2}</m> gives output <m>P</m> from labor
-			<m>L</m> and capital <m>K</m>; its level curves <m>P=c</m> are called
-			<term>isoquants</term> — input combinations that produce the same
-			output.
+			<m>L</m> and capital <m>K</m>; its level curves <m>P=c</m> are called <term>isoquants</term> (input combinations that produce the same output).
 		</p>
 
 		<!-- worked application (paired) -->
@@ -422,7 +419,7 @@
 			in the plane, big change in output); where they are far apart it is
 			nearly flat. We will make this precise soon with the
 			<term>gradient</term>, which points in the direction of fastest
-			increase — always perpendicular to the level curve.
+			increase and is always perpendicular to the level curve.
 		</p>
 	</page>
 

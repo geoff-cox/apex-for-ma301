@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 	ws-review-triple-integrals.ptx
-	Section 0 (Multivariable Calculus Review), worksheet R4:
-	Triple Integrals — over a box, cylindrical coordinates, and spherical
+	Section 0 (Multivariable Calculus Review), worksheet R4,
+	Triple Integrals: over a box, cylindrical coordinates, and spherical
 	coordinates.
 
 	CONVENTION: this worksheet follows the STANDARD spherical convention
@@ -349,7 +349,7 @@
 					<term>False.</term> An angular factor is missing. With
 					<m>\varphi</m> the polar angle (measured from the <m>z</m>-axis),
 					<m>dV = \rho^2\sin\varphi\,d\rho\,d\theta\,d\varphi</m>. The lone
-					<m>\rho^2</m> is not enough — dropping the <m>\sin\varphi</m> is
+					<m>\rho^2</m> is not enough and dropping the <m>\sin\varphi</m> is
 					the classic spherical-integral mistake. (Watch out: some books
 					measure <m>\varphi</m> from the <m>xy</m>-plane instead, giving
 					<m>\cos\varphi</m>; always check the convention.)
@@ -410,7 +410,7 @@
 		<conclusion>
 			<p>
 				<alert>Looking ahead.</alert> That completes the review of the
-				multivariable calculus MA 301 builds on — functions and their
+				multivariable calculus MA 301 builds on: functions and their
 				graphs, partial derivatives, and now single, double, and triple
 				integrals. From here the course turns to its real subject,
 				<term>vector analysis</term>: vector fields, line and surface

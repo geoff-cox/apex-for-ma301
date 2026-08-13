@@ -1,19 +1,31 @@
-<section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="syllabus-ma301">
+<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="syllabus-ma301">
 	<title>Syllabus</title>
 
-	<introduction>
-		<p>
-			Carefully review every item of this syllabus. By taking this course, you are agreeing
-			to the policies laid out in this document. Let me know if you have any questions.
-		</p>
-	</introduction>
-
-	<subsection label="ma301-general-info">
+	<section label="ma301-general-info">
 		<title>General</title>
 
-		<xi:include href="./syllabus/common/instructor-info.ptx" />
+		<introduction>
+			<p>
+				Carefully review every item of this syllabus. By taking this course, you are agreeing
+				to the policies laid out in this document. Let me know if you have any questions.
+			</p>
+		</introduction>
 
-		<subsubsection label="ma301-course-info">
+		<subsection xml:id="ma301-instructor-info">
+			<title>Instructor Information</title>
+
+			<p>
+				<dl>
+					<li><title>Instructor</title><p>Geoffrey Cox PhD (LTC)</p></li>
+					<li><title>Email</title><p><url href="mailto:coxgeoff@vmi.edu">coxgeoff@vmi.edu</url></p></li>
+					<li><title>Office</title><p>MA 425</p></li>
+					<li><title>Office Hours</title><p>MWF: 1100-1300, 1430-1530, By Appointment</p></li>
+				</dl>
+			</p>
+
+		</subsection>
+
+		<subsection label="ma301-course-info">
 			<title>Course Information</title>
 			<p>
 				<dl>
@@ -28,25 +40,25 @@
 					<li><title>Department Head</title><p>COL Troy Siemers</p></li>
 				</dl>
 			</p>
-		</subsubsection>
-	</subsection>
+		</subsection>
+	</section>
 
-	<subsection label="ma301-grades">
+	<section label="ma301-grades">
 		<title>Grades &amp; Coursework</title>
 
 		<!--
-			TODO(geoff): GRADING SCHEME UNDECIDED — choose between (a) the
+			TODO(geoff): GRADING SCHEME UNDECIDED. Choose between (a) the
 			traditional weighted scheme transcribed from the 2015 syllabus,
 			rendered below as a provisional default, and (b) the
 			proficiency-based grading (ODP / Pass–Not-yet) scheme used by
 			the MA 311 template this file was adapted from. Both are
 			supplied as ready-to-paste PreTeXt snippets in the PR body. The
 			traditional scheme below is the authoritative 2015 content, NOT
-			a final decision — replace this whole subsection with the PBG
+			a final decision. Replace this whole section with the PBG
 			snippet if you prefer mastery grading.
 		-->
 
-		<subsubsection label="ma301-final-grade">
+		<subsection label="ma301-final-grade">
 			<title>Final Grades</title>
 			<p>
 				Your final grade is a weighted average of the following components:
@@ -66,49 +78,47 @@
 					<row><cell>Final Exam</cell><cell>30%</cell></row>
 				</tabular>
 			</table>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-tests">
+		<subsection label="ma301-tests">
 			<title>Tests</title>
 			<p>
 				There will be three in-class tests over the course of the semester, together worth 30% of your final grade. Each test is a formal, points-based assessment covering the topics studied since the previous test. Test dates will be announced in class and/or posted on the class website.
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-homework">
+		<subsection label="ma301-homework">
 			<title>Homework</title>
 			<p>
 				Homework is worth 40% of your final grade and consists of both hand-written and online assignments.
 			</p>
 			<p>
-				<term>Hand-written</term> assignments should be organized and rigorous — no scratch-work solutions. Due dates are announced in class and/or posted on the class website.
+				<term>Hand-written</term> assignments should be organized and rigorous. No scratch-work solutions. Due dates are announced in class and/or posted on the class website.
 			</p>
 			<p>
 				<term>Online</term> homework is assigned for each topic we cover and must be submitted by the posted due date. Most problems require step-by-step work, so you should complete them on paper before entering final answers online. Problems may allow multiple attempts; if you struggle, use it as a chance to learn and ask for help before using all of your attempts.
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-final">
+		<subsection label="ma301-final">
 			<title>Final Exam</title>
 			<p>
 				You will take a comprehensive, points-based final exam covering all topics from the course. It is worth 30% of your final grade.
 			</p>
-		</subsubsection>
-	</subsection>
+		</subsection>
+	</section>
 
-	<subsection label="ma301-topics">
+	<section label="ma301-topics">
 		<title>Course Topics</title>
 
-		<introduction>
-			<p>
-				The course centers on vector analysis, with additional topics selected from Fourier series, complex variables, and partial differential equations. The list below is tentative and subject to adjustment as the semester progresses.
-			</p>
-		</introduction>
+		<p>
+			The course centers on vector analysis, with additional topics selected from Fourier series, complex variables, and partial differential equations. The list below is tentative and subject to adjustment as the semester progresses.
+		</p>
 
 		<table>
 			<title>Course Topics</title>
-			<tabular bottom="minor" top="minor" left="minor" right="minor">
-				<col halign="left" valign="top" width="30%"/>
+			<tabular bottom="minor" top="minor" left="minor" right="minor" valign="top">
+				<col halign="left" width="30%"/>
 				<col halign="left" width="70%"/>
 				<row>
 					<cell><term>Unit</term></cell>
@@ -117,25 +127,21 @@
 				<row>
 					<cell><p>Vector Analysis</p></cell>
 					<cell>
-						<p>
-							<line>Vector fields</line>
-							<line>Line integrals</line>
-							<line>Conservative vector fields</line>
-							<line>Green's Theorem</line>
-							<line>Parameterization of lines and surfaces</line>
-							<line>The Divergence Theorem</line>
-							<line>Stokes' Theorem</line>
-						</p>
+						<line>Vector fields</line>
+						<line>Line integrals</line>
+						<line>Conservative vector fields</line>
+						<line>Green's Theorem</line>
+						<line>Parameterization of lines and surfaces</line>
+						<line>The Divergence Theorem</line>
+						<line>Stokes' Theorem</line>
 					</cell>
 				</row>
 				<row>
 					<cell><p>Additional Topics</p></cell>
 					<cell>
-						<p>
-							<line>Fourier series</line>
-							<line>Complex variables</line>
-							<line>Partial differential equations</line>
-						</p>
+						<line>Fourier series</line>
+						<line>Complex variables</line>
+						<line>Partial differential equations</line>
 					</cell>
 				</row>
 			</tabular>
@@ -149,9 +155,9 @@
 			MA 301 as the fuller vector-calculus course. Decide whether that
 			foundational material should be added as an opening unit here.
 		-->
-	</subsection>
+	</section>
 
-	<subsection label="ma301-resources">
+	<section label="ma301-resources">
 		<title>Resources</title>
 
 		<introduction>
@@ -160,33 +166,41 @@
 			</p>
 		</introduction>
 
-		<subsubsection label="ma301-materials-textbook">
+		<subsection label="ma301-materials-textbook">
 			<title>Textbook</title>
 			<p>
 				The online coursebook, below, will be your primary source for learning the course material. Reading assignments will be assigned regularly, and you are expected to complete them before class so you come prepared for discussion and problem solving.
 				<dl>
-					<li><title>Textbook</title><p>MA 301 Coursebook — an adaptation of <em>APEX Calculus</em> (CC BY-NC 4.0).</p></li>
+					<li><title>Textbook</title>
+						<p>
+							MA 301 Coursebook (an adaptation of <em>APEX Calculus</em>).
+						</p>
+					</li>
 					<!-- TODO(geoff): insert the published coursebook URL once the target is deployed (Task B/E). -->
 					<li><title>URL</title><p>URL TBD</p></li>
 				</dl>
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-materials-runestone">
+		<subsection label="ma301-materials-runestone">
 			<title>Runestone</title>
 			<p>
 				The Runestone platform hosts the interactive online version of the coursebook. To get credit for reading assignments, you must create a Runestone account and enroll with the course code below. Interactive exercises must be answered directly in Runestone so that your progress can be recorded.
 			</p>
 			<p>
 				<dl>
-					<li><title>URL</title><url href="https://runestone.academy">Runestone Academy</url></li>
+					<li><title>URL</title>
+						<p>
+							<url href="https://runestone.academy">Runestone Academy</url>
+						</p>
+					</li>
 					<!-- TODO(geoff): set the current MA 301 Runestone course code (the 2015 syllabus predates Runestone; the MA 311 template's DE course code does not apply). -->
 					<li><title>Course Code</title><p>Course code TBD</p></li>
 				</dl>
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-materials-webwork">
+		<subsection label="ma301-materials-webwork">
 			<title>WeBWorK</title>
 			<p>
 				WeBWorK is the online homework system we will use to practice problem solving. It provides immediate feedback and multiple opportunities to correct mistakes. Assignments reinforce concepts from class and the coursebook. You are encouraged to attempt problems multiple times and to use mistakes as learning opportunities.
@@ -194,33 +208,20 @@
 			<p>
 				<!-- TODO(geoff): set the current MA 301 WeBWorK URL. The 2015 syllabus used https://euler.vmi.edu/webwork2 with section "MA_301_S15" (both dead); the MA 311 template host is vmi-math.com/webwork2. -->
 				The link below will take you to the WeBWorK page for this course.
-				<dl><li><title>URL</title><p>URL TBD</p></li></dl>
-				Your username and temporary password are both the part of your VMI email address before the <c>@</c> symbol. For example, if your email is <c>smith66@vmi.edu</c>, you would log in with:
-				<aside>
-					<title>Forgot Password?</title>
-					<p>
-						If you forget or lose your password, you must email me to reset it.
-					</p>
-				</aside>
-				<dl>
-					<li><title>Username:</title>smith66</li>
-					<li><title>Password:</title>smith66</li>
-				</dl>
-				After you log in for the first time, change your password in <c>Account Settings</c>.
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-materials-canvas">
+		<subsection label="ma301-materials-canvas">
 			<title>Canvas</title>
 			<p>
 				Canvas will serve as the central hub for course communication and materials. Announcements, lecture slides, discussion worksheets, and assignment links will be posted here. It is your responsibility to check Canvas regularly and read announcements in a timely manner.
 				<!-- TODO(geoff): insert the current MA 301 Canvas course URL. -->
 				<dl><li><title>URL</title><p>URL TBD</p></li></dl>
 			</p>
-		</subsubsection>
-	</subsection>
+		</subsection>
+	</section>
 
-	<subsection label="ma301-policies">
+	<section label="ma301-policies">
 		<title>Policies</title>
 
 		<introduction>
@@ -230,7 +231,7 @@
 			</p>
 		</introduction>
 
-		<subsubsection label="ma301-coursework-policy">
+		<subsection label="ma301-coursework-policy">
 			<title>Coursework Policies</title>
 
 			<paragraphs>
@@ -263,7 +264,7 @@
 							<term>Online exercises</term>: Complete problems <em>before</em> the posted deadline. Work may be submitted up to four days late (including weekends and holidays); only 60% of your score will be recorded. Four days after the deadline, the submission window closes and you will receive a <m>0</m> for that assignment.
 						</li>
 						<li>
-							<term>Hand-written assignments</term>: Submit organized, rigorous work — no scratch-work solutions. Unless otherwise stated, late submissions are accepted up to 24 hours with a <m>-20</m>% penalty; after that, you will receive a <m>0</m> for the assignment.
+							<term>Hand-written assignments</term>: Submit organized, rigorous work. No scratch-work solutions. Unless otherwise stated, late submissions are accepted up to 24 hours with a <m>-20</m>% penalty; after that, you will receive a <m>0</m> for the assignment.
 						</li>
 						<li>
 							<term>Collaboration</term>: You may discuss approaches with peers currently enrolled in the course, but your write-up and final solutions must be entirely in your own words. You may not view or use work from cadets who previously completed the course.
@@ -274,9 +275,9 @@
 					</ul>
 				</p>
 			</paragraphs>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection label="ma301-ai-policy">
+		<subsection label="ma301-ai-policy">
 			<title>AI Usage Policy</title>
 			<p>
 				AI tools can be useful when used responsibly, but my job is to assess YOUR understanding of the material, not the AI's accuracy. Assume any usage of AI is NOT permitted if it is not listed here.
@@ -313,16 +314,16 @@
 			<p>
 				<em>Note: If you believe there is a valuable and responsible way to use AI that is not listed here, you are welcome to ask me about it. If I determine that it does not undermine your learning of the material, I will allow it and I may even add it to this list so that others may benefit from it.</em>
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection xml:id="ma301-policy-late">
+		<subsection xml:id="ma301-policy-late">
 			<title>Late Homework</title>
 			<p>
 				Late work will be accepted up to 5 days (including weekends and furlough days) after the due date and will incur a penalty of <m>-50 \%</m>. No work will be accepted beyond this.
 			</p>
-		</subsubsection>
+		</subsection>
 
-		<subsubsection xml:id="ma301-policy-getting-help">
+		<subsection xml:id="ma301-policy-getting-help">
 			<title>Getting Help</title>
 			<p>
 				The following are acceptable sources of help for the material in this course:
@@ -338,16 +339,16 @@
 			<p>
 				Ensure that you clearly and properly document such resources on any and all work that you submit for grade.
 			</p>
-		</subsubsection>
+		</subsection>
 
 		<xi:include href="./syllabus/common/merc.ptx" />
 		<xi:include href="./syllabus/common/policy-grade-disputes.ptx" />
 		<xi:include href="./syllabus/common/policy-classroom-behavior.ptx" />
 
-	</subsection>
+	</section>
 
 	<xi:include href="./syllabus/common/workforgrade.ptx" />
 	<xi:include href="./syllabus/common/attendance.ptx" />
 	<xi:include href="./syllabus/common/accessibility.ptx" />
 
-</section>
+</chapter>

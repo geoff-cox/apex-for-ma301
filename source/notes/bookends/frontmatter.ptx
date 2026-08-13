@@ -1,13 +1,39 @@
 <frontmatter label="frontmatter">
-  <bibinfo>
-    <author>
-      <personname>Geoffrey W. Cox, Ph.D.</personname>
-      <department>Applied Mathematics</department>
-      <institution>Virginia Military Institute</institution>
-      <email>coxgeoff@vmi.edu</email>
-    </author>
-    <date><today /></date>
-  </bibinfo>
+	<bibinfo>
+		<author>
+			<personname>Dr. Geoffrey Cox (LTC)</personname>
+			<department>Applied Mathematics</department>
+			<institution>Virginia Military Institute</institution>
+			<email>coxgeoff@vmi.edu</email>
+			<support>
+				<ul marker="">
+					<li>
+						<tabular>
+							<col width="20%"/>
+							<col width="10%"/>
+							<col width="40%"/>
+							<row>
+								<cell><p>Office:</p></cell>
+								<cell colspan="2"><p>MA 425</p></cell>
+							</row>
+							<row>
+								<cell><p>Office Hours:</p></cell>
+								<cell><p>MWF:</p></cell>
+								<cell><p>1100-1300, 1430-1530</p></cell>
+							</row>
+							<row>
+								<cell></cell>
+								<cell colspan="2"><p>By Appointment</p></cell>
+							</row>
+						</tabular>
+					</li>
+				</ul>
+			</support>
+		</author>
+		<date>
+			Last Updated: <today />
+		</date>
+	</bibinfo>
 
 	<titlepage>
 		<titlepage-items/>

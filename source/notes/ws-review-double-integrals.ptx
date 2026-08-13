@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 	ws-review-double-integrals.ptx
-	Section 0 (Multivariable Calculus Review), worksheet R3:
-	Double Integrals — iterated integrals over rectangles, general
+	Section 0 (Multivariable Calculus Review), worksheet R3, Double 
+	Integrals: iterated integrals over rectangles, general
 	(Type I/II) regions and order of integration, the double integral as
 	signed volume, and polar coordinates.
 
@@ -96,7 +96,7 @@
 			</solution>
 		</exercise>
 
-		<p><alert>Your turn.</alert> Part (b) is the same integrand as (a) in the opposite order — Fubini says the answers must match.</p>
+		<p><alert>Your turn.</alert> Part (b) is the same integrand as (a) in the opposite order. Fubini says the answers must match.</p>
 
 		<!-- practice problem (paired) -->
 		<exercise component="stu" workspace="2.5in">
@@ -331,7 +331,7 @@
 			<solution component="key">
 				<p>
 					<term>False.</term> The correct area element is
-					<m>dA = r\, dr\, d\theta</m> — the factor of <m>r</m> is
+					<m>dA = r\, dr\, d\theta</m>. The factor of <m>r</m> is
 					essential. Dropping it is the single most common polar-integral
 					error; geometrically, it is the Jacobian of the polar change of
 					variables, measuring how a small polar rectangle grows with
@@ -396,7 +396,7 @@
 				<alert>Looking ahead.</alert> A double integral sweeps a
 				two-dimensional region; adding one more nested integral sweeps a
 				<em>three</em>-dimensional solid. Next we review <term>triple
-				integrals</term> and their cylindrical and spherical forms —
+				integrals</term> and their cylindrical and spherical forms
 				where the area element <m>r\,dr\,d\theta</m> grows into the volume
 				elements <m>r\,dz\,dr\,d\theta</m> and
 				<m>\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta</m>, the same

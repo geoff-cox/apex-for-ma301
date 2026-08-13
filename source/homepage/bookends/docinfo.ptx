@@ -14,14 +14,13 @@
   <!-- macros for defining latex math shortcuts. It is good practice -->
   <!-- to define these semantically, so that the macro relates to what-->
   <!-- it defines. -->
-  <brandlogo url="https://www.vmi.edu/" source="icons/ma301-icon.png" />
+
+  <directories external="homepage/assets" />
 
   <rename element="reading-questions">🧑🏻‍💻 Class Activities </rename>
 	<rename element="objectives">🗝️ Key Takeaways... </rename>
   <rename element="project" xml:lang="en-US">Phase</rename>
   <rename element="aside">Note</rename>
-
-  <programs language="octave"/>
   
   <macros>
     \newcommand{\R}{\mathbb{R}}

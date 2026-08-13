@@ -1,4 +1,4 @@
-<subsubsection label="merc">
+<subsection xml:id="merc">
 	<title>MERC</title>
 
 	<p>
@@ -15,4 +15,4 @@
 		Contact Mrs. Kristi Brown (<url href="mailto:brownkm@vmi.edu">brownkm@vmi.edu</url>) for 
     questions or to schedule morning appointments.
 	</p>
-</subsubsection>
+</subsection>

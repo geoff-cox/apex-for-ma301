@@ -1,7 +1,7 @@
-<subsection label="work-for-grade">
+<section xml:id="work-for-grade">
 	<title>Work For Grade</title>
 	
-	<subsubsection label="vmi-work-for-grade">
+	<subsection xml:id="vmi-work-for-grade">
 		<title>VMI</title>
 	
 		<p>
@@ -47,7 +47,7 @@
 
 		<p>
 			Each student bears the responsibility for familiarizing himself or herself thoroughly 
-      with the policies stated in this subsection, with any supplementary statement regarding 
+      with the policies stated in this section, with any supplementary statement regarding 
       work for grade expressed by the academic department in which he or she is taking a 
       course, and with any special conditions provided in writing by the professor for a 
       given assignment. The student should consult the course's instructor if there is any 
@@ -61,19 +61,19 @@
       by the Honor Court, result in his or her being dismissed from VMI. Neither ignorance 
       nor professed confusion about the correct interpretation of these policies is an excuse.
 		</p>
-	</subsubsection>
+	</subsection>
 
-	<subsubsection label="math-work-for-grade">
+	<subsection xml:id="math-work-for-grade">
 		<title>Applied Math</title>
 
 		<p>
 			The faculty of the Department of Applied Mathematics fully supports the Institute Work 
       for Grade Policy as passed by the Academic Board and approved by the Superintendent.  
       Because of this, faculty in our department will promptly contact any cadet who has 
-      submitted work for grade without the expression “HELP RECEIVED” followed by the word 
-      “none” or an explanation of the nature of the help received as well as the cadet's 
+      submitted work for grade without the expression <q>HELP RECEIVED</q> followed by the word 
+      <q>none</q> or an explanation of the nature of the help received as well as the cadet's 
       signature. The faculty member will inform the cadet that the work will not be graded 
-      until the cadet adds the required “HELP RECEIVED” statement to the work.
+      until the cadet adds the required <q>HELP RECEIVED</q> statement to the work.
 		</p>
 
 		<p>
@@ -156,5 +156,5 @@
 			</p>
 		</paragraphs>
 
-	</subsubsection>
-</subsection>
+	</subsection>
+</section>
