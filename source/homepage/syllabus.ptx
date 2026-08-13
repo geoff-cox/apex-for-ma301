@@ -258,16 +258,16 @@
 			<paragraphs>
 				<title>Homework</title>
 				<p>
-					Homework includes hand-written assignments and online exercises. Online sets are designed for practice with immediate feedback; hand-written assignments emphasize clear, rigorous communication of your work.
+					Homework includes Runestone reading exercises and WeBWorK assignments.
 					<ul>
 						<li>
-							<term>Online exercises</term>: Complete problems <em>before</em> the posted deadline. Work may be submitted up to four days late (including weekends and holidays); only 60% of your score will be recorded. Four days after the deadline, the submission window closes and you will receive a <m>0</m> for that assignment.
+							<term>Online exercises</term>: Complete problems <em>before</em> the posted deadline. Work may be submitted up to five days late (including weekends and holidays). Only 50% of your score will be recorded. Four days after the deadline, the submission window will close and you will receive a <m>0</m> for that assignment.  
 						</li>
+						<!-- <li>
+							<term>Modeling Scenarios</term>: Submit printed copies in class (or by end of day under my office door if noted). Unless otherwise stated, late submissions are accepted up to 24 hours with a <m>-20</m>% penalty; after that, you will receive a <m>0</m> for the assignment.
+						</li> -->
 						<li>
-							<term>Hand-written assignments</term>: Submit organized, rigorous work. No scratch-work solutions. Unless otherwise stated, late submissions are accepted up to 24 hours with a <m>-20</m>% penalty; after that, you will receive a <m>0</m> for the assignment.
-						</li>
-						<li>
-							<term>Collaboration</term>: You may discuss approaches with peers currently enrolled in the course, but your write-up and final solutions must be entirely in your own words. You may not view or use work from cadets who previously completed the course.
+							<term>Collaboration</term>: You may discuss approaches with peers currently enrolled in the course, but your write‑up and final solutions must be entirely in your own words. You may not view or use work from cadets who previously completed the course.
 						</li>
 						<li>
 							<term>Showing work</term>: Write clearly, justify steps, and use appropriate notation and units where applicable. Unreadable or unsupported answers may receive reduced or no credit.
