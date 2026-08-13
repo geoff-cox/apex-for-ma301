@@ -8,7 +8,7 @@
   </p>
 
   <figure xml:id="vid-vectors-dotprod-intro" component="video" vshift="0">
-    <caption>Video introduction to <xref ref="sec_dot_product"/></caption>
+    <caption>Video introduction to the dot product</caption>
     <video youtube="I996h2jxUhw" label="vid-vectors-dotprod-intro"/>
   </figure>
 
@@ -203,7 +203,7 @@
   </p>
 
   <figure xml:id="vid-vectors-dotprod-properties" component="video" vshift="0">
-    <caption>Video presentation of <xref ref="thm_dot_product_properties"/></caption>
+    <caption>Video presentation of the properties of the dot product</caption>
     <video youtube="7mZ-eK8fBCk" label="vid-vectors-dotprod-properties"/>
   </figure>
 
@@ -351,7 +351,7 @@
   </theorem>
 
   <figure xml:id="vid-vectors-dotprot-geometry" component="video" vshift="0">
-    <caption>Video presentation of <xref ref="thm_dot_product"/></caption>
+    <caption>Video presentation of the dot product and angles</caption>
     <video youtube="d8mzoznYsJo" label="vid-vectors-dotprot-geometry"/>
   </figure>
 
@@ -987,7 +987,7 @@
   </definition>
 
   <figure xml:id="vid-vectors-dotprod-orthproj" component="video" vshift="2">
-    <caption>Video presentation of <xref ref="def_orthogonal_projection"/></caption>
+    <caption>Video presentation of the orthogonal projection</caption>
     <video youtube="h8FnrYGOpMg" label="vid-vectors-dotprod-orthproj"/>
   </figure>
 

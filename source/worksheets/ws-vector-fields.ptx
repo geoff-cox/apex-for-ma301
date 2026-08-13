@@ -34,9 +34,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: What is a vector field?
-		 ============================================================ -->
+	<!-- ==== Page 1: What is a vector field? ==== -->
 	<page>
 		<p><term>I. A vector field attaches a vector to each point.</term></p>
 
@@ -61,6 +59,7 @@
 			<m>\vF</m> we draw the arrow <m>\vF(x,y)</m> with its
 			<fillin characters="5"/> <nbsp/>at the point <m>(x,y)</m>.
 		</p>
+
 		<p component="key">
 			A vector field takes a point as input and returns a
 			<m>\underline{\textbf{vector}}</m> as output. To graph
@@ -107,6 +106,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -132,9 +132,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: The del operator and divergence
-		 ============================================================ -->
+	<!-- ==== Page 2: The del operator and divergence ==== -->
 	<page>
 		<p><term>II. The del operator and divergence.</term></p>
 
@@ -169,6 +167,7 @@
 			A positive divergence at a point means the fluid is
 			<fillin characters="10"/> <nbsp/>there.
 		</p>
+
 		<p component="key">
 			The divergence of <m>\vF = [M,N]</m> is the
 			<m>\underline{\textbf{scalar}}</m> <m>\nabla\cdot\vF =
@@ -186,6 +185,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -219,6 +219,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -243,9 +244,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Curl
-		 ============================================================ -->
+	<!-- ==== Page 3: Curl ==== -->
 	<page>
 		<p><term>III. Curl measures rotation.</term></p>
 
@@ -274,6 +273,7 @@
 			<fillin characters="8"/> <m>,\;</m> <fillin characters="8"/>
 			<m>\,]</m>.
 		</p>
+
 		<p component="key">
 			For a planar field <m>\vF = [M,N]</m>, the curl is the scalar
 			<m>\nabla\times\vF = \underline{N_x - M_y}</m>. For a space field
@@ -292,6 +292,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -327,6 +328,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -351,9 +353,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -394,6 +394,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -420,20 +421,18 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> This closes our tour of
-				functions, vectors, and fields. We can now attach a vector to
-				every point of the plane or space, and read a field's spreading
-				(<term>divergence</term>) and spinning (<term>curl</term>) with
-				the del operator. Next the course begins to <em>integrate</em>
-				these fields: <term>line integrals</term> add up a field along
-				a curve to measure work and flow, and <term>Green's Theorem</term>
-				ties the circulation around a closed loop back to the curl
-				inside it <ndash/> the first of the great theorems of vector
-				analysis.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> This closes our tour of
+			functions, vectors, and fields. We can now attach a vector to
+			every point of the plane or space, and read a field's spreading
+			(<term>divergence</term>) and spinning (<term>curl</term>) with
+			the del operator. Next the course begins to <em>integrate</em>
+			these fields: <term>line integrals</term> add up a field along
+			a curve to measure work and flow, and <term>Green's Theorem</term>
+			ties the circulation around a closed loop back to the curl
+			inside it <ndash/> the first of the great theorems of vector
+			analysis.
+		</p>
 	</page>
 
 </worksheet>

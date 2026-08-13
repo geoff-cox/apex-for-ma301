@@ -31,9 +31,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: The gradient
-		 ============================================================ -->
+	<!-- ==== Page 1: The gradient ==== -->
 	<page>
 		<p><term>I. The gradient.</term></p>
 
@@ -56,6 +54,7 @@
 			<m>\,]</m>, a <fillin characters="7"/> <nbsp/>whose components are
 			the first partial derivatives of <m>f</m>.
 		</p>
+
 		<p component="key">
 			The gradient of <m>f(x,y)</m> is
 			<m>\nabla f = [\,\underline{f_x},\; \underline{f_y}\,]</m>, a
@@ -72,6 +71,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -101,6 +101,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -121,9 +122,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: The directional derivative
-		 ============================================================ -->
+	<!-- ==== Page 2: The directional derivative ==== -->
 	<page>
 		<p><term>II. The directional derivative.</term></p>
 
@@ -146,6 +145,7 @@
 			If the direction is given as a vector <m>\vv</m> that is not a unit
 			vector, first replace it with <m>\vu = </m> <fillin characters="7"/>.
 		</p>
+
 		<p component="key">
 			The directional derivative of <m>f</m> in the direction of a unit
 			vector <m>\vu</m> is
@@ -164,6 +164,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -189,9 +190,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Steepest ascent and the maximum rate
-		 ============================================================ -->
+	<!-- ==== Page 3: Steepest ascent and the maximum rate ==== -->
 	<page>
 		<p><term>III. Steepest ascent and the maximum rate.</term></p>
 
@@ -244,6 +243,7 @@
 			<fillin characters="8"/>. In every direction the rate of change lies
 			between <fillin characters="10"/> <nbsp/>and <m>\norm{\nabla f}</m>.
 		</p>
+
 		<p component="key">
 			The function <m>f</m> increases fastest in the direction of
 			<m>\underline{\nabla f}</m>, and that maximum rate of increase equals
@@ -262,6 +262,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -286,9 +287,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -331,6 +330,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -366,16 +366,14 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> The gradient turned a scalar
-				function into a <term>vector field</term> <ndash/> a vector
-				attached to every point. That is exactly the object the rest of
-				vector analysis studies: next we meet vector fields in their own
-				right, and then learn to integrate along curves through them, the
-				<term>line integrals</term> that open Section 2.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> The gradient turned a scalar
+			function into a <term>vector field</term> <ndash/> a vector
+			attached to every point. That is exactly the object the rest of
+			vector analysis studies: next we meet vector fields in their own
+			right, and then learn to integrate along curves through them, the
+			<term>line integrals</term> that open Section 2.
+		</p>
 	</page>
 
 </worksheet>

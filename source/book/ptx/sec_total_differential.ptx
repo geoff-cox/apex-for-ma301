@@ -462,7 +462,7 @@
     </p>
 
     <p>
-      In <xref ref="subsec-tangent-plane"/> we saw that the partial derivatives of a function <m>f(x,y)</m>
+      In <xref ref="subsec-tangent-plane" text="title"/> we saw that the partial derivatives of a function <m>f(x,y)</m>
       can be used to define the tangent <em>plane</em> to a graph <m>z=f(x,y)</m>.
       We will now see that this plane plays the same role for functions of two variables as the tangent line to a graph <m>y=f(x)</m> for a function of one variable.
     </p>

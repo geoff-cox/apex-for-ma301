@@ -21,7 +21,7 @@
     </p>
 
     <p>
-      In <xref ref="subsec-tangent-plane"/> we introduced the concept of the tangent plane,
+      In <xref ref="subsec-tangent-plane" text="title"/> we introduced the concept of the tangent plane,
       which could be thought of as consisting of all possible lines tangent to the surface at a given point.
       In this section, we explore this idea in more detail.
     </p>
@@ -1285,7 +1285,7 @@
 
     <p>
       To understand why <xref ref="thm_gradient4"/> is true,
-      recall the method of implicit differentiation given in <xref ref="subsec-implicit-diff"/>.
+      recall the method of implicit differentiation given in <xref ref="subsec-implicit-diff" text="title"/>.
       A level surface <m>f(x,y,z)=0</m> can be viewed as defining <m>z=g(x,y)</m> implicitly.
       We found that the partial derivatives of <m>z</m> with respect to <m>x</m> and <m>y</m> are then given by
       <md>

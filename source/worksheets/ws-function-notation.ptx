@@ -23,7 +23,7 @@
 	   by the publication file's <exercise-worksheet @solution=.../>.
 -->
 <worksheet xml:id="ws-function-notation">
-	<title>Review: Multivariable Function Notation</title>
+	<title>Function Notation</title>
 
 	<objectives>
 		<ul>
@@ -38,9 +38,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: The function concept
-		 ============================================================ -->
+	<!-- ==== Page 1: The function concept ==== -->
 	<page>
 		<p><alert>I. What is a function?</alert></p>
 
@@ -84,9 +82,7 @@
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Build-up of dimension
-		 ============================================================ -->
+	<!-- ==== Page 2: Build-up of dimension ==== -->
 	<page>
 		<p><alert>II. Building up from one variable to many.</alert></p>
 
@@ -163,17 +159,16 @@
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Evaluating scalar functions
-		 ============================================================ -->
+	<!-- ==== Page 3: Evaluating scalar functions ==== -->
 	<page>
-		<p><alert>III. Evaluating scalar functions of several
-			variables.</alert></p>
+		<p>
+			<alert>III. Evaluating scalar functions of several variables.</alert>
+		</p>
 
 		<p>
 			To <term>evaluate</term> a multivariable function at a
 			point, substitute the coordinates of the point for the
-			variables and simplify &#8212; exactly as you did with
+			variables and simplify; exactly as you did with
 			<m>f(x)</m>, just with more variables.
 		</p>
 
@@ -193,7 +188,7 @@
 						<mrow>
 									\amp = 1 - 2 = -1.			  </mrow>
 					</md>
-					So <m>f(1,4) = -1</m>, which is a scalar &#8212;
+					So <m>f(1,4) = -1</m>, which is a scalar;
 					consistent with <m>f \colon \R^2 \to \R</m>.
 				</p>
 			</solution>
@@ -280,9 +275,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Domain
-		 ============================================================ -->
+	<!-- ==== Page 4: Domain ==== -->
 	<page>
 		<p><alert>IV. The (natural) domain of a multivariable
 			function.</alert></p>
@@ -292,14 +285,14 @@
 			not specified, the <term>natural domain</term> is the
 			set of all inputs for which the formula yields a real
 			number.  The familiar restrictions still apply:
+			<ul>
+				<li>Cannot divide by <fillin characters="6"/>.</li>
+				<li>Cannot take an even root of a
+					<fillin characters="9"/> <nbsp/>number.</li>
+				<li>Cannot take the logarithm of a
+					<fillin characters="14"/> <nbsp/>number.</li>
+			</ul>
 		</p>
-		<ul>
-			<li>Cannot divide by <fillin characters="6"/>.</li>
-			<li>Cannot take an even root of a
-				<fillin characters="9"/> <nbsp/>number.</li>
-			<li>Cannot take the logarithm of a
-				<fillin characters="14"/> <nbsp/>number.</li>
-		</ul>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <q>zero</q>, <q>negative</q>,
@@ -372,9 +365,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 5: A first look at vector-valued functions
-		 ============================================================ -->
+	<!-- ==== Page 5: A first look at vector-valued functions ==== -->
 	<page>
 		<p><alert>V. A first look at vector-valued
 			functions.</alert></p>

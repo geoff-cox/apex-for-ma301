@@ -38,9 +38,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: The Divergence Theorem
-		 ============================================================ -->
+	<!-- ==== Page 1: The Divergence Theorem ==== -->
 	<page>
 		<p><term>I. The Divergence Theorem.</term></p>
 
@@ -131,9 +129,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Curved closed surfaces
-		 ============================================================ -->
+	<!-- ==== Page 2: Curved closed surfaces ==== -->
 	<page>
 		<p><term>II. Spheres and cylinders.</term></p>
 
@@ -243,9 +239,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: The div = 0 shortcut and a missing face
-		 ============================================================ -->
+	<!-- ==== Page 3: The div = 0 shortcut and a missing face ==== -->
 	<page>
 		<p><term>III. When the divergence is zero.</term></p>
 
@@ -348,9 +342,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -423,20 +415,18 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> The Divergence Theorem lifted
-				Green's <em>flux</em> form to three dimensions: flux out of a
-				closed surface equals the divergence integrated over the solid
-				inside. One theorem remains <ndash/> <term>Stokes' Theorem</term>
-				<ndash/> which lifts Green's <em>circulation</em> form: the
-				circulation of a field around the boundary curve of a surface
-				equals the flux of its <em>curl</em> through the surface. With
-				it, the four great theorems of vector calculus <ndash/> the
-				Fundamental Theorem of Line Integrals, Green's, the Divergence
-				Theorem, and Stokes' <ndash/> stand complete.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> The Divergence Theorem lifted
+			Green's <em>flux</em> form to three dimensions: flux out of a
+			closed surface equals the divergence integrated over the solid
+			inside. One theorem remains <ndash/> <term>Stokes' Theorem</term>
+			<ndash/> which lifts Green's <em>circulation</em> form: the
+			circulation of a field around the boundary curve of a surface
+			equals the flux of its <em>curl</em> through the surface. With
+			it, the four great theorems of vector calculus <ndash/> the
+			Fundamental Theorem of Line Integrals, Green's, the Divergence
+			Theorem, and Stokes' <ndash/> stand complete.
+		</p>
 	</page>
 
 </worksheet>

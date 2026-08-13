@@ -39,9 +39,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Path independence and the Fundamental Theorem
-		 ============================================================ -->
+	<!-- ==== Page 1: Path independence and the Fundamental Theorem ==== -->
 	<page>
 		<p><term>I. Path independence and the Fundamental Theorem.</term></p>
 
@@ -141,9 +139,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: The conservative test
-		 ============================================================ -->
+	<!-- ==== Page 2: The conservative test ==== -->
 	<page>
 		<p><term>II. Testing whether a field is conservative.</term></p>
 
@@ -243,9 +239,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Recovering a potential function
-		 ============================================================ -->
+	<!-- ==== Page 3: Recovering a potential function ==== -->
 	<page>
 		<p><term>III. Recovering a potential function.</term></p>
 
@@ -348,9 +342,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -423,19 +415,17 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> Conservative fields are the
-				well-behaved ones: zero curl, path-independent work, a
-				potential, and no work around a closed loop. But most fields
-				are <em>not</em> conservative, and then the work around a
-				closed loop is generally nonzero. Measuring that leftover
-				circulation is the job of <term>Green's Theorem</term>, next:
-				it equates the circulation of a field around a closed curve in
-				the plane with the total curl integrated over the region the
-				curve encloses.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> Conservative fields are the
+			well-behaved ones: zero curl, path-independent work, a
+			potential, and no work around a closed loop. But most fields
+			are <em>not</em> conservative, and then the work around a
+			closed loop is generally nonzero. Measuring that leftover
+			circulation is the job of <term>Green's Theorem</term>, next:
+			it equates the circulation of a field around a closed curve in
+			the plane with the total curl integrated over the region the
+			curve encloses.
+		</p>
 	</page>
 
 </worksheet>

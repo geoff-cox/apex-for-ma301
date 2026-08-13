@@ -823,35 +823,7 @@
         <!--</webwork>-->
       </exercise>
 
-      <exercise label="TaC-surface-area-3">
-        <!--<webwork xml:id="webwork-TaC-surface-area-3">
-            <pg-code>
-            </pg-code> -->
-            <statement>
-              <p>
-                We interpret <m>\ds \iint_R\, dS</m> as
-                <q>sum up lots of little <fillin answer="surface areas" width="30" mode="string"/>.</q>
-              </p>
-            </statement>
-            <evaluation>
-              <evaluate>
-                <test correct="yes">
-                  <strcmp use-answer="yes" case="insensitive"/>
-                </test>
-              </evaluate>
-              <evaluate>
-                <test>
-                  <strcmp case="insensitive">surface area</strcmp>
-                </test>
-                <feedback>
-                  <p>
-                    Your answer should be plural.
-                  </p>
-                </feedback>
-              </evaluate>
-            </evaluation>
-        <!--</webwork>-->
-      </exercise>
+      
 
       <exercise label="TaC-surface-area-4">
         <!--<webwork xml:id="webwork-TaC-surface-area-4">

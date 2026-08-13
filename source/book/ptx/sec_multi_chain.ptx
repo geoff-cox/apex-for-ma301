@@ -697,7 +697,7 @@
     </aside>
 
     <p>
-      In <xref ref="subsec-tangent-plane"/> we saw that we can use partial
+      In <xref ref="subsec-tangent-plane" text="title"/> we saw that we can use partial
       derivatives to determine the equation of the tangent plane to a graph <m>z=f(x,y)</m>.
       Using implicit differentiation, we can do the same for a level surface <m>f(x,y,z)=c</m>.
     </p>

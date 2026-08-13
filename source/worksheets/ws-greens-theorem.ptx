@@ -37,9 +37,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Green's Theorem
-		 ============================================================ -->
+	<!-- ==== Page 1: Green's Theorem ==== -->
 	<page>
 		<p><term>I. Green's Theorem.</term></p>
 
@@ -136,9 +134,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: The conservative special case, and a triangle
-		 ============================================================ -->
+	<!-- ==== Page 2: The conservative special case, and a triangle ==== -->
 	<page>
 		<p><term>II. The conservative case, and a worked region.</term></p>
 
@@ -241,9 +237,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Area via Green's Theorem
-		 ============================================================ -->
+	<!-- ==== Page 3: Area via Green's Theorem ==== -->
 	<page>
 		<p><term>III. Area from the boundary.</term></p>
 
@@ -350,9 +344,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -432,21 +424,19 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> That completes our toolkit for
-				line integrals: evaluate them <em>directly</em>, by the
-				<term>Fundamental Theorem</term> when the field is
-				conservative, or by <term>Green's Theorem</term> when the curve
-				is closed. Green's Theorem is the two-dimensional member of a
-				family: <term>Stokes' Theorem</term> lifts its circulation form
-				to curved surfaces in space, and the
-				<term>Divergence Theorem</term> lifts its flux form to solids
-				<ndash/> the flux of a field through a closed surface equals the
-				divergence integrated inside. Those, and the surface integrals
-				they act on, open the next section of the course.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> That completes our toolkit for
+			line integrals: evaluate them <em>directly</em>, by the
+			<term>Fundamental Theorem</term> when the field is
+			conservative, or by <term>Green's Theorem</term> when the curve
+			is closed. Green's Theorem is the two-dimensional member of a
+			family: <term>Stokes' Theorem</term> lifts its circulation form
+			to curved surfaces in space, and the
+			<term>Divergence Theorem</term> lifts its flux form to solids
+			<ndash/> the flux of a field through a closed surface equals the
+			divergence integrated inside. Those, and the surface integrals
+			they act on, open the next section of the course.
+		</p>
 	</page>
 
 </worksheet>

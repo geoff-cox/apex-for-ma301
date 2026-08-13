@@ -45,16 +45,14 @@
 			<li>Compute scalar and vector projections of one vector
 				onto another.</li>
 			<li>State and use the algebraic properties of the dot
-				product and the triangle and Cauchy&#8211;Schwarz
+				product and the triangle and Cauchy-Schwarz
 				inequalities.</li>
 			<li>Apply the dot product to compute the work done by a
 				constant force.</li>
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Definition (geometric and component forms)
-		 ============================================================ -->
+	<!-- ==== Page 1: Definition (geometric and component forms) ==== -->
 	<page>
 		<p><alert>I. Definition.</alert>
 			(Vector Operation #2)</p>
@@ -91,7 +89,7 @@
 			Both formulas produce the same single real number, so for
 			<m>\va, \vb \in \R^3</m> the dot product
 			<m>\va \cdot \vb \in</m> <fillin characters="6"/>
-			<nbsp/>&#8212; a <fillin characters="8"/>, never a vector.
+			<nbsp/>; a <fillin characters="8"/>, never a vector.
 			(For this reason the dot product is also called the
 			<term>scalar product</term>.)
 		</p>
@@ -158,9 +156,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Geometric interpretation, angle, orthogonality
-		 ============================================================ -->
+	<!-- ==== Page 2: Geometric interpretation, angle, orthogonality ==== -->
 	<page>
 		<p><alert>II. Geometric interpretation.</alert></p>
 
@@ -195,11 +191,15 @@
 						width="50%"/>
 				 or replace with an inline TikZ <latex-image>. -->
 			<image>
-				<description>Two vectors a and b drawn from a common
-					point with angle theta between them.  A
-					perpendicular dropped from the tip of a onto the
-					line through b marks off the segment of length
-					|a| cos(theta), the component of a along b.</description>
+				<description>
+					<p>
+						Two vectors a and b drawn from a common
+						point with angle theta between them.  A
+						perpendicular dropped from the tip of a onto the
+						line through b marks off the segment of length
+						|a| cos(theta), the component of a along b.
+					</p>
+				</description>
 			</image>
 		</figure>
 
@@ -260,7 +260,7 @@
 				<solution>
 					<p>
 						<m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes
-						&#8212; the two vectors meet at a right angle.
+						; the two vectors meet at a right angle.
 					</p>
 				</solution>
 			</task>
@@ -283,15 +283,13 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Projections (enrichment)
-		 ============================================================ -->
+	<!-- ==== Page 3: Projections (enrichment) ==== -->
 	<page>
 		<p><alert>III. Projections.</alert></p>
 
 		<p>
 			The geometric picture above measures <q>how much</q> of one
-			vector points along another &#8212; the length of the shadow
+			vector points along another; the length of the shadow
 			<m>\va</m> casts on the line through <m>\vb</m>.  That length
 			is the <term>scalar projection</term> of <m>\va</m> onto
 			<m>\vb</m>,
@@ -337,42 +335,40 @@
 					</md>
 					The shadow of <m>\va</m> on the <m>x</m>-axis has
 					length <m>3</m>, exactly the first component of
-					<m>\va</m> &#8212; as expected, since <m>\vb</m>
+					<m>\va</m>; as expected, since <m>\vb</m>
 					points along the <m>x</m>-axis.
 				</p>
 			</solution>
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Properties and inequalities
-		 ============================================================ -->
+	<!-- ==== Page 4: Properties and inequalities ==== -->
 	<page>
 		<p><alert>IV. Properties of the dot product.</alert></p>
 
 		<p>
 			Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
 			scalar.  Fill in the blanks.
+			<ul>
+				<li>
+					Length: <m>\va \cdot \va = \fillin[8]</m>,
+					equivalently <m>\norm{\va} = \fillin[10]</m>.
+				</li>
+				<li>
+					Commutative:
+					<m>\va \cdot \vb = \fillin[8]</m>.
+				</li>
+				<li>
+					Distributive:
+					<m>(\va + \vb) \cdot \vc = \fillin[16]</m>.
+				</li>
+				<li>
+					Scalars factor out:
+					<m>k(\va \cdot \vb) = (k\va) \cdot \vb
+					= \va \cdot (k\vb)</m>.
+				</li>
+			</ul>
 		</p>
-		<ul>
-			<li>
-				Length: <m>\va \cdot \va = \fillin[8]</m>,
-				equivalently <m>\norm{\va} = \fillin[10]</m>.
-			</li>
-			<li>
-				Commutative:
-				<m>\va \cdot \vb = \fillin[8]</m>.
-			</li>
-			<li>
-				Distributive:
-				<m>(\va + \vb) \cdot \vc = \fillin[16]</m>.
-			</li>
-			<li>
-				Scalars factor out:
-				<m>k(\va \cdot \vb) = (k\va) \cdot \vb
-				= \va \cdot (k\vb)</m>.
-			</li>
-		</ul>
 		<!-- <commentary>
 			<p>
 				Blanks, in order:
@@ -385,21 +381,23 @@
 		<p>
 			The very first property, <m>\va \cdot \va = \norm{\va}^2</m>,
 			is the same length idea from the previous worksheet written
-			in dot-product language &#8212; it is the bridge between the
+			in dot-product language; it is the bridge between the
 			two formulas for <m>\va \cdot \vb</m>.
 		</p>
 
-		<p><alert>Two important inequalities.</alert></p>
-		<ul>
-			<li>
-				Triangle inequality:
-				<m>\norm{\va + \vb} \le \fillin[16]</m>.
-			</li>
-			<li>
-				Cauchy&#8211;Schwarz inequality:
-				<m>\norm{\va \cdot \vb} \le \fillin[14]</m>.
-			</li>
-		</ul>
+		<p>
+			<alert>Two important inequalities.</alert>
+			<ul>
+				<li>
+					Triangle inequality:
+					<m>\norm{\va + \vb} \le \fillin[16]</m>.
+				</li>
+				<li>
+					Cauchy-Schwarz inequality:
+					<m>\norm{\va \cdot \vb} \le \fillin[14]</m>.
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order:
@@ -409,17 +407,15 @@
 		</commentary> -->
 
 		<p>
-			Cauchy&#8211;Schwarz is exactly the statement that
+			Cauchy-Schwarz is exactly the statement that
 			<m>\cos\theta = \dfrac{\va \cdot \vb}
 			{\norm{\va}\,\norm{\vb}}</m> never leaves the interval
-			<m>[-1, 1]</m> &#8212; so the angle formula always makes
+			<m>[-1, 1]</m>; so the angle formula always makes
 			sense.
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 5: Application - work done by a constant force
-		 ============================================================ -->
+	<!-- ==== Page 5: Application - work done by a constant force ==== -->
 	<page>
 		<p><alert>V. Application: work.</alert></p>
 
@@ -431,14 +427,14 @@
 				\times (\text{distance moved}).
 			</md>
 			This simple product assumes two things:
+			<ul>
+				<li>the force is <fillin characters="10"/>
+					<nbsp/>(it does not change as the object moves), and</li>
+				<li>the force acts in the
+					<fillin characters="14"/> <nbsp/>direction as the
+					motion.</li>
+			</ul>
 		</p>
-		<ul>
-			<li>the force is <fillin characters="10"/>
-				<nbsp/>(it does not change as the object moves), and</li>
-			<li>the force acts in the
-				<fillin characters="14"/> <nbsp/>direction as the
-				motion.</li>
-		</ul>
 		<!-- <commentary>
 			<p>Blanks, in order: <q>constant</q>, <q>same</q>.</p>
 		</commentary> -->
@@ -459,11 +455,15 @@
 				 e.g. <image source="figures/work-wagon.png" width="55%"/>
 				 or replace with an inline TikZ <latex-image>. -->
 			<image>
-				<description>A wagon on the ground pulled by a force F
-					directed up and to the right at angle theta above
-					the horizontal displacement r.  The horizontal
-					component |F| cos(theta) is the part of the force
-					doing work.</description>
+				<description>
+					<p>
+						A wagon on the ground pulled by a force F
+						directed up and to the right at angle theta above
+						the horizontal displacement r.  The horizontal
+						component |F| cos(theta) is the part of the force
+						doing work.
+					</p>
+				</description>
 			</image>
 		</figure>
 
@@ -555,7 +555,7 @@
 			<em>scalar</em>, and we have seen it measure lengths,
 			angles, orthogonality, and work.  The next worksheet
 			introduces the <term>cross product</term>, a second way to
-			multiply two vectors &#8212; this time producing a
+			multiply two vectors; this time producing a
 			<em>vector</em> perpendicular to both.
 		</p>
 	</page>

@@ -30,7 +30,7 @@
     </definition>
 
     <figure xml:id="vid-vvf-tannorm-tangent" component="video" vshift="2">
-      <caption>Video presentation of <xref ref="def_unit_tangent"/></caption>
+      <caption>Video presentation of the unit tangent vector</caption>
       <video youtube="tmKmAKUdSZ8" label="vid-vvf-tannorm-tangent"/>
     </figure>
 
@@ -344,7 +344,7 @@
     </definition>
 
     <figure xml:id="vid-vvf-tannorm-normal" component="video" vshift="-2.5">
-      <caption>Video presentation of <xref ref="def_unit_normal"/></caption>
+      <caption>Video presentation of the unit normal vector</caption>
       <video youtube="HWX5uPUCFJs" label="vid-vvf-tannorm-normal"/>
     </figure>
 
@@ -717,7 +717,7 @@
     </p>
 
     <figure xml:id="vid-vvf-tannorm-accel" component="video" vshift="4">
-      <caption>Video presentation of <xref ref="thm_acc_plane"/></caption>
+      <caption>Video presentation of acceleration in the plane defined by the unit tangent and unit normal vectors</caption>
       <video youtube="mRKDo_rot7Y" label="vid-vvf-tannorm-accel"/>
     </figure>
 

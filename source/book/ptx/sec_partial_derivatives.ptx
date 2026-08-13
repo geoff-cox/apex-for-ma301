@@ -445,8 +445,6 @@
                 </description>
                 <asymptote label="img_partial3a_3D">
 
-
-
                   //ASY file for figpartial3a3D.asy in Chapter 12
 
                   size(200,200,IgnoreAspect);

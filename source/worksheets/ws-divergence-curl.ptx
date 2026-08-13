@@ -41,9 +41,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Divergence and curl in space; two new words
-		 ============================================================ -->
+	<!-- ==== Page 1: Divergence and curl in space; two new words ==== -->
 	<page>
 		<p><term>I. Divergence, curl, and two new words.</term></p>
 
@@ -112,9 +110,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: The Laplacian and two identities
-		 ============================================================ -->
+	<!-- ==== Page 2: The Laplacian and two identities ==== -->
 	<page>
 		<p><term>II. The Laplacian and two identities.</term></p>
 
@@ -227,9 +223,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: A design problem and the physical picture
-		 ============================================================ -->
+	<!-- ==== Page 3: A design problem and the physical picture ==== -->
 	<page>
 		<p><term>III. Designing a field, and what the operators mean.</term></p>
 
@@ -363,9 +357,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -444,21 +436,19 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> We can now measure a field's
-				spreading and spinning, name the fields where each vanishes,
-				and lean on <m>\nabla\times(\nabla f) = \vzero</m> and
-				<m>\nabla\cdot(\nabla\times\vF) = 0</m>. That first identity is
-				the hinge of the next worksheet: a field with
-				<m>\nabla\times\vF = \vzero</m> turns out to be
-				<term>conservative</term> <ndash/> the work it does is
-				<term>path independent</term> and comes from a potential
-				function. Divergence and curl then reappear in the great
-				integral theorems <ndash/> Green's, Stokes', and the
-				Divergence Theorem <ndash/> that close out the course.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> We can now measure a field's
+			spreading and spinning, name the fields where each vanishes,
+			and lean on <m>\nabla\times(\nabla f) = \vzero</m> and
+			<m>\nabla\cdot(\nabla\times\vF) = 0</m>. That first identity is
+			the hinge of the next worksheet: a field with
+			<m>\nabla\times\vF = \vzero</m> turns out to be
+			<term>conservative</term> <ndash/> the work it does is
+			<term>path independent</term> and comes from a potential
+			function. Divergence and curl then reappear in the great
+			integral theorems <ndash/> Green's, Stokes', and the
+			Divergence Theorem <ndash/> that close out the course.
+		</p>
 	</page>
 
 </worksheet>

@@ -10,7 +10,7 @@
     </p>
 
     <figure xml:id="vid-vvf-motion-intro" component="video" vshift="0">
-      <caption>Video introduction to <xref ref="sec_vvf_motion"/></caption>
+      <caption>Video introduction to the calculus of motion</caption>
       <video youtube="UAGqV-r6jBI" label="vid-vvf-motion-intro"/>
     </figure>
 
@@ -804,7 +804,7 @@
     </p>
 
     <figure xml:id="vid-vvf-motion-projectile" component="video" vshift="0">
-      <caption>Video presentation of <xref ref="subsec_vvf_projectile"/></caption>
+      <caption>Video presentation of projectile motion</caption>
       <video youtube="-n1VJ3ngrTw" label="vid-vvf-motion-projectile"/>
     </figure>
 
@@ -1072,7 +1072,7 @@
     </p>
 
     <figure xml:id="vid-vvf-motion-distance" component="video" vshift="0">
-      <caption>Video presentation of <xref ref="thm_distance_traveled"/></caption>
+      <caption>Video presentation of distance traveled by a moving object</caption>
       <video youtube="vTtjBp2SC1I" label="vid-vvf-motion-distance"/>
     </figure>
 

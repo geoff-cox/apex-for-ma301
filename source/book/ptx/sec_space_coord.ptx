@@ -19,7 +19,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-intro" component="video" vshift="3">
-      <caption>Video introduction to <xref ref="sec_space_coord"/></caption>
+      <caption>Video introduction to Cartesian coordinates in space</caption>
       <video youtube="zqaTPul--ZU" label="vid-vectors-spacecoord-intro"/>
     </figure>
 
@@ -255,7 +255,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-distance" component="video" vshift="4.5">
-      <caption>Video presentation of <xref ref="def_space_distance"/></caption>
+      <caption>Video presentation of distance in space</caption>
       <video youtube="zNUbi5ahC0Y" label="vid-vectors-spacecoord-distance"/>
     </figure>
 
@@ -395,7 +395,7 @@
     </insight>
 
     <figure xml:id="vid-vector-spacecoord-sphere" component="video" vshift="2.5">
-      <caption>Video presentation of <xref ref="idea_sphere"/></caption>
+      <caption>Video presentation of the standard equation of a sphere in space</caption>
       <video youtube="Xzs2ita0nI0" label="vid-vector-spacecoord-sphere"/>
     </figure>
 
@@ -453,7 +453,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-planes" component="video" vshift="2.5">
-      <caption>Video introduction to <xref ref="sec-planes-in-space"/></caption>
+      <caption>Video introduction</caption>
       <video youtube="8yImf_yW-Ys" label="vid-vectors-spacecoord-planes"/>
     </figure>
 
@@ -793,7 +793,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-cylinders" component="video" vshift="-6">
-      <caption>Video introduction to <xref ref="subsec-space-cylinders"/></caption>
+      <caption>Video introduction</caption>
       <video youtube="9wusVjjItyY" label="vid-vectors-spacecoord-cylinders"/>
     </figure>
 
@@ -1444,7 +1444,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-surfrev-intro" component="video" vshift="-1">
-      <caption>Video presentation of <xref ref="subsec-space-surface-revolution"/></caption>
+      <caption>Video presentation of surfaces of revolution</caption>
       <video youtube="gxnpRE0b68U" label="vid-vectors-spacecoord-surfrev-intro"/>
     </figure>
 
@@ -1972,7 +1972,7 @@
     </p>
 
     <figure xml:id="vid-vectors-spacecoord-quadric" component="video" vshift="2">
-      <caption>Video introduction to <xref ref="subsec-space-quadric"/></caption>
+      <caption>Video introduction to quadric surfaces</caption>
       <video youtube="Ax_QfsRTwrc" label="vid-vectors-spacecoord-quadric"/>
     </figure>
 

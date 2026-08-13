@@ -31,9 +31,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Graphs of functions of two variables
-		 ============================================================ -->
+	<!-- ==== Page 1: Graphs of functions of two variables ==== -->
 	<page>
 		<p><alert>I. The graph of a function of two variables.</alert></p>
 
@@ -71,9 +69,7 @@
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Level curves
-		 ============================================================ -->
+	<!-- ==== Page 2: Level curves ==== -->
 	<page>
 		<p><alert>II. Level curves.</alert></p>
 
@@ -227,9 +223,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Level surfaces
-		 ============================================================ -->
+	<!-- ==== Page 3: Level surfaces ==== -->
 	<page>
 		<p><alert>III. Level surfaces.</alert></p>
 
@@ -341,16 +335,14 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Reading a contour map (application) + looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: Reading a contour map (application) + looking ahead ==== -->
 	<page>
 		<p><alert>IV. Application: reading a contour map.</alert></p>
 
 		<p>
 			Contour maps are everywhere outside class: elevation on a hiking map,
 			pressure on a weather chart, or output in economics. A
-			<term>Cobb&#8211;Douglas</term> production model
+			<term>Cobb-Douglas</term> production model
 			<m>P(L,K) = L^{1/2}K^{1/2}</m> gives output <m>P</m> from labor
 			<m>L</m> and capital <m>K</m>; its level curves <m>P=c</m> are called <term>isoquants</term> (input combinations that produce the same output).
 		</p>
@@ -423,17 +415,15 @@
 		</p>
 	</page>
 
-	<conclusion>
-		<p>
-			<alert>Looking ahead.</alert> Level curves and level surfaces let us
-			"see" a function without a fourth dimension, and the spacing of the
-			contours already hints at how fast the function changes. Our next
-			review makes that rate of change precise: <term>partial
-			derivatives</term> measure how <m>f</m> changes as we move parallel to
-			each axis, and assembling them into the <term>gradient</term> recovers
-			exactly the "steepest, perpendicular to the contours" direction we
-			just eyeballed.
-		</p>
-	</conclusion>
+	<p>
+		<alert>Looking ahead.</alert> Level curves and level surfaces let us
+		"see" a function without a fourth dimension, and the spacing of the
+		contours already hints at how fast the function changes. Our next
+		review makes that rate of change precise: <term>partial
+		derivatives</term> measure how <m>f</m> changes as we move parallel to
+		each axis, and assembling them into the <term>gradient</term> recovers
+		exactly the "steepest, perpendicular to the contours" direction we
+		just eyeballed.
+	</p>
 
 </worksheet>

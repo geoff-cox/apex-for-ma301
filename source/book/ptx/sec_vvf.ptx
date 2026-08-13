@@ -10,7 +10,7 @@
     </p>
 
     <figure xml:id="vid-vvf-vvfintro-intro" component="video" vshift="0">
-      <caption>Video introduction to <xref ref="sec_vvf"/></caption>
+      <caption>Video introduction to vector-valued functions</caption>
       <video youtube="MJBP_8ZxiwM" label="vid-vvf-vvfintro-intro"/>
     </figure>
 
@@ -379,7 +379,7 @@
     </p>
 
     <figure xml:id="vid-vvf-vvfintro-algebra" component="video" vshift="-1">
-      <caption>Video presentation of <xref ref="def_vvf_algebra"/></caption>
+      <caption>Video presentation of algebra of vector-valued functions</caption>
       <video youtube="5jygsmDFjZw" label="vid-vvf-vvfintro-algebra"/>
     </figure>
 
@@ -703,7 +703,7 @@
     </definition>
 
     <figure xml:id="vid-vvf-vvfintro-displacement" component="video" vshift="2">
-      <caption>Video presentation of <xref ref="def_displacement"/></caption>
+      <caption>Video presentation of displacement vectors</caption>
       <video youtube="LfOpC91t7H8" label="vid-vvf-vvfintro-displacement"/>
     </figure>
 

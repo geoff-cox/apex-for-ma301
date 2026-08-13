@@ -29,9 +29,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Curves as vector-valued functions
-		 ============================================================ -->
+	<!-- ==== Page 1: Curves as vector-valued functions ==== -->
 	<page>
 		<p><term>I. A curve is a vector-valued function.</term></p>
 
@@ -55,6 +53,7 @@
 			gives the curve an <fillin characters="12"/> <nbsp/>(a direction of
 			travel).
 		</p>
+
 		<p component="key">
 			A curve traced by one parameter is described by a
 			<m>\underline{\textbf{vector}}</m>-valued function
@@ -64,9 +63,7 @@
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Parametrizing curves
-		 ============================================================ -->
+	<!-- ==== Page 2: Parametrizing curves ==== -->
 	<page>
 		<p><term>II. Parametrizing curves.</term></p>
 
@@ -88,6 +85,7 @@
 			<m>P</m> to <m>Q</m>, take <m>\vr(t) = P + t(Q-P)</m> with
 			<m>t</m> restricted to <fillin characters="8"/>.
 		</p>
+
 		<p component="key">
 			A line through the point <m>P</m> parallel to the vector
 			<m>\vv</m> is parametrized by
@@ -106,6 +104,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -140,6 +139,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -163,9 +163,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: The derivative as velocity
-		 ============================================================ -->
+	<!-- ==== Page 3: The derivative as velocity ==== -->
 	<page>
 		<p><term>III. The derivative is the velocity vector.</term></p>
 
@@ -189,6 +187,7 @@
 			<fillin characters="8"/> <nbsp/>to the curve, and its magnitude
 			<m>\norm{\vr'(t)}</m> is the <fillin characters="6"/>.
 		</p>
+
 		<p component="key">
 			The derivative <m>\vr'(t) = [x'(t),y'(t),z'(t)]</m> is the
 			<m>\underline{\textbf{velocity}}</m> vector; geometrically it is
@@ -235,6 +234,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -257,9 +257,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Arclength
-		 ============================================================ -->
+	<!-- ==== Page 4: Arclength ==== -->
 	<page>
 		<p><term>IV. Arclength of a curve.</term></p>
 
@@ -280,6 +278,7 @@
 			<fillin characters="8"/> <m>\,dt</m>, so the length of the curve
 			for <m>a\le t\le b</m> is <m>s = </m> <fillin characters="16"/>.
 		</p>
+
 		<p component="key">
 			A small piece of arclength is
 			<m>ds = \underline{\norm{\vr'(t)}}\,dt</m>, so the length
@@ -297,6 +296,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -334,6 +334,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -357,9 +358,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 5: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 5: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>V. A caution and an application.</term></p>
 
@@ -403,6 +402,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -436,18 +436,16 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> We now have curves in hand as
-				vector-valued functions, together with their velocity and
-				length. Next we sharpen the geometry: how a curve
-				<term>bends</term> (curvature) and the moving frame of
-				tangent and normal vectors it carries. From there the course
-				turns to <term>vector fields</term> and to integrating along
-				curves <ndash/> the line integrals at the heart of vector
-				analysis.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> We now have curves in hand as
+			vector-valued functions, together with their velocity and
+			length. Next we sharpen the geometry: how a curve
+			<term>bends</term> (curvature) and the moving frame of
+			tangent and normal vectors it carries. From there the course
+			turns to <term>vector fields</term> and to integrating along
+			curves <ndash/> the line integrals at the heart of vector
+			analysis.
+		</p>
 	</page>
 
 </worksheet>

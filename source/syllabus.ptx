@@ -35,7 +35,7 @@
 						</p>
 					</li>
 					<!-- TODO(geoff): confirm MA 301 room and meeting time for the current term (the 2015 syllabus gave none). -->
-					<li><title>Meetings</title><p>Room/Time TBD</p></li>
+					<li><title>Meetings</title><p>MWF 1330-1420, Room: MH 413</p></li>
 					<li><title>Prerequisite</title><p>Grade of C or better in MA 215 and MA 311</p></li>
 					<li><title>Department Head</title><p>COL Troy Siemers</p></li>
 				</dl>
@@ -165,6 +165,18 @@
 				The resources listed will be used in this course. You are expected to access and use them regularly, as each one plays a specific role in supporting your learning and success in MA 301.
 			</p>
 		</introduction>
+
+		<subsection xml:id="ma301-guided-notes">
+			<title>Guided Notes</title>
+
+			<p>
+				Class meetings are built around <term>guided lecture notes</term>:
+				one worksheet per meeting, with definitions, examples, and blanks
+				that we complete together during class. I'll bring a printout of
+				each day's worksheet, but you are welcome to download the pdf
+				and fill in the blanks digitally on your device.
+			</p>
+		</subsection>
 
 		<subsection label="ma301-materials-textbook">
 			<title>Textbook</title>

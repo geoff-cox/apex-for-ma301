@@ -26,9 +26,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Iterated integrals
-		 ============================================================ -->
+	<!-- ==== Page 1: Iterated integrals ==== -->
 	<page>
 		<p><alert>I. One integral at a time.</alert></p>
 
@@ -60,9 +58,7 @@
 		</p>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Iterated integrals over a rectangle
-		 ============================================================ -->
+	<!-- ==== Page 2: Iterated integrals over a rectangle ==== -->
 	<page>
 		<p><alert>II. Over a rectangle.</alert></p>
 
@@ -140,9 +136,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: General regions and order of integration
-		 ============================================================ -->
+	<!-- ==== Page 3: General regions and order of integration ==== -->
 	<page>
 		<p><alert>III. Over a general region.</alert></p>
 
@@ -249,9 +243,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Polar coordinates
-		 ============================================================ -->
+	<!-- ==== Page 4: Polar coordinates ==== -->
 	<page>
 		<p><alert>IV. Polar coordinates.</alert></p>
 
@@ -341,9 +333,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 5: A volume application + looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 5: A volume application + looking ahead ==== -->
 	<page>
 		<p><alert>V. A volume, start to finish.</alert></p>
 
@@ -391,18 +381,16 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> A double integral sweeps a
-				two-dimensional region; adding one more nested integral sweeps a
-				<em>three</em>-dimensional solid. Next we review <term>triple
-				integrals</term> and their cylindrical and spherical forms
-				where the area element <m>r\,dr\,d\theta</m> grows into the volume
-				elements <m>r\,dz\,dr\,d\theta</m> and
-				<m>\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta</m>, the same
-				"remember the extra factor" idea one dimension up.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> A double integral sweeps a
+			two-dimensional region; adding one more nested integral sweeps a
+			<em>three</em>-dimensional solid. Next we review <term>triple
+			integrals</term> and their cylindrical and spherical forms
+			where the area element <m>r\,dr\,d\theta</m> grows into the volume
+			elements <m>r\,dz\,dr\,d\theta</m> and
+			<m>\rho^2\sin\varphi\,d\rho\,d\varphi\,d\theta</m>, the same
+			"remember the extra factor" idea one dimension up.
+		</p>
 	</page>
 
 </worksheet>

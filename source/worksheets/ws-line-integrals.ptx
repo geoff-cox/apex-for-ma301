@@ -34,9 +34,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Scalar line integrals
-		 ============================================================ -->
+	<!-- ==== Page 1: Scalar line integrals ==== -->
 	<page>
 		<p><term>I. The line integral of a scalar function.</term></p>
 
@@ -62,6 +60,7 @@
 			evaluate <m>\int_C f\,ds</m> we replace the arclength element by
 			<m>ds = </m> <fillin characters="10"/> <m>\,dt</m>.
 		</p>
+
 		<p component="key">
 			A line integral sums a function over a
 			<m>\underline{\textbf{curve}}</m> rather than an interval. To
@@ -79,6 +78,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -114,6 +114,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -137,9 +138,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Vector line integrals and work
-		 ============================================================ -->
+	<!-- ==== Page 2: Vector line integrals and work ==== -->
 	<page>
 		<p><term>II. The line integral of a vector field.</term></p>
 
@@ -165,6 +164,7 @@
 			<m>\,dt</m>. When <m>\vF</m> is a force field, this integral
 			computes the <fillin characters="5"/> <nbsp/>done along <m>C</m>.
 		</p>
+
 		<p component="key">
 			The vector line integral is
 			<m>\int_C \vF\cdot d\vr = \int_a^b \underline{\vF(\vr(t))} \cdot
@@ -183,6 +183,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -213,9 +214,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Work in a force field; orientation and linearity
-		 ============================================================ -->
+	<!-- ==== Page 3: Work in a force field; orientation and linearity ==== -->
 	<page>
 		<p><term>III. Work, orientation, and linearity.</term></p>
 
@@ -272,6 +271,7 @@
 			Reversing the orientation of <m>C</m> <fillin characters="5"/>
 			<nbsp/>the sign of <m>\int_C \vF\cdot d\vr</m>.
 		</p>
+
 		<p component="key">
 			Line integrals are <m>\underline{\textbf{linear}}</m>, so a field
 			that splits as <m>\vF+\vG</m> can be integrated piece by piece.
@@ -291,6 +291,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -334,6 +335,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -355,9 +357,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -399,6 +399,7 @@
 				</p>
 			</statement>
 		</exercise>
+
 		<exercise component="key">
 			<statement>
 				<p>
@@ -428,18 +429,16 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> We can now integrate along a
-				curve <ndash/> length-weighted totals with <m>ds</m>, and work
-				and circulation with <m>d\vr</m>. Next we return to the
-				<term>divergence</term> and <term>curl</term> of a field and
-				connect them to these integrals: <term>Green's Theorem</term>
-				will equate the circulation of a field around a closed loop
-				with the total curl swept out over the region inside it,
-				turning a line integral into a double integral.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> We can now integrate along a
+			curve <ndash/> length-weighted totals with <m>ds</m>, and work
+			and circulation with <m>d\vr</m>. Next we return to the
+			<term>divergence</term> and <term>curl</term> of a field and
+			connect them to these integrals: <term>Green's Theorem</term>
+			will equate the circulation of a field around a closed loop
+			with the total curl swept out over the region inside it,
+			turning a line integral into a double integral.
+		</p>
 	</page>
 
 </worksheet>

@@ -1,21 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	publication-stu.ptx
-	Student handout: blanks visible, but solutions and answers suppressed.
+	publication-key.ptx
+	Instructor key: blanks visible AND solutions/answers shown inline.
 
-	Same source tree as the instructor key (publication-key.ptx); the
-	differences are that here <task-default> emits only <statement/> and <hint/>,
-	<solutions-divisional> and <solutions-worksheet> emit only the <statement/>,
-	the <exercise-*> visibility flags set solution="no" / answer="no" (so
-	<solution> bodies are dropped), and <version include> below lists the "stu" component
-	but not "key" or "instructor" — per the shared worksheet conventions
-	(checklists/worksheet-conventions.md), component="stu" elements
-	(fillin paragraphs, statement-only exercises with workspace) appear in
-	this build only.  The <fillin/> blanks still render (students write in
-	them during class).
+	Same source tree as the student build; the differences are that
+	(1) <task-default>, <solutions-divisional>, and <solutions-worksheet>
+	here list every part of an exercise, so the <solution> bodies appear,
+	and (2) <version include> below lists the "key" component but not
+	"stu" — per the shared worksheet conventions
+	(checklists/worksheet-conventions.md), component="key" elements
+	(answer paragraphs, exercises with solutions) appear in this build
+	only.  "instructor" is also kept in the list for any legacy
+	component="instructor" content (the legacy worksheets' <commentary>
+	blocks are currently commented out in the source); drop it once Task
+	M6 migrates them.  The old `commentary` stringparam is deprecated and
+	non-functional in PreTeXt 2.43.1; component + version support is the
+	working mechanism.
 -->
 <publication>
-
+	
   <!-- source attributes (default value listed first).
     customizations
       "pretext_root/path_to_custom_elements"
@@ -28,13 +31,13 @@
       private-solutions="private-solutions.xml">
   -->
 	<source>
-		<directories generated="notes/generated-assets" />
-		<version include="notes example-solution stu" />
+		<directories generated="../generated-assets" />
+		<version include="notes example-solution key" />
 	</source>
 
 	<common>
-		<chunking level="3" />
-		<tableofcontents level="3" />
+		<chunking level="4" />
+		<tableofcontents level="4" />
 
 		<!-- Description
 		 Visibility of exercise components where they first appear.
@@ -44,11 +47,11 @@
 		 them defaults to "yes".  The entries below are a plausible example,
 		 not the defaults.
 		 -->
-		<exercise-inline			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-divisional	statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-worksheet		statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-reading			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-project			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
+		<exercise-inline			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-divisional	statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-worksheet		statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-reading			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-project			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
 
 		<!-- fillin attributes
 		 Style of fill-in-the-blanks.
@@ -296,7 +299,7 @@
     	@preexpanded-levels, 0 through 6 (default 0), says how many
     	levels are expanded initially away from that path.
 		-->
-    <!--<tableofcontents focused="yes" preexpanded-levels="4" />-->
+    <!-- <tableofcontents focused="yes" preexpanded-levels="2" /> -->
 
 		<!-- navigation Description
     	Navigation.  @logic is "linear" (the default) or "tree";
@@ -477,5 +480,4 @@
           task-reveal="all"
         />
 	-->
-
 </publication>

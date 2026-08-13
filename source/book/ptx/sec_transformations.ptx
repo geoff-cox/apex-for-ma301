@@ -2205,7 +2205,7 @@
 		</example>
 
 		<figure xml:id="vid-multint-transformations-example" component="video" vshift="0">
-		  <caption>A video presentation of <xref ref="ex_int_trans2"/>, with slightly different numbers</caption>
+		  <caption>A video presentation of the change of variables formula for double integrals, with slightly different numbers</caption>
 		  <video youtube="hSDH3FnD97w" label="vid-multint-transformations-example"/>
 		</figure>
 	</subsection>

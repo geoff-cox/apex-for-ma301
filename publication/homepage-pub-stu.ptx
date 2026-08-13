@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <!--
-	This is the publication file for a newly generated PreTeXt book. By changing the values of attributes here, 
-	you can change how the output looks and functions. For the complete documentation of publication-file options, 
-	see https://pretextbook.org/doc/guide/html/publisher-file-reference.html
--->
+	publication-stu.ptx
+	Student handout: blanks visible, but solutions and answers suppressed.
 
+	Same source tree as the instructor key (publication-key.ptx); the
+	differences are that here <task-default> emits only <statement/> and <hint/>,
+	<solutions-divisional> and <solutions-worksheet> emit only the <statement/>,
+	the <exercise-*> visibility flags set solution="no" / answer="no" (so
+	<solution> bodies are dropped), and <version include> below lists the "stu" component
+	but not "key" or "instructor" — per the shared worksheet conventions
+	(checklists/worksheet-conventions.md), component="stu" elements
+	(fillin paragraphs, statement-only exercises with workspace) appear in
+	this build only.  The <fillin/> blanks still render (students write in
+	them during class).
+-->
 <publication>
 
   <!-- source attributes (default value listed first).
@@ -20,13 +28,13 @@
       private-solutions="private-solutions.xml">
   -->
 	<source>
-    <directories generated="homepage/generated-assets" />
-		<version include="html" />
+		<directories generated="../generated-assets" />
+		<version include="notes example-solution stu" />
 	</source>
 
 	<common>
-		<chunking level="2" />
-		<tableofcontents level="2" />
+		<chunking level="3" />
+		<tableofcontents level="3" />
 
 		<!-- Description
 		 Visibility of exercise components where they first appear.
@@ -36,11 +44,11 @@
 		 them defaults to "yes".  The entries below are a plausible example,
 		 not the defaults.
 		 -->
-		<exercise-inline			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
-		<exercise-divisional	statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
-		<exercise-worksheet		statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
-		<exercise-reading			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
-		<exercise-project			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
+		<exercise-inline			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
+		<exercise-divisional	statement="yes"		hint="yes"		answer="no"	solution="no"	/>
+		<exercise-worksheet		statement="yes"		hint="yes"		answer="no"	solution="no"	/>
+		<exercise-reading			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
+		<exercise-project			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
 
 		<!-- fillin attributes
 		 Style of fill-in-the-blanks.
@@ -327,7 +335,7 @@
     	links in other formats.  The value is a directory, so it
     	should end with a slash.
 		-->
-    <!--<baseurl href="https://changetomywebsite.org/"/>-->
+    <baseurl href="https://opentext.uleth.ca/apex-standard"/>
 
 		<!-- brandlogo Description
     	An image in the upper-left corner of every page's banner.
@@ -469,4 +477,5 @@
           task-reveal="all"
         />
 	-->
+
 </publication>

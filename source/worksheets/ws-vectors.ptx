@@ -44,9 +44,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Vector basics, notation, equality
-		 ============================================================ -->
+	<!-- ==== Page 1: Vector basics, notation, equality ==== -->
 	<page>
 		<p><alert>I. Vector basics.</alert></p>
 
@@ -67,38 +65,40 @@
 			</p>
 		</commentary> -->
 
-		<p><alert>Notation conventions used in this course.</alert></p>
-		<ul>
-			<li>
-				A vector is written in <term>bold</term> or with an
-				<term>arrow</term>: <m>\vv</m>, <m>\vec{v}</m>.  In
-				handwriting we'll use the arrow.
-			</li>
-			<li>
-				A vector <m>\vv</m> in <m>\R^2</m> is described by
-				<fillin characters="3"/> <nbsp/>coordinates:
-				<m>\vv = </m> <fillin characters="10"/>
-				<m>\in \R^2</m>.
-			</li>
-			<li>
-				A vector <m>\vv</m> in <m>\R^3</m> is described by
-				<fillin characters="3"/> <nbsp/>coordinates:
-				<m>\vv = </m> <fillin characters="14"/>
-				<m>\in \R^3</m>.
-			</li>
-			<li>
-				The <term>standard basis vectors</term>
-				<md>
-					\vi = [1,0,0], \quad
-					\vj = [0,1,0], \quad
-					\vk = [0,0,1]
-				</md>
-				let us rewrite any vector as a linear combination:
-				<md>
-					\vv = [v_1, v_2, v_3] = \fillin[24]
-				</md>
-			</li>
-		</ul>
+		<p>
+			<alert>Notation conventions used in this course.</alert>
+			<ul>
+				<li>
+					A vector is written in <term>bold</term> or with an
+					<term>arrow</term>: <m>\vv</m>, <m>\vec{v}</m>.  In
+					handwriting we'll use the arrow.
+				</li>
+				<li>
+					A vector <m>\vv</m> in <m>\R^2</m> is described by
+					<fillin characters="3"/> <nbsp/>coordinates:
+					<m>\vv = </m> <fillin characters="10"/>
+					<m>\in \R^2</m>.
+				</li>
+				<li>
+					A vector <m>\vv</m> in <m>\R^3</m> is described by
+					<fillin characters="3"/> <nbsp/>coordinates:
+					<m>\vv = </m> <fillin characters="14"/>
+					<m>\in \R^3</m>.
+				</li>
+				<li>
+					The <term>standard basis vectors</term>
+					<md>
+						\vi = [1,0,0], \quad
+						\vj = [0,1,0], \quad
+						\vk = [0,0,1]
+					</md>
+					let us rewrite any vector as a linear combination:
+					<md>
+						\vv = [v_1, v_2, v_3] = \fillin[24]
+					</md>
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <q>2</q>, <m>[v_1,\,v_2]</m>,
@@ -110,21 +110,23 @@
 		<example xml:id="ex-vector-examples">
 			<title>Reading vectors</title>
 			<statement>
-				<p>Classify each vector and rewrite it in
-					<m>\vi,\vj,\vk</m> form when possible.</p>
-				<ol>
-					<li><m>[10, 14]</m>, <m>[0, 1]</m>,
-						<m>[-1, 2]</m> are in
-						<fillin characters="4"/>, and
-						<m>[10, 4] = </m> <fillin characters="16"/>.</li>
-					<li><m>[1, 1, -1]</m>, <m>[0, 0, 0]</m>,
-						<m>[-10, 12, -8]</m> are in
-						<fillin characters="4"/>, and
-						<md>
-							[-10, 12, -8] = \fillin[28]
-						</md>
-					</li>
-				</ol>
+				<p>
+					Classify each vector and rewrite it in
+					<m>\vi,\vj,\vk</m> form when possible.
+					<ol>
+						<li><m>[10, 14]</m>, <m>[0, 1]</m>,
+							<m>[-1, 2]</m> are in
+							<fillin characters="4"/>, and
+							<m>[10, 4] = </m> <fillin characters="16"/>.</li>
+						<li><m>[1, 1, -1]</m>, <m>[0, 0, 0]</m>,
+							<m>[-10, 12, -8]</m> are in
+							<fillin characters="4"/>, and
+							<md>
+								[-10, 12, -8] = \fillin[28]
+							</md>
+						</li>
+					</ol>
+				</p>
 			</statement>
 		</example>
 		<!-- <commentary>
@@ -151,7 +153,7 @@
 			<p>
 				Fill in:
 				<m>a_1 = b_1</m>, <m>a_2 = b_2</m>, and
-				<m>a_3 = b_3</m> &#8212; the components match
+				<m>a_3 = b_3</m>; the components match
 				one-by-one.
 			</p>
 		</commentary> -->
@@ -187,7 +189,7 @@
 					<p>
 						From the first component, <m>s = \pm 2</m>.
 						From the second, <m>t = s + t</m> gives
-						<m>s = 0</m> &#8212; which contradicts
+						<m>s = 0</m>; which contradicts
 						<m>s = \pm 2</m>.  So no solution exists.
 					</p>
 				</solution>
@@ -195,9 +197,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Vector addition (and "resultant")
-		 ============================================================ -->
+	<!-- ==== Page 2: Vector addition (and "resultant") ==== -->
 	<page>
 		<p><alert>II. Vector addition.</alert>
 			(Vector Operation #1)</p>
@@ -227,29 +227,34 @@
 						width="60%"/>
 				 or replace with an inline TikZ <latex-image>. -->
 			<image>
-				<description>Two vectors a and b drawn tail-to-tail
-					from a common origin, completed into a
-					parallelogram whose diagonal from the origin is
-					the sum a + b.</description>
+				<description>
+					<p>
+						Two vectors a and b drawn tail-to-tail from a common
+						origin, completed into a parallelogram whose diagonal
+						from the origin is the sum a + b.
+					</p>
+				</description>
 			</image>
 		</figure>
 
-		<p><alert>Notes.</alert></p>
-		<ul>
-			<li>
-				If <m>\va, \vb \in \R^3</m> then
-				<m>\va + \vb \in</m> <fillin characters="6"/>.
-				Adding vectors of the same dimension produces a
-				vector of the same dimension.
-			</li>
-			<li>
-				The sum <m>\va + \vb</m> is called the
-				<term>resultant</term> of <m>\va</m> and
-				<m>\vb</m>.  If <m>\va</m> and <m>\vb</m> are
-				forces, then <m>\va + \vb</m> is the
-				<fillin characters="18"/>.
-			</li>
-		</ul>
+		<p>
+			<alert>Notes.</alert>
+			<ul>
+				<li>
+					If <m>\va, \vb \in \R^3</m> then
+					<m>\va + \vb \in</m> <fillin characters="6"/>.
+					Adding vectors of the same dimension produces a
+					vector of the same dimension.
+				</li>
+				<li>
+					The sum <m>\va + \vb</m> is called the
+					<term>resultant</term> of <m>\va</m> and
+					<m>\vb</m>.  If <m>\va</m> and <m>\vb</m> are
+					forces, then <m>\va + \vb</m> is the
+					<fillin characters="18"/>.
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <m>\R^3</m>, and
@@ -314,9 +319,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Scalar multiplication
-		 ============================================================ -->
+	<!-- ==== Page 3: Scalar multiplication ==== -->
 	<page>
 		<p><alert>III. Scalar multiplication.</alert></p>
 
@@ -339,28 +342,34 @@
 			<caption>Scalar multiples of a vector.</caption>
 			<!-- TODO: drop in 9_1_Fig4. -->
 			<image>
-				<description>The vector v, together with 2v (longer,
-					same direction), 0.5v (shorter, same direction),
-					and -v (same length, opposite direction).</description>
+				<description>
+					<p>
+						The vector v, together with 2v (longer,
+						same direction), 0.5v (shorter, same direction),
+						and -v (same length, opposite direction).
+					</p>
+				</description>
 			</image>
 		</figure>
 
-		<p><alert>Notes.</alert></p>
-		<ul>
-			<li>
-				Scalar multiplication can <fillin characters="10"/>
-				<nbsp/>(when <m>\norm{c} > 1</m>),
-				<fillin characters="10"/>
-				<nbsp/>(when <m>0 &lt; \norm{c} &lt; 1</m>), or
-				<fillin characters="6"/> <nbsp/>(when
-				<m>c &lt; 0</m>) a vector.
-			</li>
-			<li>
-				The dimension is unchanged: <m>\vv \in \R^n</m>
-				and <m>c \in \R</m> give <m>c\vv \in</m>
-				<fillin characters="6"/>.
-			</li>
-		</ul>
+		<p>
+			<alert>Notes.</alert>
+			<ul>
+				<li>
+					Scalar multiplication can <fillin characters="10"/>
+					<nbsp/>(when <m>\norm{c} > 1</m>),
+					<fillin characters="10"/>
+					<nbsp/>(when <m>0 &lt; \norm{c} &lt; 1</m>), or
+					<fillin characters="6"/> <nbsp/>(when
+					<m>c &lt; 0</m>) a vector.
+				</li>
+				<li>
+					The dimension is unchanged: <m>\vv \in \R^n</m>
+					and <m>c \in \R</m> give <m>c\vv \in</m>
+					<fillin characters="6"/>.
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <q>stretch</q>,
@@ -428,9 +437,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: Length / norm and unit vectors
-		 ============================================================ -->
+	<!-- ==== Page 4: Length / norm and unit vectors ==== -->
 	<page>
 		<p><alert>IV. Length (norm) of a vector.</alert></p>
 
@@ -479,7 +486,8 @@
 			</solution>
 		</exercise>
 
-		<p><alert>Note.</alert>
+		<p>
+			<alert>Note.</alert>
 			<m>\vw \in \R^3</m> is a <em>vector</em>, but its length
 			<m>\norm{\vw} \in</m> <fillin characters="14"/>.
 			Length is a single non-negative real number.
@@ -596,9 +604,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 5: Application - resultant force and equilibrium
-		 ============================================================ -->
+	<!-- ==== Page 5: Application - resultant force and equilibrium ==== -->
 	<page>
 		<p><alert>V. Application: resultant force and
 			equilibrium.</alert></p>
@@ -703,7 +709,7 @@
 			We've defined one vector operation (addition) and one
 			way to combine a scalar with a vector.  The next
 			worksheet introduces <em>two</em> ways to multiply two
-			vectors together &#8212; the <term>dot product</term>
+			vectors together; the <term>dot product</term>
 			(which produces a scalar) and the <term>cross
 			product</term> (which produces a vector).
 		</p>

@@ -38,9 +38,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Parametrizing a surface; tangents and normal
-		 ============================================================ -->
+	<!-- ==== Page 1: Parametrizing a surface; tangents and normal ==== -->
 	<page>
 		<p><term>I. A surface takes two parameters.</term></p>
 
@@ -173,9 +171,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Surface area
-		 ============================================================ -->
+	<!-- ==== Page 2: Surface area ==== -->
 	<page>
 		<p><term>II. Surface area.</term></p>
 
@@ -284,9 +280,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Flux
-		 ============================================================ -->
+	<!-- ==== Page 3: Flux ==== -->
 	<page>
 		<p><term>III. Flux through a surface.</term></p>
 
@@ -397,9 +391,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -469,20 +461,18 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> With surfaces parametrized and
-				flux in hand, the course closes with the two theorems that
-				generalize Green's: <term>Stokes' Theorem</term> equates the
-				circulation of a field around the boundary curve of a surface
-				with the flux of its <em>curl</em> through the surface, and the
-				<term>Divergence Theorem</term> equates the flux of a field out
-				of a closed surface with the integral of its
-				<em>divergence</em> over the solid inside. Both turn the
-				surface integrals of this worksheet into the capstones of
-				vector analysis.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> With surfaces parametrized and
+			flux in hand, the course closes with the two theorems that
+			generalize Green's: <term>Stokes' Theorem</term> equates the
+			circulation of a field around the boundary curve of a surface
+			with the flux of its <em>curl</em> through the surface, and the
+			<term>Divergence Theorem</term> equates the flux of a field out
+			of a closed surface with the integral of its
+			<em>divergence</em> over the solid inside. Both turn the
+			surface integrals of this worksheet into the capstones of
+			vector analysis.
+		</p>
 	</page>
 
 </worksheet>

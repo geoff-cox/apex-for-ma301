@@ -1,5 +1,5 @@
 <docinfo>
-  <brandlogo url="http://www.apexcalculus.com" source="images/APEX.png"/>
+  
   <initialism>APEX</initialism>
   <rename element="inlineexercise">Exercise</rename>
   <rename element="task">Part</rename>

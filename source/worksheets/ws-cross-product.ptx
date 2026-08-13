@@ -48,9 +48,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Definition - geometric form, determinant, components
-		 ============================================================ -->
+	<!-- ==== Page 1: Definition - geometric form, determinant, components ==== -->
 	<page>
 		<p><alert>I. Definition.</alert>
 			(Vector Operation #3)</p>
@@ -75,24 +73,26 @@
 			<p>Blank: <m>\norm{\va}\,\norm{\vb}\sin\theta</m>.</p>
 		</commentary> -->
 
-		<p><alert>Notes.</alert></p>
-		<ul>
-			<li>
-				For <m>\va, \vb \in \R^3</m>, the cross product
-				<m>\va \times \vb \in</m> <fillin characters="6"/>
-				<nbsp/>&#8212; it is a <fillin characters="6"/>, not a
-				scalar (contrast the dot product).  Moreover
-				<m>\va \times \vb</m> is <fillin characters="13"/>
-				<nbsp/>to both <m>\va</m> and <m>\vb</m>.
-			</li>
-			<li>
-				Order matters: <m>\va \times \vb</m>
-				<fillin characters="3"/> <nbsp/><m>\vb \times \va</m>,
-				so the cross product is <em>not</em>
-				<fillin characters="12"/>.  (We will see in a moment
-				that swapping the order flips the sign.)
-			</li>
-		</ul>
+		<p>
+			<alert>Notes.</alert>
+			<ul>
+				<li>
+					For <m>\va, \vb \in \R^3</m>, the cross product
+					<m>\va \times \vb \in</m> <fillin characters="6"/>
+					<nbsp/>; it is a <fillin characters="6"/>, not a
+					scalar (contrast the dot product).  Moreover
+					<m>\va \times \vb</m> is <fillin characters="13"/>
+					<nbsp/>to both <m>\va</m> and <m>\vb</m>.
+				</li>
+				<li>
+					Order matters: <m>\va \times \vb</m>
+					<fillin characters="3"/> <nbsp/><m>\vb \times \va</m>,
+					so the cross product is <em>not</em>
+					<fillin characters="12"/>.  (We will see in a moment
+					that swapping the order flips the sign.)
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <m>\R^3</m>; <q>vector</q>;
@@ -124,7 +124,7 @@
 				\va \times \vb
 				= \fillin[40].
 			</md>
-			Notice the minus sign on the middle (<m>\vj</m>) term &#8212;
+			Notice the minus sign on the middle (<m>\vj</m>) term;
 			the single most common place to slip.
 		</p>
 		<!-- <commentary>
@@ -140,6 +140,7 @@
 			<em>Worked example.</em> Compute a cross product by the
 			determinant recipe; then try one on your own.
 		</p>
+
 		<exercise xml:id="ex-cp-compute">
 			<statement>
 				<p>
@@ -172,6 +173,7 @@
 				</p>
 			</solution>
 		</exercise>
+
 		<exercise xml:id="exer-cp-compute">
 			<title>Cross-product practice</title>
 			<task xml:id="task-cp-a">
@@ -225,34 +227,32 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Geometric interpretation and properties
-		 ============================================================ -->
+	<!-- ==== Page 2: Geometric interpretation and properties ==== -->
 	<page>
 		<p><alert>II. Geometric interpretation.</alert></p>
 
 		<p>
 			The dot and cross products both factor as
 			(a component of <m>\va</m>) times (the length of
-			<m>\vb</m>) &#8212; but they pick off
+			<m>\vb</m>); but they pick off
 			<em>different</em> components.  Fill in the parallel.
+			<ul>
+				<li>
+					Dot product:
+					<m>\va \cdot \vb
+					= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
+					using the component of <m>\va</m>
+					<fillin characters="9"/> <nbsp/><m>\vb</m>.
+				</li>
+				<li>
+					Cross product:
+					<m>\norm{\va \times \vb}
+					= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
+					using the component of <m>\va</m>
+					<fillin characters="14"/> <nbsp/>to <m>\vb</m>.
+				</li>
+			</ul>
 		</p>
-		<ul>
-			<li>
-				Dot product:
-				<m>\va \cdot \vb
-				= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
-				using the component of <m>\va</m>
-				<fillin characters="9"/> <nbsp/><m>\vb</m>.
-			</li>
-			<li>
-				Cross product:
-				<m>\norm{\va \times \vb}
-				= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
-				using the component of <m>\va</m>
-				<fillin characters="14"/> <nbsp/>to <m>\vb</m>.
-			</li>
-		</ul>
 		<!-- <commentary>
 			<p>
 				Blanks, in order: <m>\cos\theta</m>, <q>along</q>;
@@ -271,11 +271,15 @@
 						width="40%"/>
 				 or replace with an inline TikZ <latex-image>. -->
 			<image>
-				<description>Vectors a and b from a common point with
+				<description>
+					<p>
+						Vectors a and b from a common point with
 					angle theta between them; the component of a along b
 					(length |a|cos theta) and the component of a
 					perpendicular to b (length |a|sin theta) are marked
-					as the legs of a right triangle.</description>
+					as the legs of a right triangle.
+					</p>
+				</description>
 			</image>
 		</figure>
 
@@ -302,9 +306,13 @@
 						width="40%"/>
 				 or replace with an inline TikZ <latex-image>. -->
 			<image>
-				<description>A parallelogram with adjacent sides given
+				<description>
+					<p>
+						A parallelogram with adjacent sides given
 					by vectors a and b; its height is |a| sin theta and
-					its area equals the magnitude of the cross product.</description>
+						its area equals the magnitude of the cross product.
+					</p>
+				</description>
 			</image>
 		</figure>
 
@@ -386,27 +394,29 @@
 			</task>
 		</exercise>
 
-		<p><alert>Properties of the cross product.</alert>
+		<p>
+			<alert>Properties of the cross product.</alert>
 			Let <m>\va, \vb, \vc \in \R^3</m> and let <m>d</m> be a
-			scalar.  Fill in the blanks.</p>
-		<ul>
-			<li>
-				Scalars factor out:
-				<m>d(\va \times \vb) = \fillin[20]</m>.
-			</li>
-			<li>
-				Distributive:
-				<m>\va \times (\vb + \vc) = \fillin[20]</m>.
-			</li>
-			<li>
-				Anticommutative:
-				<m>\va \times \vb = \fillin[12]</m>.
-			</li>
-			<li>
-				A vector crossed with itself:
-				<m>\va \times \va = \fillin[6]</m>.
-			</li>
-		</ul>
+			scalar.  Fill in the blanks.
+			<ul>
+				<li>
+					Scalars factor out:
+					<m>d(\va \times \vb) = \fillin[20]</m>.
+				</li>
+				<li>
+					Distributive:
+					<m>\va \times (\vb + \vc) = \fillin[20]</m>.
+				</li>
+				<li>
+					Anticommutative:
+					<m>\va \times \vb = \fillin[12]</m>.
+				</li>
+				<li>
+					A vector crossed with itself:
+					<m>\va \times \va = \fillin[6]</m>.
+				</li>
+			</ul>
+		</p>
 		<!-- <commentary>
 			<p>
 				Blanks, in order:
@@ -419,9 +429,7 @@
 		</commentary> -->
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Application - torque
-		 ============================================================ -->
+	<!-- ==== Page 3: Application - torque ==== -->
 	<page>
 		<p><alert>III. Application: torque.</alert></p>
 

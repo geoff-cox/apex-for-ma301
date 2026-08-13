@@ -42,9 +42,7 @@
 		</ul>
 	</objectives>
 
-	<!-- ============================================================
-		 Page 1: Stokes' Theorem
-		 ============================================================ -->
+	<!-- ==== Page 1: Stokes' Theorem ==== -->
 	<page>
 		<p><term>I. Stokes' Theorem.</term></p>
 
@@ -161,9 +159,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 2: Orientation and flat surfaces
-		 ============================================================ -->
+	<!-- ==== Page 2: Orientation and flat surfaces ==== -->
 	<page>
 		<p><term>II. Orientation and flat surfaces.</term></p>
 
@@ -282,9 +278,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 3: Parametrized surfaces
-		 ============================================================ -->
+	<!-- ==== Page 3: Parametrized surfaces ==== -->
 	<page>
 		<p><term>III. Parametrized surfaces.</term></p>
 
@@ -431,9 +425,7 @@
 		</exercise>
 	</page>
 
-	<!-- ============================================================
-		 Page 4: A misconception, an application, and looking ahead
-		 ============================================================ -->
+	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
 		<p><term>IV. A caution and an application.</term></p>
 
@@ -523,21 +515,19 @@
 			</solution>
 		</exercise>
 
-		<conclusion>
-			<p>
-				<alert>Looking ahead.</alert> Vector analysis is complete,
-				and its four great theorems all say the same kind of thing
-				<ndash/> what a field does inside a region is measured on the
-				region's boundary: the Fundamental Theorem of Line Integrals
-				(a curve and its two endpoints), Green's Theorem (a plane
-				region and its rim), Stokes' Theorem (a surface and its rim),
-				and the Divergence Theorem (a solid and its skin). Next the
-				course changes key entirely: <term>Fourier series</term>,
-				where functions themselves are taken apart <ndash/> into
-				sines and cosines <ndash/> and reassembled to solve the
-				differential equations of heat and vibration.
-			</p>
-		</conclusion>
+		<p>
+			<alert>Looking ahead.</alert> Vector analysis is complete,
+			and its four great theorems all say the same kind of thing
+			<ndash/> what a field does inside a region is measured on the
+			region's boundary: the Fundamental Theorem of Line Integrals
+			(a curve and its two endpoints), Green's Theorem (a plane
+			region and its rim), Stokes' Theorem (a surface and its rim),
+			and the Divergence Theorem (a solid and its skin). Next the
+			course changes key entirely: <term>Fourier series</term>,
+			where functions themselves are taken apart <ndash/> into
+			sines and cosines <ndash/> and reassembled to solve the
+			differential equations of heat and vibration.
+		</p>
 	</page>
 
 </worksheet>

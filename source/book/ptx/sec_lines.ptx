@@ -19,7 +19,7 @@
     </p>
 
     <figure xml:id="vid-vectors-lines-intro" component="video" vshift="1">
-      <caption>Video introduction to <xref ref="sec_lines"/></caption>
+      <caption>Video introduction to lines in space</caption>
       <video youtube="rA3i_j9MGEM" label="vid-vectors-lines-intro"/>
     </figure>
   </introduction>

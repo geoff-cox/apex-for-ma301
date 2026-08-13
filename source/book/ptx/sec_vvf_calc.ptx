@@ -97,7 +97,7 @@
     </theorem>
 
     <figure xml:id="vid-vvf-calc-intro" component="video" vshift="4">
-      <caption>Video presentation of <xref ref="def_vvf_limit"/> and <xref ref="thm_vvf_limit"/></caption>
+      <caption>Video presentation of limits of vector-valued functions and continuity</caption>
       <video youtube="MS6iGW1AQ2c" label="vid-vvf-calc-intro"/>
     </figure>
 
@@ -178,7 +178,7 @@
     </theorem>
 
     <figure xml:id="vid-vvf-calc-continuity" component="video" vshift="0">
-      <caption>Video presentation of <xref ref="subsec_vvf_continuity"/></caption>
+      <caption>Video presentation of continuity of vector-valued functions</caption>
       <video youtube="5sX-TKcgnA0" label="vid-vvf-calc-continuity"/>
     </figure>
 
@@ -395,7 +395,7 @@
     </theorem>
 
     <figure xml:id="vid-vvf-calc-derivative" component="video" vshift="0">
-      <caption>Video presentation of <xref ref="def_vvf_derivative"/> and <xref ref="thm_vvf_deriv"/></caption>
+      <caption>Video presentation of derivatives of vector-valued functions and their applications</caption>
       <video youtube="-o7FIEjwkQs" label="vid-vvf-calc-derivative"/>
     </figure>
 
@@ -667,7 +667,7 @@
     </definition>
 
     <figure xml:id="vid-vvf-calc-tangent" component="video" vshift="3">
-      <caption>Video presentation of <xref ref="def_vector_tangent"/></caption>
+      <caption>Video presentation of tangent vectors and tangent lines to curves in space</caption>
       <video youtube="WwKvTWkgetI" label="vid-vvf-calc-tangent"/>
     </figure>
 
@@ -864,7 +864,7 @@
     </definition>
 
     <figure xml:id="vid-vvf-calc-smooth" component="video" vshift="-5">
-      <caption>Video presentation of <xref ref="def_vector_smooth"/></caption>
+      <caption>Video presentation of smooth vector-valued functions</caption>
       <video youtube="sSPWKKcGno4" label="vid-vvf-calc-smooth"/>
     </figure>
 
@@ -930,7 +930,7 @@
     </theorem>
 
     <figure xml:id="vid-vvf-calc-deriv-prop" component="video" vshift="0">
-      <caption>Video presentation of <xref ref="thm_vvf_deriv_prop"/></caption>
+      <caption>Video presentation of properties of derivatives of vector-valued functions</caption>
       <video youtube="8ulgeUUc0rY" label="vid-vvf-calc-deriv-prop"/>
     </figure>
 
@@ -1255,7 +1255,7 @@
     </theorem>
 
     <figure xml:id="vid-vvf-calc-integration" component="video" vshift="3">
-      <caption>Video presentation of <xref ref="def_vvf_integral"/> and <xref ref="thm_vvf_integration"/></caption>
+      <caption>Video presentation of integration of vector-valued functions and their applications</caption>
       <video youtube="GQTMVNKQusc" label="vid-vvf-calc-integration"/>
     </figure>
 
