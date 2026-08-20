@@ -810,7 +810,7 @@
             <statement>
               <p>
                 To approximate the area of a small portion of a surface,
-                we computed the area of its <fillin answer="tangent" width="15"/> plane.
+                we computed the area of its <fillin mode="string" answer="tangent" width="15"/> plane.
               </p>
             </statement>
             <evaluation>

@@ -15,7 +15,7 @@
   <!-- to define these semantically, so that the macro relates to what-->
   <!-- it defines. -->
 
-  <directories external="../assets" />
+  <!-- <directories external="book/assets" /> -->
 
   <rename element="reading-questions">🧑🏻‍💻 Class Activities </rename>
 	<rename element="objectives">🗝️ Learning Objectives... </rename>
@@ -40,10 +40,8 @@
     \newcommand{\vj}{\mathbf{j}}
     \newcommand{\vk}{\mathbf{k}}
     \newcommand{\vzero}{\mathbf{0}}
-    \newcommand{\norm}[1]{\left\lvert #1 \right\rvert}
     \DeclareMathOperator{\dom}{dom}
     \DeclareMathOperator{\range}{range}
-    \DeclareMathOperator{\proj}{proj}
     \DeclareMathOperator{\comp}{comp}
     \newcommand\blank[2]{\,\colorbox{gray}{$\phantom{\rule{#1pt}{#2pt}}$}\,}
     \newcommand{\highlight}[1]{{\color{blue}{#1}}}
@@ -129,7 +127,6 @@
     \newcommand{\unittangent}{\vec{{}T}}
     \newcommand{\unitnormal}{\vec{N}}
     \newcommand{\unittangentprime}{\vec{{}T}\hskip0.75pt '}
-    \newcommand{\R}{mathbb{R}}
     \newcommand{\mathN}{\mathbb{N}}
     \newcommand{\surfaceS}{\mathcal{S}}
     \newcommand{\zerooverzero}{\displaystyle \raisebox{8pt}{\text{``\ }}\frac{0}{0}\raisebox{8pt}{\textit{ ''}}}
@@ -142,17 +139,27 @@
   </macros>
 
   <latex-image-preamble>
-    \usepackage[dvipsnames]{xcolor}
-    \usepackage{pgfplots}
-    \usepackage{tikz-cd}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
 
+    \PassOptionsToPackage{dvipsnames}{xcolor}
+    \usepackage{graphicx}   % For scalebox
+    \usepackage{xfrac}
+    \usepackage{mathtools}
+    \usepackage{ulem}
+    \usepackage{ifthen}
+
+    \usepackage{tikz}
+    \usepackage{pgfplots, pgfplotstable}
+    \pgfplotsset{compat=1.18}
+    \usepackage{tikz-cd}
+    \usepackage{tkz-euclide}
+
+    \usetikzlibrary{backgrounds,animations,tikzmark,calc,bending,3d}
+    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
     \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
     \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
 
+		\usepackage{tikz-cd}
     \usepackage{tkz-euclide}
-    %\usetkzobj{all}
-    %%% uncomment above line if on TeXLive 2017 or earlier %%%
 
     \definecolor{magenta}{rgb}{0.79216,0.12156,0.48236} 
     \colorlet{firstcolor}{blue}

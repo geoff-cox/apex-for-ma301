@@ -1500,7 +1500,7 @@
             </pg-code> -->
             <statement>
               <p>
-                <fillin answer="Torque" width="15"/> is a measure of the turning force applied to an object.
+                <fillin mode="string" answer="Torque" width="15"/> is a measure of the turning force applied to an object.
               </p>
             </statement>
             <evaluation>

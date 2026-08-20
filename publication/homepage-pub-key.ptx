@@ -36,8 +36,8 @@
 	</source>
 
 	<common>
-		<chunking level="4" />
-		<tableofcontents level="4" />
+		<chunking level="2" />
+		<tableofcontents level="2" />
 
 		<!-- Description
 		 Visibility of exercise components where they first appear.
@@ -172,7 +172,7 @@
     	html version of asymptote graphics.  Requires html/baseurl
     	to be set.  The default is "no".
 		-->
-    <!--<asymptote links="no" />-->
+    <asymptote links="yes"/>
 
 		<!-- Description
     	Covers: paths to pdfs for the front and back covers, relative
@@ -338,7 +338,7 @@
     	links in other formats.  The value is a directory, so it
     	should end with a slash.
 		-->
-    <!--<baseurl href="https://changetomywebsite.org/"/>-->
+    <baseurl href="https://opentext.uleth.ca/apex-standard"/>
 
 		<!-- brandlogo Description
     	An image in the upper-left corner of every page's banner.
@@ -415,7 +415,7 @@
     	Asymptote "Link to full-sized image" links below each graphic.
     	Requires baseurl above.  The default is "no".
 		-->
-    <!--<asymptote links="no"/>-->
+    <asymptote links="yes"/>
 
 		<!-- feedback Description
     	Feedback button, with a link to an email or form.  @href is

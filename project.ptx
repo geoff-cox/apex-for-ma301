@@ -23,7 +23,7 @@
   ptx-version="2"
   output-dir="output"
   stage="output/stage"
-  >
+>
   <targets>
     <target
       name="homepage"
@@ -31,7 +31,6 @@
       format="html"
       publication="homepage-pub-stu.ptx"
       output-dir="homepage-stu"
-      deploy-dir="homepage-student"
     />
     <target
       name="homepage-key"
@@ -39,8 +38,9 @@
       format="html"
       publication="homepage-pub-key.ptx"
       output-dir="homepage-key"
-      deploy-dir="homepage-instructor"
-    />
+      >
+        <stringparams html.annotation="hypothesis"/>
+    </target>
     <!-- <target
       name="pdf-key"
       source="notes.ptx"

@@ -161,13 +161,12 @@
 			<m>y</m>-direction from <m>(a,b)</m>.
 		</p>
 
-		<figure xml:id="fig_partial3">
+		<figure xml:id="fig_partial3_notes">
 			<caption>Illustrating the meaning of partial derivatives</caption>
 			<sidebyside widths="47% 47%" margins="0%">
-				<figure xml:id="fig_partial3a_3D">
+				<figure xml:id="fig_partial3a_3D_notes">
 					<caption/>
 
-					<!-- START figures/figpartial3a_3D.asy -->
 					<image>
 						<shortdescription>On a surface in space, a trace curve is highlighted. At one pointon this curve, a tangent line is drawn.</shortdescription>
 						<description>
@@ -185,7 +184,7 @@
 								is given by the partial derivative <m>f_x(2,1)</m>.
 							</p>
 						</description>
-						<asymptote label="img_partial3a_3D">
+						<asymptote label="img_partial3a_3D_notes">
 
 							//ASY file for figpartial3a3D.asy in Chapter 12
 
@@ -218,7 +217,7 @@
 							}
 							surface s=surface(f,(0,0),(3,3),16,16,Spline);
 							pen p=apexmeshpen;
-							draw(s,surfacepen,meshpen=p);
+							draw(s,surfacepen);
 
 							//Draw the point (2,1,7.5) trace for y=1
 							dotfactor=3;dot((2,1,7.5));
@@ -227,16 +226,13 @@
 
 							//Draw the tan line (y=1) L=(2,1,7.5)+t(1,0,-3) for t=-1.5,1
 							draw((0.5,1,12)--(3,1,4.5),redpen);
-
 						</asymptote>
 					</image>
-				<!-- figures/figpartial3a_3D.asy END -->
 				</figure>
 
-				<figure xml:id="fig_partial3b_3D">
+				<figure xml:id="fig_partial3b_3D_notes">
 					<caption/>
 
-					<!-- START figures/figpartial3b_3D.asy -->
 					<image>
 						<shortdescription>On a surface in space, a trace curve is highlighted. At one pointon this curve, a tangent line is drawn.</shortdescription>
 						<description>
@@ -250,15 +246,12 @@
 								Along the surface a curve is drawn, corresponding to the trace <m>x=</m>.
 								This is a curve that moves along the surface as <m>y</m> varies, while <m>x</m> is held constant.
 								At the point <m>(2,1,f(2,1))</m> on the surface, a line is drawn, tangent to the trace <m>x=2</m>.
-								This tangent line is perpendicular to the one drawn in <xref ref="fig_partial3b_3D"/>.
+								This tangent line is perpendicular to the one drawn in <xref ref="fig_partial3b_3D_notes"/>.
 								It is a line in space, but its <q>slope</q>, relative to <m>y</m>, 
 								is given by the partial derivative <m>f_y(2,1)</m>.
 							</p>
 						</description>
-						<asymptote label="img_partial3b_3D">
-
-
-
+						<asymptote label="img_partial3b_3D_notes">
 							//ASY file for figpartial3a3D.asy in Chapter 12
 
 							size(200,200,IgnoreAspect);
@@ -290,7 +283,7 @@
 							}
 							surface s=surface(f,(0,0),(3,3),16,16,Spline);
 							pen p=apexmeshpen;
-							draw(s,surfacepen,meshpen=p);
+							draw(s,surfacepen);
 
 							//Draw the point (2,1,7.5) trace for x=2
 							dotfactor=3;dot((2,1,7.5));
@@ -302,35 +295,43 @@
 
 						</asymptote>
 					</image>
-				<!-- figures/figpartial3b_3D.asy END -->
 				</figure>
 			</sidebyside>
 		</figure>
 		
 		<figure xml:id="ws-r2-fig-trace">
-			<caption>Fixing <m>x=a</m> gives the trace <m>z=f(a,y)</m>;
-				<m>f_y(a,b)</m> is its slope at <m>y=b</m>.</caption>
+			<caption>
+				Fixing <m>x=a</m> gives the trace <m>z=f(a,y)</m>;
+				<m>f_y(a,b)</m> is its slope at <m>y=b</m>.
+			</caption>
 			<image width="60%">
+				<shortdescription>
+					The partial derivative with respect to y is the slope of curve on the surface with x held fixed.
+				</shortdescription>
 				<description>
 					<p>
 						A curve rising and leveling off, the trace of the surface in the plane where x is held fixed. A straight line touches the curve at one point; its slope is the partial derivative with respect to y at that point.
 					</p>
 				</description>
-				<shortdescription>
-					The partial derivative with respect to y is the slope of curve on the surface with x held fixed.
-				</shortdescription>
 				<latex-image>
 					\begin{tikzpicture}
-					\begin{axis}[axis lines=middle, xmin=-0.5, xmax=4.5, ymin=-0.5, ymax=5,
-						width=9cm, height=6cm, xlabel=$y$, ylabel=$z$,
-						xtick={2}, xticklabels={$b$}, ytick=\empty,
-						tick label style={font=\footnotesize}, clip=false]
-					\addplot[domain=0:4, samples=80, thick, blue] {0.5*(x-1)^2 + 1};
-					\addplot[domain=0.3:3.7, samples=2, thick, red] {1*(x-2) + 1.5};
-					\addplot[only marks, mark=*, black, mark size=1.2pt] coordinates {(2,1.5)};
-					\node[blue, anchor=south west, font=\footnotesize] at (axis cs:3.4,3.9) {$z=f(a,y)$};
-					\node[red, anchor=north west, font=\footnotesize] at (axis cs:3.2,2.0) {slope $=f_y(a,b)$};
-					\end{axis}
+						\begin{axis}[
+							axis lines=middle,
+							xmin=-0.5, xmax=4.5,
+							ymin=-0.5, ymax=5,
+							width=9cm, height=6cm,
+							xlabel=$y$, ylabel=$z$,
+							xtick={2}, xticklabels={$b$},
+							ytick=\empty,
+							tick label style={font=\footnotesize},
+							clip=false
+						]
+							\addplot[domain=0:3.5, samples=80, thick, blue] {0.5*(x-1)^2 + 1};
+							\addplot[domain=0.3:3.7, samples=2, thick, red] {1*(x-2) + 1.5};
+							\addplot[only marks, mark=*, black, mark size=1.2pt] coordinates {(2,1.5)};
+							\node[blue, anchor=south west, font=\footnotesize] at (axis cs:3.4,3.9) {$z=f(a,y)$};
+							\node[red, anchor=north west, font=\footnotesize] at (axis cs:3.2,2.0) {slope $=f_y(a,b)$};
+						\end{axis}
 					\end{tikzpicture}
 				</latex-image>
 			</image>
@@ -523,18 +524,18 @@
 				</p>
 			</solution>
 		</exercise>
-	</page>
 
-	<p>
-		<alert>Looking ahead.</alert> Partial derivatives are the raw
-		material for everything that follows. Collected into a vector they
-		form the <term>gradient</term> <m>\nabla f = \langle f_x, f_y\rangle</m>,
-		which points in the direction of steepest increase; chained together
-		they track how <m>f</m> changes along a moving path (the multivariable
-		chain rule); and integrated in reverse they will let us recover
-		functions from their rates of change. Next we review
-		<term>double integrals</term>, the other half of the multivariable
-		toolkit.
-	</p>
+		<p>
+			<alert>Looking ahead.</alert> Partial derivatives are the raw
+			material for everything that follows. Collected into a vector they
+			form the <term>gradient</term> <m>\nabla f = \langle f_x, f_y\rangle</m>,
+			which points in the direction of steepest increase; chained together
+			they track how <m>f</m> changes along a moving path (the multivariable
+			chain rule); and integrated in reverse they will let us recover
+			functions from their rates of change. Next we review
+			<term>double integrals</term>, the other half of the multivariable
+			toolkit.
+		</p>
+	</page>
 
 </worksheet>
