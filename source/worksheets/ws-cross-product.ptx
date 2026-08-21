@@ -270,7 +270,7 @@
 				 <image source="figures/cross-product-components.png"
 						width="40%"/>
 				 or replace with an inline TikZ <latex-image>. -->
-			<image>
+			<image source="figures/9_1_Fig4.png" width="60%">
 				<description>
 					<p>
 						Vectors a and b from a common point with
@@ -305,7 +305,7 @@
 				 <image source="figures/cross-product-area.png"
 						width="40%"/>
 				 or replace with an inline TikZ <latex-image>. -->
-			<image>
+			<image source="figures/9_1_Fig4.png" width="60%">
 				<description>
 					<p>
 						A parallelogram with adjacent sides given

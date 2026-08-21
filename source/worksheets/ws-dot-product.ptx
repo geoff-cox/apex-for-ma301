@@ -190,7 +190,7 @@
 				 <image source="figures/dot-product-projection.png"
 						width="50%"/>
 				 or replace with an inline TikZ <latex-image>. -->
-			<image>
+			<image source="figures/9_1_Fig4.png" width="60%">
 				<description>
 					<p>
 						Two vectors a and b drawn from a common
@@ -454,7 +454,7 @@
 			<!-- TODO: drop in the original 9_2_Fig6.png / 9_2_Fig10.png,
 				 e.g. <image source="figures/work-wagon.png" width="55%"/>
 				 or replace with an inline TikZ <latex-image>. -->
-			<image>
+			<image source="figures/9_1_Fig4.png" width="60%">
 				<description>
 					<p>
 						A wagon on the ground pulled by a force F

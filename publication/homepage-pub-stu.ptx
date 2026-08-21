@@ -55,7 +55,7 @@
 		 	Attributes:	textstyle|mathstyle
 		 	   Options:	"underline"|"box"|"shade".
 		 -->
-		<fillin textstyle="underline" mathstyle="shade" />
+		<fillin textstyle="underline" mathstyle="underline" />
 
     <!-- Description
 		 Margins for worksheets and handouts, used by both the LaTeX and

@@ -413,17 +413,17 @@
 			<term>gradient</term>, which points in the direction of fastest
 			increase and is always perpendicular to the level curve.
 		</p>
-	</page>
 
-	<p>
-		<alert>Looking ahead.</alert> Level curves and level surfaces let us
-		"see" a function without a fourth dimension, and the spacing of the
-		contours already hints at how fast the function changes. Our next
-		review makes that rate of change precise: <term>partial
-		derivatives</term> measure how <m>f</m> changes as we move parallel to
-		each axis, and assembling them into the <term>gradient</term> recovers
-		exactly the "steepest, perpendicular to the contours" direction we
-		just eyeballed.
-	</p>
+		<p>
+			<alert>Looking ahead.</alert> Level curves and level surfaces let us
+			"see" a function without a fourth dimension, and the spacing of the
+			contours already hints at how fast the function changes. Our next
+			review makes that rate of change precise: <term>partial
+			derivatives</term> measure how <m>f</m> changes as we move parallel to
+			each axis, and assembling them into the <term>gradient</term> recovers
+			exactly the "steepest, perpendicular to the contours" direction we
+			just eyeballed.
+		</p>
+	</page>
 
 </worksheet>
