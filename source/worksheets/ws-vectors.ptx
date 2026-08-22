@@ -303,7 +303,7 @@
 					</latex-image>
 				</image>
 				<image xml:id="fig-scalar-multiples" width="100%">
-					<shortdescription>Four parallel arrows in the same direction: v, then 2v drawn twice as long, then one-half v drawn half as long, then negative v, the same length as v but pointing the opposite way.</shortdescription>
+					<shortdescription>Four parallel arrows with their tails on a common baseline: v; then 2v, twice as long and in the same direction; then one-half v, half as long and in the same direction; then negative v, the same length as v but pointing the opposite way.</shortdescription>
 					<latex-image>
 	\begin{tikzpicture}[scale=1.0,>=stealth]
 	% the same direction scaled four ways, tails on a common baseline

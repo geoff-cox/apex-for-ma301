@@ -47,14 +47,18 @@
 
 			<p>
 				A <term>function</term> <m>f</m> takes inputs from a set
-				called the <term>domain</term> and produces outputs in
-				a set called the <term>range</term> (or codomain).
+				called the <term>domain</term> and sends each one to an
+				output in a set called the <term>codomain</term>.
 				Schematically,
 				<md>
 					f \colon \underbrace{\text{Domain}}_{\text{inputs}}
 					\;\longrightarrow\;
-					\underbrace{\text{Range}}_{\text{outputs}}.
+					\underbrace{\text{Codomain}}_{\text{outputs live here}}.
 				</md>
+				The outputs <em>actually attained</em> form the
+				<term>range</term> of <m>f</m>, which may be smaller than
+				the codomain: <m>f(x,y) = x^2 + y^2</m> has codomain
+				<m>\R</m> but range <m>[0,\infty)</m>.
 			</p>
 
 			<p>
