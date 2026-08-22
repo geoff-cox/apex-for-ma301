@@ -12,22 +12,28 @@
 		III. Application: torque (commented out in the original deck;
 			 restored here as an enrichment, flagged in the PR)
 
-	Guided-notes pattern (see ws-function-notation.ptx for the full
-	explanation):
-		- <fillin characters="N"/> in prose, or \fillin[N] inside <m>
-		  math, draws a blank in every build.
-		- The intended answer follows in a <commentary> block.  As in
-		  the other worksheets these are kept COMMENTED OUT for now
-		  (no target currently enables the 'commentary' stringparam;
-		  see the 'can't-use-commentary' history), preserved in order
-		  so they can be switched on later.
-		- Multi-step worked computations are <exercise>s with a
-		  <solution> body, whose visibility is controlled by the
-		  publication file's <exercise-worksheet @solution="..."/>.
+	Formatting follows the revised ws-vectors.ptx (and its companion
+	ws-dot-product.ptx):
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title replaces the old "I. Definition." <alert> headers, so the
+		  worksheet reads as a sequence of named boxes rather than a
+		  numbered outline.
+		- <fillin characters="N"/> draws a blank in every build, in text
+		  and inside <m>/<md> alike (the \fillin[N] spelling is not used).
+		- Every board is followed by an <exercise>: a single problem is an
+		  <exercise> with <statement>/<solution> and a @workspace, and a
+		  set of problems is one <exercise> with an <introduction> and one
+		  <task> per problem.  Solution visibility is controlled by the
+		  publication files' <exercise-worksheet @solution="..."/>.
+		- The intended answers to the blanks follow in <commentary> blocks
+		  which are kept COMMENTED OUT, exactly as in ws-vectors.ptx: no
+		  target turns the (deprecated) 'commentary' stringparam on, so an
+		  uncommented block would be hidden in every build anyway.  They
+		  are preserved in order, next to the assemblage they answer,
+		  ready for the Task M6 migration to <p component="key"/>.
 
-	Figures (the perpendicular-component picture and the
-	parallelogram-area picture) are left as <figure> placeholders so
-	the original 9_3_Fig4 / 9_3_Fig1 PNGs can be dropped in later.
+	Figures are the original deck PNGs, 9_3_Fig4 (the component picture)
+	and 9_3_Fig1 (the parallelogram spanned by a and b).
 -->
 <worksheet xml:id="ws-cross-product">
 	<title>The Cross Product</title>
@@ -50,138 +56,144 @@
 
 	<!-- ==== Page 1: Definition - geometric form, determinant, components ==== -->
 	<page>
-		<p><alert>I. Definition.</alert>
-			(Vector Operation #3)</p>
 
-		<p>
-			The dot product multiplied two vectors to make a scalar.
-			The <term>cross product</term> instead multiplies two
-			vectors in <m>\R^3</m> to make a <em>new vector</em>.  Let
-			<m>\va = [a_1, a_2, a_3]</m> and <m>\vb = [b_1, b_2, b_3]</m>,
-			and let <m>\vn</m> be the unit vector perpendicular to both
-			<m>\va</m> and <m>\vb</m> whose direction is fixed by the
-			right-hand rule.  Then
-			<md>
-				\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn,
-			</md>
-			and taking lengths (since <m>\norm{\vn} = 1</m>),
-			<md>
-				\norm{\va \times \vb} = \fillin[16].
-			</md>
-		</p>
-		<!-- <commentary>
-			<p>Blank: <m>\norm{\va}\,\norm{\vb}\sin\theta</m>.</p>
-		</commentary> -->
+		<assemblage xml:id="block-cross-product">
+			<title>Definition of the Cross Product</title>
 
-		<p>
-			<alert>Notes.</alert>
-			<ul>
-				<li>
-					For <m>\va, \vb \in \R^3</m>, the cross product
-					<m>\va \times \vb \in</m> <fillin characters="6"/>
-					<nbsp/>; it is a <fillin characters="6"/>, not a
-					scalar (contrast the dot product).  Moreover
-					<m>\va \times \vb</m> is <fillin characters="13"/>
-					<nbsp/>to both <m>\va</m> and <m>\vb</m>.
-				</li>
-				<li>
-					Order matters: <m>\va \times \vb</m>
-					<fillin characters="3"/> <nbsp/><m>\vb \times \va</m>,
-					so the cross product is <em>not</em>
-					<fillin characters="12"/>.  (We will see in a moment
-					that swapping the order flips the sign.)
-				</li>
-			</ul>
-		</p>
-		<!-- <commentary>
 			<p>
-				Blanks, in order: <m>\R^3</m>; <q>vector</q>;
-				<q>perpendicular</q> (orthogonal); <m>\ne</m>;
-				<q>commutative</q>.
+				The dot product multiplied two vectors to make a scalar.
+				The <term>cross product</term> (Vector Operation #3)
+				instead multiplies two vectors in <m>\R^3</m> to make a
+				<em>new vector</em>.  Let
+				<m>\va = [a_1, a_2, a_3]</m> and <m>\vb = [b_1, b_2, b_3]</m>,
+				and let <m>\vn</m> be the unit vector perpendicular to both
+				<m>\va</m> and <m>\vb</m> whose direction is fixed by the
+				right-hand rule.  Then
+				<md>
+					\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn,
+				</md>
+				and taking lengths (since <m>\norm{\vn} = 1</m>),
+				<md>
+					\norm{\va \times \vb} = <fillin characters="16"/>
+				</md>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>Blank: <m>\norm{\va}\,\norm{\vb}\sin\theta</m>.</p>
+			</commentary> -->
 
-		<p>
-			<alert>The determinant recipe.</alert>
-			Computing <m>\va \times \vb</m> from the angle <m>\theta</m>
-			is awkward; in practice we expand a symbolic
-			<m>3 \times 3</m> determinant along its first row:
-			<md>
-				\va \times \vb
-				= \begin{vmatrix}
-					\vi \amp \vj \amp \vk \\
-					a_1 \amp a_2 \amp a_3 \\
-					b_1 \amp b_2 \amp b_3
-				  \end{vmatrix}
-				= \begin{vmatrix} a_2 \amp a_3 \\ b_2 \amp b_3 \end{vmatrix}\vi
-				- \begin{vmatrix} a_1 \amp a_3 \\ b_1 \amp b_3 \end{vmatrix}\vj
-				+ \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix}\vk.
-			</md>
-			Each <m>2 \times 2</m> determinant evaluates as
-			<m>\begin{vmatrix} p \amp q \\ r \amp s \end{vmatrix} = ps - qr</m>,
-			so multiplying out gives the <term>component formula</term>
-			<md>
-				\va \times \vb
-				= \fillin[40].
-			</md>
-			Notice the minus sign on the middle (<m>\vj</m>) term;
-			the single most common place to slip.
-		</p>
-		<!-- <commentary>
 			<p>
-				Blank:
-				<m>[\,a_2 b_3 - a_3 b_2,\ \ a_3 b_1 - a_1 b_3,\ \ a_1 b_2 - a_2 b_1\,]</m>,
-				equivalently
-				<m>(a_2 b_3 - a_3 b_2)\vi - (a_1 b_3 - a_3 b_1)\vj + (a_1 b_2 - a_2 b_1)\vk</m>.
+				<ul>
+					<li>
+						For <m>\va, \vb \in \R^3</m>, the cross product
+						<m>\va \times \vb</m> lives in
+						<fillin characters="6"/><nbsp/>and is a
+						<fillin characters="6"/><nbsp/>rather than a
+						scalar (contrast the dot product).  Moreover
+						<m>\va \times \vb</m> is
+						<fillin characters="13"/><nbsp/>to both
+						<m>\va</m> and <m>\vb</m>.
+					</li>
+					<li>
+						Order matters:
+						<m>\va \times \vb <fillin characters="3"/>
+						\vb \times \va</m>, so the cross product is
+						<em>not</em> <fillin characters="12"/>.  (We will
+						see in a moment that swapping the order flips the
+						sign.)
+					</li>
+				</ul>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order: <m>\R^3</m>; <q>vector</q>;
+					<q>perpendicular</q> (orthogonal); <m>\ne</m>;
+					<q>commutative</q>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
-		<p>
-			<em>Worked example.</em> Compute a cross product by the
-			determinant recipe; then try one on your own.
-		</p>
+		<assemblage xml:id="block-cp-determinant">
+			<title>The Determinant Recipe</title>
+
+			<p>
+				Computing <m>\va \times \vb</m> from the angle <m>\theta</m>
+				is awkward; in practice we expand a symbolic
+				<m>3 \times 3</m> determinant along its first row:
+				<md>
+					\va \times \vb
+					= \begin{vmatrix}
+						\vi \amp \vj \amp \vk \\
+						a_1 \amp a_2 \amp a_3 \\
+						b_1 \amp b_2 \amp b_3
+					  \end{vmatrix}
+					= \begin{vmatrix} a_2 \amp a_3 \\ b_2 \amp b_3 \end{vmatrix}\vi
+					- \begin{vmatrix} a_1 \amp a_3 \\ b_1 \amp b_3 \end{vmatrix}\vj
+					+ \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix}\vk.
+				</md>
+				Each <m>2 \times 2</m> determinant evaluates as
+				<m>\begin{vmatrix} p \amp q \\ r \amp s \end{vmatrix} = ps - qr</m>,
+				so multiplying out gives the <term>component formula</term>
+				<md>
+					\va \times \vb = <fillin characters="36"/>
+				</md>
+				Notice the minus sign on the middle (<m>\vj</m>) term;
+				the single most common place to slip.
+			</p>
+			<!-- <commentary>
+				<p>
+					Blank:
+					<m>[\,a_2 b_3 - a_3 b_2,\ \ a_3 b_1 - a_1 b_3,\ \ a_1 b_2 - a_2 b_1\,]</m>,
+					equivalently
+					<m>(a_2 b_3 - a_3 b_2)\vi - (a_1 b_3 - a_3 b_1)\vj + (a_1 b_2 - a_2 b_1)\vk</m>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
 		<exercise xml:id="ex-cp-compute">
-			<statement>
+			<introduction>
 				<p>
-					Find <m>\va \times \vb</m> for
-					<m>\va = [1, 2, 3]</m> and <m>\vb = [4, 5, 6]</m>.
+					Compute each cross product by expanding the
+					determinant.  Check each answer against
+					<m>\va \cdot (\va \times \vb) = 0</m>.
 				</p>
-			</statement>
-			<solution>
-				<p>
-					Expanding along the first row,
-					<md>
-						<mrow>
-							\va \times \vb \amp =
-							\begin{vmatrix}
-								\vi \amp \vj \amp \vk \\
-								1 \amp 2 \amp 3 \\
-								4 \amp 5 \amp 6
-							\end{vmatrix}						  </mrow>
-						<mrow>
-							\amp = (2\cdot 6 - 3\cdot 5)\vi
-								 - (1\cdot 6 - 3\cdot 4)\vj
-								 + (1\cdot 5 - 2\cdot 4)\vk		 </mrow>
-						<mrow>
-							\amp = -3\,\vi + 6\,\vj - 3\,\vk
-								 = [-3, 6, -3].					 </mrow>
-					</md>
-					Quick check: <m>\va \cdot (\va \times \vb)
-					= (1)(-3) + (2)(6) + (3)(-3) = 0</m>, confirming the
-					result is perpendicular to <m>\va</m>.
-				</p>
-			</solution>
-		</exercise>
+			</introduction>
 
-		<exercise xml:id="exer-cp-compute">
-			<title>Cross-product practice</title>
-			<task xml:id="task-cp-a">
+			<task xml:id="task-cp-a" workspace="1.5in">
 				<statement>
 					<p>
-						Compute <m>\va \times \vb</m> for
-						<m>\va = [2, 0, -1]</m> and
-						<m>\vb = [1, 3, 1]</m>.
+						<m>\va = [1, 2, 3]</m>; <m>\vb = [4, 5, 6]</m>.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						Expanding along the first row,
+						<md>
+							<mrow>
+								\va \times \vb \amp =
+								\begin{vmatrix}
+									\vi \amp \vj \amp \vk \\
+									1 \amp 2 \amp 3 \\
+									4 \amp 5 \amp 6
+								\end{vmatrix}						  </mrow>
+							<mrow>
+								\amp = (2\cdot 6 - 3\cdot 5)\vi
+									 - (1\cdot 6 - 3\cdot 4)\vj
+									 + (1\cdot 5 - 2\cdot 4)\vk		 </mrow>
+							<mrow>
+								\amp = -3\,\vi + 6\,\vj - 3\,\vk
+									 = [-3, 6, -3].					 </mrow>
+						</md>
+						Quick check: <m>\va \cdot (\va \times \vb)
+						= (1)(-3) + (2)(6) + (3)(-3) = 0</m>, confirming the
+						result is perpendicular to <m>\va</m>.
+					</p>
+				</solution>
+			</task>
+
+			<task xml:id="task-cp-b" workspace="1.5in">
+				<statement>
+					<p>
+						<m>\va = [2, 0, -1]</m>; <m>\vb = [1, 3, 1]</m>.
 					</p>
 				</statement>
 				<solution>
@@ -199,11 +211,11 @@
 					</p>
 				</solution>
 			</task>
-			<task xml:id="task-cp-b">
+
+			<task xml:id="task-cp-c" workspace="1.5in">
 				<statement>
 					<p>
-						Compute <m>\vi \times \vj</m> directly from the
-						determinant recipe.  What basis vector do you
+						<m>\vi \times \vj</m>.  What basis vector do you
 						get?
 					</p>
 				</statement>
@@ -227,38 +239,41 @@
 		</exercise>
 	</page>
 
-	<!-- ==== Page 2: Geometric interpretation and properties ==== -->
+	<!-- ==== Page 2: Geometric interpretation and area ==== -->
 	<page>
-		<p><alert>II. Geometric interpretation.</alert></p>
 
-		<p>
-			The dot and cross products both factor as
-			(a component of <m>\va</m>) times (the length of
-			<m>\vb</m>); but they pick off
-			<em>different</em> components.  Fill in the parallel.
-			<ul>
-				<li>
-					Dot product:
-					<m>\va \cdot \vb
-					= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
-					using the component of <m>\va</m>
-					<fillin characters="9"/> <nbsp/><m>\vb</m>.
-				</li>
-				<li>
-					Cross product:
-					<m>\norm{\va \times \vb}
-					= \left(\norm{\va}\fillin[10]\right)\norm{\vb}</m>,
-					using the component of <m>\va</m>
-					<fillin characters="14"/> <nbsp/>to <m>\vb</m>.
-				</li>
-			</ul>
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-cp-geometry">
+			<title>Dot Product versus Cross Product</title>
+
 			<p>
-				Blanks, in order: <m>\cos\theta</m>, <q>along</q>;
-				<m>\sin\theta</m>, <q>perpendicular</q>.
+				The dot and cross products both factor as
+				(a component of <m>\va</m>) times (the length of
+				<m>\vb</m>); but they pick off
+				<em>different</em> components.  Fill in the parallel.
+				<ul>
+					<li>
+						Dot product:
+						<m>\va \cdot \vb
+						= \left(\norm{\va}<fillin characters="8"/>\right)\norm{\vb}</m>,
+						using the component of <m>\va</m>
+						<fillin characters="9"/><nbsp/><m>\vb</m>.
+					</li>
+					<li>
+						Cross product:
+						<m>\norm{\va \times \vb}
+						= \left(\norm{\va}<fillin characters="8"/>\right)\norm{\vb}</m>,
+						using the component of <m>\va</m>
+						<fillin characters="14"/><nbsp/>to <m>\vb</m>.
+					</li>
+				</ul>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order: <m>\cos\theta</m>, <q>along</q>;
+					<m>\sin\theta</m>, <q>perpendicular</q>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
 		<figure xml:id="fig-cp-components">
 			<caption>The dot product reads off the component of
@@ -266,81 +281,83 @@
 				(<m>\norm{\va}\cos\theta</m>); the cross product reads
 				off the component perpendicular to <m>\vb</m>
 				(<m>\norm{\va}\sin\theta</m>).</caption>
-			<!-- TODO: drop in the original 9_3_Fig4.png, e.g.
-				 <image source="figures/cross-product-components.png"
-						width="40%"/>
-				 or replace with an inline TikZ <latex-image>. -->
-			<image source="figures/9_1_Fig4.png" width="60%">
+			<image source="figures/9_3_Fig4.png" width="55%">
 				<description>
 					<p>
 						Vectors a and b from a common point with
-					angle theta between them; the component of a along b
-					(length |a|cos theta) and the component of a
-					perpendicular to b (length |a|sin theta) are marked
-					as the legs of a right triangle.
+						an angle theta between them; the component of a along b
+						(length |a| cos theta) and the component of a
+						perpendicular to b (length |a| sin theta) are marked
+						as the legs of a right triangle.
 					</p>
 				</description>
 			</image>
 		</figure>
 
-		<p>
-			That perpendicular-component reading has a clean
-			geometric payoff. The magnitude
-			<m>\norm{\va \times \vb} = \norm{\va}\,\norm{\vb}\sin\theta</m>
-			is exactly the <fillin characters="30"/> <nbsp/>determined
-			by <m>\va</m> and <m>\vb</m>.
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-cp-area">
+			<title>Area of a Parallelogram</title>
+
 			<p>
-				Blank: <q>area of the parallelogram</q> (with sides
-				<m>\va</m> and <m>\vb</m>).
+				That perpendicular-component reading has a clean
+				geometric payoff.  The magnitude
+				<m>\norm{\va \times \vb} = \norm{\va}\,\norm{\vb}\sin\theta</m>
+				is exactly the <fillin characters="30"/><nbsp/>determined
+				by <m>\va</m> and <m>\vb</m>.
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blank: <q>area of the parallelogram</q> (with sides
+					<m>\va</m> and <m>\vb</m>).
+				</p>
+			</commentary> -->
+		</assemblage>
 
 		<figure xml:id="fig-cp-area">
 			<caption>The length <m>\norm{\va \times \vb}</m> equals the
 				area of the parallelogram spanned by <m>\va</m> and
 				<m>\vb</m>.</caption>
-			<!-- TODO: drop in the original 9_3_Fig1.png, e.g.
-				 <image source="figures/cross-product-area.png"
-						width="40%"/>
-				 or replace with an inline TikZ <latex-image>. -->
-			<image source="figures/9_1_Fig4.png" width="60%">
+			<image source="figures/9_3_Fig1.png" width="55%">
 				<description>
 					<p>
-						A parallelogram with adjacent sides given
-					by vectors a and b; its height is |a| sin theta and
-						its area equals the magnitude of the cross product.
+						A parallelogram with adjacent sides given by
+						vectors a and b, drawn in perspective with the
+						angle between them marked; the cross product
+						v = a cross b rises perpendicular to that
+						plane from their common point.
 					</p>
 				</description>
 			</image>
 		</figure>
 
 		<exercise xml:id="ex-cp-area">
-			<title>Area of a parallelogram</title>
-			<statement>
+			<introduction>
 				<p>
-					Find the area of the parallelogram with adjacent
-					sides <m>\va = [1, 2, 3]</m> and
-					<m>\vb = [4, 5, 6]</m>.
+					Use <m>\norm{\va \times \vb}</m> as an area.
 				</p>
-			</statement>
-			<solution>
-				<p>
-					From the worked example on the previous page,
-					<m>\va \times \vb = [-3, 6, -3]</m>, so the area is
-					<md>
-						\norm{\va \times \vb}
-						= \sqrt{(-3)^2 + 6^2 + (-3)^2}
-						= \sqrt{54} = 3\sqrt{6}.
-					</md>
-				</p>
-			</solution>
-		</exercise>
+			</introduction>
 
-		<exercise xml:id="exer-cp-geometry">
-			<title>Area and parallel vectors</title>
-			<task xml:id="task-cpg-a">
+			<task xml:id="task-cpa-a" workspace="1.5in">
+				<statement>
+					<p>
+						Find the area of the parallelogram with adjacent
+						sides <m>\va = [1, 2, 3]</m> and
+						<m>\vb = [4, 5, 6]</m>.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						From <xref ref="task-cp-a"/>,
+						<m>\va \times \vb = [-3, 6, -3]</m>, so the area is
+						<md>
+							\norm{\va \times \vb}
+							= \sqrt{(-3)^2 + 6^2 + (-3)^2}
+							= \sqrt{54} = 3\sqrt{6}.
+						</md>
+					</p>
+				</solution>
+			</task>
+
+			<task xml:id="task-cpa-b" workspace="1.5in">
 				<statement>
 					<p>
 						Find the area of the triangle with vertices
@@ -352,8 +369,8 @@
 					<p>
 						The triangle is half the parallelogram on
 						<m>\overrightarrow{PQ} = [2,0,-1]</m> and
-						<m>\overrightarrow{PR} = [1,3,1]</m>.  From an
-						earlier task, their cross product is
+						<m>\overrightarrow{PR} = [1,3,1]</m>.  By
+						<xref ref="task-cp-b"/>, their cross product is
 						<m>[3,-3,6]</m>, so
 						<md>
 							\text{area} = \tfrac12\,\norm{[3,-3,6]}
@@ -363,129 +380,171 @@
 					</p>
 				</solution>
 			</task>
-			<task xml:id="task-cpg-b">
-				<statement>
-					<p>
-						Show that <m>\va = [2, -1, 3]</m> and
-						<m>\vb = [-4, 2, -6]</m> are parallel by computing
-						<m>\va \times \vb</m>.  Why does the result make
-						sense?
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<md>
-							<mrow>
-								\va \times \vb \amp =
-								((-1)(-6) - (3)(2))\vi
-								- ((2)(-6) - (3)(-4))\vj
-								+ ((2)(2) - (-1)(-4))\vk			</mrow>
-							<mrow>
-								\amp = (6-6)\vi - (-12+12)\vj + (4-4)\vk
-									 = \vzero.					   </mrow>
-						</md>
-						The cross product is the zero vector.  This makes
-						sense because <m>\vb = -2\,\va</m>, so
-						<m>\theta = \pi</m> (or <m>0</m>) and
-						<m>\sin\theta = 0</m>: parallel vectors span no
-						parallelogram.
-					</p>
-				</solution>
-			</task>
 		</exercise>
-
-		<p>
-			<alert>Properties of the cross product.</alert>
-			Let <m>\va, \vb, \vc \in \R^3</m> and let <m>d</m> be a
-			scalar.  Fill in the blanks.
-			<ul>
-				<li>
-					Scalars factor out:
-					<m>d(\va \times \vb) = \fillin[20]</m>.
-				</li>
-				<li>
-					Distributive:
-					<m>\va \times (\vb + \vc) = \fillin[20]</m>.
-				</li>
-				<li>
-					Anticommutative:
-					<m>\va \times \vb = \fillin[12]</m>.
-				</li>
-				<li>
-					A vector crossed with itself:
-					<m>\va \times \va = \fillin[6]</m>.
-				</li>
-			</ul>
-		</p>
-		<!-- <commentary>
-			<p>
-				Blanks, in order:
-				<m>(d\va) \times \vb = \va \times (d\vb)</m>;
-				<m>\va \times \vb + \va \times \vc</m>;
-				<m>-(\vb \times \va)</m>; <m>\vzero</m>.
-				The last follows from anticommutativity (a vector
-				parallel to itself spans no area).
-			</p>
-		</commentary> -->
 	</page>
 
-	<!-- ==== Page 3: Application - torque ==== -->
+	<!-- ==== Page 3: Parallel vectors and algebraic properties ==== -->
 	<page>
-		<p><alert>III. Application: torque.</alert></p>
 
-		<p>
-			<term>Torque</term> (or moment of force) measures the
-			tendency of a force to rotate an object about an axis.  If a
-			force <m>\vF</m> is applied at the end of a position vector
-			<m>\vr</m> measured from the axis, the torque is the cross
-			product
-			<md>
-				\boldsymbol{\tau} = \vr \times \vF,
-				\qquad
-				\norm{\boldsymbol{\tau}}
-				= \norm{\vr}\,\norm{\vF}\sin\theta.
-			</md>
-			The <m>\sin\theta</m> factor matches experience: a force
-			applied along the lever arm
-			(<m>\theta = \fillin[4]</m>) produces no
-			turning effect, while a force applied at a right angle
-			(<m>\theta = \fillin[6]</m>) is the most
-			effective.
-		</p>
+		<!-- TODO(geoff): this assemblage is new.  The 2015 deck never states
+			 the parallel test, but the objectives promise it and
+			 ex-cp-parallel below asks students to use it, so it is stated
+			 here as the mirror of the dot product's orthogonality test.
+			 Cut it if you would rather students only discover it. -->
+		<assemblage xml:id="block-cp-parallel">
+			<title>Parallel Test</title>
+
+			<p>
+				Where the dot product detects a right angle, the cross
+				product detects no angle at all.  Let <m>\va</m> and
+				<m>\vb</m> be nonzero vectors.  Then <m>\va</m> and
+				<m>\vb</m> are <term>parallel</term> if and only if
+				<md>
+					\va \times \vb = <fillin characters="6"/>
+				</md>
+				because parallel vectors span no parallelogram.
+			</p>
+		</assemblage>
 		<!-- <commentary>
-			<p>Blanks, in order: <m>0</m> and <m>\pi/2</m>.</p>
+			<p>
+				Fill in: <m>\vzero</m>.  Equivalently
+				<m>\sin\theta = 0</m>, i.e. <m>\theta = 0</m> or
+				<m>\theta = \pi</m>.
+			</p>
 		</commentary> -->
 
-		<exercise xml:id="ex-cp-torque">
-			<title>Torque on a wrench</title>
+		<exercise xml:id="ex-cp-parallel" workspace="1.5in">
 			<statement>
 				<p>
-					A force of magnitude <m>20</m> lb is applied to the
-					end of a wrench <m>3</m> ft long, at an angle of
-					<m>70^\circ</m> to the wrench.  Find the magnitude of
-					the torque about the bolt.
+					Show that <m>\va = [2, -1, 3]</m> and
+					<m>\vb = [-4, 2, -6]</m> are parallel by computing
+					<m>\va \times \vb</m>.  Why does the result make
+					sense?
 				</p>
 			</statement>
 			<solution>
 				<p>
 					<md>
-						\norm{\boldsymbol{\tau}}
-						= \norm{\vr}\,\norm{\vF}\sin\theta
-						= (3)(20)\sin 70^\circ
-						\approx 60(0.94)
-						\approx 56.4 \text{ ft-lb}.
+						<mrow>
+							\va \times \vb \amp =
+							((-1)(-6) - (3)(2))\vi
+							- ((2)(-6) - (3)(-4))\vj
+							+ ((2)(2) - (-1)(-4))\vk			</mrow>
+						<mrow>
+							\amp = (6-6)\vi - (-12+12)\vj + (4-4)\vk
+								 = \vzero.					   </mrow>
 					</md>
-					If the wrench lies in the <m>xy</m>-plane, the
-					right-hand rule puts <m>\boldsymbol{\tau}</m> along
-					<m>[0,0,-1]</m>, so
-					<m>\boldsymbol{\tau} \approx [0, 0, -56.4]</m>.
+					The cross product is the zero vector.  This makes
+					sense because <m>\vb = -2\,\va</m>, so
+					<m>\theta = \pi</m> (or <m>0</m>) and
+					<m>\sin\theta = 0</m>: parallel vectors span no
+					parallelogram.
 				</p>
 			</solution>
 		</exercise>
 
-		<exercise xml:id="exer-cp-torque">
-			<title>Torque from vectors</title>
-			<task xml:id="task-cpt-a">
+		<assemblage xml:id="block-cp-properties">
+			<title>Properties of the Cross Product</title>
+
+			<p>
+				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>d</m> be a
+				scalar.  Fill in the blanks.
+				<ul>
+					<li>
+						Scalars factor out:
+						<m>d(\va \times \vb) = <fillin characters="18"/></m>.
+					</li>
+					<li>
+						Distributive:
+						<m>\va \times (\vb + \vc) = <fillin characters="18"/></m>.
+					</li>
+					<li>
+						Anticommutative:
+						<m>\va \times \vb = <fillin characters="10"/></m>.
+					</li>
+					<li>
+						A vector crossed with itself:
+						<m>\va \times \va = <fillin characters="6"/></m>.
+					</li>
+				</ul>
+			</p>
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>(d\va) \times \vb = \va \times (d\vb)</m>;
+					<m>\va \times \vb + \va \times \vc</m>;
+					<m>-(\vb \times \va)</m>; <m>\vzero</m>.
+					The last follows from anticommutativity (a vector
+					parallel to itself spans no area).
+				</p>
+			</commentary> -->
+		</assemblage>
+	</page>
+
+	<!-- ==== Page 4: Application - torque ==== -->
+	<page>
+
+		<assemblage xml:id="block-cp-torque">
+			<title>Torque</title>
+
+			<p>
+				<term>Torque</term> (or moment of force) measures the
+				tendency of a force to rotate an object about an axis.  If a
+				force <m>\vF</m> is applied at the end of a position vector
+				<m>\vr</m> measured from the axis, the torque is the cross
+				product
+				<md>
+					\boldsymbol{\tau} = \vr \times \vF,
+					\qquad
+					\norm{\boldsymbol{\tau}}
+					= \norm{\vr}\,\norm{\vF}\sin\theta.
+				</md>
+				The <m>\sin\theta</m> factor matches experience: a force
+				applied along the lever arm
+				(<m>\theta = <fillin characters="4"/></m>) produces no
+				turning effect, while a force applied at a right angle
+				(<m>\theta = <fillin characters="6"/></m>) is the most
+				effective.
+			</p>
+			<!-- <commentary>
+				<p>Blanks, in order: <m>0</m> and <m>\pi/2</m>.</p>
+			</commentary> -->
+		</assemblage>
+
+		<exercise xml:id="ex-cp-torque">
+			<introduction>
+				<p>
+					Find the torque in each situation.
+				</p>
+			</introduction>
+
+			<task xml:id="task-cpt-a" workspace="1.5in">
+				<statement>
+					<p>
+						A force of magnitude <m>20</m> lb is applied to the
+						end of a wrench <m>3</m> ft long, at an angle of
+						<m>70^\circ</m> to the wrench.  Find the magnitude of
+						the torque about the bolt.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						<md>
+							\norm{\boldsymbol{\tau}}
+							= \norm{\vr}\,\norm{\vF}\sin\theta
+							= (3)(20)\sin 70^\circ
+							\approx 60(0.94)
+							\approx 56.4 \text{ ft-lb}.
+						</md>
+						If the wrench lies in the <m>xy</m>-plane, the
+						right-hand rule puts <m>\boldsymbol{\tau}</m> along
+						<m>[0,0,-1]</m>, so
+						<m>\boldsymbol{\tau} \approx [0, 0, -56.4]</m>.
+					</p>
+				</solution>
+			</task>
+
+			<task xml:id="task-cpt-b" workspace="1.5in">
 				<statement>
 					<p>
 						A force <m>\vF = [0, 0, 10]</m> N is applied at

@@ -140,7 +140,6 @@
 
   <latex-image-preamble>
 
-    \documentclass{exam}
     \PassOptionsToPackage{dvipsnames}{xcolor}
     \usepackage{graphicx}   % For scalebox
     \usepackage{xfrac}

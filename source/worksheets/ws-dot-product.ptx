@@ -12,25 +12,27 @@
 		IV.  Properties of the dot product and the basic inequalities
 		V.   Application: work done by a constant force
 
-	Guided-notes pattern (see ws-function-notation.ptx for the full
-	explanation):
-		- <fillin characters="N"/> (or \fillin[N] inside math) draws a
-		  blank in every build.
-		- The intended answer follows in a <commentary> block.  As in
-		  ws-vectors.ptx and ws-function-notation.ptx, those blocks are
-		  kept COMMENTED OUT for now: the project currently has no
-		  target that turns the 'commentary' stringparam on (see the
-		  'can't-use-commentary' history), so an uncommented block would
-		  stay hidden in every build anyway.  They are preserved in the
-		  source, in order, ready to switch on once a key target sets
-		  commentary="yes".
-		- Multi-step worked computations are <exercise>s with a
-		  <solution> body, whose visibility is controlled by the
-		  publication file's <exercise-worksheet @solution="..."/>.
+	Formatting follows the revised ws-vectors.ptx:
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title replaces the old "I. Definition." <alert> headers, so the
+		  worksheet reads as a sequence of named boxes rather than a
+		  numbered outline.
+		- <fillin characters="N"/> draws a blank in every build, in text
+		  and inside <m>/<md> alike (the \fillin[N] spelling is not used).
+		- Every board is followed by an <exercise>: a single problem is an
+		  <exercise> with <statement>/<solution> and a @workspace, and a
+		  set of problems is one <exercise> with an <introduction> and one
+		  <task> per problem.  Solution visibility is controlled by the
+		  publication files' <exercise-worksheet @solution="..."/>.
+		- The intended answers to the blanks follow in <commentary> blocks
+		  which are kept COMMENTED OUT, exactly as in ws-vectors.ptx: no
+		  target turns the (deprecated) 'commentary' stringparam on, so an
+		  uncommented block would be hidden in every build anyway.  They
+		  are preserved in order, next to the assemblage they answer,
+		  ready for the Task M6 migration to <p component="key"/>.
 
-	Figures (the geometric-interpretation picture and the wagon/work
-	diagram) are left as <figure> placeholders so the original
-	9_2_Fig5 / 9_2_Fig6 / 9_2_Fig10 PNGs can be dropped in later.
+	Figures are the original deck PNGs, 9_2_Fig5 (the geometric
+	interpretation) and 9_2_Fig10 (the wagon/work diagram).
 -->
 <worksheet xml:id="ws-dot-product">
 	<title>The Dot Product</title>
@@ -54,43 +56,44 @@
 
 	<!-- ==== Page 1: Definition (geometric and component forms) ==== -->
 	<page>
-		<p><alert>I. Definition.</alert>
-			(Vector Operation #2)</p>
 
-		<p>
-			The <term>dot product</term> is our first way to
-			<em>multiply</em> two vectors.  Unlike vector addition, it
-			combines two vectors into a single number.  Let
-			<m>\va = [a_1, a_2, a_3]</m> and
-			<m>\vb = [b_1, b_2, b_3]</m>.  Geometrically, the dot
-			product is
-			<md>
-				\va \cdot \vb = <fillin characters="14"/>
-			</md>
-			where <m>\theta</m> is the angle between <m>\va</m> and
-			<m>\vb</m>.  An easier way to compute the dot product of two
-			known vectors is to use components:
-			<md>
-				\va \cdot \vb
-				= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
-				= \fillin[28]
-			</md>
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-dot-product">
+			<title>Definition of the Dot Product</title>
+
 			<p>
-				Blanks, in order:
-				<m>\norm{\va}\,\norm{\vb}\cos\theta</m> and
-				<m>a_1 b_1 + a_2 b_2 + a_3 b_3</m>.
+				The <term>dot product</term> (Vector Operation #2) is our
+				first way to <em>multiply</em> two vectors.  Unlike vector
+				addition, it combines two vectors into a single number.
+				Let <m>\va = [a_1, a_2, a_3]</m> and
+				<m>\vb = [b_1, b_2, b_3]</m>.  Geometrically,
+				<md>
+					\va \cdot \vb = <fillin characters="16"/>
+				</md>
+				where <m>\theta</m> is the angle between <m>\va</m> and
+				<m>\vb</m>.  An easier way to compute the dot product of
+				two known vectors is to use components:
+				<md>
+					\va \cdot \vb
+					= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
+					= <fillin characters="24"/>
+				</md>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>\norm{\va}\,\norm{\vb}\cos\theta</m> and
+					<m>a_1 b_1 + a_2 b_2 + a_3 b_3</m>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
 		<p>
-			<alert>Note.</alert>
+			<alert>Note:</alert>
 			Both formulas produce the same single real number, so for
-			<m>\va, \vb \in \R^3</m> the dot product
-			<m>\va \cdot \vb \in</m> <fillin characters="6"/>
-			<nbsp/>; a <fillin characters="8"/>, never a vector.
-			(For this reason the dot product is also called the
+			<m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m>
+			lives in <fillin characters="6"/><nbsp/>and is a
+			<fillin characters="8"/><nbsp/>rather than a vector.  (For
+			this reason the dot product is also called the
 			<term>scalar product</term>.)
 		</p>
 		<!-- <commentary>
@@ -98,37 +101,37 @@
 		</commentary> -->
 
 		<exercise xml:id="ex-dp-compute">
-			<title>Computing a dot product</title>
-			<statement>
+			<introduction>
 				<p>
-					Compute <m>\va \cdot \vb</m> for
-					<m>\va = [1, 2, 3]</m> and
-					<m>\vb = [-2, 0, 5]</m>.
+					Compute each dot product.  Check that every answer is
+					a single number.
 				</p>
-			</statement>
-			<solution>
-				<p>
-					Using the component formula,
-					<md>
-						<mrow>
-							\va \cdot \vb
-							\amp = (1)(-2) + (2)(0) + (3)(5) </mrow>
-						<mrow>
-							\amp = -2 + 0 + 15 = 13.		  </mrow>
-					</md>
-					The answer is a single number, as it must be.
-				</p>
-			</solution>
-		</exercise>
+			</introduction>
 
-		<exercise xml:id="exer-dp-compute">
-			<title>Dot-product practice</title>
-			<task xml:id="task-dp-a">
+			<task xml:id="task-dp-a" workspace="1in">
 				<statement>
 					<p>
-						With <m>\va = [3, -1, 2]</m> and
-						<m>\vb = [4, 5, 1]</m>, compute
-						<m>\va \cdot \vb</m>.
+						<m>\va = [1, 2, 3]</m>; <m>\vb = [-2, 0, 5]</m>.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						Using the component formula,
+						<md>
+							<mrow>
+								\va \cdot \vb
+								\amp = (1)(-2) + (2)(0) + (3)(5) </mrow>
+							<mrow>
+								\amp = -2 + 0 + 15 = 13.		  </mrow>
+						</md>
+					</p>
+				</solution>
+			</task>
+
+			<task xml:id="task-dp-b" workspace="1in">
+				<statement>
+					<p>
+						<m>\va = [3, -1, 2]</m>; <m>\vb = [4, 5, 1]</m>.
 					</p>
 				</statement>
 				<solution>
@@ -138,12 +141,12 @@
 					</p>
 				</solution>
 			</task>
-			<task xml:id="task-dp-b">
+
+			<task xml:id="task-dp-c" workspace="1in">
 				<statement>
 					<p>
-						With <m>\vu = 2\vi - \vj + 3\vk</m> and
-						<m>\vv = \vi + 4\vj - \vk</m>, compute
-						<m>\vu \cdot \vv</m>.
+						<m>\vu = 2\vi - \vj + 3\vk</m>;
+						<m>\vv = \vi + 4\vj - \vk</m>.
 					</p>
 				</statement>
 				<solution>
@@ -158,39 +161,38 @@
 
 	<!-- ==== Page 2: Geometric interpretation, angle, orthogonality ==== -->
 	<page>
-		<p><alert>II. Geometric interpretation.</alert></p>
 
-		<p>
-			Solving the geometric formula for <m>\cos\theta</m> turns
-			the dot product into an angle-measuring tool:
-			<md>
-				\cos\theta = \fillin[22]
-			</md>
-			Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are
-			positive, the <em>sign</em> of <m>\va \cdot \vb</m> alone
-			already tells you the kind of angle: a positive dot product
-			means an <fillin characters="6"/> <nbsp/>angle, a negative
-			one means an <fillin characters="7"/> <nbsp/>angle, and a
-			zero dot product means a <fillin characters="5"/>
-			<nbsp/>angle.
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-dp-angle">
+			<title>The Angle Between Two Vectors</title>
+
 			<p>
-				Blanks, in order:
-				<m>\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}</m>;
-				<q>acute</q>, <q>obtuse</q>, <q>right</q>.
+				Solving the geometric formula for <m>\cos\theta</m> turns
+				the dot product into an angle-measuring tool:
+				<md>
+					\cos\theta = <fillin characters="20"/>
+				</md>
+				Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are
+				positive, the <em>sign</em> of <m>\va \cdot \vb</m> alone
+				already tells you the kind of angle: a positive dot
+				product means an <fillin characters="6"/><nbsp/>angle, a
+				negative one means an <fillin characters="7"/><nbsp/>angle,
+				and a zero dot product means a
+				<fillin characters="5"/><nbsp/>angle.
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}</m>;
+					<q>acute</q>, <q>obtuse</q>, <q>right</q>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
 		<figure xml:id="fig-dp-interpretation">
 			<caption>The dot product as
 				<m>(\text{component of } \va \text{ along } \vb)
 				\times (\text{length of } \vb)</m>.</caption>
-			<!-- TODO: drop in the original 9_2_Fig5.png, e.g.
-				 <image source="figures/dot-product-projection.png"
-						width="50%"/>
-				 or replace with an inline TikZ <latex-image>. -->
-			<image source="figures/9_1_Fig4.png" width="60%">
+			<image source="figures/9_2_Fig5.png" width="60%">
 				<description>
 					<p>
 						Two vectors a and b drawn from a common
@@ -203,27 +205,23 @@
 			</image>
 		</figure>
 
-		<p>
-			That last case is important enough to record as a theorem.
-		</p>
+		<assemblage xml:id="thm-orthogonal">
+			<title>Orthogonality Test</title>
 
-		<theorem xml:id="thm-orthogonal">
-			<title>Orthogonality test</title>
-			<statement>
-				<p>
-					Let <m>\va</m> and <m>\vb</m> be nonzero vectors.
-					Then <m>\va</m> and <m>\vb</m> are
-					<term>orthogonal</term> (perpendicular) if and only
-					if <m>\va \cdot \vb = \fillin[2]</m>.
-				</p>
-			</statement>
-		</theorem>
+			<p>
+				Let <m>\va</m> and <m>\vb</m> be nonzero vectors.  Then
+				<m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
+				(perpendicular) if and only if
+				<md>
+					\va \cdot \vb = <fillin characters="4"/>
+				</md>
+			</p>
+		</assemblage>
 		<!-- <commentary>
 			<p>Fill in: <m>0</m>.</p>
 		</commentary> -->
 
-		<exercise xml:id="ex-dp-angle">
-			<title>The angle between two vectors</title>
+		<exercise xml:id="ex-dp-angle" workspace="1.5in">
 			<statement>
 				<p>
 					Find the angle between <m>\va = [1, 0, 1]</m> and
@@ -249,8 +247,13 @@
 		</exercise>
 
 		<exercise xml:id="exer-dp-ortho">
-			<title>Testing for orthogonality</title>
-			<task xml:id="task-ortho-a">
+			<introduction>
+				<p>
+					Use the orthogonality test.
+				</p>
+			</introduction>
+
+			<task xml:id="task-ortho-a" workspace="1in">
 				<statement>
 					<p>
 						Are <m>\va = [1, 2, -1]</m> and
@@ -259,12 +262,13 @@
 				</statement>
 				<solution>
 					<p>
-						<m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes
-						; the two vectors meet at a right angle.
+						<m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes; the
+						two vectors meet at a right angle.
 					</p>
 				</solution>
 			</task>
-			<task xml:id="task-ortho-b">
+
+			<task xml:id="task-ortho-b" workspace="1in">
 				<statement>
 					<p>
 						Find a value of <m>c</m> for which
@@ -285,40 +289,44 @@
 
 	<!-- ==== Page 3: Projections (enrichment) ==== -->
 	<page>
-		<p><alert>III. Projections.</alert></p>
 
-		<p>
-			The geometric picture above measures <q>how much</q> of one
-			vector points along another; the length of the shadow
-			<m>\va</m> casts on the line through <m>\vb</m>.  That length
-			is the <term>scalar projection</term> of <m>\va</m> onto
-			<m>\vb</m>,
-			<md>
-				\comp_{\vb} \va = \norm{\va}\cos\theta = \fillin[16]
-			</md>
-			and stretching the unit vector
-			<m>\vb / \norm{\vb}</m> to that length gives the
-			<term>vector projection</term> of <m>\va</m> onto
-			<m>\vb</m>,
-			<md>
-				\proj_{\vb} \va = \fillin[22]
-			</md>
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-dp-projections">
+			<title>Scalar and Vector Projections</title>
+
 			<p>
-				Blanks, in order:
-				<m>\dfrac{\va \cdot \vb}{\norm{\vb}}</m> and
-				<m>\left(\dfrac{\va \cdot \vb}{\norm{\vb}^2}\right)\vb</m>.
+				The geometric picture above measures <q>how much</q> of one
+				vector points along another; the length of the shadow
+				<m>\va</m> casts on the line through <m>\vb</m>.  That
+				length is the <term>scalar projection</term> of <m>\va</m>
+				onto <m>\vb</m>,
+				<md>
+					\comp_{\vb} \va = \norm{\va}\cos\theta
+					= <fillin characters="14"/>
+				</md>
+				and stretching the unit vector
+				<m>\vb / \norm{\vb}</m> to that length gives the
+				<term>vector projection</term> of <m>\va</m> onto
+				<m>\vb</m>,
+				<md>
+					\operatorname{proj}_{\vb} \va
+					= <fillin characters="20"/>
+				</md>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>\dfrac{\va \cdot \vb}{\norm{\vb}}</m> and
+					<m>\left(\dfrac{\va \cdot \vb}{\norm{\vb}^2}\right)\vb</m>.
+				</p>
+			</commentary> -->
+		</assemblage>
 
-		<exercise xml:id="ex-dp-proj">
-			<title>A projection</title>
+		<exercise xml:id="ex-dp-proj" workspace="2in">
 			<statement>
 				<p>
 					Find <m>\comp_{\vb}\va</m> and
-					<m>\proj_{\vb}\va</m> for <m>\va = [3, 4, 0]</m>
-					and <m>\vb = [2, 0, 0]</m>.
+					<m>\operatorname{proj}_{\vb}\va</m> for
+					<m>\va = [3, 4, 0]</m> and <m>\vb = [2, 0, 0]</m>.
 				</p>
 			</statement>
 			<solution>
@@ -329,7 +337,7 @@
 						<mrow>
 							\comp_{\vb}\va \amp = \frac{6}{2} = 3, </mrow>
 						<mrow>
-							\proj_{\vb}\va
+							\operatorname{proj}_{\vb}\va
 							\amp = \frac{6}{4}\,[2, 0, 0]
 								 = [3, 0, 0].					  </mrow>
 					</md>
@@ -344,100 +352,154 @@
 
 	<!-- ==== Page 4: Properties and inequalities ==== -->
 	<page>
-		<p><alert>IV. Properties of the dot product.</alert></p>
 
-		<p>
-			Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
-			scalar.  Fill in the blanks.
-			<ul>
-				<li>
-					Length: <m>\va \cdot \va = \fillin[8]</m>,
-					equivalently <m>\norm{\va} = \fillin[10]</m>.
-				</li>
-				<li>
-					Commutative:
-					<m>\va \cdot \vb = \fillin[8]</m>.
-				</li>
-				<li>
-					Distributive:
-					<m>(\va + \vb) \cdot \vc = \fillin[16]</m>.
-				</li>
-				<li>
-					Scalars factor out:
-					<m>k(\va \cdot \vb) = (k\va) \cdot \vb
-					= \va \cdot (k\vb)</m>.
-				</li>
-			</ul>
-		</p>
-		<!-- <commentary>
+		<assemblage xml:id="block-dp-properties">
+			<title>Properties of the Dot Product</title>
+
 			<p>
-				Blanks, in order:
-				<m>\norm{\va}^2</m>; <m>\sqrt{\va \cdot \va}</m>;
-				<m>\vb \cdot \va</m>;
-				<m>\va \cdot \vc + \vb \cdot \vc</m>.
+				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
+				scalar.  Fill in the blanks.
+				<ul>
+					<li>
+						Length: <m>\va \cdot \va = <fillin characters="8"/></m>,
+						equivalently
+						<m>\norm{\va} = <fillin characters="10"/></m>.
+					</li>
+					<li>
+						Commutative:
+						<m>\va \cdot \vb = <fillin characters="8"/></m>.
+					</li>
+					<li>
+						Distributive:
+						<m>(\va + \vb) \cdot \vc = <fillin characters="14"/></m>.
+					</li>
+					<li>
+						Scalars factor out:
+						<m>k(\va \cdot \vb) = (k\va) \cdot \vb
+						= \va \cdot (k\vb)</m>.
+					</li>
+				</ul>
 			</p>
-		</commentary> -->
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>\norm{\va}^2</m>; <m>\sqrt{\va \cdot \va}</m>;
+					<m>\vb \cdot \va</m>;
+					<m>\va \cdot \vc + \vb \cdot \vc</m>.
+				</p>
+			</commentary> -->
 
-		<p>
-			The very first property, <m>\va \cdot \va = \norm{\va}^2</m>,
-			is the same length idea from the previous worksheet written
-			in dot-product language; it is the bridge between the
-			two formulas for <m>\va \cdot \vb</m>.
-		</p>
-
-		<p>
-			<alert>Two important inequalities.</alert>
-			<ul>
-				<li>
-					Triangle inequality:
-					<m>\norm{\va + \vb} \le \fillin[16]</m>.
-				</li>
-				<li>
-					Cauchy-Schwarz inequality:
-					<m>\norm{\va \cdot \vb} \le \fillin[14]</m>.
-				</li>
-			</ul>
-		</p>
-		<!-- <commentary>
 			<p>
-				Blanks, in order:
-				<m>\norm{\va} + \norm{\vb}</m> and
-				<m>\norm{\va}\,\norm{\vb}</m>.
+				The very first property, <m>\va \cdot \va = \norm{\va}^2</m>,
+				is the same length idea from the previous worksheet written
+				in dot-product language; it is the bridge between the
+				two formulas for <m>\va \cdot \vb</m>.
 			</p>
-		</commentary> -->
+		</assemblage>
 
-		<p>
-			Cauchy-Schwarz is exactly the statement that
-			<m>\cos\theta = \dfrac{\va \cdot \vb}
-			{\norm{\va}\,\norm{\vb}}</m> never leaves the interval
-			<m>[-1, 1]</m>; so the angle formula always makes
-			sense.
-		</p>
+		<assemblage xml:id="block-dp-inequalities">
+			<title>Two Important Inequalities</title>
+
+			<p>
+				<ul>
+					<li>
+						Triangle inequality:
+						<m>\norm{\va + \vb} \le <fillin characters="14"/></m>.
+					</li>
+					<li>
+						Cauchy-Schwarz inequality:
+						<m>\abs{\va \cdot \vb} \le <fillin characters="12"/></m>.
+					</li>
+				</ul>
+			</p>
+			<!-- <commentary>
+				<p>
+					Blanks, in order:
+					<m>\norm{\va} + \norm{\vb}</m> and
+					<m>\norm{\va}\,\norm{\vb}</m>.
+				</p>
+			</commentary> -->
+
+			<p>
+				Cauchy-Schwarz is exactly the statement that
+				<m>\cos\theta = \dfrac{\va \cdot \vb}
+				{\norm{\va}\,\norm{\vb}}</m> never leaves the interval
+				<m>[-1, 1]</m>; so the angle formula always makes
+				sense.
+			</p>
+		</assemblage>
+
+		<!-- TODO(geoff): this exercise is new (not in the 2015 deck).  It exists
+		     so page 4 has an <exercise> to go with its two <assemblage>s, and it
+		     derives the triangle inequality from Cauchy-Schwarz.  Cut it if the
+		     page runs long in print. -->
+		<exercise xml:id="ex-dp-expand" workspace="2in">
+			<statement>
+				<p>
+					Use <m>\norm{\vv}^2 = \vv \cdot \vv</m> together with
+					the commutative and distributive properties to expand
+					<m>\norm{\va + \vb}^2</m> in terms of
+					<m>\norm{\va}</m>, <m>\norm{\vb}</m>, and
+					<m>\va \cdot \vb</m>.  Then explain why your answer
+					makes the triangle inequality look like the
+					Cauchy-Schwarz inequality in disguise.
+				</p>
+			</statement>
+			<solution>
+				<p>
+					<md>
+						<mrow>
+							\norm{\va + \vb}^2
+							\amp = (\va + \vb) \cdot (\va + \vb)	 </mrow>
+						<mrow>
+							\amp = \va \cdot \va + 2\,(\va \cdot \vb)
+								 + \vb \cdot \vb					</mrow>
+						<mrow>
+							\amp = \norm{\va}^2 + 2\,(\va \cdot \vb)
+								 + \norm{\vb}^2.					</mrow>
+					</md>
+					By Cauchy-Schwarz,
+					<m>\va \cdot \vb \le \abs{\va \cdot \vb}
+					\le \norm{\va}\,\norm{\vb}</m>, so
+					<md>
+						\norm{\va + \vb}^2
+						\le \norm{\va}^2 + 2\,\norm{\va}\,\norm{\vb}
+							+ \norm{\vb}^2
+						= \bigl(\norm{\va} + \norm{\vb}\bigr)^2,
+					</md>
+					and taking square roots of these non-negative
+					quantities gives the triangle inequality.
+				</p>
+			</solution>
+		</exercise>
 	</page>
 
 	<!-- ==== Page 5: Application - work done by a constant force ==== -->
 	<page>
-		<p><alert>V. Application: work.</alert></p>
 
-		<p>
-			In its most basic, one-dimensional form, the
-			<term>work</term> done on an object is
-			<md>
-				\text{Work} = (\text{force on the object})
-				\times (\text{distance moved}).
-			</md>
-			This simple product assumes two things:
-			<ul>
-				<li>the force is <fillin characters="10"/>
-					<nbsp/>(it does not change as the object moves), and</li>
-				<li>the force acts in the
-					<fillin characters="14"/> <nbsp/>direction as the
-					motion.</li>
-			</ul>
-		</p>
-		<!-- <commentary>
-			<p>Blanks, in order: <q>constant</q>, <q>same</q>.</p>
-		</commentary> -->
+		<assemblage xml:id="block-work-1d">
+			<title>Work in One Dimension</title>
+
+			<p>
+				In its most basic, one-dimensional form, the
+				<term>work</term> done on an object is
+				<md>
+					\text{Work} = (\text{force on the object})
+					\times (\text{distance moved}).
+				</md>
+				This simple product assumes two things:
+				<ul>
+					<li>the force is <fillin characters="10"/><nbsp/>(it
+						does not change as the object moves), and</li>
+					<li>the force acts in the
+						<fillin characters="14"/><nbsp/>direction as the
+						motion.</li>
+				</ul>
+			</p>
+			<!-- <commentary>
+				<p>Blanks, in order: <q>constant</q>, <q>same</q>.</p>
+			</commentary> -->
+		</assemblage>
 
 		<p>
 			Now let <m>\vF</m> be a constant force pulling a wagon and
@@ -451,14 +513,11 @@
 			<caption>A force <m>\vF</m> applied at an angle
 				<m>\theta</m> to the displacement <m>\vr</m> of a
 				wagon.</caption>
-			<!-- TODO: drop in the original 9_2_Fig6.png / 9_2_Fig10.png,
-				 e.g. <image source="figures/work-wagon.png" width="55%"/>
-				 or replace with an inline TikZ <latex-image>. -->
-			<image source="figures/9_1_Fig4.png" width="60%">
+			<image source="figures/9_2_Fig10.png" width="70%">
 				<description>
 					<p>
 						A wagon on the ground pulled by a force F
-						directed up and to the right at angle theta above
+						directed up and to the left at angle theta above
 						the horizontal displacement r.  The horizontal
 						component |F| cos(theta) is the part of the force
 						doing work.
@@ -467,59 +526,65 @@
 			</image>
 		</figure>
 
-		<p>
-			The component of the force in the direction of motion is
-			<m>\norm{\vF}\cos\theta</m>, and the distance travelled is
-			<m>\norm{\vr}</m>.  Multiplying and recognizing the
-			geometric form of the dot product,
-			<md>
-				\text{Work}
-				= (\norm{\vF}\cos\theta)(\norm{\vr})
-				= \norm{\vF}\,\norm{\vr}\cos\theta
-				= \fillin[10]
-			</md>
-			So for any constant force, work is simply a dot product.
-		</p>
-		<!-- <commentary>
-			<p>Fill in: <m>\vF \cdot \vr</m>.</p>
-		</commentary> -->
+		<assemblage xml:id="block-work-dot">
+			<title>Work as a Dot Product</title>
+
+			<p>
+				The component of the force in the direction of motion is
+				<m>\norm{\vF}\cos\theta</m>, and the distance travelled is
+				<m>\norm{\vr}</m>.  Multiplying and recognizing the
+				geometric form of the dot product,
+				<md>
+					\text{Work}
+					= (\norm{\vF}\cos\theta)(\norm{\vr})
+					= \norm{\vF}\,\norm{\vr}\cos\theta
+					= <fillin characters="10"/>
+				</md>
+				So for any constant force, work is simply a dot product.
+			</p>
+			<!-- <commentary>
+				<p>Fill in: <m>\vF \cdot \vr</m>.</p>
+			</commentary> -->
+		</assemblage>
 
 		<exercise xml:id="ex-dp-work">
-			<title>Work done on a wagon</title>
-			<statement>
+			<introduction>
 				<p>
-					A wagon is pulled by a constant force
-					<m>\vF = [-5, 10]</m> newtons while its
-					displacement is <m>\vr = [-4, 0]</m> metres.  How
-					much work is done on the wagon?
+					Find the work done in each situation.
 				</p>
-			</statement>
-			<solution>
-				<p>
-					<md>
-						<mrow>
-							\text{Work} = \vF \cdot \vr
-							\amp = [-5, 10] \cdot [-4, 0]	  </mrow>
-						<mrow>
-							\amp = (-5)(-4) + (10)(0)		  </mrow>
-						<mrow>
-							\amp = 20 \text{ N}\cdot\text{m}.  </mrow>
-					</md>
-					Only the horizontal part of the force does work
-					here, since the displacement is purely horizontal.
-				</p>
-			</solution>
-		</exercise>
+			</introduction>
 
-		<exercise xml:id="exer-dp-work">
-			<title>Work practice</title>
-			<task xml:id="task-work-a">
+			<task xml:id="task-work-a" workspace="1.25in">
+				<statement>
+					<p>
+						A wagon is pulled by a constant force
+						<m>\vF = [-5, 10]</m> newtons while its
+						displacement is <m>\vr = [-4, 0]</m> metres.
+					</p>
+				</statement>
+				<solution>
+					<p>
+						<md>
+							<mrow>
+								\text{Work} = \vF \cdot \vr
+								\amp = [-5, 10] \cdot [-4, 0]	  </mrow>
+							<mrow>
+								\amp = (-5)(-4) + (10)(0)		  </mrow>
+							<mrow>
+								\amp = 20 \text{ N}\cdot\text{m}.  </mrow>
+						</md>
+						Only the horizontal part of the force does work
+						here, since the displacement is purely horizontal.
+					</p>
+				</solution>
+			</task>
+
+			<task xml:id="task-work-b" workspace="1.25in">
 				<statement>
 					<p>
 						A constant force <m>\vF = [3, 4]</m> newtons
 						moves an object along the displacement
-						<m>\vr = [10, 0]</m> metres.  Find the work
-						done.
+						<m>\vr = [10, 0]</m> metres.
 					</p>
 				</statement>
 				<solution>
@@ -529,13 +594,13 @@
 					</p>
 				</solution>
 			</task>
-			<task xml:id="task-work-b">
+
+			<task xml:id="task-work-c" workspace="1.25in">
 				<statement>
 					<p>
 						A force of magnitude <m>50</m> N is applied at
 						<m>60^\circ</m> above the horizontal to drag a
-						crate <m>8</m> m horizontally.  Find the work
-						done.
+						crate <m>8</m> m horizontally.
 					</p>
 				</statement>
 				<solution>
