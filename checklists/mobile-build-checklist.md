@@ -73,8 +73,9 @@ from a Beamer deck).
 
 1. One task per branch, one branch per PR, PR template filled out
    completely, `preview` label applied.
-2. All four verification gates from `CLAUDE.md` §4 pass, with literal
-   command output pasted in the PR.
+2. All five verification gates from `CLAUDE.md` §4 pass (well-formedness,
+   schema, build, xrefs, visibility split), with literal command output
+   pasted in the PR.
 3. `source/syllabus/common/` and anything under
    `outdated-material/` (the old notes, tests, syllabus, homework, and
    figures) are never modified.

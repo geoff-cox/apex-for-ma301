@@ -35,11 +35,10 @@ Whenever a document authored in Tracks A–C uses a LaTeX macro:
 2. Diff against (a) macros defined in each docinfo and (b) a whitelist
    of standard LaTeX/AMS commands. Anything undefined and nonstandard
    is a bug: define it or fix the usage.
-3. Flag duplicates/conflicts among the three docinfo files
-   (`source/bookends/`, `source/bookends/`,
-   `source/book/bookends/`), drift between the notes and homepage
-   copies (they must stay identical), and dead macros defined but never
-   used (report only — deleting definitions is the instructor's call).
+3. Flag duplicates/conflicts between the two docinfo files
+   (`source/bookends/` and `source/book/bookends/`) — a macro defined in
+   both must agree — and dead macros defined but never used (report
+   only — deleting definitions is the instructor's call).
 4. Build all targets; confirm no MathJax/LaTeX "undefined control
    sequence" output. Open a PR only if fixes are needed; otherwise post
    the report as an issue comment.

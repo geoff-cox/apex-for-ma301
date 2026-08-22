@@ -20,8 +20,8 @@ Track C; **each C2 PR flips its row's `status`**
   in teaching order, as `./worksheets/<slug>.ptx`. The per-section
   `sec-*.ptx` container files described in earlier revisions of this
   roadmap were never created and are **not** part of the design; the
-  "Container:" lines in the tables below are historical and can be
-  ignored. Adding a worksheet is: drop the file in
+  "Container:" lines that used to head each section table have been
+  removed. Adding a worksheet is: drop the file in
   `source/worksheets/`, add one `<xi:include>` to `source/notes.ptx`.
 - **Authoring conventions:** `checklists/worksheet-conventions.md`
   (shared byte-identical with `diff-eqs-course`) for the student/
@@ -61,8 +61,7 @@ refreshers, not full guided-notes meetings.
 
 ## Section 0 — Multivariable Calculus Review (Prerequisite)
 
-*(Historical: no container file; the worksheets are included directly.)* Short
-*review* worksheets for the prerequisite multivariable topics that
+Short *review* worksheets for the prerequisite multivariable topics that
 MA 301's vector analysis most depends on — the geometry of functions of
 several variables (graphs and level sets), partial derivatives, and
 double/triple integration. No decks; sourced from the coursebook. (Multivariable chain
@@ -143,8 +142,8 @@ the decks plus new material (flag figure/exercise sourcing in each C2).
 - **Every Beamer deck in `outdated-material/notes/` maps to a row** (the
   `05_00` summary folds into `ws-fourier-series`; the two `1-x-notes-*`
   drafts fold into the corresponding Section 1 rows).
-- **No orphan `ws-*.ptx`:** the four existing worksheet files are all
-  `<xi:include>`d by `sec-functions-vectors.ptx`.
+- **No orphan `ws-*.ptx`:** every worksheet file in
+  `source/worksheets/` is `<xi:include>`d by `source/notes.ptx`.
 
 ## Open questions for the instructor
 

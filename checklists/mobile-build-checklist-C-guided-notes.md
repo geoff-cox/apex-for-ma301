@@ -55,7 +55,7 @@ Invocation from mobile names the row, e.g.:
 3. Wire the worksheet into the notes container via `<xi:include>` and
    flip its roadmap row to `in-review`.
 
-**Verification:** all four gates in `CLAUDE.md` §4, with the
+**Verification:** all five gates in `CLAUDE.md` §4, with the
 visibility-split procedure from `worksheet-conventions.md` §6 — it is
 the heart of this track. Also confirm on the Pages preview that the
 student copy shows blanks where intended.
