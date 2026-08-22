@@ -32,8 +32,12 @@
 		  are preserved in order, next to the assemblage they answer,
 		  ready for the Task M6 migration to <p component="key"/>.
 
-	Figures are the original deck PNGs, 9_3_Fig4 (the component picture)
-	and 9_3_Fig1 (the parallelogram spanned by a and b).
+	Figures are embedded 3D TikZ <latex-image>s drawn in the repo's
+	standard axonometric frame (x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)},
+	z={(0cm,1cm)}), the same one ws-review-triple-integrals.ptx uses.
+	fig-cp-components deliberately reuses the same a and b as
+	ws-dot-product's fig-dp-interpretation, so the two worksheets show
+	the cos and sin legs of one right triangle.
 -->
 <worksheet xml:id="ws-cross-product">
 	<title>The Cross Product</title>
@@ -281,16 +285,38 @@
 				(<m>\norm{\va}\cos\theta</m>); the cross product reads
 				off the component perpendicular to <m>\vb</m>
 				(<m>\norm{\va}\sin\theta</m>).</caption>
-			<image source="figures/9_3_Fig4.png" width="55%">
-				<description>
-					<p>
-						Vectors a and b from a common point with
-						an angle theta between them; the component of a along b
-						(length |a| cos theta) and the component of a
-						perpendicular to b (length |a| sin theta) are marked
-						as the legs of a right triangle.
-					</p>
-				</description>
+			<image width="55%">
+				<shortdescription>Two vectors a and b drawn in three-dimensional space from the origin with the angle theta between them. The perpendicular dropped from the tip of a splits a into the two legs of a right triangle: the component along b, of length the norm of a times cosine theta, and the component perpendicular to b, of length the norm of a times sine theta.</shortdescription>
+				<latex-image>
+	\begin{tikzpicture}[scale=1.6,>=stealth,
+		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
+	\coordinate (O) at (0,0,0);
+	\coordinate (A) at (0.6,1.0,1.9);
+	\coordinate (B) at (0.5,2.6,0.2);
+	\coordinate (F) at (0.233,1.210,0.093);
+	% coordinate frame, kept faint: these are vectors in space
+	\draw[->,gray!55] (0,0,0) -- (1.7,0,0) node[anchor=north east,black,font=\footnotesize] {$x$};
+	\draw[->,gray!55] (0,0,0) -- (0,3.0,0) node[anchor=west,black,font=\footnotesize] {$y$};
+	\draw[->,gray!55] (0,0,0) -- (0,0,2.3) node[anchor=south,black,font=\footnotesize] {$z$};
+	% the two vectors
+	\draw[very thick,blue,->] (O) -- (B) node[anchor=north west,blue] {$\vb$};
+	\draw[very thick,red,->] (O) -- (A) node[anchor=south east,red] {$\va$};
+	\draw[gray] (0.261,1.357,0.104) -- (0.291,1.340,0.250) -- (0.262,1.193,0.239);
+	% leg 1: the component along b -- what the dot product sees
+	\draw[very thick,teal] (O) -- (F);
+	\node[teal,anchor=north,font=\footnotesize] at (0.55,0.62,0.02)
+		{$\norm{\va}\cos\theta$};
+	% leg 2: the component perpendicular to b -- what the cross product sees
+	\draw[very thick,violet] (F) -- (A);
+	\node[violet,anchor=west,font=\footnotesize] at (0.416,1.105,0.997)
+		{$\norm{\va}\sin\theta$};
+	\draw[thick,orange,smooth] plot coordinates
+		{(0.117,0.607,0.047) (0.143,0.572,0.192) (0.161,0.502,0.326)
+		 (0.169,0.402,0.441) (0.167,0.278,0.528)};
+	\node[orange] at (0.20,0.60,0.45) {$\theta$};
+	\fill (O) circle (1.2pt);
+	\end{tikzpicture}
+				</latex-image>
 			</image>
 		</figure>
 
@@ -315,17 +341,37 @@
 		<figure xml:id="fig-cp-area">
 			<caption>The length <m>\norm{\va \times \vb}</m> equals the
 				area of the parallelogram spanned by <m>\va</m> and
-				<m>\vb</m>.</caption>
-			<image source="figures/9_3_Fig1.png" width="55%">
-				<description>
-					<p>
-						A parallelogram with adjacent sides given by
-						vectors a and b, drawn in perspective with the
-						angle between them marked; the cross product
-						v = a cross b rises perpendicular to that
-						plane from their common point.
-					</p>
-				</description>
+				<m>\vb</m>, and <m>\va \times \vb</m> stands
+				perpendicular to it.</caption>
+			<image width="60%">
+				<shortdescription>Vectors a and b drawn from the origin in a horizontal plane, spanning a shaded parallelogram with the angle theta marked between them. The cross product a cross b rises vertically from the origin, perpendicular to that plane, in the direction given by the right-hand rule.</shortdescription>
+				<latex-image>
+	\begin{tikzpicture}[scale=1.5,>=stealth,
+		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
+	\coordinate (O) at (0,0,0);
+	\coordinate (A) at (2.4,0.4,0);
+	\coordinate (B) at (0.8,2.2,0);
+	\coordinate (S) at (3.2,2.6,0);
+	% the parallelogram a and b span
+	\fill[blue!12] (O) -- (A) -- (S) -- (B) -- cycle;
+	\draw[dashed,gray] (A) -- (S) -- (B);
+	% the two vectors
+	\draw[very thick,blue,->] (O) -- (A) node[anchor=north,blue] {$\va$};
+	\draw[very thick,blue,->] (O) -- (B) node[anchor=west,blue] {$\vb$};
+	% the cross product, perpendicular to the plane of a and b
+	\draw[very thick,red,->] (O) -- (0,0,2.0)
+		node[anchor=south,red] {$\va \times \vb$};
+	% right angle between the cross product and the plane
+	\draw[gray] (0.30,0.05,0) -- (0.30,0.05,0.30) -- (0,0,0.30);
+	% the angle between a and b
+	\draw[thick,orange,smooth] plot coordinates
+		{(0.690,0.115,0) (0.636,0.291,0) (0.538,0.448,0)
+		 (0.403,0.573,0) (0.239,0.658,0)};
+	\node[orange] at (0.78,0.62,0) {$\theta$};
+	\node[font=\footnotesize] at (1.70,1.35,0) {area $=\norm{\va \times \vb}$};
+	\fill (O) circle (1.2pt);
+	\end{tikzpicture}
+				</latex-image>
 			</image>
 		</figure>
 
