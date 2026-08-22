@@ -1,12 +1,12 @@
 # Track A — MA 301 Syllabus
 
 **Goal:** convert the differential-equations syllabus template
-`source/homepage/syllabus.ptx` (written for MA 311) into a syllabus for
+`source/syllabus.ptx` (written for MA 311) into a syllabus for
 **MA 301 — Advanced Mathematics for Scientists and Engineers**, sourcing
 course facts from `outdated-material/syllabus/MA301_Syllabus_S2015.docx`.
 
 **Hard constraint:** the common policies included from
-`source/homepage/syllabus/common/` (attendance, work-for-grade, MERC,
+`source/syllabus/common/` (attendance, work-for-grade, MERC,
 Writing Center, AI policy, etc.) are inherited **unchanged** — keep the
 `<xi:include>` lines exactly as they are and never edit those files.
 
@@ -29,7 +29,7 @@ Writing Center, AI policy, etc.) are inherited **unchanged** — keep the
 **Acceptance:** `docs/ma301-syllabus-2015.md` exists, is readable, and
 the PR summary flags every obviously outdated item.
 
-## Task A2 — Rewrite `source/homepage/syllabus.ptx` for MA 301
+## Task A2 — Rewrite `source/syllabus.ptx` for MA 301
 
 1. Keep the template's overall architecture (General → Grades &
    Coursework → Resources → common policy includes). It is the current
@@ -53,7 +53,7 @@ the PR summary flags every obviously outdated item.
    the instructor picks one with a single review comment.
 4. Relabel: every `label`/`xml:id` beginning `ma311-` becomes `ma301-`.
    Labels in `common/` files stay untouched. Grep afterwards:
-   `grep -rn "ma311" source/homepage/ --include='*.ptx' | grep -v common/`
+   `grep -rn "ma311" source/ --include='*.ptx' | grep -v common/`
    must return nothing.
 5. Resources section: the Runestone/WebWork entries are MA 311-specific.
    Replace with MA 301 equivalents if the 2015 syllabus names any;

@@ -1,9 +1,10 @@
 # Track D — LaTeX Macro Management
 
-Each document stream carries its own docinfo: macros live in the
-`<macros>` element of `source/notes/bookends/docinfo.ptx` and
-`source/homepage/bookends/docinfo.ptx` — two copies of the same file,
-kept identical — plus `<latex-image-preamble>` for TikZ-only packages.
+Two docinfo files exist. `source/bookends/docinfo.ptx` serves the
+homepage entry point and therefore the syllabus AND the notes, which
+share it — there is no longer a separate notes docinfo. Macros live in
+its `<macros>` element, plus `<latex-image-preamble>` for TikZ-only
+packages and `<asymptote-preamble>` for Asymptote ones.
 The book's own `source/book/bookends/docinfo.ptx` defines the APEX
 macro set — check which docinfo each target actually uses in
 `project.ptx` and the entry files (`book.ptx`, `notes.ptx`,
@@ -34,11 +35,10 @@ Whenever a document authored in Tracks A–C uses a LaTeX macro:
 2. Diff against (a) macros defined in each docinfo and (b) a whitelist
    of standard LaTeX/AMS commands. Anything undefined and nonstandard
    is a bug: define it or fix the usage.
-3. Flag duplicates/conflicts among the three docinfo files
-   (`source/notes/bookends/`, `source/homepage/bookends/`,
-   `source/book/bookends/`), drift between the notes and homepage
-   copies (they must stay identical), and dead macros defined but never
-   used (report only — deleting definitions is the instructor's call).
+3. Flag duplicates/conflicts between the two docinfo files
+   (`source/bookends/` and `source/book/bookends/`) — a macro defined in
+   both must agree — and dead macros defined but never used (report
+   only — deleting definitions is the instructor's call).
 4. Build all targets; confirm no MathJax/LaTeX "undefined control
    sequence" output. Open a PR only if fixes are needed; otherwise post
    the report as an issue comment.

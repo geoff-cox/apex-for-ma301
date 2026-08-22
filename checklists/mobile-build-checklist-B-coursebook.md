@@ -185,7 +185,7 @@ exercises (`r\,dz\,dr\,d\theta` is unchanged) are left fully intact.
   currently reads `\rho^2\cos\theta` where the algebra gives
   `\rho^2\cos\varphi` — B5b re-derives this block for `\sin\varphi`
   anyway and should correct the stray `\theta` in passing.
-- GLN `source/notes/ws-review-triple-integrals.ptx` (**R4**): flip to the
+- GLN `source/worksheets/ws-review-triple-integrals.ptx` (**R4**): flip to the
   standard convention (the "read carefully" callout, the conversions, the
   dV, the limits, and the spherical diagram).
 - **Leave untouched:** generic `\rho`/`\varphi` in `sec_vector_intro` and
