@@ -19,9 +19,13 @@
 #   * workflow_dispatch    -> manual run on any branch
 #
 # One-time setup: Settings -> Pages -> Source: "GitHub Actions".
-# NOTE: this replaces BOTH auto-generated PreTeXt workflows
-# (pretext-deploy.yml pushed a gh-pages branch — a different Pages source
-# mode — and pretext-cli.yml duplicated the build). Delete those two.
+# NOTE: this replaced BOTH auto-generated PreTeXt workflows, which have
+# now been deleted: pretext-deploy.yml pushed a gh-pages branch (a
+# different Pages source mode, incompatible with the "GitHub Actions"
+# source this uses), and pretext-cli.yml duplicated the build on every
+# pull request. Do not let `pretext` regenerate them — both files carry
+# an "automatically generated" header and will come back if the CLI is
+# asked to scaffold workflows again.
 
 name: Deploy PreTeXt site to GitHub Pages
 
@@ -64,8 +68,33 @@ jobs:
           fi
           pretext --version
 
+      # Best-effort: the pretext-full image has not been carrying `asy`, and
+      # PreTeXt locates it by PATH lookup (there is no tracked
+      # executables.ptx). Never fail here -- the build step below is the
+      # honest signal.
+      - name: Ensure Asymptote is available
+        shell: bash
+        run: |
+          if command -v asy >/dev/null 2>&1; then
+            echo "asy found at $(command -v asy)"
+          else
+            echo "asy not on PATH; attempting install"
+            { apt-get update -qq && apt-get install -y --no-install-recommends asymptote; } || true
+            command -v asy >/dev/null 2>&1 \
+              || echo "::warning::asymptote unavailable; asymptote assets will fail to generate"
+          fi
+
+      # The `grep` only tidies the log. `set -o pipefail` keeps the step's
+      # exit status tied to `pretext`, not to grep, and the `|| true` is
+      # scoped INSIDE the braces so it can only mask grep's "no lines
+      # matched" (exit 1), never a build failure. Do not move it outside
+      # the pipeline: `... | grep ... || true` silently passes every broken
+      # build, which is how this workflow reported green for months.
       - name: Build deploy targets
-        run: pretext build --deploys 2>&1 | grep -v 'asset directories' || true
+        shell: bash
+        run: |
+          set -o pipefail
+          pretext build --deploys 2>&1 | { grep -v 'asset directories' || true; }
 
       - name: Stage site
         run: |
