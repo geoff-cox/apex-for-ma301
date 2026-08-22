@@ -16,12 +16,15 @@
 		  set of problems is one <exercise> with an <introduction> and one
 		  <task> per problem.  Solution visibility is controlled by the
 		  publication files' <exercise-worksheet @solution="..."/>.
-		- The intended answers to the blanks follow in <commentary> blocks
-		  which are kept COMMENTED OUT, exactly as in ws-vectors.ptx: no
-		  target turns the (deprecated) 'commentary' stringparam on, so an
-		  uncommented block would be hidden in every build anyway.  They
-		  are preserved in order, next to the assemblage they answer,
-		  ready for the Task M6 migration to <p component="key"/>.
+		- Reading-check answers use the shared-conventions split (Task M6,
+		  done): each paragraph carrying <fillin/> blanks is
+		  <p component="stu">, immediately followed by a
+		  <p component="key"> with the same sentence and the answers set
+		  as \underline{...} math (\textbf inside the underline for word
+		  answers, bare for symbols; see PR #24 on \textbf around math).
+		  The publication files select which survives.  There are no
+		  <commentary> blocks left in this file, commented out or
+		  otherwise; do not reintroduce them.
 -->
 <worksheet xml:id="ws-function-notation">
 	<title>Function Notation</title>
@@ -61,7 +64,7 @@
 				<m>\R</m> but range <m>[0,\infty)</m>.
 			</p>
 
-			<p>
+			<p component="stu">
 				The defining properties of a function:
 				<ul>
 					<li>For each input there is
@@ -73,14 +76,18 @@
 						two different outputs.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Fill in, in order:
-					<q>exactly one</q>,
-					<q>can</q>,
-					<q>can never</q>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				The defining properties of a function:
+				<ul>
+					<li>For each input there is
+						<m>\underline{\textbf{exactly one}}</m> output.</li>
+					<li>Two different inputs
+						<m>\underline{\textbf{can}}</m> produce the same
+						output.</li>
+					<li>One input <m>\underline{\textbf{can never}}</m>
+						produce two different outputs.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<p>
@@ -157,7 +164,7 @@
 		<assemblage xml:id="block-fn-one-variable">
 			<title>Functions of One Variable</title>
 
-			<p>
+			<p component="stu">
 				<em>In Calculus 1 and 2</em>, you worked with functions
 				<m>f(x)</m> of a single variable:
 				<ul>
@@ -168,15 +175,23 @@
 					<li>In symbols, <m>f \colon \R \to \R</m>.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>Both blanks: <m>\R</m>.</p>
-			</commentary> -->
+			<p component="key">
+				<em>In Calculus 1 and 2</em>, you worked with functions
+				<m>f(x)</m> of a single variable:
+				<ul>
+					<li>Input: <m>x \in \underline{\R}</m> (a
+						real number, i.e., a point on the
+						<m>1</m>-dimensional line).</li>
+					<li>Output: <m>f(x) \in \underline{\R}</m>.</li>
+					<li>In symbols, <m>f \colon \R \to \R</m>.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<assemblage xml:id="block-fn-several-variables">
 			<title>Scalar Functions of Several Variables</title>
 
-			<p>
+			<p component="stu">
 				<em>In Calculus 3</em>, you met functions of two and
 				three variables:
 				<ul>
@@ -193,18 +208,29 @@
 						<m>f \colon \R^3 \to \R</m>.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <m>\R^2</m>, <m>\R^3</m>, <m>\R</m>,
-					<m>\R</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<em>In Calculus 3</em>, you met functions of two and
+				three variables:
+				<ul>
+					<li>Input for <m>f(x,y)</m>:
+						<m>(x,y) \in \underline{\R^2}</m> (a point in the
+						<m>2</m>-dimensional plane).</li>
+					<li>Input for <m>f(x,y,z)</m>:
+						<m>(x,y,z) \in \underline{\R^3}</m> (a point in
+						<m>3</m>-dimensional space).</li>
+					<li>Output: still a single real number,
+						<m>f(x,y) \in \underline{\R}</m> or
+						<m>f(x,y,z) \in \underline{\R}</m>.</li>
+					<li>In symbols, <m>f \colon \R^2 \to \R</m> or
+						<m>f \colon \R^3 \to \R</m>.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<assemblage xml:id="block-fn-vector-valued">
 			<title>Vector-Valued Functions</title>
 
-			<p>
+			<p component="stu">
 				<em>In this course</em>, we'll also need
 				<term>vector-valued functions</term> <m>\vF(x,y)</m> and
 				<m>\vF(x,y,z)</m>:
@@ -219,12 +245,20 @@
 						<m>\vF \colon \R^3 \to \R^3</m>.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <m>\R^2</m>, <m>\R^3</m>,
-					<m>\R^2</m>, <m>\R^3</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<em>In this course</em>, we'll also need
+				<term>vector-valued functions</term> <m>\vF(x,y)</m> and
+				<m>\vF(x,y,z)</m>:
+				<ul>
+					<li>Input: a point in <m>\underline{\R^2}</m> or
+						<m>\underline{\R^3}</m> (same as before).</li>
+					<li>Output: a <em>vector</em>,
+						<m>\vF(x,y) \in \underline{\R^2}</m> or
+						<m>\vF(x,y,z) \in \underline{\R^3}</m>.</li>
+					<li>In symbols, <m>\vF \colon \R^2 \to \R^2</m> or
+						<m>\vF \colon \R^3 \to \R^3</m>.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<p>
@@ -409,7 +443,7 @@
 		<assemblage xml:id="block-fn-domain">
 			<title>The Natural Domain</title>
 
-			<p>
+			<p component="stu">
 				When a function is given by a formula and the domain is
 				not specified, the <term>natural domain</term> is the
 				set of all inputs for which the formula yields a real
@@ -422,12 +456,20 @@
 						<fillin characters="14"/><nbsp/>number.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <q>zero</q>, <q>negative</q>,
-					<q>non-positive</q>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				When a function is given by a formula and the domain is
+				not specified, the <term>natural domain</term> is the
+				set of all inputs for which the formula yields a real
+				number.  The familiar restrictions still apply:
+				<ul>
+					<li>Cannot divide by
+						<m>\underline{\textbf{zero}}</m>.</li>
+					<li>Cannot take an even root of a
+						<m>\underline{\textbf{negative}}</m> number.</li>
+					<li>Cannot take the logarithm of a
+						<m>\underline{\textbf{non-positive}}</m> number.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-fn-domain">
@@ -589,7 +631,7 @@
 			</task>
 		</exercise>
 
-		<p>
+		<p component="stu">
 			<alert>Summary.</alert>
 			All of the function notation from this course fits in
 			the same pattern: an input from
@@ -599,12 +641,16 @@
 			The next worksheet zooms in on the structure of those
 			output vectors.
 		</p>
-		<!-- <commentary>
-			<p>
-				Blanks, in order: <m>\R^n</m>, <m>\R</m>,
-				<m>\R^m</m>.
-			</p>
-		</commentary> -->
+		<p component="key">
+			<alert>Summary.</alert>
+			All of the function notation from this course fits in
+			the same pattern: an input from
+			<m>\underline{\R^n}</m> and an output in either
+			<m>\underline{\R}</m> (scalar function) or
+			<m>\underline{\R^m}</m> (vector-valued function).
+			The next worksheet zooms in on the structure of those
+			output vectors.
+		</p>
 	</page>
 
 </worksheet>
