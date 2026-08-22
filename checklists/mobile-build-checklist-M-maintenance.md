@@ -119,8 +119,10 @@ other; a reading-check answer that was previously invisible in both
 builds now greps 0 in `output/homepage-stu` and >=1 in
 `output/homepage-key`.
 
-**Order.** `ws-dot-product` and `ws-cross-product` first (smallest
-commentary sets), then `ws-vectors`, then `ws-function-notation`.
+**Order.** Any order; smallest first if you want the shortest PRs.
+Commented-out `<commentary>` blocks per worksheet, ascending:
+`ws-function-notation` 6, `ws-cross-product` 8, `ws-dot-product` 9,
+`ws-vectors` 10.
 
 ## Task M7 — Backlog (raised during the §3a refactor)
 
