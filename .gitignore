@@ -12,7 +12,7 @@ published
 
 # don't track assets generated from source
 # (the bare pattern matches every */generated-assets dir: homepage, notes, book)
-generated-assets
+generated-assets*
 .cache
 
 # don't track the executables.ptx file
