@@ -140,6 +140,11 @@
 
   <latex-image-preamble>
 
+    <!-- No \documentclass here: PreTeXt wraps every <latex-image> in its
+         own standalone document and inserts this preamble after that
+         \documentclass, so a second one is a hard LaTeX error ("Two
+         \documentclass or \documentstyle commands") that fails every
+         latex-image in the project. -->
     \PassOptionsToPackage{dvipsnames}{xcolor}
     \usepackage{graphicx}   % For scalebox
     \usepackage{xfrac}
