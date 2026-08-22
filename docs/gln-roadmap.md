@@ -1,40 +1,42 @@
 # Guided Lecture Notes (GLN) Roadmap — Track C
 
 The plan for the MA 301 guided-notes worksheets: one PreTeXt `<worksheet>`
-per class meeting under `source/notes/`, wired into the notes article
-(`source/notes.ptx`) through per-section container files. This roadmap is
-the authoritative work-list for Track C; **each C2 PR flips its row's
-`status`** (`todo` → `in-review` → `done`).
+per class meeting under `source/worksheets/`, wired into the notes chapter
+(`source/notes.ptx`). This roadmap is the authoritative work-list for
+Track C; **each C2 PR flips its row's `status`**
+(`todo` → `in-review` → `done`).
 
 ## How the notes are wired
 
-- **Entry point / targets** (`project.ptx`): `web-stu` and `web-key`
-  (HTML student/instructor) and `pdf-key` (print instructor), all built
-  from **`source/notes.ptx`** — an `<article>` with `<title>MA 301</title>`
-  and `<subtitle>Guided Lecture Notes</subtitle>`.
-- **Structure:** the article holds one `<section>` per course unit; each
-  section container `<xi:include>`s one `<worksheet>` file per class
-  meeting. Only **Section 1** exists today
-  (`source/notes/sec-functions-vectors.ptx`, included via
-  `href="./notes/sec-functions-vectors.ptx"`); the container files for
-  Sections 0 and 2–4 are created in the first C2 PR that targets them (the
-  `sec-*` container is added together with its first worksheet so the
-  build never carries an empty division). `source/notes.ptx` currently
-  holds two **outdated commented-out stubs** (`./ch-line-integrals.ptx`,
-  `./ch-surface-integrals.ptx`); the first C2 for each section replaces
-  its stub with a proper `./notes/sec-<slug>.ptx` include matching
-  Section 1's naming and path (the `ch-*`, source-root paths are not
-  used).
+- **Entry point / targets** (`project.ptx`): `homepage` (student HTML,
+  output `output/homepage-stu`) and `homepage-key` (instructor HTML,
+  output `output/homepage-key`), both built from
+  **`source/homepage.ptx`** — a `<book>` that includes the frontmatter,
+  the syllabus, and `source/notes.ptx`. There is no standalone notes
+  target and no enabled PDF target; `pdf-key` is commented out in
+  `project.ptx`.
+- **Structure:** `source/notes.ptx` is a single `<chapter>` titled
+  *Guided Lecture Notes* that `<xi:include>`s every worksheet directly,
+  in teaching order, as `./worksheets/<slug>.ptx`. The per-section
+  `sec-*.ptx` container files described in earlier revisions of this
+  roadmap were never created and are **not** part of the design; the
+  "Container:" lines in the tables below are historical and can be
+  ignored. Adding a worksheet is: drop the file in
+  `source/worksheets/`, add one `<xi:include>` to `source/notes.ptx`.
 - **Authoring conventions:** `checklists/worksheet-conventions.md`
-  (shared byte-identical with `diff-eqs-course`). The four existing
-  worksheets predate those conventions and are pending Task **M6**
-  migration — do **not** copy their commented-out `<commentary>` pattern.
+  (shared byte-identical with `diff-eqs-course`) for the student/
+  instructor split, plus **CLAUDE.md §3a** for this repo's page format
+  (titled `<assemblage>` boards each followed by an `<exercise>`, TikZ
+  figures, no roman-numeral headers). The four oldest worksheets now
+  follow §3a but are still pending Task **M6** for the split — do
+  **not** copy their commented-out `<commentary>` pattern.
 
 ## Status legend
 
-- `done` — drafted and wired into the notes build. (The four existing
-  worksheets build today but are **legacy**, pending M6 migration to the
-  shared conventions; tracked separately from C2.)
+- `done` — drafted and wired into the notes build. (Worksheets 1–4 are
+  refactored to the CLAUDE.md §3a page format, but still await Task M6
+  for the `<commentary>` → `component="stu"`/`component="key"`
+  migration; tracked separately from C2.)
 - `in-review` — a C2 PR is open for it.
 - `todo` — not yet drafted.
 
@@ -59,7 +61,7 @@ refreshers, not full guided-notes meetings.
 
 ## Section 0 — Multivariable Calculus Review (Prerequisite)
 
-Container: `source/notes/sec-multivariable-review.ptx` (exists). Short
+*(Historical: no container file; the worksheets are included directly.)* Short
 *review* worksheets for the prerequisite multivariable topics that
 MA 301's vector analysis most depends on — the geometry of functions of
 several variables (graphs and level sets), partial derivatives, and
@@ -79,8 +81,6 @@ on an epsilon–delta treatment.)
 
 ## Section 1 — Functions, Vectors, and Vector Fields
 
-Container: `source/notes/sec-functions-vectors.ptx` (exists).
-
 | # | worksheet slug | title | old deck(s) | book section(s) | status |
 |---|---|---|---|---|---|
 | 1 | `ws-function-notation` | Review of Multivariable Function Notation | `00_01_Intro`, `1-0-notes-intro` | `sec_multi_intro`, `sec_vvf` | done |
@@ -91,12 +91,13 @@ Container: `source/notes/sec-functions-vectors.ptx` (exists).
 | 6 | `ws-gradient` | The Gradient and Directional Derivatives | `01_05_Gradient` | `sec_partial_derivatives`, `sec_directional_derivative` | in-review |
 | 7 | `ws-vector-fields` | Vector Fields | *(from coursebook; deck material in `01_05_Gradient`)* | `sec_vector_fields` | in-review |
 
-Rows 1–4 are `done` but **legacy** — they build today yet predate the
-shared conventions and await Task M6 migration (see the status legend).
+Rows 1–4 are `done` and now follow the CLAUDE.md §3a page format
+(titled `<assemblage>` boards, `<exercise>` sets with `@workspace`, TikZ
+figures). They still await Task M6, which converts their commented-out
+`<commentary>` blocks into paired `component="stu"` / `component="key"`
+paragraphs (see the status legend).
 
 ## Section 2 — Line Integrals and Green's Theorem
-
-Container: `source/notes/sec-line-integrals.ptx` (created with worksheet 8).
 
 | # | worksheet slug | title | old deck(s) | book section(s) | status |
 |---|---|---|---|---|---|
@@ -107,8 +108,6 @@ Container: `source/notes/sec-line-integrals.ptx` (created with worksheet 8).
 
 ## Section 3 — Surface Integrals, Stokes', and the Divergence Theorem
 
-Container: `source/notes/sec-surface-integrals.ptx` (created with worksheet 12).
-
 | # | worksheet slug | title | old deck(s) | book section(s) | status |
 |---|---|---|---|---|---|
 | 12 | `ws-surface-integrals` | Parametrized Surfaces and Surface Integrals | `03_01_SurfaceIntegrals` | `sec_parametric_surfaces`, `sec_surface_area`, `sec_surface_integral` | in-review |
@@ -117,7 +116,6 @@ Container: `source/notes/sec-surface-integrals.ptx` (created with worksheet 12).
 
 ## Section 4 — Fourier Series and Related Topics
 
-Container: `source/notes/sec-fourier-series.ptx` (create with first C2).
 No coursebook backing — the APEX adaptation does not cover Fourier
 series / complex variables / PDEs, so these worksheets are sourced from
 the decks plus new material (flag figure/exercise sourcing in each C2).

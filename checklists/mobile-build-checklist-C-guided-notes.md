@@ -1,7 +1,7 @@
 # Track C — Guided Lecture Notes (GLN)
 
 **Goal:** one PreTeXt `<worksheet>` per course section, in
-`source/notes/`, blending three inputs:
+`source/worksheets/`, blending three inputs:
 
 1. the old Beamer decks in `outdated-material/notes/` (structure, examples,
    the reveal pattern `\ON<1>{\B{...}}` marks what becomes a blank or a

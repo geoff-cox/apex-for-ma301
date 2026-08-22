@@ -18,15 +18,18 @@ Scientists and Engineers** (multivariable/vector calculus core), being
 modernized from outdated 2015-era materials into PreTeXt. Three content
 streams live here:
 
-1. **Homepage/syllabus** — `source/homepage.ptx` (an `<article>`)
-   including `source/homepage/syllabus.ptx` and shared policy files in
-   `source/homepage/syllabus/common/`.
+1. **Homepage/syllabus/notes** — `source/homepage.ptx` (a `<book>`)
+   including `source/syllabus.ptx` and shared policy files in
+   `source/syllabus/common/`. This one entry point also pulls in the
+   notes, so the deployed site is a single document.
 2. **Coursebook** — `source/book.ptx`, an adaptation of *APEX Calculus*
    (CC BY-NC 4.0). It is being pruned to the MA 301 chapter subset.
+   Separate entry point, separate target.
 3. **Guided Lecture Notes (GLN)** — PreTeXt `<worksheet>` files in
-   `source/notes/`, ported from LaTeX/Beamer decks in
-   `outdated-material/notes/`. Student copies have blanks and unworked
-   examples; instructor copies reveal everything.
+   `source/worksheets/`, collected by `source/notes.ptx` (a `<chapter>`)
+   and ported from LaTeX/Beamer decks in `outdated-material/notes/`.
+   Student copies have blanks and unworked examples; instructor copies
+   reveal everything.
 
 The historical source of truth for course content is the old syllabus
 `outdated-material/syllabus/MA301_Syllabus_S2015.docx` and the old
@@ -41,23 +44,30 @@ LaTeX notes/tests under `outdated-material/notes/` and
 ├── checklists/
 │   ├── mobile-build-checklist.md      <- master index + global rules
 │   └── mobile-build-checklist-*.md    <- per-track task details (A..E, M)
+├── assets/                            <- images referenced by source/
+│   ├── figures/                         (reached as figures/... via the
+│   └── icons/                           docinfo <directories external>)
+├── docs/                              <- gln-roadmap.md, xref-audit.md,
+│                                         ma301-syllabus-2015.md
 ├── outdated-material/                 <- 2015-era originals (notes/tests/
 │                                         syllabus/homework/figures):
 │                                         read-only historical input
 ├── project.ptx                        <- PreTeXt targets (read FIRST)
 ├── publication/                       <- publication files per target
+├── site/                              <- static landing page for the deploy
 ├── source/
-│   ├── homepage.ptx                   <- MA301 homepage article
-│   ├── homepage/bookends/             <- homepage docinfo (macros) + frontmatter
-│   ├── homepage/course-materials.ptx  <- links to the deployed notes builds
-│   ├── homepage/syllabus.ptx          <- syllabus (Task A rewrites this)
-│   ├── homepage/syllabus/common/      <- shared VMI policies: NEVER edit
+│   ├── homepage.ptx                   <- entry point: the deployed document
+│   │                                     (frontmatter + syllabus + notes)
+│   ├── bookends/                      <- docinfo (macros, latex-image and
+│   │                                     asymptote preambles) + frontmatter
+│   ├── syllabus.ptx                   <- syllabus (Task A rewrites this)
+│   ├── syllabus/common/               <- shared VMI policies: NEVER edit
 │   ├── book.ptx                       <- coursebook entry point (Task B)
 │   ├── book/bookends/                 <- book docinfo (APEX macros), front/backmatter
 │   ├── book/ptx/                      <- chapters, appendices
-│   ├── notes.ptx                      <- GLN entry point
-│   ├── notes/bookends/                <- notes docinfo (macros) + frontmatter
-│   └── notes/                         <- GLN worksheets (Task C)
+│   ├── notes.ptx                      <- GLN chapter: <xi:include>s the
+│   │                                     worksheets, included by homepage.ptx
+│   └── worksheets/                    <- GLN worksheets (Task C)
 └── .github/workflows/
     ├── claude.yml                     <- this action
     └── deploy-pages.yml               <- Pages deploy (Task E; builds the
@@ -79,50 +89,106 @@ without PR'ing the same change to the other.
 
 Course parameters for THIS repo (plug into the shared conventions):
 
-- GLN track: **C**. Worksheets live in `source/notes/` and are
-  `<xi:include>`d by `source/notes.ptx`.
-- Targets (read `project.ptx`): `web-stu` / `web-key` (HTML) and
-  `pdf-key` (print instructor copy).
-- Publication files: `publication/publication-stu.ptx`
-  (`<version include="web readings emoji example-solution stu"/>`) and
-  `publication/publication-key.ptx`
-  (`<version include="web readings emoji example-solution instructor key"/>`).
-  The extra components (`web`, `readings`, `emoji`, `example-solution`)
-  are course-specific — keep them.
+- GLN track: **C**. Worksheets live in `source/worksheets/` and are
+  `<xi:include>`d by `source/notes.ptx`, which `source/homepage.ptx`
+  includes in turn — so a worksheet change rebuilds the homepage targets.
+- Targets (read `project.ptx`): `homepage` (student HTML, output
+  `output/homepage-stu`), `homepage-key` (instructor HTML, output
+  `output/homepage-key`), and `text` (the coursebook). There is no
+  standalone notes target and no PDF target enabled; the `pdf-key`
+  target is commented out in `project.ptx`.
+- Publication files: `publication/homepage-pub-stu.ptx`
+  (`<version include="notes example-solution stu"/>`) and
+  `publication/homepage-pub-key.ptx`
+  (`<version include="notes example-solution key"/>`);
+  `publication/publication-book.ptx` serves the `text` target. The extra
+  components (`notes`, `example-solution`) are course-specific — keep
+  them. Note neither list carries `instructor`: nothing in the source
+  uses that component any more.
 - The coursebook is IN-REPO (`source/book/`, the APEX adaptation);
   worksheet example equations must never be copied from it.
 
-**Legacy worksheets.** The existing worksheets
+### 3a. Worksheet page layout (this repo's house format)
+
+Beyond the shared conventions, every worksheet in this repo is built
+from **titled `<assemblage>` boards, each followed by an `<exercise>`**.
+`ws-vectors.ptx` is the reference implementation; `ws-function-notation`,
+`ws-dot-product` and `ws-cross-product` follow it.
+
+- **A board of theory is an `<assemblage>` with a `<title>`.** The title
+  carries the heading. Do NOT write `<p><alert>I. Definition.</alert></p>`
+  style roman-numeral headers, and do not use `<definition>` or
+  `<theorem>` for guided-notes boards — an assemblage that students can
+  see is the whole point.
+- **Each board is followed by an `<exercise>`.** A single problem is an
+  `<exercise>` with `<statement>`/`<solution>` and a `@workspace`; a set
+  of problems is one `<exercise>` with an `<introduction>` and one
+  `<task>` per problem, each with its own `@workspace`. Put the shared
+  instruction in the `<introduction>`, not in every task.
+- **Blanks are always `<fillin characters="N"/>`**, in prose and inside
+  `<m>`/`<md>` alike. The `\fillin[N]` spelling is not used here.
+- **No `<title>` on exercises** unless it is essential to the statement.
+  The assemblage titles carry the headings; space is precious.
+- **Figures are embedded `<latex-image>` TikZ**, not bitmaps, with a
+  `<shortdescription>` for screen readers. 3-D figures use the repo's
+  standard axonometric frame,
+  `x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}`.
+  In that frame `+x` renders down-left, so choose vectors accordingly.
+  Every macro in `source/bookends/docinfo.ptx` is available inside a
+  `<latex-image>`. **Never put `\documentclass` in
+  `<latex-image-preamble>`** — PreTeXt supplies its own, and a second one
+  fails every latex-image in the project.
+
+**Legacy worksheets.** The four oldest worksheets
 (`ws-function-notation.ptx`, `ws-vectors.ptx`, `ws-dot-product.ptx`,
-`ws-cross-product.ptx`) predate the shared conventions: their
-answer-key `<commentary>` blocks are COMMENTED OUT in the source (they
-were disabled when the old `commentary` stringparam stopped working),
-so today only their `<solution>`s split between the builds and the
-reading-check answer keys are missing from the instructor copy. Do NOT
-copy their patterns into new worksheets, and do not write new
-`<commentary>` elements. Migrate legacy worksheets to the shared
-conventions (Task M6) — the commented-out blocks hold the answer text
-to recover into `<p component="key">` paragraphs. Until one is
-migrated, the model worksheet is MA 311's
-`source/notes/ws-what-is-a-de.ptx` in `geoff-cox/diff-eqs-course`
-(same conventions).
+`ws-cross-product.ptx`) have been refactored to the house format above,
+but they are **not yet fully migrated to the shared conventions**: their
+answer-key `<commentary>` blocks are still COMMENTED OUT in the source
+(they were disabled when the old `commentary` stringparam stopped
+working), so today only their `<solution>`s split between the builds and
+the reading-check answer keys are missing from the instructor copy. Do
+NOT write new `<commentary>` elements. Task M6 finishes the job — each
+commented-out block holds the answer text to recover into a
+`<p component="stu">` / `<p component="key">` pair. For the target
+pattern, `source/worksheets/ws-review-triple-integrals.ptx` already does
+it correctly in this repo; MA 311's `source/notes/ws-what-is-a-de.ptx`
+in `geoff-cox/diff-eqs-course` is the cross-repo reference.
 
 ## 4. Verification gates (mandatory before every PR)
 
 1. **Well-formedness** — for every touched `.ptx`:
    `python3 -c "import xml.etree.ElementTree as ET; ET.parse('FILE'); print('OK')"`
-2. **Build** — `pretext build <target>` for every affected target, from
+2. **Schema** — validate the whole document against the PreTeXt RELAX NG
+   schema. This catches structural errors (bad `<assemblage>` nesting, a
+   `<latex-image>` in the wrong place) that the HTML build tolerates
+   silently:
+   ```
+   SCHEMA=$(ls -d ~/.ptx/*/core/schema/pretext.rng | head -1)
+   xmllint --xinclude --nonet source/homepage.ptx \
+     | sed -E 's/ xml:base="[^"]*"//g' > /tmp/flat.xml
+   jing "$SCHEMA" /tmp/flat.xml
+   ```
+   The `sed` strips the `xml:base` attributes `xmllint` stamps on during
+   xinclude; they are not in the schema and would otherwise produce one
+   error per included file. **No output means it passed.** Needs `jing`
+   and `xmllint`; if `jing` is unavailable, say so in the PR — the CLI
+   skips this check silently when it cannot find it.
+3. **Build** — `pretext build <target>` for every affected target, from
    the repo root. Filter the known-harmless warning:
    `... 2>&1 | grep -v 'asset directories'`. Any remaining warning or
-   error must be fixed or explained in the PR.
-3. **Xref integrity** (Task B especially) — the build log must contain
+   error must be fixed or explained in the PR. Building requires TeX
+   (for `<latex-image>`) and Asymptote; if either is missing in your
+   environment, say so in the PR rather than passing `--no-generate`
+   silently.
+4. **Xref integrity** (Task B especially) — the build log must contain
    zero unresolved cross-reference warnings.
-4. **Visibility split** (worksheets) — pick a sentinel phrase that exists
-   only in `<solution>` or `component="key"` prose (legacy worksheets:
-   `component="instructor"` commentary), then:
-   `grep -c "SENTINEL" output/<student-target>/<file>.html`  -> must be 0
-   `grep -c "SENTINEL" output/<instructor-target>/<file>.html` -> must be >= 1
+5. **Visibility split** (worksheets) — pick a sentinel phrase that exists
+   only in `<solution>` or `component="key"` prose, then:
+   `grep -c "SENTINEL" output/homepage-stu/<file>.html`  -> must be 0
+   `grep -c "SENTINEL" output/homepage-key/<file>.html`  -> must be >= 1
    Structural tags are unreliable sentinels; use answer-specific prose.
+   Also confirm the blanks still render on the student copy: the
+   `<fillin>` count should match between the two builds.
 
 Paste the literal command output into the PR's "Verification evidence"
 section. A PR without evidence is incomplete.
@@ -163,7 +229,7 @@ from it is prohibited.
 
 ## 7. Prohibited
 
-- Editing anything under `source/homepage/syllabus/common/` (shared VMI
+- Editing anything under `source/syllabus/common/` (shared VMI
   policy text is inherited unchanged).
 - Editing anything under `outdated-material/` (the 2015-era notes,
   tests, syllabus, homework, and figures: historical inputs, read-only).
@@ -175,9 +241,16 @@ from it is prohibited.
   Task M6 migration); a `component="stu"` element without its mirrored
   `component="key"` partner (or vice versa); `<title>` on `<page>`;
   `<me>`/`<men>` in new worksheets.
+- Roman-numeral `<alert>` section headers, `<definition>`/`<theorem>`
+  wrappers, or `\fillin[N]` in a worksheet — see the house format in
+  §3a. A board of theory is a titled `<assemblage>`.
+- `\documentclass` inside `<latex-image-preamble>`. PreTeXt wraps each
+  `<latex-image>` in its own standalone document and inserts the preamble
+  after that `\documentclass`; a second one raises "Two \documentclass
+  or \documentstyle commands" and fails EVERY latex-image in the
+  project. This has happened once already.
 - Defining LaTeX macros anywhere except the per-stream
-  `bookends/docinfo.ptx` files (`source/homepage/bookends/`,
-  `source/notes/bookends/`, `source/book/bookends/`; see Task D). The
-  homepage and notes copies are kept identical — a macro added to one
-  goes into the other in the same PR.
+  `bookends/docinfo.ptx` files (`source/bookends/` for the homepage and
+  notes, which share one docinfo, and `source/book/bookends/` for the
+  coursebook; see Task D).
 - Merging your own PRs, force-pushing, or rewriting history on `main`.

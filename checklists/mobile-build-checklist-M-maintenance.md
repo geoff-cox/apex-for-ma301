@@ -29,7 +29,7 @@ of answer-text-inside-`<fillin>`.
 
 ## Task M2 — Wire in figures (replace placeholders)
 
-**You provide:** image files (for `source/notes/figures/` or the
+**You provide:** image files (for `assets/figures/` or the
 existing assets path — check what the repo uses), or a description if a
 TikZ `<latex-image>` should be drawn instead.
 
@@ -82,20 +82,75 @@ proven by grep counts in both builds; nothing else changed visibility.
 
 **You provide:** which worksheet (one per PR).
 
-1. Convert per `checklists/worksheet-conventions.md`:
-   - each `<fillin>` cluster + trailing `<commentary>` block (currently
-     COMMENTED OUT in the legacy source — recover the answer text from
-     it) → paired `<p component="stu">` (blanks) / `<p component="key">`
-     (answers as `\underline{\textbf{...}}` math); delete the commentary;
-   - each worked `<exercise>` → the paired
-     `<exercise component="stu" workspace="Xin">` /
-     `<exercise component="key">` form (size `workspace` conservatively);
-   - `<title>` on `<page>` → `<p><term>...</term></p>` heading; drop
-     exercise titles unless essential; `<me>`/`<men>` → `<md>`.
-2. Structures must mirror: every `stu` element has its `key` partner.
-3. When the LAST legacy worksheet is migrated, remove `instructor` from
-   `publication-key.ptx`'s `<version include>` list and note it in the PR.
+**Scope now.** Worksheets 1–4 (`ws-function-notation`, `ws-vectors`,
+`ws-dot-product`, `ws-cross-product`) have already been refactored to
+the CLAUDE.md §3a page format — titled `<assemblage>` boards each
+followed by an `<exercise>` with `@workspace`, TikZ figures, no
+roman-numeral headers, no `\fillin[N]`. What M6 still owes is the
+**student/instructor split**: the `<commentary>` answer blocks are
+COMMENTED OUT in the source and so the reading-check answers reach
+neither build. Items 3 and 4 below are therefore already done for those
+four; item 1 is the remaining work.
 
-**Accept:** all four gates pass; sentinel counts 0 / >=1; no
-`<commentary>` remains in the migrated worksheet; student and
-instructor copies mirror each other.
+1. Each `<fillin>` cluster + its commented-out `<commentary>` block
+   (recover the answer text from the comment) → paired
+   `<p component="stu">` (blanks) / `<p component="key">` (answers as
+   `\underline{\textbf{...}}` math); delete the commentary. The blanks
+   inside an `<assemblage>` are migrated in place: the assemblage keeps
+   its title and gains the paired paragraphs.
+   `source/worksheets/ws-review-triple-integrals.ptx` is the in-repo
+   model — copy its `<p component="stu">` / `<p component="key">` shape.
+2. Structures must mirror: every `stu` element has its `key` partner.
+3. Worked `<exercise>`s: already in the
+   `<statement>`/`<solution>` + `@workspace` form, whose visibility the
+   publication files' `<exercise-worksheet @solution="..."/>` already
+   controls. Leave them as they are — do NOT re-split them into paired
+   `component="stu"` / `component="key"` exercises.
+4. `<title>` on `<page>`, exercise titles and `<me>`/`<men>`: already
+   handled by the §3a refactor. Verify, don't redo.
+5. The `instructor` component is already absent from
+   `publication/homepage-pub-key.ptx`'s `<version include>` list — no
+   action needed there.
+
+**Accept:** all gates pass (well-formedness, schema, build, xref,
+sentinel 0 / >=1); no `<commentary>` remains in the migrated worksheet,
+commented out or otherwise; student and instructor copies mirror each
+other; a reading-check answer that was previously invisible in both
+builds now greps 0 in `output/homepage-stu` and >=1 in
+`output/homepage-key`.
+
+**Order.** `ws-dot-product` and `ws-cross-product` first (smallest
+commentary sets), then `ws-vectors`, then `ws-function-notation`.
+
+## Task M7 — Backlog (raised during the §3a refactor)
+
+Small follow-ups, each its own PR. Not blocking anything.
+
+1. **Vector-bracket notation is inconsistent.** `ws-function-notation`
+   uses `\langle …\rangle`; `ws-vectors`, `ws-dot-product` and
+   `ws-cross-product` use `[…]`. The coursebook (APEX) uses angle
+   brackets. Pick one and sweep — students see these back to back.
+2. **`\proj` in `source/bookends/docinfo.ptx` is unusable as written.**
+   It is a two-argument `\vec`-style macro
+   (`\newcommand{\proj}[2]{\text{proj}_{\,\vec #2}{\,\vec #1}}`), so the
+   natural `\proj_{\vb}\va` silently grabs `_` as its first argument.
+   `ws-dot-product` works around it with `\operatorname{proj}`. Either
+   add `\DeclareMathOperator{\projop}{proj}` alongside the existing
+   `\comp` and sweep, or drop the old macro (Task D).
+3. **The four `<!-- TODO(geoff) -->` additions need a keep/cut call:**
+   `ex-dp-expand` (ws-dot-product p4), `block-cp-parallel`
+   (ws-cross-product p3), `ex-fn-isafunction` and `ex-fn-classify`
+   (ws-function-notation pp1–2). Each is new content, not a port.
+4. **Page breaks were never previewed.** Every worksheet 1–4 gained
+   `@workspace` on its tasks and several gained exercises, so the
+   printed student copies are longer than before. Walk the `<page>`
+   boundaries once the Pages preview is being checked again.
+5. **`jing` is not installed in the CI container.** The schema gate in
+   CLAUDE.md §4 catches structural errors the HTML build tolerates
+   silently; add `jing` to `.github/workflows/deploy-pages.yml` (or a
+   dedicated validation workflow) so CI runs it too.
+6. **`checklists/worksheet-conventions.md` does not mention the §3a
+   page format.** That file is byte-identical with `diff-eqs-course`, so
+   it cannot be changed here alone. Decide whether the assemblage/
+   exercise format is a shared convention (then PR both repos in one
+   round) or stays a vector-calc house rule in CLAUDE.md §3a.

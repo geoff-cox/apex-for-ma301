@@ -55,7 +55,7 @@ lives in `docs/gln-roadmap.md`.
 | C2 §1–§4 — vector analysis + Fourier | todo | — |
 | D1 — new-macro rule | standing (enforced per PR) | — |
 | D2 — macro audit | todo | — |
-| M1–M6 — maintenance | as needed | — |
+| M1–M7 — maintenance | as needed | — |
 
 Labels: **todo** = not yet started; **🔜 planned** = documented and next
 up; **standing** = an always-on rule; **as needed** = run on demand.
@@ -75,7 +75,7 @@ from a Beamer deck).
    completely, `preview` label applied.
 2. All four verification gates from `CLAUDE.md` §4 pass, with literal
    command output pasted in the PR.
-3. `source/homepage/syllabus/common/` and anything under
+3. `source/syllabus/common/` and anything under
    `outdated-material/` (the old notes, tests, syllabus, homework, and
    figures) are never modified.
 4. Improvements are welcome and encouraged — new examples, better
@@ -83,9 +83,10 @@ from a Beamer deck).
    "Improvements" section, and judgment calls get
    `<!-- TODO(geoff): ... -->` markers plus an "Open questions" line.
 5. Any new LaTeX macro used anywhere goes into the relevant stream's
-   `bookends/docinfo.ptx` (`source/homepage/bookends/`,
-   `source/notes/bookends/`, or `source/book/bookends/`) in the same PR
-   (Task D1 rule); the homepage and notes copies are kept identical.
+   `bookends/docinfo.ptx` — `source/bookends/` for the homepage,
+   syllabus and notes (which share one docinfo), or
+   `source/book/bookends/` for the coursebook — in the same PR
+   (Task D1 rule).
 6. If a task's inputs are missing or contradictory, open the PR anyway
    with what can be done safely and put the blocker under "Open
    questions" — do not guess on critical decisions (grading schemes,
