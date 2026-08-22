@@ -31,8 +31,11 @@
 		  are preserved in order, next to the assemblage they answer,
 		  ready for the Task M6 migration to <p component="key"/>.
 
-	Figures are the original deck PNGs, 9_2_Fig5 (the geometric
-	interpretation) and 9_2_Fig10 (the wagon/work diagram).
+	Figures are embedded 3D TikZ <latex-image>s drawn in the repo's
+	standard axonometric frame (x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)},
+	z={(0cm,1cm)}), the same one ws-review-triple-integrals.ptx uses.
+	They replace the deck scans 9_2_Fig5 and 9_2_Fig10, which were flat
+	and did not show these as vectors in space.
 -->
 <worksheet xml:id="ws-dot-product">
 	<title>The Dot Product</title>
@@ -192,16 +195,36 @@
 			<caption>The dot product as
 				<m>(\text{component of } \va \text{ along } \vb)
 				\times (\text{length of } \vb)</m>.</caption>
-			<image source="figures/9_2_Fig5.png" width="60%">
-				<description>
-					<p>
-						Two vectors a and b drawn from a common
-						point with angle theta between them.  A
-						perpendicular dropped from the tip of a onto the
-						line through b marks off the segment of length
-						|a| cos(theta), the component of a along b.
-					</p>
-				</description>
+			<image width="55%">
+				<shortdescription>Two vectors a and b drawn in three-dimensional space from the origin with the angle theta between them. A perpendicular dropped from the tip of a meets the line through b, cutting off the segment of length the norm of a times cosine theta, which is the component of a along b.</shortdescription>
+				<latex-image>
+	\begin{tikzpicture}[scale=1.6,>=stealth,
+		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
+	\coordinate (O) at (0,0,0);
+	\coordinate (A) at (0.6,1.0,1.9);
+	\coordinate (B) at (0.5,2.6,0.2);
+	\coordinate (F) at (0.233,1.210,0.093);
+	% coordinate frame, kept faint: these are vectors in space
+	\draw[->,gray!55] (0,0,0) -- (1.7,0,0) node[anchor=north east,black,font=\footnotesize] {$x$};
+	\draw[->,gray!55] (0,0,0) -- (0,3.0,0) node[anchor=west,black,font=\footnotesize] {$y$};
+	\draw[->,gray!55] (0,0,0) -- (0,0,2.3) node[anchor=south,black,font=\footnotesize] {$z$};
+	% the two vectors
+	\draw[very thick,blue,->] (O) -- (B) node[anchor=north west,blue] {$\vb$};
+	\draw[very thick,red,->] (O) -- (A) node[anchor=south east,red] {$\va$};
+	% drop a perpendicular from the tip of a onto the line through b
+	\draw[dashed,gray] (A) -- (F);
+	\draw[gray] (0.261,1.357,0.104) -- (0.291,1.340,0.250) -- (0.262,1.193,0.239);
+	% the component of a along b
+	\draw[very thick,teal] (O) -- (F);
+	\node[teal,anchor=north,font=\footnotesize] at (0.55,0.62,0.02)
+		{$\norm{\va}\cos\theta$};
+	\draw[thick,orange,smooth] plot coordinates
+		{(0.117,0.607,0.047) (0.143,0.572,0.192) (0.161,0.502,0.326)
+		 (0.169,0.402,0.441) (0.167,0.278,0.528)};
+	\node[orange] at (0.20,0.60,0.45) {$\theta$};
+	\fill (O) circle (1.2pt);
+	\end{tikzpicture}
+				</latex-image>
 			</image>
 		</figure>
 
@@ -510,19 +533,44 @@
 		</p>
 
 		<figure xml:id="fig-dp-work">
-			<caption>A force <m>\vF</m> applied at an angle
-				<m>\theta</m> to the displacement <m>\vr</m> of a
-				wagon.</caption>
-			<image source="figures/9_2_Fig10.png" width="70%">
-				<description>
-					<p>
-						A wagon on the ground pulled by a force F
-						directed up and to the left at angle theta above
-						the horizontal displacement r.  The horizontal
-						component |F| cos(theta) is the part of the force
-						doing work.
-					</p>
-				</description>
+			<caption>A constant force <m>\vF</m> applied at an angle
+				<m>\theta</m> to the displacement <m>\vr</m>.  Only the
+				component of <m>\vF</m> along <m>\vr</m> does work.</caption>
+			<image width="60%">
+				<shortdescription>A crate on a horizontal ground plane in three dimensions. The displacement r runs along the ground; the force F is applied at an angle theta above it. A dashed line drops from the tip of F to the ground, marking the component of F along r, of length the norm of F times cosine theta.</shortdescription>
+				<latex-image>
+	\begin{tikzpicture}[scale=1.6,>=stealth,
+		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
+	\coordinate (O) at (0,0,0);
+	\coordinate (R) at (0.4,3.0,0);
+	\coordinate (FF) at (0.2,1.5,1.5);
+	\coordinate (P) at (0.2,1.5,0);
+	% the ground the crate is dragged along
+	\fill[gray!12] (-1.0,-0.6,0) -- (1.4,-0.6,0) -- (1.4,3.4,0) -- (-1.0,3.4,0) -- cycle;
+	\draw[gray!45] (-1.0,-0.6,0) -- (1.4,-0.6,0) -- (1.4,3.4,0) -- (-1.0,3.4,0) -- cycle;
+	% the crate: top and the two faces nearest the viewer
+	\fill[brown!22,draw=brown!70] (-0.18,-0.18,0.36) -- (0.18,-0.18,0.36)
+		-- (0.18,0.18,0.36) -- (-0.18,0.18,0.36) -- cycle;
+	\fill[brown!42,draw=brown!70] (0.18,-0.18,0) -- (0.18,0.18,0)
+		-- (0.18,0.18,0.36) -- (0.18,-0.18,0.36) -- cycle;
+	\fill[brown!32,draw=brown!70] (-0.18,0.18,0) -- (0.18,0.18,0)
+		-- (0.18,0.18,0.36) -- (-0.18,0.18,0.36) -- cycle;
+	% displacement along the ground
+	\draw[very thick,blue,->] (O) -- (R) node[anchor=north west,blue] {$\vr$};
+	% the applied force
+	\draw[very thick,red,->] (O) -- (FF) node[anchor=south west,red] {$\vF$};
+	% its component along the motion
+	\draw[dashed,gray] (FF) -- (P);
+	\draw[very thick,teal] (O) -- (P);
+	\node[teal,anchor=north,font=\footnotesize] at (0.62,0.78,0)
+		{$\norm{\vF}\cos\theta$};
+	% the angle between force and displacement
+	\draw[thick,orange,smooth] plot coordinates
+		{(0.093,0.694,0.000) (0.091,0.681,0.136) (0.086,0.642,0.266)
+		 (0.077,0.578,0.387) (0.066,0.493,0.493)};
+	\node[orange] at (0.10,0.72,0.42) {$\theta$};
+	\end{tikzpicture}
+				</latex-image>
 			</image>
 		</figure>
 
