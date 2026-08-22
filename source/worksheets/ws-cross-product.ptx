@@ -285,7 +285,7 @@
 				<description>
 					<p>
 						Vectors a and b from a common point with
-						angle theta between them; the component of a along b
+						an angle theta between them; the component of a along b
 						(length |a| cos theta) and the component of a
 						perpendicular to b (length |a| sin theta) are marked
 						as the legs of a right triangle.
