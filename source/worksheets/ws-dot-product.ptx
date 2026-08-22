@@ -24,12 +24,16 @@
 		  set of problems is one <exercise> with an <introduction> and one
 		  <task> per problem.  Solution visibility is controlled by the
 		  publication files' <exercise-worksheet @solution="..."/>.
-		- The intended answers to the blanks follow in <commentary> blocks
-		  which are kept COMMENTED OUT, exactly as in ws-vectors.ptx: no
-		  target turns the (deprecated) 'commentary' stringparam on, so an
-		  uncommented block would be hidden in every build anyway.  They
-		  are preserved in order, next to the assemblage they answer,
-		  ready for the Task M6 migration to <p component="key"/>.
+		- Reading-check answers use the shared-conventions split (Task M6,
+		  done): each paragraph carrying <fillin/> blanks is
+		  <p component="stu">, immediately followed by a
+		  <p component="key"> with the answers set as \underline{...}
+		  math (\textbf inside the underline for word answers, bare for
+		  symbols; see PR #24 on \textbf around math).  Where a board
+		  opens with long shared exposition, only the blank-bearing
+		  sentence is split into the stu/key pair, so the exposition is
+		  not duplicated.  No <commentary> blocks remain in this file,
+		  commented out or otherwise; do not reintroduce them.
 
 	Figures are embedded 3D TikZ <latex-image>s drawn in the repo's
 	standard axonometric frame (x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)},
@@ -63,7 +67,7 @@
 		<assemblage xml:id="block-dot-product">
 			<title>Definition of the Dot Product</title>
 
-			<p>
+			<p component="stu">
 				The <term>dot product</term> (Vector Operation #2) is our
 				first way to <em>multiply</em> two vectors.  Unlike vector
 				addition, it combines two vectors into a single number.
@@ -81,16 +85,28 @@
 					= <fillin characters="24"/>
 				</md>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>\norm{\va}\,\norm{\vb}\cos\theta</m> and
-					<m>a_1 b_1 + a_2 b_2 + a_3 b_3</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				The <term>dot product</term> (Vector Operation #2) is our
+				first way to <em>multiply</em> two vectors.  Unlike vector
+				addition, it combines two vectors into a single number.
+				Let <m>\va = [a_1, a_2, a_3]</m> and
+				<m>\vb = [b_1, b_2, b_3]</m>.  Geometrically,
+				<md>
+					\va \cdot \vb
+					= \underline{\norm{\va}\,\norm{\vb}\cos\theta}
+				</md>
+				where <m>\theta</m> is the angle between <m>\va</m> and
+				<m>\vb</m>.  An easier way to compute the dot product of
+				two known vectors is to use components:
+				<md>
+					\va \cdot \vb
+					= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
+					= \underline{a_1 b_1 + a_2 b_2 + a_3 b_3}
+				</md>
+			</p>
 		</assemblage>
 
-		<p>
+		<p component="stu">
 			<alert>Note:</alert>
 			Both formulas produce the same single real number, so for
 			<m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m>
@@ -99,9 +115,15 @@
 			this reason the dot product is also called the
 			<term>scalar product</term>.)
 		</p>
-		<!-- <commentary>
-			<p>Blanks, in order: <m>\R</m>, and <q>scalar</q>.</p>
-		</commentary> -->
+		<p component="key">
+			<alert>Note:</alert>
+			Both formulas produce the same single real number, so for
+			<m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m>
+			lives in <m>\underline{\R}</m> and is a
+			<m>\underline{\textbf{scalar}}</m> rather than a vector.  (For
+			this reason the dot product is also called the
+			<term>scalar product</term>.)
+		</p>
 
 		<exercise xml:id="ex-dp-compute">
 			<introduction>
@@ -168,7 +190,7 @@
 		<assemblage xml:id="block-dp-angle">
 			<title>The Angle Between Two Vectors</title>
 
-			<p>
+			<p component="stu">
 				Solving the geometric formula for <m>\cos\theta</m> turns
 				the dot product into an angle-measuring tool:
 				<md>
@@ -182,13 +204,21 @@
 				and a zero dot product means a
 				<fillin characters="5"/><nbsp/>angle.
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}</m>;
-					<q>acute</q>, <q>obtuse</q>, <q>right</q>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				Solving the geometric formula for <m>\cos\theta</m> turns
+				the dot product into an angle-measuring tool:
+				<md>
+					\cos\theta
+					= \underline{\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}}
+				</md>
+				Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are
+				positive, the <em>sign</em> of <m>\va \cdot \vb</m> alone
+				already tells you the kind of angle: a positive dot
+				product means an <m>\underline{\textbf{acute}}</m> angle, a
+				negative one means an <m>\underline{\textbf{obtuse}}</m>
+				angle, and a zero dot product means a
+				<m>\underline{\textbf{right}}</m> angle.
+			</p>
 		</assemblage>
 
 		<figure xml:id="fig-dp-interpretation">
@@ -231,7 +261,7 @@
 		<assemblage xml:id="thm-orthogonal">
 			<title>Orthogonality Test</title>
 
-			<p>
+			<p component="stu">
 				Let <m>\va</m> and <m>\vb</m> be nonzero vectors.  Then
 				<m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
 				(perpendicular) if and only if
@@ -239,10 +269,15 @@
 					\va \cdot \vb = <fillin characters="4"/>
 				</md>
 			</p>
+			<p component="key">
+				Let <m>\va</m> and <m>\vb</m> be nonzero vectors.  Then
+				<m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
+				(perpendicular) if and only if
+				<md>
+					\va \cdot \vb = \underline{0}
+				</md>
+			</p>
 		</assemblage>
-		<!-- <commentary>
-			<p>Fill in: <m>0</m>.</p>
-		</commentary> -->
 
 		<exercise xml:id="ex-dp-angle" workspace="1.5in">
 			<statement>
@@ -322,6 +357,8 @@
 				<m>\va</m> casts on the line through <m>\vb</m>.  That
 				length is the <term>scalar projection</term> of <m>\va</m>
 				onto <m>\vb</m>,
+			</p>
+			<p component="stu">
 				<md>
 					\comp_{\vb} \va = \norm{\va}\cos\theta
 					= <fillin characters="14"/>
@@ -335,13 +372,20 @@
 					= <fillin characters="20"/>
 				</md>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>\dfrac{\va \cdot \vb}{\norm{\vb}}</m> and
-					<m>\left(\dfrac{\va \cdot \vb}{\norm{\vb}^2}\right)\vb</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<md>
+					\comp_{\vb} \va = \norm{\va}\cos\theta
+					= \underline{\dfrac{\va \cdot \vb}{\norm{\vb}}}
+				</md>
+				and stretching the unit vector
+				<m>\vb / \norm{\vb}</m> to that length gives the
+				<term>vector projection</term> of <m>\va</m> onto
+				<m>\vb</m>,
+				<md>
+					\operatorname{proj}_{\vb} \va
+					= \underline{\left(\dfrac{\va \cdot \vb}{\norm{\vb}^2}\right)\vb}
+				</md>
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-dp-proj" workspace="2in">
@@ -379,7 +423,7 @@
 		<assemblage xml:id="block-dp-properties">
 			<title>Properties of the Dot Product</title>
 
-			<p>
+			<p component="stu">
 				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
 				scalar.  Fill in the blanks.
 				<ul>
@@ -403,14 +447,32 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>\norm{\va}^2</m>; <m>\sqrt{\va \cdot \va}</m>;
-					<m>\vb \cdot \va</m>;
-					<m>\va \cdot \vc + \vb \cdot \vc</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
+				scalar.
+				<ul>
+					<li>
+						Length:
+						<m>\va \cdot \va = \underline{\norm{\va}^2}</m>,
+						equivalently
+						<m>\norm{\va} = \underline{\sqrt{\va \cdot \va}}</m>.
+					</li>
+					<li>
+						Commutative:
+						<m>\va \cdot \vb = \underline{\vb \cdot \va}</m>.
+					</li>
+					<li>
+						Distributive:
+						<m>(\va + \vb) \cdot \vc
+						= \underline{\va \cdot \vc + \vb \cdot \vc}</m>.
+					</li>
+					<li>
+						Scalars factor out:
+						<m>k(\va \cdot \vb) = (k\va) \cdot \vb
+						= \va \cdot (k\vb)</m>.
+					</li>
+				</ul>
+			</p>
 
 			<p>
 				The very first property, <m>\va \cdot \va = \norm{\va}^2</m>,
@@ -423,7 +485,7 @@
 		<assemblage xml:id="block-dp-inequalities">
 			<title>Two Important Inequalities</title>
 
-			<p>
+			<p component="stu">
 				<ul>
 					<li>
 						Triangle inequality:
@@ -435,13 +497,20 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>\norm{\va} + \norm{\vb}</m> and
-					<m>\norm{\va}\,\norm{\vb}</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<ul>
+					<li>
+						Triangle inequality:
+						<m>\norm{\va + \vb}
+						\le \underline{\norm{\va} + \norm{\vb}}</m>.
+					</li>
+					<li>
+						Cauchy-Schwarz inequality:
+						<m>\abs{\va \cdot \vb}
+						\le \underline{\norm{\va}\,\norm{\vb}}</m>.
+					</li>
+				</ul>
+			</p>
 
 			<p>
 				Cauchy-Schwarz is exactly the statement that
@@ -510,6 +579,8 @@
 					\text{Work} = (\text{force on the object})
 					\times (\text{distance moved}).
 				</md>
+			</p>
+			<p component="stu">
 				This simple product assumes two things:
 				<ul>
 					<li>the force is <fillin characters="10"/><nbsp/>(it
@@ -519,9 +590,16 @@
 						motion.</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>Blanks, in order: <q>constant</q>, <q>same</q>.</p>
-			</commentary> -->
+			<p component="key">
+				This simple product assumes two things:
+				<ul>
+					<li>the force is <m>\underline{\textbf{constant}}</m>
+						(it does not change as the object moves), and</li>
+					<li>the force acts in the
+						<m>\underline{\textbf{same}}</m> direction as the
+						motion.</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<p>
@@ -582,6 +660,8 @@
 				<m>\norm{\vF}\cos\theta</m>, and the distance travelled is
 				<m>\norm{\vr}</m>.  Multiplying and recognizing the
 				geometric form of the dot product,
+			</p>
+			<p component="stu">
 				<md>
 					\text{Work}
 					= (\norm{\vF}\cos\theta)(\norm{\vr})
@@ -590,9 +670,15 @@
 				</md>
 				So for any constant force, work is simply a dot product.
 			</p>
-			<!-- <commentary>
-				<p>Fill in: <m>\vF \cdot \vr</m>.</p>
-			</commentary> -->
+			<p component="key">
+				<md>
+					\text{Work}
+					= (\norm{\vF}\cos\theta)(\norm{\vr})
+					= \norm{\vF}\,\norm{\vr}\cos\theta
+					= \underline{\vF \cdot \vr}
+				</md>
+				So for any constant force, work is simply a dot product.
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-dp-work">
