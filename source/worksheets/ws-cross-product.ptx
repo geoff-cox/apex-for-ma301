@@ -25,12 +25,16 @@
 		  set of problems is one <exercise> with an <introduction> and one
 		  <task> per problem.  Solution visibility is controlled by the
 		  publication files' <exercise-worksheet @solution="..."/>.
-		- The intended answers to the blanks follow in <commentary> blocks
-		  which are kept COMMENTED OUT, exactly as in ws-vectors.ptx: no
-		  target turns the (deprecated) 'commentary' stringparam on, so an
-		  uncommented block would be hidden in every build anyway.  They
-		  are preserved in order, next to the assemblage they answer,
-		  ready for the Task M6 migration to <p component="key"/>.
+		- Reading-check answers use the shared-conventions split (Task M6,
+		  done): each paragraph carrying <fillin/> blanks is
+		  <p component="stu">, immediately followed by a
+		  <p component="key"> with the answers set as \underline{...}
+		  math (\textbf inside the underline for word answers, bare for
+		  symbols; see PR #24 on \textbf around math).  Where a board
+		  opens with long shared exposition, only the blank-bearing
+		  sentence is split into the stu/key pair, so the exposition is
+		  not duplicated.  No <commentary> blocks remain in this file,
+		  commented out or otherwise; do not reintroduce them.
 
 	Figures are embedded 3D TikZ <latex-image>s drawn in the repo's
 	standard axonometric frame (x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)},
@@ -74,18 +78,24 @@
 				<m>\va</m> and <m>\vb</m> whose direction is fixed by the
 				right-hand rule.  Then
 				<md>
-					\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn,
+					\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn.
 				</md>
-				and taking lengths (since <m>\norm{\vn} = 1</m>),
+			</p>
+			<p component="stu">
+				Taking lengths (since <m>\norm{\vn} = 1</m>),
 				<md>
 					\norm{\va \times \vb} = <fillin characters="16"/>
 				</md>
 			</p>
-			<!-- <commentary>
-				<p>Blank: <m>\norm{\va}\,\norm{\vb}\sin\theta</m>.</p>
-			</commentary> -->
+			<p component="key">
+				Taking lengths (since <m>\norm{\vn} = 1</m>),
+				<md>
+					\norm{\va \times \vb}
+					= \underline{\norm{\va}\,\norm{\vb}\sin\theta}
+				</md>
+			</p>
 
-			<p>
+			<p component="stu">
 				<ul>
 					<li>
 						For <m>\va, \vb \in \R^3</m>, the cross product
@@ -107,13 +117,28 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <m>\R^3</m>; <q>vector</q>;
-					<q>perpendicular</q> (orthogonal); <m>\ne</m>;
-					<q>commutative</q>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<ul>
+					<li>
+						For <m>\va, \vb \in \R^3</m>, the cross product
+						<m>\va \times \vb</m> lives in
+						<m>\underline{\R^3}</m> and is a
+						<m>\underline{\textbf{vector}}</m> rather than a
+						scalar (contrast the dot product).  Moreover
+						<m>\va \times \vb</m> is
+						<m>\underline{\textbf{perpendicular}}</m> to both
+						<m>\va</m> and <m>\vb</m>.
+					</li>
+					<li>
+						Order matters:
+						<m>\va \times \vb \underline{\ne}
+						\vb \times \va</m>, so the cross product is
+						<em>not</em> <m>\underline{\textbf{commutative}}</m>.
+						(We will see in a moment that swapping the order
+						flips the sign.)
+					</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<assemblage xml:id="block-cp-determinant">
@@ -136,21 +161,26 @@
 				</md>
 				Each <m>2 \times 2</m> determinant evaluates as
 				<m>\begin{vmatrix} p \amp q \\ r \amp s \end{vmatrix} = ps - qr</m>,
-				so multiplying out gives the <term>component formula</term>
+				so multiplying out gives the <term>component formula</term>.
+			</p>
+			<p component="stu">
 				<md>
 					\va \times \vb = <fillin characters="36"/>
 				</md>
 				Notice the minus sign on the middle (<m>\vj</m>) term;
 				the single most common place to slip.
 			</p>
-			<!-- <commentary>
-				<p>
-					Blank:
-					<m>[\,a_2 b_3 - a_3 b_2,\ \ a_3 b_1 - a_1 b_3,\ \ a_1 b_2 - a_2 b_1\,]</m>,
-					equivalently
-					<m>(a_2 b_3 - a_3 b_2)\vi - (a_1 b_3 - a_3 b_1)\vj + (a_1 b_2 - a_2 b_1)\vk</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<md>
+					\va \times \vb = \underline{[\,a_2 b_3 - a_3 b_2,\ \
+						a_3 b_1 - a_1 b_3,\ \ a_1 b_2 - a_2 b_1\,]}
+				</md>
+				equivalently
+				<m>(a_2 b_3 - a_3 b_2)\vi - (a_1 b_3 - a_3 b_1)\vj
+				+ (a_1 b_2 - a_2 b_1)\vk</m>.  Notice the minus sign on the
+				middle (<m>\vj</m>) term; the single most common place to
+				slip.
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-cp-compute">
@@ -249,7 +279,7 @@
 		<assemblage xml:id="block-cp-geometry">
 			<title>Dot Product versus Cross Product</title>
 
-			<p>
+			<p component="stu">
 				The dot and cross products both factor as
 				(a component of <m>\va</m>) times (the length of
 				<m>\vb</m>); but they pick off
@@ -271,12 +301,29 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <m>\cos\theta</m>, <q>along</q>;
-					<m>\sin\theta</m>, <q>perpendicular</q>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				The dot and cross products both factor as
+				(a component of <m>\va</m>) times (the length of
+				<m>\vb</m>); but they pick off
+				<em>different</em> components.
+				<ul>
+					<li>
+						Dot product:
+						<m>\va \cdot \vb
+						= \left(\norm{\va}\underline{\cos\theta}\right)\norm{\vb}</m>,
+						using the component of <m>\va</m>
+						<m>\underline{\textbf{along}}</m> <m>\vb</m>.
+					</li>
+					<li>
+						Cross product:
+						<m>\norm{\va \times \vb}
+						= \left(\norm{\va}\underline{\sin\theta}\right)\norm{\vb}</m>,
+						using the component of <m>\va</m>
+						<m>\underline{\textbf{perpendicular}}</m> to
+						<m>\vb</m>.
+					</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<figure xml:id="fig-cp-components">
@@ -323,19 +370,21 @@
 		<assemblage xml:id="block-cp-area">
 			<title>Area of a Parallelogram</title>
 
-			<p>
+			<p component="stu">
 				That perpendicular-component reading has a clean
 				geometric payoff.  The magnitude
 				<m>\norm{\va \times \vb} = \norm{\va}\,\norm{\vb}\sin\theta</m>
 				is exactly the <fillin characters="30"/><nbsp/>determined
 				by <m>\va</m> and <m>\vb</m>.
 			</p>
-			<!-- <commentary>
-				<p>
-					Blank: <q>area of the parallelogram</q> (with sides
-					<m>\va</m> and <m>\vb</m>).
-				</p>
-			</commentary> -->
+			<p component="key">
+				That perpendicular-component reading has a clean
+				geometric payoff.  The magnitude
+				<m>\norm{\va \times \vb} = \norm{\va}\,\norm{\vb}\sin\theta</m>
+				is exactly the
+				<m>\underline{\textbf{area of the parallelogram}}</m>
+				determined by <m>\va</m> and <m>\vb</m>.
+			</p>
 		</assemblage>
 
 		<figure xml:id="fig-cp-area">
@@ -440,7 +489,7 @@
 		<assemblage xml:id="block-cp-parallel">
 			<title>Parallel Test</title>
 
-			<p>
+			<p component="stu">
 				Where the dot product detects a right angle, the cross
 				product detects no angle at all.  Let <m>\va</m> and
 				<m>\vb</m> be nonzero vectors.  Then <m>\va</m> and
@@ -450,14 +499,19 @@
 				</md>
 				because parallel vectors span no parallelogram.
 			</p>
-		</assemblage>
-		<!-- <commentary>
-			<p>
-				Fill in: <m>\vzero</m>.  Equivalently
-				<m>\sin\theta = 0</m>, i.e. <m>\theta = 0</m> or
-				<m>\theta = \pi</m>.
+			<p component="key">
+				Where the dot product detects a right angle, the cross
+				product detects no angle at all.  Let <m>\va</m> and
+				<m>\vb</m> be nonzero vectors.  Then <m>\va</m> and
+				<m>\vb</m> are <term>parallel</term> if and only if
+				<md>
+					\va \times \vb = \underline{\vzero}
+				</md>
+				because parallel vectors span no parallelogram.
+				Equivalently <m>\sin\theta = 0</m>, i.e.
+				<m>\theta = 0</m> or <m>\theta = \pi</m>.
 			</p>
-		</commentary> -->
+		</assemblage>
 
 		<exercise xml:id="ex-cp-parallel" workspace="1.5in">
 			<statement>
@@ -492,7 +546,7 @@
 		<assemblage xml:id="block-cp-properties">
 			<title>Properties of the Cross Product</title>
 
-			<p>
+			<p component="stu">
 				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>d</m> be a
 				scalar.  Fill in the blanks.
 				<ul>
@@ -514,16 +568,32 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order:
-					<m>(d\va) \times \vb = \va \times (d\vb)</m>;
-					<m>\va \times \vb + \va \times \vc</m>;
-					<m>-(\vb \times \va)</m>; <m>\vzero</m>.
-					The last follows from anticommutativity (a vector
-					parallel to itself spans no area).
-				</p>
-			</commentary> -->
+			<p component="key">
+				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>d</m> be a
+				scalar.
+				<ul>
+					<li>
+						Scalars factor out:
+						<m>d(\va \times \vb)
+						= \underline{(d\va) \times \vb = \va \times (d\vb)}</m>.
+					</li>
+					<li>
+						Distributive:
+						<m>\va \times (\vb + \vc)
+						= \underline{\va \times \vb + \va \times \vc}</m>.
+					</li>
+					<li>
+						Anticommutative:
+						<m>\va \times \vb = \underline{-(\vb \times \va)}</m>.
+					</li>
+					<li>
+						A vector crossed with itself:
+						<m>\va \times \va = \underline{\vzero}</m>, which
+						follows from anticommutativity (a vector parallel to
+						itself spans no area).
+					</li>
+				</ul>
+			</p>
 		</assemblage>
 	</page>
 
@@ -545,6 +615,8 @@
 					\norm{\boldsymbol{\tau}}
 					= \norm{\vr}\,\norm{\vF}\sin\theta.
 				</md>
+			</p>
+			<p component="stu">
 				The <m>\sin\theta</m> factor matches experience: a force
 				applied along the lever arm
 				(<m>\theta = <fillin characters="4"/></m>) produces no
@@ -552,9 +624,14 @@
 				(<m>\theta = <fillin characters="6"/></m>) is the most
 				effective.
 			</p>
-			<!-- <commentary>
-				<p>Blanks, in order: <m>0</m> and <m>\pi/2</m>.</p>
-			</commentary> -->
+			<p component="key">
+				The <m>\sin\theta</m> factor matches experience: a force
+				applied along the lever arm
+				(<m>\theta = \underline{0}</m>) produces no
+				turning effect, while a force applied at a right angle
+				(<m>\theta = \underline{\pi/2}</m>) is the most
+				effective.
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-cp-torque">
