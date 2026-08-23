@@ -138,7 +138,7 @@
 						<m>[10, 14]</m>, <m>[0, 1]</m>,
 						<m>[-1, 2] \in</m> <fillin characters="4"/>, and
 						<m>
-							[10, 4] = <fillin characters="16"/>
+							[10, 14] = <fillin characters="16"/>
 						</m>
 					</p>
 				</statement>
@@ -146,7 +146,7 @@
 					<p>
 						All three have two components, so they lie in
 						<m>\R^2</m>, and
-						<m>[10, 4] = 10\,\vi + 4\,\vj</m>.
+						<m>[10, 14] = 10\,\vi + 14\,\vj</m>.
 					</p>
 				</solution>
 			</task>
