@@ -94,7 +94,21 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          pretext build --deploys 2>&1 | { grep -v 'asset directories' || true; }
+          if pretext build --deploys 2>&1 | { grep -v 'asset directories' || true; }; then
+            exit 0
+          fi
+          # The build failed. PreTeXt prints LaTeX transcripts only at debug
+          # verbosity, so the default log names the images that failed but
+          # never says why. Re-run verbosely and pull out just the LaTeX
+          # error lines, so a red build diagnoses itself instead of costing
+          # a round trip.
+          echo "::group::LaTeX diagnostics (debug re-run)"
+          pretext build --deploys -v debug 2>&1 \
+            | sed -E 's/\x1b\[[0-9;]*m//g' \
+            | grep -E "(LaTeX Error|^! |Emergency stop|not found)" \
+            | sort -u | head -40 || true
+          echo "::endgroup::"
+          exit 1
 
       - name: Stage site
         run: |
