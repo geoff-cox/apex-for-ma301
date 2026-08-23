@@ -156,15 +156,14 @@
     \usepackage{pgfplots, pgfplotstable}
     \pgfplotsset{compat=1.18}
     \usepackage{tikz-cd}
-    \usepackage{tkz-euclide}
+    % No tkz-euclide: nothing in the homepage/notes stream uses it, and the
+    % oscarlevin/pretext-full image does not ship it, so loading it aborted
+    % EVERY latex-image in the project with "File `tkz-euclide.sty' not found".
 
     \usetikzlibrary{backgrounds,animations,tikzmark,calc,bending,3d}
     \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
     \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
     \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
-
-		\usepackage{tikz-cd}
-    \usepackage{tkz-euclide}
 
     \definecolor{magenta}{rgb}{0.79216,0.12156,0.48236} 
     \colorlet{firstcolor}{blue}
