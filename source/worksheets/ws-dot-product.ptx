@@ -356,7 +356,7 @@
 				vector points along another; the length of the shadow
 				<m>\va</m> casts on the line through <m>\vb</m>.  That
 				length is the <term>scalar projection</term> of <m>\va</m>
-				onto <m>\vb</m>,
+				onto <m>\vb</m>:
 			</p>
 			<p component="stu">
 				<md>
@@ -659,7 +659,7 @@
 				The component of the force in the direction of motion is
 				<m>\norm{\vF}\cos\theta</m>, and the distance travelled is
 				<m>\norm{\vr}</m>.  Multiplying and recognizing the
-				geometric form of the dot product,
+				geometric form of the dot product:
 			</p>
 			<p component="stu">
 				<md>
