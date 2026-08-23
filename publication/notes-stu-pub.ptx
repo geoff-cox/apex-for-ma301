@@ -1,18 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-	publication-stu.ptx
-	Student handout: blanks visible, but solutions and answers suppressed.
-
-	Same source tree as the instructor key (publication-key.ptx); the
-	differences are that here <task-default> emits only <statement/> and <hint/>,
-	<solutions-divisional> and <solutions-worksheet> emit only the <statement/>,
-	the <exercise-*> visibility flags set solution="no" / answer="no" (so
-	<solution> bodies are dropped), and <version include> below lists the "stu" component
-	but not "key" or "instructor" — per the shared worksheet conventions
-	(checklists/worksheet-conventions.md), component="stu" elements
-	(fillin paragraphs, statement-only exercises with workspace) appear in
-	this build only.  The <fillin/> blanks still render (students write in
-	them during class).
+<!-- Publication file for the Guided Lecture Notes (STUDENT).
+	Difference from the instructor copy: worksheet exercise solutions are
+	HIDDEN here (exercise-worksheet solution="no"), and this file's
+	<source><version include="notes stu"/> keeps component="stu" elements
+	while dropping component="key" (instructor-only) elements.
+	See CLAUDE.md section 4 for the stu/key pairing conventions.
 -->
 <publication>
 
@@ -28,8 +20,8 @@
       private-solutions="private-solutions.xml">
   -->
 	<source>
-		<directories generated="../generated-assets" />
-		<version include="notes example-solution stu" />
+    <directories generated="../generated-assets" />
+		<version include="notes stu" />
 	</source>
 
 	<common>
@@ -55,7 +47,7 @@
 		 	Attributes:	textstyle|mathstyle
 		 	   Options:	"underline"|"box"|"shade".
 		 -->
-		<fillin textstyle="underline" mathstyle="underline" />
+		<fillin textstyle="underline" mathstyle="shade" />
 
     <!-- Description
 		 Margins for worksheets and handouts, used by both the LaTeX and
@@ -169,7 +161,7 @@
     	html version of asymptote graphics.  Requires html/baseurl
     	to be set.  The default is "no".
 		-->
-    <asymptote links="yes"/>
+    <!--<asymptote links="no" />-->
 
 		<!-- Description
     	Covers: paths to pdfs for the front and back covers, relative
@@ -242,7 +234,7 @@
       proof="yes"
       definition="no"
       example="no"
-      example-solution="no"
+      example-solution="yes"
       project="no"
       task="no"
       remark="no"
@@ -252,7 +244,7 @@
       table="no"
       listing="no"
       list="no"
-      exercise-inline="no"
+      exercise-inline="yes"
       exercise-divisional="no"
       exercise-worksheet="no"
       exercise-readingquestion="no"
@@ -335,14 +327,14 @@
     	links in other formats.  The value is a directory, so it
     	should end with a slash.
 		-->
-    <baseurl href="https://opentext.uleth.ca/apex-standard"/>
+    <!--<baseurl href="https://changetomywebsite.org/"/>-->
 
 		<!-- brandlogo Description
     	An image in the upper-left corner of every page's banner.
     	@source (required) locates the image in your external assets
     	directory; the optional @url makes the image a link.
 		-->
-		<brandlogo url="https://www.vmi.edu/" source="icons/ma301-icon.png" />
+		<brandlogo source="icons/de-book-icon-7.png" url="https://www.vmi.edu/"/>
 
 		<!-- banner Description
     	Whether the subtitle and author byline appear in the banner.
@@ -412,7 +404,7 @@
     	Asymptote "Link to full-sized image" links below each graphic.
     	Requires baseurl above.  The default is "no".
 		-->
-    <asymptote links="yes"/>
+    <!--<asymptote links="no"/>-->
 
 		<!-- feedback Description
     	Feedback button, with a link to an email or form.  @href is
@@ -477,5 +469,4 @@
           task-reveal="all"
         />
 	-->
-
 </publication>

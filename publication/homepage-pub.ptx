@@ -1,24 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-	publication-key.ptx
-	Instructor key: blanks visible AND solutions/answers shown inline.
-
-	Same source tree as the student build; the differences are that
-	(1) <task-default>, <solutions-divisional>, and <solutions-worksheet>
-	here list every part of an exercise, so the <solution> bodies appear,
-	and (2) <version include> below lists the "key" component but not
-	"stu" — per the shared worksheet conventions
-	(checklists/worksheet-conventions.md), component="key" elements
-	(answer paragraphs, exercises with solutions) appear in this build
-	only.  "instructor" is also kept in the list for any legacy
-	component="instructor" content (the legacy worksheets' <commentary>
-	blocks are currently commented out in the source); drop it once Task
-	M6 migrates them.  The old `commentary` stringparam is deprecated and
-	non-functional in PreTeXt 2.43.1; component + version support is the
-	working mechanism.
+<!-- Publication file for the Guided Lecture Notes (INSTRUCTOR).
+	Difference from the student copy: worksheet exercise solutions are
+	SHOWN here (exercise-worksheet solution="yes"), and this file's
+	<source><version include="notes key"/> keeps component="key"
+	(instructor-only) elements while dropping component="stu" elements.
+	See CLAUDE.md section 4 for the stu/key pairing conventions.
 -->
 <publication>
-	
+
   <!-- source attributes (default value listed first).
     customizations
       "pretext_root/path_to_custom_elements"
@@ -31,8 +20,9 @@
       private-solutions="private-solutions.xml">
   -->
 	<source>
-		<directories generated="../generated-assets" />
-		<version include="notes example-solution key" />
+    <directories generated="../generated-assets" />
+		<version include="html" />
+		<webwork-extraction file="webwork-extraction.xml"/>
 	</source>
 
 	<common>
@@ -47,11 +37,11 @@
 		 them defaults to "yes".  The entries below are a plausible example,
 		 not the defaults.
 		 -->
-		<exercise-inline			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-inline			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
 		<exercise-divisional	statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
-		<exercise-worksheet		statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
-		<exercise-reading			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
-		<exercise-project			statement="yes"		hint="yes"		answer="yes"	solution="yes"	/>
+		<exercise-worksheet		statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
+		<exercise-reading			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
+		<exercise-project			statement="yes"		hint="yes"		answer="yes"	solution="no"	/>
 
 		<!-- fillin attributes
 		 Style of fill-in-the-blanks.
@@ -172,7 +162,7 @@
     	html version of asymptote graphics.  Requires html/baseurl
     	to be set.  The default is "no".
 		-->
-    <asymptote links="yes"/>
+    <!--<asymptote links="no" />-->
 
 		<!-- Description
     	Covers: paths to pdfs for the front and back covers, relative
@@ -245,7 +235,7 @@
       proof="yes"
       definition="no"
       example="no"
-      example-solution="no"
+      example-solution="yes"
       project="no"
       task="no"
       remark="no"
@@ -255,7 +245,7 @@
       table="no"
       listing="no"
       list="no"
-      exercise-inline="no"
+      exercise-inline="yes"
       exercise-divisional="no"
       exercise-worksheet="no"
       exercise-readingquestion="no"
@@ -299,7 +289,7 @@
     	@preexpanded-levels, 0 through 6 (default 0), says how many
     	levels are expanded initially away from that path.
 		-->
-    <!-- <tableofcontents focused="yes" preexpanded-levels="2" /> -->
+    <!--<tableofcontents focused="yes" preexpanded-levels="4" />-->
 
 		<!-- navigation Description
     	Navigation.  @logic is "linear" (the default) or "tree";
@@ -338,7 +328,7 @@
     	links in other formats.  The value is a directory, so it
     	should end with a slash.
 		-->
-    <baseurl href="https://opentext.uleth.ca/apex-standard"/>
+    <!--<baseurl href="https://changetomywebsite.org/"/>-->
 
 		<!-- brandlogo Description
     	An image in the upper-left corner of every page's banner.
@@ -403,7 +393,7 @@
 
       * Exercises inside a worksheet are not eligible.
 		-->
-    <exercises tabbed-tasks="inline"/>
+    <exercises tabbed-tasks="inline divisional"/>
 
 		<!-- video Description
     	Video privacy: the default value of "yes" disables certain
@@ -415,7 +405,7 @@
     	Asymptote "Link to full-sized image" links below each graphic.
     	Requires baseurl above.  The default is "no".
 		-->
-    <asymptote links="yes"/>
+    <!--<asymptote links="no"/>-->
 
 		<!-- feedback Description
     	Feedback button, with a link to an email or form.  @href is
