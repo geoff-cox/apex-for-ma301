@@ -139,20 +139,20 @@ from **titled `<assemblage>` boards, each followed by an `<exercise>`**.
   `<latex-image-preamble>`** — PreTeXt supplies its own, and a second one
   fails every latex-image in the project.
 
-**Legacy worksheets.** The four oldest worksheets
+**Legacy worksheets — migration complete.** The four oldest worksheets
 (`ws-function-notation.ptx`, `ws-vectors.ptx`, `ws-dot-product.ptx`,
-`ws-cross-product.ptx`) have been refactored to the house format above,
-but they are **not yet fully migrated to the shared conventions**: their
-answer-key `<commentary>` blocks are still COMMENTED OUT in the source
-(they were disabled when the old `commentary` stringparam stopped
-working), so today only their `<solution>`s split between the builds and
-the reading-check answer keys are missing from the instructor copy. Do
-NOT write new `<commentary>` elements. Task M6 finishes the job — each
-commented-out block holds the answer text to recover into a
-`<p component="stu">` / `<p component="key">` pair. For the target
-pattern, `source/worksheets/ws-review-triple-integrals.ptx` already does
-it correctly in this repo; MA 311's `source/notes/ws-what-is-a-de.ptx`
-in `geoff-cox/diff-eqs-course` is the cross-repo reference.
+`ws-cross-product.ptx`) follow the house format above AND the shared
+conventions. Task M6 finished the job: every commented-out
+`<commentary>` answer block became a
+`<p component="stu">` / `<p component="key">` pair, so the reading-check
+answers now reach the instructor copy instead of neither build. **No
+`<commentary>` element remains anywhere in `source/`, live or commented
+out, and none may be added** — the element is dead in this repo, not
+merely legacy. Every worksheet is now a model for the split; for the
+canonical shape see any of the four, or
+`source/worksheets/ws-review-triple-integrals.ptx`. MA 311's
+`source/notes/ws-what-is-a-de.ptx` in `geoff-cox/diff-eqs-course`
+remains the cross-repo reference.
 
 ## 4. Verification gates (mandatory before every PR)
 
@@ -237,9 +237,10 @@ from it is prohibited.
   text from the coursebook front matter. The adaptation must stay
   properly attributed.
 - Putting answers inside `<fillin>`; using `<example>` where the answer
-  must hide; writing new `<commentary>` elements (legacy-only, pending
-  Task M6 migration); a `component="stu"` element without its mirrored
-  `component="key"` partner (or vice versa); `<title>` on `<page>`;
+  must hide; writing `<commentary>` elements (none remain in
+  `source/`; Task M6 removed the last of them); a `component="stu"`
+  element without its mirrored `component="key"` partner (or vice
+  versa); `<title>` on `<page>`;
   `<me>`/`<men>` in new worksheets.
 - Roman-numeral `<alert>` section headers, `<definition>`/`<theorem>`
   wrappers, or `\fillin[N]` in a worksheet — see the house format in
