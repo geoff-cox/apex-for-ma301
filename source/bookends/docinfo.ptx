@@ -160,10 +160,18 @@
     % oscarlevin/pretext-full image does not ship it, so loading it aborted
     % EVERY latex-image in the project with "File `tkz-euclide.sty' not found".
 
-    \usetikzlibrary{backgrounds,animations,tikzmark,calc,bending,3d}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
-    \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
-    \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
+    <!-- Load only what this stream's figures actually use. A tikz library
+         missing from the build image aborts EVERY latex-image in the
+         project, exactly as a missing package does, and the image does
+         not ship tikzmark:
+           ! Package tikz Error: I did not find the tikz library 'tikzmark'.
+         Fifteen tikz libraries and three pgfplots libraries were loaded
+         here; this stream's 28 figures use two of them. arrows.meta is
+         kept because the pgfplotsset styles below name its arrow tips
+         ({Kite}, {Circle}, {Bracket}). Both survivors are pgf 3.0 core, so
+         they are present wherever pgf is. Re-add a library when a figure
+         needs one, and check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
 
     \definecolor{magenta}{rgb}{0.79216,0.12156,0.48236} 
     \colorlet{firstcolor}{blue}
