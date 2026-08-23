@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <!--
 	ws-dot-product.ptx
 	Worksheet 1.3: The Dot Product.
@@ -42,721 +43,786 @@
 	and did not show these as vectors in space.
 -->
 <worksheet xml:id="ws-dot-product">
-	<title>The Dot Product</title>
+  <title>The Dot Product</title>
 
-	<objectives>
-		<ul>
-			<li>Compute the dot product of two vectors two different
-				ways and recognize that the result is a scalar.</li>
-			<li>Use <m>\va \cdot \vb = \norm{\va}\,\norm{\vb}\cos\theta</m>
-				to find the angle between vectors and to test for
-				orthogonality.</li>
-			<li>Compute scalar and vector projections of one vector
-				onto another.</li>
-			<li>State and use the algebraic properties of the dot
-				product and the triangle and Cauchy-Schwarz
-				inequalities.</li>
-			<li>Apply the dot product to compute the work done by a
-				constant force.</li>
-		</ul>
-	</objectives>
+  <objectives>
+    <ul>
+      <li>
+        Compute the dot product of two vectors two different ways and recognize
+        that the result is a scalar.
+      </li>
 
-	<!-- ==== Page 1: Definition (geometric and component forms) ==== -->
-	<page>
+      <li>
+        Use <m>\va \cdot \vb = \norm{\va}\,\norm{\vb}\cos\theta</m> to find the
+        angle between vectors and to test for orthogonality.
+      </li>
 
-		<assemblage xml:id="block-dot-product">
-			<title>Definition of the Dot Product</title>
+      <li>Compute scalar and vector projections of one vector onto another.</li>
+      <li>
+        State and use the algebraic properties of the dot product and the
+        triangle and Cauchy-Schwarz inequalities.
+      </li>
 
-			<p component="stu">
-				The <term>dot product</term> (Vector Operation #2) is our
-				first way to <em>multiply</em> two vectors.  Unlike vector
-				addition, it combines two vectors into a single number.
-				Let <m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>.  Geometrically,
-				<md>
-					\va \cdot \vb = <fillin characters="16"/>
-				</md>
-				where <m>\theta</m> is the angle between <m>\va</m> and
-				<m>\vb</m>.  An easier way to compute the dot product of
-				two known vectors is to use components:
-				<md>
-					\va \cdot \vb
+      <li>
+        Apply the dot product to compute the work done by a constant force.
+      </li>
+    </ul>
+  </objectives>
+  <!-- ==== Page 1: Definition (geometric and component forms) ==== -->
+  <page>
+    <assemblage xml:id="block-dot-product">
+      <title>Definition of the Dot Product</title>
+
+      <p component="stu">
+        The <term>dot product</term> (Vector Operation #2) is our first way to
+        <em>multiply</em> two vectors.
+        Unlike vector addition, it combines two vectors into a single number.
+        Let <m>\va = [a_1, a_2, a_3]</m> and <m>\vb = [b_1, b_2, b_3]</m>.
+        Geometrically,
+        <md>
+          \va \cdot \vb =
+          <fillin characters="16"/>
+        </md>
+        where <m>\theta</m> is the angle between <m>\va</m> and <m>\vb</m>.
+        An easier way to compute the dot product of two known vectors is to use
+        components:
+        <md>
+          \va \cdot \vb
 					= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
-					= <fillin characters="24"/>
-				</md>
-			</p>
-			<p component="key">
-				The <term>dot product</term> (Vector Operation #2) is our
-				first way to <em>multiply</em> two vectors.  Unlike vector
-				addition, it combines two vectors into a single number.
-				Let <m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>.  Geometrically,
-				<md>
-					\va \cdot \vb
+					=
+          <fillin characters="24"/>
+        </md>
+      </p>
+
+      <p component="key">
+        The <term>dot product</term> (Vector Operation #2) is our first way to
+        <em>multiply</em> two vectors.
+        Unlike vector addition, it combines two vectors into a single number.
+        Let <m>\va = [a_1, a_2, a_3]</m> and <m>\vb = [b_1, b_2, b_3]</m>.
+        Geometrically,
+        <md>
+          \va \cdot \vb
 					= \underline{\norm{\va}\,\norm{\vb}\cos\theta}
-				</md>
-				where <m>\theta</m> is the angle between <m>\va</m> and
-				<m>\vb</m>.  An easier way to compute the dot product of
-				two known vectors is to use components:
-				<md>
-					\va \cdot \vb
+        </md>
+        where <m>\theta</m> is the angle between <m>\va</m> and <m>\vb</m>.
+        An easier way to compute the dot product of two known vectors is to use
+        components:
+        <md>
+          \va \cdot \vb
 					= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
 					= \underline{a_1 b_1 + a_2 b_2 + a_3 b_3}
-				</md>
-			</p>
-		</assemblage>
+        </md>
+      </p>
+    </assemblage>
 
-		<p component="stu">
-			<alert>Note:</alert>
-			Both formulas produce the same single real number, so for
-			<m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m>
-			lives in <fillin characters="6"/><nbsp/>and is a
-			<fillin characters="8"/><nbsp/>rather than a vector.  (For
-			this reason the dot product is also called the
-			<term>scalar product</term>.)
-		</p>
-		<p component="key">
-			<alert>Note:</alert>
-			Both formulas produce the same single real number, so for
-			<m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m>
-			lives in <m>\underline{\R}</m> and is a
-			<m>\underline{\textbf{scalar}}</m> rather than a vector.  (For
-			this reason the dot product is also called the
-			<term>scalar product</term>.)
-		</p>
+    <p component="stu">
+      <alert>Note:</alert> Both formulas produce the same single real number, so
+      for <m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m> lives in
+      <fillin characters="6"/> <nbsp/> and is a <fillin characters="8"/> <nbsp/>
+      rather than a vector.
+      (For this reason the dot product is also called the
+      <term>scalar product</term>.)
+    </p>
 
-		<exercise xml:id="ex-dp-compute">
-			<introduction>
-				<p>
-					Compute each dot product.  Check that every answer is
-					a single number.
-				</p>
-			</introduction>
+    <p component="key">
+      <alert>Note:</alert> Both formulas produce the same single real number, so
+      for <m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m> lives in
+      <m>\underline{\R}</m> and is a <m>\underline{\textbf{scalar}}</m> rather
+      than a vector.
+      (For this reason the dot product is also called the
+      <term>scalar product</term>.)
+    </p>
 
-			<task xml:id="task-dp-a" workspace="1in">
-				<statement>
-					<p>
-						<m>\va = [1, 2, 3]</m>; <m>\vb = [-2, 0, 5]</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						Using the component formula,
-						<md>
-							<mrow>
-								\va \cdot \vb
-								\amp = (1)(-2) + (2)(0) + (3)(5) </mrow>
-							<mrow>
-								\amp = -2 + 0 + 15 = 13.		  </mrow>
-						</md>
-					</p>
-				</solution>
-			</task>
-
-			<task xml:id="task-dp-b" workspace="1in">
-				<statement>
-					<p>
-						<m>\va = [3, -1, 2]</m>; <m>\vb = [4, 5, 1]</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\va \cdot \vb = (3)(4) + (-1)(5) + (2)(1)
-						= 12 - 5 + 2 = 9</m>.
-					</p>
-				</solution>
-			</task>
-
-			<task xml:id="task-dp-c" workspace="1in">
-				<statement>
-					<p>
-						<m>\vu = 2\vi - \vj + 3\vk</m>;
-						<m>\vv = \vi + 4\vj - \vk</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\vu \cdot \vv = (2)(1) + (-1)(4) + (3)(-1)
-						= 2 - 4 - 3 = -5</m>.
-					</p>
-				</solution>
-			</task>
-		</exercise>
-	</page>
-
-	<!-- ==== Page 2: Geometric interpretation, angle, orthogonality ==== -->
-	<page>
-
-		<assemblage xml:id="block-dp-angle">
-			<title>The Angle Between Two Vectors</title>
-
-			<p component="stu">
-				Solving the geometric formula for <m>\cos\theta</m> turns
-				the dot product into an angle-measuring tool:
-				<md>
-					\cos\theta = <fillin characters="20"/>
-				</md>
-				Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are
-				positive, the <em>sign</em> of <m>\va \cdot \vb</m> alone
-				already tells you the kind of angle: a positive dot
-				product means an <fillin characters="6"/><nbsp/>angle, a
-				negative one means an <fillin characters="7"/><nbsp/>angle,
-				and a zero dot product means a
-				<fillin characters="5"/><nbsp/>angle.
-			</p>
-			<p component="key">
-				Solving the geometric formula for <m>\cos\theta</m> turns
-				the dot product into an angle-measuring tool:
-				<md>
-					\cos\theta
-					= \underline{\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}}
-				</md>
-				Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are
-				positive, the <em>sign</em> of <m>\va \cdot \vb</m> alone
-				already tells you the kind of angle: a positive dot
-				product means an <m>\underline{\textbf{acute}}</m> angle, a
-				negative one means an <m>\underline{\textbf{obtuse}}</m>
-				angle, and a zero dot product means a
-				<m>\underline{\textbf{right}}</m> angle.
-			</p>
-		</assemblage>
-
-		<figure xml:id="fig-dp-interpretation">
-			<caption>The dot product as
-				<m>(\text{component of } \va \text{ along } \vb)
-				\times (\text{length of } \vb)</m>.</caption>
-			<image width="55%">
-				<shortdescription>Two vectors a and b drawn in three-dimensional space from the origin with the angle theta between them. A perpendicular dropped from the tip of a meets the line through b, cutting off the segment of length the norm of a times cosine theta, which is the component of a along b.</shortdescription>
-				<latex-image>
-	\begin{tikzpicture}[scale=1.6,>=stealth,
-		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
-	\coordinate (O) at (0,0,0);
-	\coordinate (A) at (0.6,1.0,1.9);
-	\coordinate (B) at (0.5,2.6,0.2);
-	\coordinate (F) at (0.233,1.210,0.093);
-	% coordinate frame, kept faint: these are vectors in space
-	\draw[->,gray!55] (0,0,0) -- (1.7,0,0) node[anchor=north east,black,font=\footnotesize] {$x$};
-	\draw[->,gray!55] (0,0,0) -- (0,3.0,0) node[anchor=west,black,font=\footnotesize] {$y$};
-	\draw[->,gray!55] (0,0,0) -- (0,0,2.3) node[anchor=south,black,font=\footnotesize] {$z$};
-	% the two vectors
-	\draw[very thick,blue,->] (O) -- (B) node[anchor=north west,blue] {$\vb$};
-	\draw[very thick,red,->] (O) -- (A) node[anchor=south east,red] {$\va$};
-	% drop a perpendicular from the tip of a onto the line through b
-	\draw[dashed,gray] (A) -- (F);
-	\draw[gray] (0.261,1.357,0.104) -- (0.291,1.340,0.250) -- (0.262,1.193,0.239);
-	% the component of a along b
-	\draw[very thick,teal] (O) -- (F);
-	\node[teal,anchor=north,font=\footnotesize] at (0.55,0.62,0.02)
-		{$\norm{\va}\cos\theta$};
-	\draw[thick,orange,smooth] plot coordinates
-		{(0.117,0.607,0.047) (0.143,0.572,0.192) (0.161,0.502,0.326)
-		 (0.169,0.402,0.441) (0.167,0.278,0.528)};
-	\node[orange] at (0.20,0.60,0.45) {$\theta$};
-	\fill (O) circle (1.2pt);
-	\end{tikzpicture}
-				</latex-image>
-			</image>
-		</figure>
-
-		<assemblage xml:id="thm-orthogonal">
-			<title>Orthogonality Test</title>
-
-			<p component="stu">
-				Let <m>\va</m> and <m>\vb</m> be nonzero vectors.  Then
-				<m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
-				(perpendicular) if and only if
-				<md>
-					\va \cdot \vb = <fillin characters="4"/>
-				</md>
-			</p>
-			<p component="key">
-				Let <m>\va</m> and <m>\vb</m> be nonzero vectors.  Then
-				<m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
-				(perpendicular) if and only if
-				<md>
-					\va \cdot \vb = \underline{0}
-				</md>
-			</p>
-		</assemblage>
-
-		<exercise xml:id="ex-dp-angle" workspace="1.5in">
-			<statement>
-				<p>
-					Find the angle between <m>\va = [1, 0, 1]</m> and
-					<m>\vb = [0, 1, 1]</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+    <exercise xml:id="ex-dp-compute">
+      <introduction>
+        <p>
+          Let 
 					<md>
-						<mrow>
+						<mrow>\va = [1, 2, 3],\quad \vb = [-2, 0, 5],\quad \vr = [3, -1, 2],\quad \vs = [4, 5, 1]</mrow>,
+						<mrow>\vu = 2\vi - \vj + 3\vk, \quad\text{and}\quad \vv = \vi + 4\vj - \vk</mrow>
+					</md>.
+        </p>
+				<p>
+					Compute the following.
+				</p>
+      </introduction>
+
+      <task xml:id="task-dp-a">
+        <statement>
+          <p component="stu" workspace="1in"><m>\va \cdot \vb =</m></p>
+          <p component="key">
+            <m>\va \cdot \vb = (1)(-2) + (2)(0) + (3)(5) = -2 + 0 + 15 = 13.</m>
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="task-dp-b">
+        <statement>
+          <p component="stu" workspace="1in"><m>\vr \cdot \vs =</m></p>
+          <p component="key">
+            <m>\vr \cdot \vs = (3)(4) + (-1)(5) + (2)(1) = 12 - 5 + 2 = 9</m>.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="task-dp-c" workspace="1in">
+        <statement>
+          <p component="stu" workspace="1in"><m>\vu \cdot \vv =</m></p>
+          <p component="key">
+            <m>\vu \cdot \vv = (2)(1) + (-1)(4) + (3)(-1) = 2 - 4 - 3 = -5</m>.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+  <!-- ==== Page 2: Geometric interpretation, angle, orthogonality ==== -->
+  <page>
+    <assemblage xml:id="block-dp-angle">
+      <title>The Angle Between Two Vectors</title>
+
+      <p component="stu">
+        Solving the geometric formula for <m>\cos\theta</m> turns the dot
+        product into an angle-measuring tool:
+        <md>
+          \cos\theta =
+          <fillin characters="20"/>
+        </md>
+        Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are positive, the
+        <em>sign</em> of <m>\va \cdot \vb</m> alone already tells you the kind
+        of angle: a positive dot product means an <fillin characters="6"/>
+        <nbsp/> angle, a negative one means an <fillin characters="7"/> <nbsp/>
+        angle, and a zero dot product means a <fillin characters="5"/> <nbsp/>
+        angle.
+      </p>
+
+      <p component="key">
+        Solving the geometric formula for <m>\cos\theta</m> turns the dot
+        product into an angle-measuring tool:
+        <md>
+          \cos\theta
+					= \underline{\dfrac{\va \cdot \vb}{\norm{\va}\,\norm{\vb}}}
+        </md>
+        Because <m>\norm{\va}</m> and <m>\norm{\vb}</m> are positive, the
+        <em>sign</em> of <m>\va \cdot \vb</m> alone already tells you the kind
+        of angle: a positive dot product means an
+        <m>\underline{\textbf{acute}}</m> angle, a negative one means an
+        <m>\underline{\textbf{obtuse}}</m> angle, and a zero dot product means a
+        <m>\underline{\textbf{right}}</m> angle.
+      </p>
+    </assemblage>
+
+    <figure xml:id="fig-dp-interpretation">
+      <caption>
+        The dot product as
+        <m>(\text{component of } \va \text{ along } \vb)
+				\times (\text{length of } \vb)</m>.
+      </caption>
+
+      <image width="65%">
+        <shortdescription>
+          Two vectors a and b drawn in three-dimensional space from the origin
+          with the angle theta between them.
+          A perpendicular dropped from the tip of a meets the line through b,
+          cutting off the segment of length the norm of a times cosine theta,
+          which is the component of a along b.
+        </shortdescription>
+        <latex-image>
+					\begin{tikzpicture}[
+						scale=1.6,
+						&gt;=stealth,
+						x={(-0.72cm,-0.42cm)},
+						y={(1cm,-0.28cm)},
+						z={(0cm,1cm)}
+					]
+						\coordinate (O) at (0,0,0);
+						\coordinate (A) at (0.6,1.0,1.9);
+						\coordinate (B) at (0.8,1.6,0);
+						\coordinate (F) at (0.4472,0.8944,0);
+						% coordinate frame, kept faint: these are vectors in space
+						\draw[-&gt;,gray!55] (0,0,0) -- (1.7,0,0) node[anchor=north east,black,font=\footnotesize] {$x$};
+						\draw[-&gt;,gray!55] (0,0,0) -- (0,2.4,0) node[anchor=west,black,font=\footnotesize] {$y$};
+						\draw[-&gt;,gray!55] (0,0,0) -- (0,0,1.8) node[anchor=south,black,font=\footnotesize] {$z$};
+						% the two vectors
+						\draw[very thick,blue,-&gt;] (O) -- (B) node[anchor=north west,blue] {$\vb$};
+						\draw[very thick,red,-&gt;] (O) -- (A) node[anchor=south east,red] {$\va$};
+						% drop a perpendicular from the tip of a onto the line through b
+						\draw[dashed,gray] (A) -- (F);
+						\draw[gray] (0.45,0.90,0.2) -- (0.55,1.10,0.2) -- (0.55,1.10,0);
+						% the component of a along b
+						\draw[very thick,teal] (O) -- (F);
+						\node[teal,anchor=north,font=\footnotesize,rotate=-42] at (0.25,0.45,0.02)
+							{$\norm{\va}\cos\theta$};
+						\draw[thick,orange,smooth] plot coordinates
+							{
+								(0.20,0.40,0.00)
+								(0.20,0.40,0.15)
+								(0.19,0.38,0.30)
+								(0.18,0.36,0.45)
+								(0.16,0.32,0.60)
+							};
+						\node[orange] at (0.10,0.42,0.3) {$\theta$};
+						\fill (O) circle (1.2pt);
+					\end{tikzpicture}
+        </latex-image>
+      </image>
+    </figure>
+
+    <assemblage xml:id="thm-orthogonal">
+      <title>Orthogonality Test</title>
+
+      <p component="stu">
+        Let <m>\va</m> and <m>\vb</m> be nonzero vectors.
+        Then <m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
+        (perpendicular) if and only if
+        <md>
+          \va \cdot \vb =
+          <fillin characters="4"/>
+        </md>
+      </p>
+
+      <p component="key">
+        Let <m>\va</m> and <m>\vb</m> be nonzero vectors.
+        Then <m>\va</m> and <m>\vb</m> are <term>orthogonal</term>
+        (perpendicular) if and only if
+        <md>
+          \va \cdot \vb = \underline{0}
+        </md>
+      </p>
+    </assemblage>
+
+    <exercise xml:id="ex-dp-angle">
+      <statement>
+        <p workspace="1.5in" component="stu">
+          Find the angle between <m>\va = [1, 0, 1]</m> and
+          <m>\vb = [0, 1, 1]</m>.
+        </p>
+        <p component="key">
+          <md>
+            <mrow>
 							\cos\theta
 							\amp = \frac{\va \cdot \vb}
 										{\norm{\va}\,\norm{\vb}}
 								 = \frac{0 + 0 + 1}
 										{\sqrt{2}\,\sqrt{2}}	</mrow>
-						<mrow>
+            <mrow>
 							\amp = \frac{1}{2}.				  </mrow>
-					</md>
-					So <m>\theta = \dfrac{\pi}{3}</m>; the vectors are
-					sixty degrees apart.
-				</p>
-			</solution>
-		</exercise>
+          </md>
+          So <m>\theta = \dfrac{\pi}{3}</m>; the vectors are sixty degrees
+          apart.
+        </p>
+      </statement>
+    </exercise>
 
-		<exercise xml:id="exer-dp-ortho">
-			<introduction>
-				<p>
-					Use the orthogonality test.
-				</p>
-			</introduction>
+    <exercise xml:id="exer-dp-ortho">
+      <introduction>
+        <p>
+          Use the orthogonality test.
+        </p>
+      </introduction>
 
-			<task xml:id="task-ortho-a" workspace="1in">
-				<statement>
-					<p>
-						Are <m>\va = [1, 2, -1]</m> and
-						<m>\vb = [3, -1, 1]</m> orthogonal?
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes; the
-						two vectors meet at a right angle.
-					</p>
-				</solution>
-			</task>
+      <task xml:id="task-ortho-a" workspace="1in">
+        <statement>
+          <p workspace="1in" component="stu">
+            Are <m>\va = [1, 2, -1]</m> and <m>\vb = [3, -1, 1]</m> orthogonal?
+          </p>
+          <p component="key">
+            <m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes; the two vectors meet
+            at a right angle.
+          </p>
+        </statement>
+      </task>
 
-			<task xml:id="task-ortho-b" workspace="1in">
-				<statement>
-					<p>
-						Find a value of <m>c</m> for which
-						<m>[2, c, -3]</m> and <m>[4, 1, c]</m> are
-						orthogonal.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						Set the dot product to zero:
-						<m>8 + c - 3c = 0</m>, i.e.
-						<m>8 - 2c = 0</m>, so <m>c = 4</m>.
-					</p>
-				</solution>
-			</task>
-		</exercise>
-	</page>
+      <task xml:id="task-ortho-b" workspace="1in">
+        <statement>
+          <p workspace="1in" component="stu">
+            Find a value of <m>c</m> for which <m>[2, c, -3]</m> and
+            <m>[4, 1, c]</m> are orthogonal.
+          </p>
+          <p component="key">
+            Set the dot product to zero: <m>8 + c - 3c = 0</m>, i.e.
+            <m>8 - 2c = 0</m>, so <m>c = 4</m>.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+  <!-- ==== Page 3: Projections (enrichment) ==== -->
+  <page>
+    <assemblage xml:id="block-dp-projections">
+      <title>Scalar and Vector Projections</title>
 
-	<!-- ==== Page 3: Projections (enrichment) ==== -->
-	<page>
+      <p>
+        The geometric picture above measures <q>how much</q> of one vector
+        points along another; the length of the shadow <m>\va</m> casts on the
+        line through <m>\vb</m>.
+        That length is the <term>scalar projection</term> of <m>\va</m> onto
+        <m>\vb</m>:
+      </p>
 
-		<assemblage xml:id="block-dp-projections">
-			<title>Scalar and Vector Projections</title>
+      <p component="stu">
+        <md>
+          \comp_{\vb} \va = \norm{\va}\cos\theta
+					=
+          <fillin characters="14"/>
+        </md>
+        and stretching the unit vector <m>\vb / \norm{\vb}</m> to that length
+        gives the <term>vector projection</term> of <m>\va</m> onto <m>\vb</m>,
+        <md>
+          \operatorname{proj}_{\vb} \va
+					=
+          <fillin characters="20"/>
+        </md>
+      </p>
 
-			<p>
-				The geometric picture above measures <q>how much</q> of one
-				vector points along another; the length of the shadow
-				<m>\va</m> casts on the line through <m>\vb</m>.  That
-				length is the <term>scalar projection</term> of <m>\va</m>
-				onto <m>\vb</m>:
-			</p>
-			<p component="stu">
-				<md>
-					\comp_{\vb} \va = \norm{\va}\cos\theta
-					= <fillin characters="14"/>
-				</md>
-				and stretching the unit vector
-				<m>\vb / \norm{\vb}</m> to that length gives the
-				<term>vector projection</term> of <m>\va</m> onto
-				<m>\vb</m>,
-				<md>
-					\operatorname{proj}_{\vb} \va
-					= <fillin characters="20"/>
-				</md>
-			</p>
-			<p component="key">
-				<md>
-					\comp_{\vb} \va = \norm{\va}\cos\theta
+      <p component="key">
+        <md>
+          \comp_{\vb} \va = \norm{\va}\cos\theta
 					= \underline{\dfrac{\va \cdot \vb}{\norm{\vb}}}
-				</md>
-				and stretching the unit vector
-				<m>\vb / \norm{\vb}</m> to that length gives the
-				<term>vector projection</term> of <m>\va</m> onto
-				<m>\vb</m>,
-				<md>
-					\operatorname{proj}_{\vb} \va
+        </md>
+        and stretching the unit vector <m>\vb / \norm{\vb}</m> to that length
+        gives the <term>vector projection</term> of <m>\va</m> onto <m>\vb</m>,
+        <md>
+          \operatorname{proj}_{\vb} \va
 					= \underline{\left(\dfrac{\va \cdot \vb}{\norm{\vb}^2}\right)\vb}
-				</md>
-			</p>
-		</assemblage>
+        </md>
+      </p>
+    </assemblage>
 
-		<exercise xml:id="ex-dp-proj" workspace="2in">
-			<statement>
-				<p>
-					Find <m>\comp_{\vb}\va</m> and
-					<m>\operatorname{proj}_{\vb}\va</m> for
-					<m>\va = [3, 4, 0]</m> and <m>\vb = [2, 0, 0]</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
-					Here <m>\va \cdot \vb = 6</m> and
-					<m>\norm{\vb} = 2</m>, so
-					<md>
-						<mrow>
+    <exercise xml:id="ex-dp-proj" workspace="2in">
+      <statement>
+        <p workspace="2in" component="stu">
+          Find <m>\comp_{\vb}\va</m> and <m>\operatorname{proj}_{\vb}\va</m> for
+          <m>\va = [3, 4, 0]</m> and <m>\vb = [2, 0, 0]</m>.
+        </p>
+        <p component="key">
+          Here <m>\va \cdot \vb = 6</m> and <m>\norm{\vb} = 2</m>, so
+          <md>
+            <mrow>
 							\comp_{\vb}\va \amp = \frac{6}{2} = 3, </mrow>
-						<mrow>
+            <mrow>
 							\operatorname{proj}_{\vb}\va
 							\amp = \frac{6}{4}\,[2, 0, 0]
 								 = [3, 0, 0].					  </mrow>
-					</md>
-					The shadow of <m>\va</m> on the <m>x</m>-axis has
-					length <m>3</m>, exactly the first component of
-					<m>\va</m>; as expected, since <m>\vb</m>
-					points along the <m>x</m>-axis.
-				</p>
-			</solution>
-		</exercise>
-	</page>
+          </md>
+          The shadow of <m>\va</m> on the <m>x</m>-axis has length <m>3</m>,
+          exactly the first component of <m>\va</m>; as expected, since
+          <m>\vb</m> points along the <m>x</m>-axis.
+        </p>
+      </statement>
+    </exercise>
+  </page>
+  <!-- ==== Page 4: Properties and inequalities ==== -->
+  <page>
+    <assemblage xml:id="block-dp-properties">
+      <title>Properties of the Dot Product</title>
 
-	<!-- ==== Page 4: Properties and inequalities ==== -->
-	<page>
+      <p component="stu">
+        Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a scalar.
+        Fill in the blanks.
+        <ol marker="(a)">
+          <li>
+            Length: <m>\va \cdot \va = <fillin characters="8"/></m>,
+            equivalently <m>\norm{\va} = <fillin characters="10"/></m>.
+          </li>
 
-		<assemblage xml:id="block-dp-properties">
-			<title>Properties of the Dot Product</title>
+          <li>Commutative: <m>\va \cdot \vb = <fillin characters="8"/></m>.</li>
+          <li>
+            Distributive:
+            <m>(\va + \vb) \cdot \vc = <fillin characters="14"/></m>.
+          </li>
 
-			<p component="stu">
-				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
-				scalar.  Fill in the blanks.
-				<ul>
-					<li>
-						Length: <m>\va \cdot \va = <fillin characters="8"/></m>,
-						equivalently
-						<m>\norm{\va} = <fillin characters="10"/></m>.
-					</li>
-					<li>
-						Commutative:
-						<m>\va \cdot \vb = <fillin characters="8"/></m>.
-					</li>
-					<li>
-						Distributive:
-						<m>(\va + \vb) \cdot \vc = <fillin characters="14"/></m>.
-					</li>
-					<li>
-						Scalars factor out:
-						<m>k(\va \cdot \vb) = (k\va) \cdot \vb
+          <li>
+            Scalars factor out:
+            <m>k(\va \cdot \vb) = (k\va) \cdot \vb
 						= \va \cdot (k\vb)</m>.
-					</li>
-				</ul>
-			</p>
-			<p component="key">
-				Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a
-				scalar.
-				<ul>
-					<li>
-						Length:
-						<m>\va \cdot \va = \underline{\norm{\va}^2}</m>,
-						equivalently
-						<m>\norm{\va} = \underline{\sqrt{\va \cdot \va}}</m>.
-					</li>
-					<li>
-						Commutative:
-						<m>\va \cdot \vb = \underline{\vb \cdot \va}</m>.
-					</li>
-					<li>
-						Distributive:
-						<m>(\va + \vb) \cdot \vc
+          </li>
+        </ol>
+      </p>
+
+      <p component="key">
+        Let <m>\va, \vb, \vc \in \R^3</m> and let <m>k</m> be a scalar.
+        <ul>
+          <li>
+            Length: <m>\va \cdot \va = \underline{\norm{\va}^2}</m>,
+            equivalently <m>\norm{\va} = \underline{\sqrt{\va \cdot \va}}</m>.
+          </li>
+
+          <li>
+            Commutative: <m>\va \cdot \vb = \underline{\vb \cdot \va}</m>.
+          </li>
+
+          <li>
+            Distributive:
+            <m>(\va + \vb) \cdot \vc
 						= \underline{\va \cdot \vc + \vb \cdot \vc}</m>.
-					</li>
-					<li>
-						Scalars factor out:
-						<m>k(\va \cdot \vb) = (k\va) \cdot \vb
+          </li>
+
+          <li>
+            Scalars factor out:
+            <m>k(\va \cdot \vb) = (k\va) \cdot \vb
 						= \va \cdot (k\vb)</m>.
-					</li>
-				</ul>
-			</p>
+          </li>
+        </ul>
+      </p>
 
-			<p>
-				The very first property, <m>\va \cdot \va = \norm{\va}^2</m>,
-				is the same length idea from the previous worksheet written
-				in dot-product language; it is the bridge between the
-				two formulas for <m>\va \cdot \vb</m>.
-			</p>
-		</assemblage>
+      <p>
+        The very first property, <m>\va \cdot \va = \norm{\va}^2</m>, is the
+        same length idea from the previous worksheet written in dot-product
+        language; it is the bridge between the two formulas for
+        <m>\va \cdot \vb</m>.
+      </p>
+    </assemblage>
+    <exercise xml:id="ex-prove-protery-a" workspace="2in">
+      <statement>
+        <p>Prove property (a).</p>				
+        <p workspace="2in" component="stu"/>
+        <p component="key">
+					Start by writing out both sides of the equation in components:
+				</p>
+				<sidebyside widths="42% 16% 42%" valign="bottom">
+					<p>
+						<md>
+							<mrow>\va \cdot \va</mrow>
+							<mrow>[a_1, a_2, a_3] \cdot [a_1, a_2, a_3]</mrow>
+							<mrow>a_1^2 + a_2^2 + a_3^2</mrow>
+						</md>
+					</p>
+					<p>
+						<md>\leftarrow \;\text{equal}\; \rightarrow</md>
+					</p>
+					<p>
+						<md>
+							<mrow>\norm{\va}^2</mrow>
+							<mrow>\left(\sqrt{a_1^2 + a_2^2 + a_3^2}\right)^2</mrow>
+							<mrow>a_1^2 + a_2^2 + a_3^2</mrow>
+						</md>
+					</p>
+				</sidebyside>
+				<p>
+					Therefore, <m>\va \cdot \va = \norm{\va}^2</m>.
+        </p>
+      </statement>
+    </exercise>
 
-		<assemblage xml:id="block-dp-inequalities">
-			<title>Two Important Inequalities</title>
+    <assemblage xml:id="block-dp-inequalities">
+      <title>Two Important Inequalities</title>
 
-			<p component="stu">
-				<ul>
-					<li>
-						Triangle inequality:
-						<m>\norm{\va + \vb} \le <fillin characters="14"/></m>.
-					</li>
-					<li>
-						Cauchy-Schwarz inequality:
-						<m>\abs{\va \cdot \vb} \le <fillin characters="12"/></m>.
-					</li>
-				</ul>
-			</p>
-			<p component="key">
-				<ul>
-					<li>
-						Triangle inequality:
-						<m>\norm{\va + \vb}
+      <p component="stu">
+        <ol marker="(a)">
+          <li>
+            Cauchy-Schwarz inequality:
+            <m>\abs{\va \cdot \vb} \le <fillin characters="12"/></m>.
+          </li>
+
+          <li>
+            Triangle inequality:
+            <m>\norm{\va + \vb} \le <fillin characters="14"/></m>.
+          </li>
+        </ol>
+      </p>
+
+      <p component="key">
+        <ol marker="(a)">
+          <li>
+            Triangle inequality:
+            <m>\norm{\va + \vb}
 						\le \underline{\norm{\va} + \norm{\vb}}</m>.
-					</li>
-					<li>
-						Cauchy-Schwarz inequality:
-						<m>\abs{\va \cdot \vb}
+          </li>
+
+          <li>
+            Cauchy-Schwarz inequality:
+            <m>\abs{\va \cdot \vb}
 						\le \underline{\norm{\va}\,\norm{\vb}}</m>.
-					</li>
-				</ul>
-			</p>
+          </li>
+        </ol>
+      </p>
 
-			<p>
-				Cauchy-Schwarz is exactly the statement that
-				<m>\cos\theta = \dfrac{\va \cdot \vb}
-				{\norm{\va}\,\norm{\vb}}</m> never leaves the interval
-				<m>[-1, 1]</m>; so the angle formula always makes
-				sense.
-			</p>
-		</assemblage>
-
-		<!-- TODO(geoff): this exercise is new (not in the 2015 deck).  It exists
+      <p>
+        Cauchy-Schwarz is exactly the statement that
+        <m>\cos\theta = \dfrac{\va \cdot \vb}
+				{\norm{\va}\,\norm{\vb}}</m>
+        never leaves the interval <m>[-1, 1]</m>; so the angle formula always
+        makes sense.
+      </p>
+    </assemblage>
+    <!-- TODO(geoff): this exercise is new (not in the 2015 deck).  It exists
 		     so page 4 has an <exercise> to go with its two <assemblage>s, and it
 		     derives the triangle inequality from Cauchy-Schwarz.  Cut it if the
 		     page runs long in print. -->
-		<exercise xml:id="ex-dp-expand" workspace="2in">
-			<statement>
+    <exercise xml:id="ex-dp-expand" workspace="2in">
+			<introduction>
 				<p>
-					Use <m>\norm{\vv}^2 = \vv \cdot \vv</m> together with
-					the commutative and distributive properties to expand
-					<m>\norm{\va + \vb}^2</m> in terms of
-					<m>\norm{\va}</m>, <m>\norm{\vb}</m>, and
-					<m>\va \cdot \vb</m>.  Then explain why your answer
-					makes the triangle inequality look like the
-					Cauchy-Schwarz inequality in disguise.
+					The triangle inequality is a consequence of the Cauchy-Schwarz
+					inequality.
 				</p>
-			</statement>
-			<solution>
-				<p>
-					<md>
-						<mrow>
+			</introduction>
+			<task xml:id="task-dp-cauchy-schwarz">
+				<statement>
+					<p>
+						Prove the Cauchy-Schwarz inequality for vectors in <m>\R^3</m>.
+					</p>				
+					<p component="key">
+						Since
+						<md>
+							|\va \cdot \vb| = \norm{\va}\,\norm{\vb}\,|\cos\theta| 
+						</md>
+						and <m>|\cos\theta| \le 1</m>, the largest possible value of
+						<md>
+							|\va \cdot \vb| = \norm{\va}\,\norm{\vb}
+						</md>
+						which is exactly the Cauchy-Schwarz inequality.
+					</p>
+				</statement>
+			</task>
+			<task xml:id="task-dp-triangle-inequality">
+				<statement>
+					<p>
+						Prove the triangle inequality for vectors in <m>\R^3</m>.
+					</p>				
+					<p workspace="2in" component="stu">
+						Use <m>\norm{\vv}^2 = \vv \cdot \vv</m> together with the commutative
+						and distributive properties to expand <m>\norm{\va + \vb}^2</m> in
+						terms of <m>\norm{\va}</m>, <m>\norm{\vb}</m>, and
+						<m>\va \cdot \vb</m>.
+						Then explain why your answer makes the triangle inequality look like
+						the Cauchy-Schwarz inequality in disguise.
+					</p>
+					<p component="key">
+						<md>
+							<mrow>
+								\norm{\va + \vb}^2
+								\amp = (\va + \vb) \cdot (\va + \vb)	 </mrow>
+							<mrow>
+								\amp = \va \cdot \va + 2\,(\va \cdot \vb)
+									+ \vb \cdot \vb					</mrow>
+							<mrow>
+								\amp = \norm{\va}^2 + 2\,(\va \cdot \vb)
+									+ \norm{\vb}^2.					</mrow>
+						</md>
+						By Cauchy-Schwarz,
+						<m>\va \cdot \vb \le \abs{\va \cdot \vb}
+						\le \norm{\va}\,\norm{\vb}</m>,
+						so
+						<md>
 							\norm{\va + \vb}^2
-							\amp = (\va + \vb) \cdot (\va + \vb)	 </mrow>
-						<mrow>
-							\amp = \va \cdot \va + 2\,(\va \cdot \vb)
-								 + \vb \cdot \vb					</mrow>
-						<mrow>
-							\amp = \norm{\va}^2 + 2\,(\va \cdot \vb)
-								 + \norm{\vb}^2.					</mrow>
-					</md>
-					By Cauchy-Schwarz,
-					<m>\va \cdot \vb \le \abs{\va \cdot \vb}
-					\le \norm{\va}\,\norm{\vb}</m>, so
-					<md>
-						\norm{\va + \vb}^2
-						\le \norm{\va}^2 + 2\,\norm{\va}\,\norm{\vb}
-							+ \norm{\vb}^2
-						= \bigl(\norm{\va} + \norm{\vb}\bigr)^2,
-					</md>
-					and taking square roots of these non-negative
-					quantities gives the triangle inequality.
-				</p>
-			</solution>
-		</exercise>
-	</page>
+							\le \norm{\va}^2 + 2\,\norm{\va}\,\norm{\vb}
+								+ \norm{\vb}^2
+							= \bigl(\norm{\va} + \norm{\vb}\bigr)^2,
+						</md>
+						and taking square roots of these non-negative quantities gives the
+						triangle inequality.
+					</p>
+				</statement>
+			</task>
+    </exercise>
+  </page>
+  <!-- ==== Page 5: Application - work done by a constant force ==== -->
+  <page>
+    <assemblage xml:id="block-work-1d">
+      <title>Work in One Dimension</title>
 
-	<!-- ==== Page 5: Application - work done by a constant force ==== -->
-	<page>
-
-		<assemblage xml:id="block-work-1d">
-			<title>Work in One Dimension</title>
-
-			<p>
-				In its most basic, one-dimensional form, the
-				<term>work</term> done on an object is
-				<md>
-					\text{Work} = (\text{force on the object})
+      <p>
+        In its most basic, one-dimensional form, the <term>work</term> done on
+        an object is
+        <md>
+          \text{Work} = (\text{force on the object})
 					\times (\text{distance moved}).
-				</md>
-			</p>
-			<p component="stu">
-				This simple product assumes two things:
-				<ul>
-					<li>the force is <fillin characters="10"/><nbsp/>(it
-						does not change as the object moves), and</li>
-					<li>the force acts in the
-						<fillin characters="14"/><nbsp/>direction as the
-						motion.</li>
-				</ul>
-			</p>
-			<p component="key">
-				This simple product assumes two things:
-				<ul>
-					<li>the force is <m>\underline{\textbf{constant}}</m>
-						(it does not change as the object moves), and</li>
-					<li>the force acts in the
-						<m>\underline{\textbf{same}}</m> direction as the
-						motion.</li>
-				</ul>
-			</p>
-		</assemblage>
+        </md>
+      </p>
 
-		<p>
-			Now let <m>\vF</m> be a constant force pulling a wagon and
-			<m>\vr</m> the displacement of the wagon.  In general the
-			force is <em>not</em> aligned with the motion, so we must
-			decompose <m>\vF</m> to find how much of it actually acts
-			along the displacement.
-		</p>
+      <p component="stu">
+        This simple product assumes two things:
+        <ul>
+          <li>
+            the force is <fillin characters="10"/> <nbsp/> (it does not change
+            as the object moves), and
+          </li>
 
-		<figure xml:id="fig-dp-work">
-			<caption>A constant force <m>\vF</m> applied at an angle
-				<m>\theta</m> to the displacement <m>\vr</m>.  Only the
-				component of <m>\vF</m> along <m>\vr</m> does work.</caption>
-			<image width="60%">
-				<shortdescription>A crate on a horizontal ground plane in three dimensions. The displacement r runs along the ground; the force F is applied at an angle theta above it. A dashed line drops from the tip of F to the ground, marking the component of F along r, of length the norm of F times cosine theta.</shortdescription>
-				<latex-image>
-	\begin{tikzpicture}[scale=1.6,>=stealth,
-		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
-	\coordinate (O) at (0,0,0);
-	\coordinate (R) at (0.4,3.0,0);
-	\coordinate (FF) at (0.2,1.5,1.5);
-	\coordinate (P) at (0.2,1.5,0);
-	% the ground the crate is dragged along
-	\fill[gray!12] (-1.0,-0.6,0) -- (1.4,-0.6,0) -- (1.4,3.4,0) -- (-1.0,3.4,0) -- cycle;
-	\draw[gray!45] (-1.0,-0.6,0) -- (1.4,-0.6,0) -- (1.4,3.4,0) -- (-1.0,3.4,0) -- cycle;
-	% the crate: top and the two faces nearest the viewer
-	\fill[brown!22,draw=brown!70] (-0.18,-0.18,0.36) -- (0.18,-0.18,0.36)
-		-- (0.18,0.18,0.36) -- (-0.18,0.18,0.36) -- cycle;
-	\fill[brown!42,draw=brown!70] (0.18,-0.18,0) -- (0.18,0.18,0)
-		-- (0.18,0.18,0.36) -- (0.18,-0.18,0.36) -- cycle;
-	\fill[brown!32,draw=brown!70] (-0.18,0.18,0) -- (0.18,0.18,0)
-		-- (0.18,0.18,0.36) -- (-0.18,0.18,0.36) -- cycle;
-	% displacement along the ground
-	\draw[very thick,blue,->] (O) -- (R) node[anchor=north west,blue] {$\vr$};
-	% the applied force
-	\draw[very thick,red,->] (O) -- (FF) node[anchor=south west,red] {$\vF$};
-	% its component along the motion
-	\draw[dashed,gray] (FF) -- (P);
-	\draw[very thick,teal] (O) -- (P);
-	\node[teal,anchor=north,font=\footnotesize] at (0.62,0.78,0)
-		{$\norm{\vF}\cos\theta$};
-	% the angle between force and displacement
-	\draw[thick,orange,smooth] plot coordinates
-		{(0.093,0.694,0.000) (0.091,0.681,0.136) (0.086,0.642,0.266)
-		 (0.077,0.578,0.387) (0.066,0.493,0.493)};
-	\node[orange] at (0.10,0.72,0.42) {$\theta$};
-	\end{tikzpicture}
-				</latex-image>
-			</image>
-		</figure>
+          <li>
+            the force acts in the <fillin characters="14"/> <nbsp/> direction as
+            the motion.
+          </li>
+        </ul>
+      </p>
 
-		<assemblage xml:id="block-work-dot">
-			<title>Work as a Dot Product</title>
+      <p component="key">
+        This simple product assumes two things:
+        <ul>
+          <li>
+            the force is <m>\underline{\textbf{constant}}</m> (it does not
+            change as the object moves), and
+          </li>
 
-			<p>
-				The component of the force in the direction of motion is
-				<m>\norm{\vF}\cos\theta</m>, and the distance travelled is
-				<m>\norm{\vr}</m>.  Multiplying and recognizing the
-				geometric form of the dot product:
-			</p>
-			<p component="stu">
-				<md>
-					\text{Work}
+          <li>
+            the force acts in the <m>\underline{\textbf{same}}</m> direction as
+            the motion.
+          </li>
+        </ul>
+      </p>
+    </assemblage>
+
+    <p>
+      Now let <m>\vF</m> be a constant force pulling a wagon and <m>\vr</m> the
+      displacement of the wagon.
+      In general the force is <em>not</em> aligned with the motion, so we must
+      decompose <m>\vF</m> to find how much of it actually acts along the
+      displacement.
+    </p>
+
+    <figure xml:id="fig-dp-work">
+      <caption>
+        A constant force <m>\vF</m> applied at an angle <m>\theta</m> to the
+        displacement <m>\vr</m>.
+        Only the component of <m>\vF</m> along <m>\vr</m> does work.
+      </caption>
+
+      <image width="70%">
+        <shortdescription>
+          A crate on a horizontal ground plane in three dimensions.
+          The displacement r runs along the ground; the force F is applied at an
+          angle theta above it.
+          A dashed line drops from the tip of F to the ground, marking the
+          component of F along r, of length the norm of F times cosine theta.
+        </shortdescription>
+        <latex-image>
+					\begin{tikzpicture}[scale=1.6,&gt;=stealth,
+						x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
+					\coordinate (O) at (0,0,0);
+					\coordinate (OM) at (0,0,0.18);
+					\coordinate (R) at (0,2.4,0.18);
+					\coordinate (FF) at (0,1.5,1.68);
+					\coordinate (P) at (0,1.5,0.18);
+					\coordinate (G) at (0,2.4,0.0);
+					% the ground the crate is dragged along
+					\fill[gray!12] (-1,-1,0) -- (1,-1,0) -- (1,3,0) -- (-1,3,0) -- cycle;
+					\draw[gray!45] (-1,-1,0) -- (1,-1,0) -- (1,3,0) -- (-1,3,0) -- cycle;
+					% the crate: top and the two faces nearest the viewer
+					\fill[brown!22,draw=brown!70] (-0.18,-0.36,0.36) -- (0.18,-0.36,0.36)
+						-- (0.18,0,0.36) -- (-0.18,0,0.36) -- cycle;
+					\fill[brown!42,draw=brown!70] (0.18,-0.36,0) -- (0.18,0,0)
+						-- (0.18,0,0.36) -- (0.18,-0.36,0.36) -- cycle;
+					\fill[brown!32,draw=brown!70] (-0.18,0,0) -- (0.18,0,0)
+						-- (0.18,0,0.36) -- (-0.18,0,0.36) -- cycle;
+					% displacement along the ground
+					\draw[very thick,blue,-&gt;] (OM) -- (R) node[anchor=north west,blue] {$\vr$};
+					% the applied force
+					\draw[very thick,red,-&gt;] (OM) -- (FF) node[anchor=south west,red] {$\vF$};
+					% its component along the motion
+					\draw[dashed,gray] (FF) -- (P);
+					\draw[very thick,teal] (OM) -- (P);
+					\draw[dashed,gray] (O) -- (G);
+					\draw[gray] (0,1.38,0.18) -- (0,1.38,0.3) -- (0,1.5,0.3);
+					\node[teal,anchor=north,font=\footnotesize,rotate=-20] at (0.1,0.66,0)
+						{$\norm{\vF}\cos\theta$};
+					% the angle between force and displacement
+					\draw[thick,orange,smooth] plot coordinates
+						{(0,0.67,0.18) (0.0,0.663,0.216) (0.0,0.64,0.446)
+						(0.0,0.6,0.567) (0.0,0.5,0.673)};
+					\node[orange] at (0.10,0.8,0.54) {$\theta$};
+					\end{tikzpicture}
+        </latex-image>
+      </image>
+    </figure>
+
+    <assemblage xml:id="block-work-dot">
+      <title>Work as a Dot Product</title>
+
+      <p>
+        The component of the force in the direction of motion is
+        <m>\norm{\vF}\cos\theta</m>, and the distance travelled is
+        <m>\norm{\vr}</m>.
+        Multiplying and recognizing the geometric form of the dot product:
+      </p>
+
+      <p component="stu">
+        <md>
+          \text{Work}
 					= (\norm{\vF}\cos\theta)(\norm{\vr})
 					= \norm{\vF}\,\norm{\vr}\cos\theta
-					= <fillin characters="10"/>
-				</md>
-				So for any constant force, work is simply a dot product.
-			</p>
-			<p component="key">
-				<md>
-					\text{Work}
+					=
+          <fillin characters="10"/>
+        </md>
+        So for any constant force, work is simply a dot product.
+      </p>
+
+      <p component="key">
+        <md>
+          \text{Work}
 					= (\norm{\vF}\cos\theta)(\norm{\vr})
 					= \norm{\vF}\,\norm{\vr}\cos\theta
 					= \underline{\vF \cdot \vr}
-				</md>
-				So for any constant force, work is simply a dot product.
-			</p>
-		</assemblage>
+        </md>
+        So for any constant force, work is simply a dot product.
+      </p>
+    </assemblage>
 
-		<exercise xml:id="ex-dp-work">
-			<introduction>
-				<p>
-					Find the work done in each situation.
-				</p>
-			</introduction>
+    <exercise xml:id="ex-dp-work">
+      <introduction>
+        <p>
+          Find the work done in each situation.
+        </p>
+      </introduction>
 
-			<task xml:id="task-work-a" workspace="1.25in">
-				<statement>
-					<p>
-						A wagon is pulled by a constant force
-						<m>\vF = [-5, 10]</m> newtons while its
-						displacement is <m>\vr = [-4, 0]</m> metres.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<md>
-							<mrow>
+      <task xml:id="task-work-a" workspace="1.25in">
+        <statement>
+          <p workspace="1.25in" component="stu">
+            A wagon is pulled by a constant force <m>\vF = [-5, 10]</m> newtons
+            while its displacement is <m>\vr = [-4, 0]</m> metres.
+          </p>
+          <p component="key">
+            <md>
+              <mrow>
 								\text{Work} = \vF \cdot \vr
 								\amp = [-5, 10] \cdot [-4, 0]	  </mrow>
-							<mrow>
+              <mrow>
 								\amp = (-5)(-4) + (10)(0)		  </mrow>
-							<mrow>
+              <mrow>
 								\amp = 20 \text{ N}\cdot\text{m}.  </mrow>
-						</md>
-						Only the horizontal part of the force does work
-						here, since the displacement is purely horizontal.
-					</p>
-				</solution>
-			</task>
+            </md>
+            Only the horizontal part of the force does work here, since the
+            displacement is purely horizontal.
+          </p>
+        </statement>
+      </task>
 
-			<task xml:id="task-work-b" workspace="1.25in">
-				<statement>
-					<p>
-						A constant force <m>\vF = [3, 4]</m> newtons
-						moves an object along the displacement
-						<m>\vr = [10, 0]</m> metres.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\text{Work} = \vF \cdot \vr
-						= (3)(10) + (4)(0) = 30</m> N<m>\cdot</m>m.
-					</p>
-				</solution>
-			</task>
+      <task xml:id="task-work-b" workspace="1.25in">
+        <statement>
+          <p workspace="1.25in" component="stu">
+            A constant force <m>\vF = [3, 4]</m> newtons moves an object along
+            the displacement <m>\vr = [10, 0]</m> metres.
+          </p>
+          <p component="key">
+            <m>\text{Work} = \vF \cdot \vr
+						= (3)(10) + (4)(0) = 30</m> N
+            <m>\cdot</m> m.
+          </p>
+        </statement>
+      </task>
 
-			<task xml:id="task-work-c" workspace="1.25in">
-				<statement>
-					<p>
-						A force of magnitude <m>50</m> N is applied at
-						<m>60^\circ</m> above the horizontal to drag a
-						crate <m>8</m> m horizontally.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						Using
-						<m>\text{Work} = \norm{\vF}\,\norm{\vr}\cos\theta
+      <task xml:id="task-work-c" workspace="1.25in">
+        <statement>
+          <p workspace="1.25in" component="stu">
+            A force of magnitude <m>50</m> N is applied at <m>60^\circ</m> above
+            the horizontal to drag a crate <m>8</m> m horizontally.
+          </p>
+          <p component="key">
+            Using
+            <m>\text{Work} = \norm{\vF}\,\norm{\vr}\cos\theta
 						= (50)(8)\cos 60^\circ = (400)\!\left(\tfrac12\right)
-						= 200</m> N<m>\cdot</m>m.
-					</p>
-				</solution>
-			</task>
-		</exercise>
+						= 200</m>
+            N <m>\cdot</m> m.
+          </p>
+        </statement>
+      </task>
+    </exercise>
 
-		<p>
-			<alert>Looking ahead.</alert>
-			The dot product multiplies two vectors to produce a
-			<em>scalar</em>, and we have seen it measure lengths,
-			angles, orthogonality, and work.  The next worksheet
-			introduces the <term>cross product</term>, a second way to
-			multiply two vectors; this time producing a
-			<em>vector</em> perpendicular to both.
-		</p>
-	</page>
-
+    <p>
+      <alert>Looking ahead.</alert> The dot product multiplies two vectors to
+      produce a <em>scalar</em>, and we have seen it measure lengths, angles,
+      orthogonality, and work.
+      The next worksheet introduces the <term>cross product</term>, a second way
+      to multiply two vectors; this time producing a <em>vector</em>
+      perpendicular to both.
+    </p>
+  </page>
 </worksheet>

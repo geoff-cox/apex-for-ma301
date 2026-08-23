@@ -175,7 +175,8 @@
          they are present wherever pgf is. Re-add a library when a figure
          needs one, and check the build image ships it. -->
     \usetikzlibrary{arrows.meta,calc}
-
+    \usepackage{tikz-3dplot}
+    
     \definecolor{magenta}{rgb}{0.79216,0.12156,0.48236} 
     \colorlet{firstcolor}{blue}
     \colorlet{secondcolor}{red}
