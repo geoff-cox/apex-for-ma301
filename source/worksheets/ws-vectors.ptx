@@ -11,16 +11,15 @@
 		IV.  Length / norm / unit vectors
 		V.   Application: resultant force and equilibrium
 
-	Guided-notes pattern (see ws-function-notation.ptx for full
-	explanation):
-		- <fillin characters="N"/> draws a blank in BOTH builds.
-		- The matching answer follows in a <commentary> block,
-		  which appears only on the instructor build (per the
-		  'commentary' stringparam in project.ptx).
-		- Multi-step worked computations are <exercise>s with a
-		  <solution> body whose visibility is controlled by the
-		  <exercise-worksheet @solution="..."/> entry in the
-		  publication file.
+	Reading-check answers use the shared-conventions split (Task M6,
+	done): each paragraph carrying <fillin/> blanks is
+	<p component="stu">, immediately followed by a <p component="key">
+	with the answers set as \underline{...} math (\textbf inside the
+	underline for word answers, bare for symbols; see PR #24 on \textbf
+	around math).  Blanks that sit inside an <exercise> task statement
+	get a <solution> instead, which the publication files already hide
+	on the student build.  No <commentary> blocks remain in this file,
+	commented out or otherwise; do not reintroduce them.
 
 	Figures (parallelogram rule, scalar-multiple stretching) are
 	left as <figure> placeholders so the existing PNGs from the
@@ -50,19 +49,19 @@
 		<assemblage>
 			<title>Vector Definition and Notation</title>
 
-			<p>
+			<p component="stu">
 				A <term>vector</term> <m>\vv</m> is a
 				mathematical object that has both
 				<fillin characters="20"/>
 				<nbsp/>and <fillin characters="20"/>.
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <q>magnitude</q> (or
-					<q>length</q>) and <q>direction</q>.
-				</p>
-			</commentary> -->
-			<p>
+			<p component="key">
+				A <term>vector</term> <m>\vv</m> is a
+				mathematical object that has both
+				<m>\underline{\textbf{magnitude}}</m> (or length)
+				and <m>\underline{\textbf{direction}}</m>.
+			</p>
+			<p component="stu">
 				<ul>
 					<li>
 						A vector is written in <term>bold</term> or with an
@@ -92,13 +91,37 @@
 					</li>
 				</ul>
 			</p>
-			<!-- <commentary>
-				<p>
-					Blanks, in order: <q>2</q>, <m>[v_1,\,v_2]</m>,
-					<q>3</q>, <m>[v_1,\,v_2,\,v_3]</m>, and
-					<m>v_1\,\vi + v_2\,\vj + v_3\,\vk</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				<ul>
+					<li>
+						A vector is written in <term>bold</term> or with an
+						<term>arrow</term>: <m>\vv</m>, <m>\vec{v}</m>.
+					</li>
+					<li>
+						A vector <m>\vv \in \R^2</m> is described by
+						<m>\underline{\textbf{2}}</m> coordinates:
+						<m>\vv = \underline{[v_1,\,v_2]}</m>.
+					</li>
+					<li>
+						A vector <m>\vv \in \R^3</m> is described by
+						<m>\underline{\textbf{3}}</m> coordinates:
+						<m>\vv = \underline{[v_1,\,v_2,\,v_3]}</m>.
+					</li>
+					<li>
+						The <term>standard basis vectors</term> in <m>\R^3</m>
+						<md>
+							\vi = [1,0,0], \quad
+							\vj = [0,1,0], \quad
+							\vk = [0,0,1]
+						</md>
+						let us rewrite any vector as a linear combination of their components:
+						<md>
+							\vv = \underline{[v_1,\,v_2,\,v_3]}
+							= \underline{v_1\,\vi + v_2\,\vj + v_3\,\vk}
+						</md>
+					</li>
+				</ul>
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-vector-examples">
@@ -109,19 +132,26 @@
 				</p>
 			</introduction>
 
-			<task>
+			<task workspace="0.4in">
 				<statement>
 					<p>
 						<m>[10, 14]</m>, <m>[0, 1]</m>,
 						<m>[-1, 2] \in</m> <fillin characters="4"/>, and
 						<m>
-							[10, 4] = <fillin characters="16"/>
+							[10, 14] = <fillin characters="16"/>
 						</m>
 					</p>
 				</statement>
+				<solution>
+					<p>
+						All three have two components, so they lie in
+						<m>\R^2</m>, and
+						<m>[10, 14] = 10\,\vi + 14\,\vj</m>.
+					</p>
+				</solution>
 			</task>
 
-			<task>
+			<task workspace="0.4in">
 				<statement>
 					<p>
 						<m>[1, 1, -1]</m>, <m>[0, 0, 0]</m>,
@@ -131,36 +161,37 @@
 						</m>
 					</p>
 				</statement>
+				<solution>
+					<p>
+						All three have three components, so they lie in
+						<m>\R^3</m>, and
+						<m>[-10, 12, -8] = -10\,\vi + 12\,\vj - 8\,\vk</m>.
+					</p>
+				</solution>
 			</task>
 		</exercise>
-		<!-- <commentary>
-			<p>
-				Part (1) blanks: <m>\R^2</m> and
-				<m>10\,\vi + 4\,\vj</m>.  Part (2) blanks:
-				<m>\R^3</m> and
-				<m>-10\,\vi + 12\,\vj - 8\,\vk</m>.
-			</p>
-		</commentary> -->
 
 		<assemblage xml:id="thm-vector-equality">
 			<title>Vector Equality</title>
 			
-			<p>	
+			<p component="stu">
 				Let
 				<m>\va = [a_1, a_2, a_3]</m> and
 				<m>\vb = [b_1, b_2, b_3]</m>. Then
 				<m>\va = \vb</m> if and only if
 				<md><fillin characters="20"/></md>
 			</p>
-		</assemblage>
-		<!-- <commentary>
-			<p>
-				Fill in:
-				<m>a_1 = b_1</m>, <m>a_2 = b_2</m>, and
-				<m>a_3 = b_3</m>; the components match
-				one-by-one.
+			<p component="key">
+				Let
+				<m>\va = [a_1, a_2, a_3]</m> and
+				<m>\vb = [b_1, b_2, b_3]</m>. Then
+				<m>\va = \vb</m> if and only if
+				<md>
+					\underline{a_1 = b_1, \quad a_2 = b_2, \quad a_3 = b_3}
+				</md>
+				that is, the components match one-by-one.
 			</p>
-		</commentary> -->
+		</assemblage>
 		<exercise xml:id="ex-vector-equality" workspace="0.4in">
 			<statement>
 				<p>Given <m>[s^2,\; t] = [4,\; s + t]</m>, find <m>s</m> and <m>t</m>.</p>
@@ -183,7 +214,7 @@
 		<assemblage>
 			<title>Vector Addition</title>
 
-			<p>
+			<p component="stu">
 				Let
 				<m>\va = [a_1, a_2, a_3]</m> and
 				<m>\vb = [b_1, b_2, b_3]</m>. Then
@@ -193,12 +224,17 @@
 					= <fillin characters="16"/> \in \R^3
 				</md>
 			</p>
-			<!-- <commentary>
-				<p>
-					Fill in:
-					<m>[a_1 + b_1,\; a_2 + b_2,\; a_3 + b_3]</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				Let
+				<m>\va = [a_1, a_2, a_3]</m> and
+				<m>\vb = [b_1, b_2, b_3]</m>. Then
+				<md>
+					\va + \vb
+					= [a_1, a_2, a_3] + [b_1, b_2, b_3]
+					= \underline{[a_1 + b_1,\; a_2 + b_2,\; a_3 + b_3]}
+					\in \R^3
+				</md>
+			</p>
 		</assemblage>
 
 		<exercise xml:id="ex-add">
@@ -258,7 +294,7 @@
 
 		<assemblage xml:id="block-scalar-multiplication">
 			<title>Scalar multiplication</title>
-			<p>
+			<p component="stu">
 				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let
 				<m>c \in \R</m> be a scalar.  Then
 				<md>
@@ -266,12 +302,15 @@
 				</md>
 				Scalar multiplication is componentwise.
 			</p>
-			<!-- <commentary>
-				<p>
-					Fill in:
-					<m>[c\,v_1,\; c\,v_2,\; c\,v_3]</m>.
-				</p>
-			</commentary> -->
+			<p component="key">
+				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let
+				<m>c \in \R</m> be a scalar.  Then
+				<md>
+					c\,\vv = c\,[v_1, v_2, v_3]
+					= \underline{[c\,v_1,\; c\,v_2,\; c\,v_3]} \in \R^3
+				</md>
+				Scalar multiplication is componentwise.
+			</p>
 		</assemblage>
 
 		<figure xml:id="fig-scalar-multiplication">
@@ -395,7 +434,7 @@
 	<assemblage xml:id="block-vector-length">
 		<title>Length (norm) of a vector</title>
 
-		<p>
+		<p component="stu">
 			Let
 			<m>\vv = [v_1, v_2] \in \R^2</m> and
 			<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.  The
@@ -409,13 +448,20 @@
 					\norm{\vw} \amp = <fillin characters="16"/> </mrow>
 			</md>
 		</p>
-		<!-- <commentary>
-			<p>
-				Fill in:
-				<m>\norm{\vv} = \sqrt{v_1^2 + v_2^2}</m> and
-				<m>\norm{\vw} = \sqrt{w_1^2 + w_2^2 + w_3^2}</m>.
-			</p>
-		</commentary> -->
+		<p component="key">
+			Let
+			<m>\vv = [v_1, v_2] \in \R^2</m> and
+			<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.  The
+			<term>length</term> (or <term>norm</term>) of
+			each, denoted <m>\norm{\vv}</m> and
+			<m>\norm{\vw}</m>, is
+			<md>
+				<mrow>
+					\norm{\vv} \amp = \underline{\sqrt{v_1^2 + v_2^2}} </mrow>
+				<mrow>
+					\norm{\vw} \amp = \underline{\sqrt{w_1^2 + w_2^2 + w_3^2}} </mrow>
+			</md>
+		</p>
 
 	</assemblage>
 
@@ -459,43 +505,49 @@
 		</task>
 	</exercise>
 
-	<p>
+	<p component="stu">
 		<alert>Note:</alert>
 		<m>\vw \in \R^3</m> is a <em>vector</em>, but its length
 		<m>\norm{\vw} \in</m> <fillin characters="14"/>.
 	</p>
-	<!-- <commentary>
-		<p>Fill in: <m>\R</m> (a scalar).</p>
-	</commentary> -->
+	<p component="key">
+		<alert>Note:</alert>
+		<m>\vw \in \R^3</m> is a <em>vector</em>, but its length
+		<m>\norm{\vw} \in \underline{\R}</m>: a scalar.
+	</p>
 
 	<assemblage xml:id="block-unit-vectors">
 		<title>Unit vectors</title>
 
-		<p>
+		<p component="stu">
 			A vector <m>\vv</m> is a <term>unit
 			vector</term> if <fillin characters="14"/>.
 		</p>
-		<!-- <commentary>
-			<p>Fill in: <m>\norm{\vv} = 1</m>.</p>
-		</commentary> -->
+		<p component="key">
+			A vector <m>\vv</m> is a <term>unit
+			vector</term> if <m>\underline{\norm{\vv} = 1}</m>.
+		</p>
 	</assemblage>
 
 	<assemblage xml:id="block-directional-vectors">
 		<title>Normalized vectors</title>
 
-		<p>
-			Given any non-zero vector <m>\vw</m>, the 
+		<p component="stu">
+			Given any non-zero vector <m>\vw</m>, the
 			<term>normalized</term> vector of <m>\vw</m> is the unit vector
 			pointing in the same direction as <m>\vw</m>, given by
 			<md>
 				\vu = <fillin characters="18"/>
 			</md>
 		</p>
-		<!-- <commentary>
-			<p>
-				Fill in: <m>\dfrac{\vw}{\norm{\vw}}</m>.
-			</p>
-		</commentary> -->
+		<p component="key">
+			Given any non-zero vector <m>\vw</m>, the
+			<term>normalized</term> vector of <m>\vw</m> is the unit vector
+			pointing in the same direction as <m>\vw</m>, given by
+			<md>
+				\vu = \underline{\dfrac{\vw}{\norm{\vw}}}
+			</md>
+		</p>
 	</assemblage>
 
 	<exercise xml:id="exer-norm">
