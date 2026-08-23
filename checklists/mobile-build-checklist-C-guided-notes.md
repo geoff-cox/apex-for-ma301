@@ -13,9 +13,9 @@
 
 Worksheet-authoring conventions: **`checklists/worksheet-conventions.md`**
 (shared byte-identical with `diff-eqs-course` — see `CLAUDE.md` §3 for
-this repo's parameters and the legacy-worksheet note). The existing
-`ws-*.ptx` files predate the shared conventions — do NOT copy their
-`<commentary>` pattern into new worksheets.
+this repo's parameters). Every existing `ws-*.ptx` now follows the
+shared conventions and the CLAUDE.md §3a page format, so any of them is
+a usable model. `<commentary>` is gone from the repo — never add one.
 
 ---
 

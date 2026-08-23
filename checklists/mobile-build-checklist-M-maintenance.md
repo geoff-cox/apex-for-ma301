@@ -17,10 +17,9 @@ every task and are not repeated below.
    both halves together so they stay mirrored — `stu` carries the
    `<fillin>`s, `key` the same sentence with answers as
    `\underline{\textbf{...}}` math.
-   Legacy worksheets (pre-migration): locate the paragraph(s) and their
-   trailing `<commentary component="instructor">` block(s); keep one
-   ordered answer list per cluster of blanks. Consider doing Task M6
-   first instead of extending legacy commentary.
+   Every worksheet is now migrated (Task M6, complete), so this is the
+   only mechanism — there is no legacy `<commentary>` path to fall back
+   on and none may be reintroduced.
 2. New `<fillin>`s get a sensible `@characters` width.
 
 **Accept:** sentinel grep passes (0 student / >=1 instructor); answer
@@ -80,17 +79,15 @@ proven by grep counts in both builds; nothing else changed visibility.
 
 ## Task M6 — Migrate a legacy worksheet to the shared conventions
 
-**You provide:** which worksheet (one per PR).
+**Status: done. No legacy worksheets remain.** All four were migrated in
+PRs #42 (`ws-function-notation`, 6 blocks), #43 (`ws-cross-product`, 8),
+#44 (`ws-dot-product`, 9) and #45 (`ws-vectors`, 9 + 2 task solutions).
+`<commentary>` no longer appears anywhere in `source/`, live or
+commented out, and CLAUDE.md §7 now prohibits reintroducing it.
 
-**Scope now.** Worksheets 1–4 (`ws-function-notation`, `ws-vectors`,
-`ws-dot-product`, `ws-cross-product`) have already been refactored to
-the CLAUDE.md §3a page format — titled `<assemblage>` boards each
-followed by an `<exercise>` with `@workspace`, TikZ figures, no
-roman-numeral headers, no `\fillin[N]`. What M6 still owes is the
-**student/instructor split**: the `<commentary>` answer blocks are
-COMMENTED OUT in the source and so the reading-check answers reach
-neither build. Items 3 and 4 below are therefore already done for those
-four; item 1 is the remaining work.
+The procedure below is retained as the worked reference for what the
+`component="stu"` / `component="key"` split looks like. Do not open a
+new M6 PR; there is nothing left to migrate.
 
 1. Each `<fillin>` cluster + its commented-out `<commentary>` block
    (recover the answer text from the comment) → paired
@@ -119,10 +116,9 @@ other; a reading-check answer that was previously invisible in both
 builds now greps 0 in `output/homepage-stu` and >=1 in
 `output/homepage-key`.
 
-**Order.** Any order; smallest first if you want the shortest PRs.
-Commented-out `<commentary>` blocks per worksheet, ascending:
-`ws-function-notation` 6, `ws-cross-product` 8, `ws-dot-product` 9,
-`ws-vectors` 10.
+**Verified at completion.** `grep -rn "commentary" source/` returns only
+two header comments recording that none remain, and every migrated file
+has equal `component="stu"` and `component="key"` counts.
 
 ## Task M7 — Backlog (raised during the §3a refactor)
 

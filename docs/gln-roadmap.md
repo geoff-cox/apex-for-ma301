@@ -27,16 +27,15 @@ Track C; **each C2 PR flips its row's `status`**
   (shared byte-identical with `diff-eqs-course`) for the student/
   instructor split, plus **CLAUDE.md §3a** for this repo's page format
   (titled `<assemblage>` boards each followed by an `<exercise>`, TikZ
-  figures, no roman-numeral headers). The four oldest worksheets now
-  follow §3a but are still pending Task **M6** for the split — do
-  **not** copy their commented-out `<commentary>` pattern.
+  figures, no roman-numeral headers). All worksheets now follow both,
+  so any of them is a usable model. `<commentary>` is gone from the
+  repo (Task **M6**, complete) and must not be reintroduced.
 
 ## Status legend
 
 - `done` — drafted and wired into the notes build. (Worksheets 1–4 are
-  refactored to the CLAUDE.md §3a page format, but still await Task M6
-  for the `<commentary>` → `component="stu"`/`component="key"`
-  migration; tracked separately from C2.)
+  also refactored to the CLAUDE.md §3a page format and migrated to the
+  `component="stu"`/`component="key"` split; Task M6 is complete.)
 - `in-review` — a C2 PR is open for it.
 - `todo` — not yet drafted.
 
@@ -90,11 +89,11 @@ on an epsilon–delta treatment.)
 | 6 | `ws-gradient` | The Gradient and Directional Derivatives | `01_05_Gradient` | `sec_partial_derivatives`, `sec_directional_derivative` | in-review |
 | 7 | `ws-vector-fields` | Vector Fields | *(from coursebook; deck material in `01_05_Gradient`)* | `sec_vector_fields` | in-review |
 
-Rows 1–4 are `done` and now follow the CLAUDE.md §3a page format
-(titled `<assemblage>` boards, `<exercise>` sets with `@workspace`, TikZ
-figures). They still await Task M6, which converts their commented-out
-`<commentary>` blocks into paired `component="stu"` / `component="key"`
-paragraphs (see the status legend).
+Rows 1–4 are `done`, follow the CLAUDE.md §3a page format (titled
+`<assemblage>` boards, `<exercise>` sets with `@workspace`, TikZ
+figures), and completed Task M6 — their `<commentary>` blocks are now
+paired `component="stu"` / `component="key"` paragraphs, so the
+reading-check answers reach the instructor copy.
 
 ## Section 2 — Line Integrals and Green's Theorem
 
