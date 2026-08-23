@@ -28,22 +28,15 @@
             format="html" 
             source="homepage.ptx"
             publication="homepage-pub.ptx"
-            output-dir="homepage"
-            deploy-dir="homepage"
+            output-dir="stu"
+            deploy-dir="stu"
       />
-    <target name="notes-stu"
+    <target name="key"
             format="html"
-            source="notes.ptx"
-            publication="notes-stu-pub.ptx"
-            output-dir="notes-stu"
-            deploy-dir="notes/stu"
-      />
-    <target name="notes-key"
-            format="html"
-            source="notes.ptx"
-            publication="notes-key-pub.ptx"
-            output-dir="notes-key"
-            deploy-dir="notes/key"
+            source="homepage.ptx"
+            publication="key-pub.ptx"
+            output-dir="key"
+            deploy-dir="key"
       />
     <!-- Not yet marked for deploy: the coursebook is the full APEX
          source until Task B2 prunes it to the MA 301 chapter subset.

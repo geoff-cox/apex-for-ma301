@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+
 <!--
 	ws-vectors.ptx
 	Worksheet 1.2: Vectors.
@@ -14,10 +15,10 @@
 	Reading-check answers use the shared-conventions split (Task M6,
 	done): each paragraph carrying <fillin/> blanks is
 	<p component="stu">, immediately followed by a <p component="key">
-	with the answers set as \underline{...} math (\textbf inside the
+	with the answers set as \ul{...} math (\textbf inside the
 	underline for word answers, bare for symbols; see PR #24 on \textbf
 	around math).  Blanks that sit inside an <exercise> task statement
-	get a <solution> instead, which the publication files already hide
+	get a <solution component="key"> instead, which the publication files already hide
 	on the student build.  No <commentary> blocks remain in this file,
 	commented out or otherwise; do not reintroduce them.
 
@@ -26,42 +27,43 @@
 	LaTeX source can be dropped in later.
 -->
 <worksheet xml:id="ws-vectors">
-	<title>Vectors</title>
+  <title>Vectors</title>
 
-	<objectives>
-		<ul>
-			<li>Read and write vectors in <m>\R^2</m> and <m>\R^3</m>
-				in both bracket and <m>\vi,\vj,\vk</m> form.</li>
-			<li>Test two vectors for equality and use equality to
-				solve for unknown components.</li>
-			<li>Add vectors and multiply vectors by scalars, both
-				algebraically and geometrically.</li>
-			<li>Compute the length (norm) of a vector and produce a
-				unit vector in a prescribed direction.</li>
-			<li>Apply vector addition to find a resultant force and
-				test a system of forces for equilibrium.</li>
-		</ul>
-	</objectives>
+  <objectives>
+    <ul>
+      <li>
+        Read and write vectors in <m>\R^2</m> and <m>\R^3</m> in both bracket
+        and <m>\vi,\vj,\vk</m> form.
+      </li>
 
-	<!-- ==== Page 1: Vector basics, notation, equality ==== -->
+      <li>
+        Test two vectors for equality and use equality to solve for unknown
+        components.
+      </li>
+
+      <li>
+        Add vectors and multiply vectors by scalars, both algebraically and
+        geometrically.
+      </li>
+
+      <li>
+        Compute the length (norm) of a vector and produce a unit vector in a
+        prescribed direction.
+      </li>
+
+      <li>
+        Apply vector addition to find a resultant force and test a system of
+        forces for equilibrium.
+      </li>
+    </ul>
+  </objectives>
 	<page>
-
-		<assemblage>
+		<!-- ==== Vector basics & notation ==== -->
+		<assemblage xml:id="block-vector-definition">
 			<title>Vector Definition and Notation</title>
-
 			<p component="stu">
-				A <term>vector</term> <m>\vv</m> is a
-				mathematical object that has both
-				<fillin characters="20"/>
-				<nbsp/>and <fillin characters="20"/>.
-			</p>
-			<p component="key">
-				A <term>vector</term> <m>\vv</m> is a
-				mathematical object that has both
-				<m>\underline{\textbf{magnitude}}</m> (or length)
-				and <m>\underline{\textbf{direction}}</m>.
-			</p>
-			<p component="stu">
+				A <term>vector</term> <m>\vv</m> is a mathematical object that has both
+				<fillin characters="20"/> <nbsp/> and <fillin characters="20"/>.
 				<ul>
 					<li>
 						A vector is written in <term>bold</term> or with an
@@ -69,13 +71,13 @@
 					</li>
 					<li>
 						A vector <m>\vv \in \R^2</m> is described by
-						<fillin characters="4"/> <nbsp/>coordinates:
-						<m>\vv = </m> <fillin characters="12"/>.
+						<fillin characters="4"/> <nbsp/> coordinates: <m>\vv = </m>
+						<fillin characters="12"/>.
 					</li>
 					<li>
-						A vector <m>\vv \in \R^3</m> is described by
-						<fillin characters="4"/> <nbsp/>coordinates:
-						<m>\vv = </m> <fillin characters="12"/>.
+						A vector <m>\vw \in \R^3</m> is described by
+						<fillin characters="4"/> <nbsp/> coordinates: <m>\vw = </m>
+						<fillin characters="12"/>.
 					</li>
 					<li>
 						The <term>standard basis vectors</term> in <m>\R^3</m>
@@ -84,14 +86,23 @@
 							\vj = [0,1,0], \quad
 							\vk = [0,0,1]
 						</md>
-						let us rewrite any vector as a linear combination of their components:
+						let us rewrite any vector as a linear combination of their
+						components:
 						<md>
-							\vv = <fillin characters="6"/> = <fillin characters="15"/>
+							\vw =
+							<fillin characters="8"/>
+							=
+							<fillin characters="18"/>
 						</md>
 					</li>
 				</ul>
 			</p>
 			<p component="key">
+				A <term>vector</term> <m>\vv</m> is a mathematical object that has both
+				<m>\ul{\textbf{magnitude}}</m> (or length) and
+				<m>\ul{\textbf{direction}}</m>.
+			</p>
+			<p component="key">
 				<ul>
 					<li>
 						A vector is written in <term>bold</term> or with an
@@ -99,13 +110,13 @@
 					</li>
 					<li>
 						A vector <m>\vv \in \R^2</m> is described by
-						<m>\underline{\textbf{2}}</m> coordinates:
-						<m>\vv = \underline{[v_1,\,v_2]}</m>.
+						<m>\ul{\textbf{2}}</m> coordinates:
+						<m>\vv = \ul{[v_1,\,v_2]}</m>.
 					</li>
 					<li>
-						A vector <m>\vv \in \R^3</m> is described by
-						<m>\underline{\textbf{3}}</m> coordinates:
-						<m>\vv = \underline{[v_1,\,v_2,\,v_3]}</m>.
+						A vector <m>\vw \in \R^3</m> is described by
+						<m>\ul{\textbf{3}}</m> coordinates:
+						<m>\vw = \ul{[w_1,\,w_2,\,w_3]}</m>.
 					</li>
 					<li>
 						The <term>standard basis vectors</term> in <m>\R^3</m>
@@ -114,483 +125,365 @@
 							\vj = [0,1,0], \quad
 							\vk = [0,0,1]
 						</md>
-						let us rewrite any vector as a linear combination of their components:
+						let us rewrite any vector as a linear combination of their
+						components:
 						<md>
-							\vv = \underline{[v_1,\,v_2,\,v_3]}
-							= \underline{v_1\,\vi + v_2\,\vj + v_3\,\vk}
+							\vw = \ul{[w_1,\,w_2,\,w_3]}
+							= \ul{w_1\,\vi + w_2\,\vj + w_3\,\vk}
 						</md>
 					</li>
 				</ul>
 			</p>
 		</assemblage>
-
-		<exercise xml:id="ex-vector-examples">
+		<exercise xml:id="ex-vector-basics">
 			<introduction>
 				<p>
-					Classify each vector and rewrite it in
-					<m>\vi,\vj,\vk</m> form.
+					Classify each vector and rewrite it in <m>\vi,\vj,\vk</m> form.
 				</p>
 			</introduction>
-
-			<task workspace="0.4in">
+			<task xml:id="task-vector-basics-a">
 				<statement>
-					<p>
-						<m>[10, 14]</m>, <m>[0, 1]</m>,
-						<m>[-1, 2] \in</m> <fillin characters="4"/>, and
-						<m>
-							[10, 14] = <fillin characters="16"/>
-						</m>
+					<p component="stu">
+						<m>[10, 14] \in</m> <fillin characters="4"/> and
+						<m>[10, 14] = <fillin characters="8"/></m>
+					</p>
+					<p component="key">
+						<m>[10, 14] \in \ul{\R^2}</m> and
+						<m>[10, 14] = \ul{10\,\vi + 14\,\vj}</m>
 					</p>
 				</statement>
-				<solution>
-					<p>
-						All three have two components, so they lie in
-						<m>\R^2</m>, and
-						<m>[10, 14] = 10\,\vi + 14\,\vj</m>.
-					</p>
-				</solution>
 			</task>
-
-			<task workspace="0.4in">
+			<task xml:id="task-vector-basics-b">
 				<statement>
-					<p>
-						<m>[1, 1, -1]</m>, <m>[0, 0, 0]</m>,
-						<m>[-10, 12, -8] \in </m><fillin characters="4"/>, and
-						<m>
-							[-10, 12, -8] = <fillin characters="16"/>
-						</m>
+					<p component="stu">
+						<m>[-10, 12, -8] \in </m> <fillin characters="4"/> and
+						<m>[-10, 12, -8] = <fillin characters="8"/></m>
+					</p>
+					<p component="key">
+						<m>[-10, 12, -8] \in \ul{\R^3}</m>  and
+						<m>[-10, 12, -8] = \ul{-10\,\vi + 12\,\vj - 8\,\vk}</m>
 					</p>
 				</statement>
-				<solution>
-					<p>
-						All three have three components, so they lie in
-						<m>\R^3</m>, and
-						<m>[-10, 12, -8] = -10\,\vi + 12\,\vj - 8\,\vk</m>.
-					</p>
-				</solution>
 			</task>
 		</exercise>
-
-		<assemblage xml:id="thm-vector-equality">
+		<!-- ==== Vector equality ==== -->
+		<assemblage xml:id="block-vector-equality">
 			<title>Vector Equality</title>
-			
 			<p component="stu">
-				Let
-				<m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>. Then
-				<m>\va = \vb</m> if and only if
-				<md><fillin characters="20"/></md>
+				Let <m>\vv = [v_1, v_2, v_3]</m> and <m>\vw = [w_1, w_2, w_3]</m>.
+				Then <m>\vv = \vw</m> if and only if <m><fillin characters="15"/></m>.
 			</p>
 			<p component="key">
-				Let
-				<m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>. Then
-				<m>\va = \vb</m> if and only if
-				<md>
-					\underline{a_1 = b_1, \quad a_2 = b_2, \quad a_3 = b_3}
-				</md>
-				that is, the components match one-by-one.
+				Let <m>\vv = [v_1, v_2, v_3]</m> and <m>\vw = [w_1, w_2, w_3]</m>.
+				Then <m>\vv = \vw</m> if and only if <m>\; \ul{v_1 = w_1,\; v_2 = w_2,\; v_3 = w_3}</m>.
 			</p>
 		</assemblage>
-		<exercise xml:id="ex-vector-equality" workspace="0.4in">
+		<exercise xml:id="ex-vector-equality">
 			<statement>
-				<p>Given <m>[s^2,\; t] = [4,\; s + t]</m>, find <m>s</m> and <m>t</m>.</p>
-			</statement>
-			<solution>
 				<p>
-					From the first component, <m>s = \pm 2</m>.
-					From the second, <m>t = s + t</m> gives
-					<m>s = 0</m>; which contradicts
-					<m>s = \pm 2</m>.  So no solution exists.
+					Given <m>[t^2, s^2] = [s + t, 4]</m>, find <m>s</m> and <m>t</m>.
 				</p>
-			</solution>
+				<p component="stu" workspace="1.0in"/>
+				<p component="key">
+					<md>
+						<mrow>
+							\amp 
+							t^2 = s + t			\quad\text{and}\quad 
+							s^2 = 4					\quad\Rightarrow\quad
+							t^2 - t - s = 0	\quad\text{and}\quad
+							s = \pm 2
+						</mrow>
+						<mrow>
+							\amp
+							t^2 - t - 2	= 0	\quad\Rightarrow\quad
+							(t-2)(t+1) = 0	\quad\Rightarrow\quad
+							\boxed{t = 2, -1}
+						</mrow>
+						<mrow>
+							\amp
+							t^2 - t + 2	= 0	\quad\Rightarrow\quad
+							t = \frac{1 \pm \sqrt{1 - 8}}{2} \quad\Rightarrow\quad
+							\boxed{t = \frac12 + i\frac{\sqrt{7}}{2}, \frac12 - i\frac{\sqrt{7}}{2}}
+						</mrow>
+					</md>
+				</p>
+			</statement>
 		</exercise>
-
 	</page>
-
-	<!-- ==== Page 2: Vector addition and Scalar multiplication ==== -->
 	<page>
-
-		<assemblage>
+		<!-- ==== Vector addition and scalar multiplication ==== -->
+		<assemblage xml:id="block-vector-addition">
 			<title>Vector Addition</title>
-
 			<p component="stu">
-				Let
-				<m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>. Then
+				Let <m>\vv = [v_1, v_2, v_3]</m> and <m>\vw = [w_1, w_2, w_3]</m>.
+				Then
 				<md>
-					\va + \vb
-					= [a_1, a_2, a_3] + [b_1, b_2, b_3]
-					= <fillin characters="16"/> \in \R^3
+					\vv + \vw
+					= [v_1, v_2, v_3] + [w_1, w_2, w_3]
+					= <fillin characters="14"/> \in \R^3
 				</md>
 			</p>
 			<p component="key">
-				Let
-				<m>\va = [a_1, a_2, a_3]</m> and
-				<m>\vb = [b_1, b_2, b_3]</m>. Then
+				Let <m>\vv = [v_1, v_2, v_3]</m> and <m>\vw = [w_1, w_2, w_3]</m>.
+				Then
 				<md>
-					\va + \vb
-					= [a_1, a_2, a_3] + [b_1, b_2, b_3]
-					= \underline{[a_1 + b_1,\; a_2 + b_2,\; a_3 + b_3]}
-					\in \R^3
+					\vv + \vw
+					= [v_1, v_2, v_3] + [w_1, w_2, w_3]
+					= \ul{[v_1 + w_1,\; v_2 + w_2,\; v_3 + w_3]} \in \R^3
 				</md>
 			</p>
 		</assemblage>
-
-		<exercise xml:id="ex-add">
-			<introduction>
-				<p>
-					For each pair of vectors, compute <m>\va + \vb</m>.
-				</p>
-			</introduction>
-
-			<task xml:id="task-add-a" workspace="0.5in">
-				<statement>
-					<p>
-						<m>\va = [2, 5]</m>; <m>\vb = [-3, 4]</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\va + \vb = [2 + (-3),\; 5 + 4]
-						= [-1,\; 9]</m>.
-					</p>
-				</solution>
-			</task>
-
-			<task xml:id="task-add-b" workspace="0.5in">
-				<statement>
-					<p>
-						<m>\va = [1, -3, 2]</m>; <m>\vb = [4, 0, -1]</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<md>
-							<mrow>
-								\va + \vb
-								\amp = [1 + 4,\; -3 + 0,\; 2 + (-1)] </mrow>
-							<mrow>
-								\amp = [5,\; -3,\; 1].			  </mrow>
-						</md>
-					</p>
-				</solution>
-			</task>
-
-			<task xml:id="task-add-c" workspace="0.5in">
-				<statement>
-					<p>
-						<m>\va = 3\vi - \vj + 2\vk</m>; <m>\vb = -\vi + 4\vj + \vk</m>.
-					</p>
-				</statement>
-				<solution>
-					<p>
-						<m>\va + \vb = (3-1)\vi + (-1+4)\vj
-						+ (2+1)\vk = 2\vi + 3\vj + 3\vk</m>.
-					</p>
-				</solution>
-			</task>
-		</exercise>
-
 		<assemblage xml:id="block-scalar-multiplication">
 			<title>Scalar multiplication</title>
 			<p component="stu">
-				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let
-				<m>c \in \R</m> be a scalar.  Then
+				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let <m>c \in \R</m> be a
+				scalar.
+				Then
 				<md>
-					c\,\vv = c\,[v_1, v_2, v_3] = <fillin characters="16"/> \in \R^3
+					c\,\vv = c\,[v_1, v_2, v_3] =
+					<fillin characters="16"/>
+					\in \R^3
 				</md>
-				Scalar multiplication is componentwise.
 			</p>
 			<p component="key">
-				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let
-				<m>c \in \R</m> be a scalar.  Then
+				Let <m>\vv = [v_1, v_2, v_3] \in \R^3</m> and let <m>c \in \R</m> be a
+				scalar.
+				Then
 				<md>
 					c\,\vv = c\,[v_1, v_2, v_3]
-					= \underline{[c\,v_1,\; c\,v_2,\; c\,v_3]} \in \R^3
+					= \ul{[c\,v_1,\; c\,v_2,\; c\,v_3]} \in \R^3
 				</md>
-				Scalar multiplication is componentwise.
 			</p>
 		</assemblage>
-
 		<figure xml:id="fig-scalar-multiplication">
 			<caption>Vector Addition and Scalar Multiplication</caption>
-			<sidebyside widths="45%, 45%">
+			<sidebyside widths="26%, 35%" valign="middle">
 				<image xml:id="fig-vector-addition" width="100%">
-					<shortdescription>Two vectors a and b drawn tail-to-tail from a common origin, completed into a parallelogram whose diagonal from the origin is the sum a plus b; a second copy of b is drawn from the tip of a to show the head-to-tail rule.</shortdescription>
+					<shortdescription>
+						Two vectors a and b drawn tail-to-tail from a common origin,
+						completed into a parallelogram whose diagonal from the origin is the
+						sum a plus b; a second copy of b is drawn from the tip of a to show
+						the head-to-tail rule.
+					</shortdescription>
 					<latex-image>
-	\begin{tikzpicture}[scale=1.0,>=stealth]
-	% a and b, tail to tail at the origin
-	\coordinate (O) at (0,0);
-	\coordinate (A) at (3.2,0.9);
-	\coordinate (B) at (0.9,2.2);
-	\coordinate (S) at (4.1,3.1);
-	% the parallelogram, closed with dashed sides
-	\draw[dashed,gray] (B) -- (S);
-	% the head-to-tail copy of b, starting at the tip of a
-	\draw[thick,blue,dashed,->] (A) -- (S)
-		node[midway,right,blue] {$\vb$};
-	\draw[very thick,blue,->] (O) -- (A)
-		node[midway,below,blue] {$\va$};
-	\draw[very thick,blue,->] (O) -- (B)
-		node[midway,left,blue] {$\vb$};
-	% the resultant
-	\draw[very thick,red,->] (O) -- (S)
-		node[midway,above left,red] {$\va+\vb$};
-	\fill (O) circle (1.5pt);
-	\end{tikzpicture}
+						\begin{tikzpicture}[scale=1.0,&gt;=stealth]
+							% a and b, tail to tail at the origin
+							\coordinate (O) at (0,0);
+							\coordinate (A) at (3.2,0.9);
+							\coordinate (B) at (0.9,2.2);
+							\coordinate (S) at (4.1,3.1);
+							% the parallelogram, closed with dashed sides
+							\draw[dashed,gray] (B) -- (S);
+							% the head-to-tail copy of b, starting at the tip of a
+							\draw[thick,blue,dashed,-&gt;] (A) -- (S)
+								node[midway,right,blue] {$\vb$};
+							\draw[very thick,blue,-&gt;] (O) -- (A)
+								node[midway,below,blue] {$\va$};
+							\draw[very thick,blue,-&gt;] (O) -- (B)
+								node[midway,left,blue] {$\vb$};
+							% the resultant
+							\draw[very thick,red,-&gt;] (O) -- (S)
+								node[midway,above left,red] {$\va+\vb$};
+							\fill (O) circle (1.5pt);
+							\end{tikzpicture}
 					</latex-image>
 				</image>
 				<image xml:id="fig-scalar-multiples" width="100%">
-					<shortdescription>Four parallel arrows with their tails on a common baseline: v; then 2v, twice as long and in the same direction; then one-half v, half as long and in the same direction; then negative v, the same length as v but pointing the opposite way.</shortdescription>
+					<shortdescription>
+						Four parallel arrows with their tails on a common baseline: v; then
+						2v, twice as long and in the same direction; then one-half v, half
+						as long and in the same direction; then negative v, the same length
+						as v but pointing the opposite way.
+					</shortdescription>
 					<latex-image>
-	\begin{tikzpicture}[scale=1.0,>=stealth]
-	% the same direction scaled four ways, tails on a common baseline
-	\draw[gray!40] (-0.4,0) -- (6.2,0);
-	\draw[very thick,blue,->] (0,0) -- (0.8,1.6)
-		node[above,blue] {$\vv$};
-	% a scalar bigger than 1 stretches
-	\draw[very thick,blue,->] (1.6,0) -- (3.2,3.2)
-		node[above,blue] {$2\vv$};
-	% a scalar between 0 and 1 compresses
-	\draw[very thick,blue,->] (3.9,0) -- (4.3,0.8)
-		node[above,blue] {$\tfrac{1}{2}\vv$};
-	% a negative scalar keeps the length but flips the direction
-	\draw[very thick,red,->] (5.6,0) -- (4.8,-1.6)
-		node[below,red] {$-\vv$};
-	\foreach \x in {0,1.6,3.9,5.6}
-		\fill (\x,0) circle (1.5pt);
-	\end{tikzpicture}
+							\begin{tikzpicture}[scale=1.0,&gt;=stealth]
+							% the same direction scaled four ways, tails on a common baseline
+							\draw[gray!40] (-0.4,0) -- (6.2,0);
+							\draw[very thick,blue,-&gt;] (0,0) -- (0.8,1.6)
+								node[above,blue] {$\vv$};
+							% a scalar bigger than 1 stretches
+							\draw[very thick,blue,-&gt;] (1.6,0) -- (3.2,3.2)
+								node[above,blue] {$2\vv$};
+							% a scalar between 0 and 1 compresses
+							\draw[very thick,blue,-&gt;] (3.9,0) -- (4.3,0.8)
+								node[above,blue] {$\tfrac{1}{2}\vv$};
+							% a negative scalar keeps the length but flips the direction
+							\draw[very thick,red,-&gt;] (5.6,0) -- (4.8,-1.6)
+								node[below,red] {$-\vv$};
+							\foreach \x in {0,1.6,3.9,5.6}
+								\fill (\x,0) circle (1.5pt);
+						\end{tikzpicture}
 					</latex-image>
 				</image>
 			</sidebyside>
 		</figure>
-
-		<exercise xml:id="exer-scalar-mult">
+		<exercise xml:id="ex-add">
 			<introduction>
 				<p>
-					Compute each scalar multiple.
+					Let 
+					<m>\;\va = [2, 5]</m>,
+					<m>\;\vb = [-3, 4]</m>,
+					<m>\;\vu = [3, -3, 9]</m>,
+					<m>\;\vv = [-5, 5, -15]</m>, and
+					<m>\;\vr = 3\vi - \vj + 2\vk</m>.
+					Compute:
 				</p>
 			</introduction>
-			<task xml:id="ex-scalar-mult">
+			<task xml:id="task-add-a">
 				<statement>
-					<p>
-						Let <m>\vv = [2, -1, 4]</m> and <m>c = -3</m>.
-						Compute <m>c\,\vv</m>.
+					<p component="stu">
+						<m>\va + \vb = </m>
+					</p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
+						<m>\va + \vb = \ul{[2 + (-3),\; 5 + 4] = [-1,\; 9]}</m>
 					</p>
 				</statement>
-				<solution>
-					<p>
-						<m>c\,\vv = -3\,[2, -1, 4]
-						= [-6,\; 3,\; -12]</m>.  The result has the
-						same direction line as <m>\vv</m> but points
-						the opposite way and is three times as long.
-					</p>
-				</solution>
 			</task>
-			<task xml:id="task-sm-a">
+			<task xml:id="task-add-b">
 				<statement>
-					<p>
-						With <m>\va = [1, 2, -1]</m> and
-						<m>\vb = [3, 0, 4]</m>, compute
-						<m>2\,\va - 3\,\vb</m>.
+					<p component="stu">
+						<m>\vu + \vv = </m>
+					</p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
+						<m>\vu + \vv = \ul{[1 + 4,\; -3 + 0,\; 2 + (-1)] = [5,\; -3,\; 1]}</m>
 					</p>
 				</statement>
-				<solution>
-					<p>
-						<md>
-							<mrow>
-								2\,\va - 3\,\vb
-								\amp = [2, 4, -2] - [9, 0, 12]	</mrow>
-							<mrow>
-								\amp = [2-9,\; 4-0,\; -2-12]	  </mrow>
-							<mrow>
-								\amp = [-7,\; 4,\; -14].		  </mrow>
-						</md>
-					</p>
-				</solution>
 			</task>
-			<task xml:id="task-sm-b">
+			<task xml:id="task-add-c">
 				<statement>
-					<p>
-						Find a scalar <m>c</m> so that
-						<m>c\,[3, -6, 9] = [1, -2, 3]</m>.
+					<p component="stu">
+						<m>\vr - 2\vs =</m>
+					</p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
+						<m>\vr - 2\vs = \ul{(3-1)\vi + (-1+4)\vj + (2+1)\vk = 2\vi + 3\vj + 3\vk}</m>.
 					</p>
 				</statement>
-				<solution>
-					<p>
-						<m>c = \tfrac{1}{3}</m>; each component of
-						the right-hand side is one-third of the
-						corresponding component on the left.
-					</p>
-				</solution>
 			</task>
 		</exercise>
 	</page>
-
-	<!-- ==== Page 4: Length / norm and unit vectors ==== -->
 	<page>
-
-	<assemblage xml:id="block-vector-length">
-		<title>Length (norm) of a vector</title>
-
-		<p component="stu">
-			Let
-			<m>\vv = [v_1, v_2] \in \R^2</m> and
-			<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.  The
-			<term>length</term> (or <term>norm</term>) of
-			each, denoted <m>\norm{\vv}</m> and
-			<m>\norm{\vw}</m>, is
-			<md>
-				<mrow>
+		<!-- ==== Vector length ==== -->
+		<assemblage xml:id="block-vector-length">
+			<title>Length (norm) of a vector</title>
+			<p component="stu">
+				Let <m>\vv = [v_1, v_2] \in \R^2</m> and
+				<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.
+				The <term>length</term> (or <term>norm</term> ) of each, denoted
+				<m>\norm{\vv}</m> and <m>\norm{\vw}</m>, is
+				<md>
+					<mrow>
 					\norm{\vv} \amp = <fillin characters="16"/> </mrow>
-				<mrow>
+					<mrow>
 					\norm{\vw} \amp = <fillin characters="16"/> </mrow>
-			</md>
-		</p>
-		<p component="key">
-			Let
-			<m>\vv = [v_1, v_2] \in \R^2</m> and
-			<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.  The
-			<term>length</term> (or <term>norm</term>) of
-			each, denoted <m>\norm{\vv}</m> and
-			<m>\norm{\vw}</m>, is
-			<md>
-				<mrow>
-					\norm{\vv} \amp = \underline{\sqrt{v_1^2 + v_2^2}} </mrow>
-				<mrow>
-					\norm{\vw} \amp = \underline{\sqrt{w_1^2 + w_2^2 + w_3^2}} </mrow>
-			</md>
-		</p>
-
-	</assemblage>
-
-	<exercise xml:id="ex-length">
-
-		<introduction>
-			<p>
-				Find <m>\norm{\vw}</m>.
+				</md>
 			</p>
-		</introduction>
-
-		<task xml:id="task-norm-a" workspace="1.5in">
-			<statement>
-				<p><m>\vw = [3, -4]</m></p>
-			</statement>
-			<solution>
-				<p>
-					<m>\norm{\vw} = \sqrt{9 + 16} = \sqrt{25}
-					= 5</m>.
-				</p>
-			</solution>
-		</task>
-
-		<task workspace="1.5in">
-			<statement>
-				<p><m>\vw = [1, -2, 4]</m></p>
-			</statement>
-			<solution>
-				<p>
-					<md>
-						<mrow>
-							\norm{\vw}
-							\amp = \sqrt{(1)^2 + (-2)^2 + (4)^2} </mrow>
-						<mrow>
-							\amp = \sqrt{1 + 4 + 16}			 </mrow>
-						<mrow>
-							\amp = \sqrt{21}.					</mrow>
-					</md>
-				</p>
-			</solution>
-		</task>
-	</exercise>
-
-	<p component="stu">
-		<alert>Note:</alert>
-		<m>\vw \in \R^3</m> is a <em>vector</em>, but its length
-		<m>\norm{\vw} \in</m> <fillin characters="14"/>.
-	</p>
-	<p component="key">
-		<alert>Note:</alert>
-		<m>\vw \in \R^3</m> is a <em>vector</em>, but its length
-		<m>\norm{\vw} \in \underline{\R}</m>: a scalar.
-	</p>
-
-	<assemblage xml:id="block-unit-vectors">
-		<title>Unit vectors</title>
-
-		<p component="stu">
-			A vector <m>\vv</m> is a <term>unit
-			vector</term> if <fillin characters="14"/>.
-		</p>
-		<p component="key">
-			A vector <m>\vv</m> is a <term>unit
-			vector</term> if <m>\underline{\norm{\vv} = 1}</m>.
-		</p>
-	</assemblage>
-
-	<assemblage xml:id="block-directional-vectors">
-		<title>Normalized vectors</title>
-
-		<p component="stu">
-			Given any non-zero vector <m>\vw</m>, the
-			<term>normalized</term> vector of <m>\vw</m> is the unit vector
-			pointing in the same direction as <m>\vw</m>, given by
-			<md>
-				\vu = <fillin characters="18"/>
-			</md>
-		</p>
-		<p component="key">
-			Given any non-zero vector <m>\vw</m>, the
-			<term>normalized</term> vector of <m>\vw</m> is the unit vector
-			pointing in the same direction as <m>\vw</m>, given by
-			<md>
-				\vu = \underline{\dfrac{\vw}{\norm{\vw}}}
-			</md>
-		</p>
-	</assemblage>
-
-	<exercise xml:id="exer-norm">
-		<title>Norm and unit-vector practice</title>
-		<introduction>
-			<p>
-				Let <m>\vb = [2, 2, 1]</m>.
+			<p component="key">
+				Let <m>\vv = [v_1, v_2] \in \R^2</m> and
+				<m>\vw = [w_1, w_2, w_3] \in \R^3</m>.
+				The <term>length</term> (or <term>norm</term> ) of each, denoted
+				<m>\norm{\vv}</m> and <m>\norm{\vw}</m>, is
+				<md>
+					<mrow>
+					\norm{\vv} \amp = \ul{\sqrt{v_1^2 + v_2^2}} </mrow>
+					<mrow>
+					\norm{\vw} \amp = \ul{\sqrt{w_1^2 + w_2^2 + w_3^2}} </mrow>
+				</md>
 			</p>
-		</introduction>
-		<task workspace="1.5in">
+		</assemblage>
+		<exercise xml:id="ex-length">
+			<introduction>
+				<p>
+					Let <m>\vv = [3, -4]</m> and <m>\vw = [1, -2, 4]</m>.
+				</p>
+			</introduction>
+			<task xml:id="task-norm-a">
+				<statement>
+					<p component="stu"><m>\norm{\vv} = </m></p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
+						<m>\norm{\vv} = \ul{\sqrt{9 + 16} = \sqrt{25} = 5}</m>.
+					</p>
+				</statement>
+			</task>
+			<task xml:id="task-norm-b">
+				<statement>
+					<p component="stu"><m>\norm{\vw} = </m></p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
+						<m>
+							\norm{\vw} 
+							= \ul{\sqrt{(1)^2 + (-2)^2 + (4)^2} 
+							= \sqrt{1 + 4 + 16} = \sqrt{21}}
+						</m>
+					</p>
+				</statement>
+			</task>
+		</exercise>
+		<p component="stu">
+			<alert>Note:</alert> <m>\vw \in \R^3</m> is a <em>vector</em>, but its
+			length <m>\norm{\vw} \in</m> <fillin characters="4"/>.
+		</p>
+		<p component="key">
+			<alert>Note:</alert> <m>\vw \in \R^3</m> is a <em>vector</em>, but its
+			length <m>\norm{\vw} \in \ul{\R}</m>: a scalar.
+		</p>
+		<!-- ==== Unit vectors ==== -->
+		<assemblage xml:id="block-unit-vectors">
+			<title>Unit vectors</title>
+			<p component="stu">
+				A vector <m>\vv</m> is a <term>unit
+			vector</term> if
+				<fillin characters="14"/>.
+			</p>
+			<p component="key">
+				A vector <m>\vv</m> is a <term>unit
+			vector</term> if
+				<m>\ul{\norm{\vv} = 1}</m>.
+			</p>
+		</assemblage>
+		<!-- ==== Normalized vectors ==== -->
+		<assemblage xml:id="block-directional-vectors">
+			<title>Normalized vectors</title>
+			<p component="stu">
+				Given any non-zero vector <m>\vw</m>, the <term>normalized</term> vector
+				of <m>\vw</m> is the unit vector pointing in the same direction as
+				<m>\vw</m>, given by
+				<md>
+					\vu =
+					<fillin characters="18"/>
+				</md>
+			</p>
+			<p component="key">
+				Given any non-zero vector <m>\vw</m>, the <term>normalized</term> vector
+				of <m>\vw</m> is the unit vector pointing in the same direction as
+				<m>\vw</m>, given by
+				<md>
+					\vu = \ul{\frac{1}{\norm{\vw}}\vw}
+				</md>
+			</p>
+		</assemblage>
+		<exercise xml:id="exer-directional-vector">
 			<statement>
 				<p>
-					Find the normalized vector of <m>\vb</m>.
+					Let <m>\va = [2, 2, 1]</m> and <m>\vb</m> be a vector of length <m>10</m> in the same direction as <m>\va</m>. Find <m>\vb</m>.
 				</p>
+				<p component="stu" workspace="1.5in"/>
+					<p component="key">
+						First, find the normalized vector of <m>\va</m>:
+						<md>
+							\norm{\va} = \sqrt{4 + 4 + 1} = 3 \quad\Rightarrow\quad \vu = \frac{1}{\norm{\va}}\va = \frac{1}{3}[2,2,1] = \left[\frac{2}{3},\, \frac{2}{3},\, \frac{1}{3}\right]
+						</md>
+					</p>
+					<p component="key">
+						Then
+						<md>
+							\vb = 10\vu = 10\left(\frac{1}{3}[2,2,1]\right) = \left[\frac{20}{3},\, \frac{20}{3},\, \frac{10}{3}\right]
+						</md>.
+					</p>
 			</statement>
-			<solution>
-				<p>
-					<m>\norm{\vb} = \sqrt{4 + 4 + 1} = 3</m>,
-					so <m>\vu = \tfrac{1}{3}[2,2,1]
-					= \left[\tfrac{2}{3},\, \tfrac{2}{3},\,
-							\tfrac{1}{3}\right]</m>.
-				</p>
-			</solution>
-		</task>
-
-		<task xml:id="task-norm-c" workspace="1.5in">
-			<statement>
-				<p>
-					Find a vector of length <m>10</m> in the
-					direction of <m>\vb</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
-					Scale the unit vector from part&#160;(b)
-					by <m>10</m>:
-					<m>10\,\vu
-					= \left[\tfrac{20}{3},\, \tfrac{20}{3},\,
-							\tfrac{10}{3}\right]</m>.
-				</p>
-			</solution>
-		</task>
-	</exercise>
+		</exercise>
 	</page>
-
 </worksheet>

@@ -35,6 +35,7 @@
     \newcommand{\vv}{\mathbf{v}}
     \newcommand{\vw}{\mathbf{w}}
     \newcommand{\vr}{\mathbf{r}}
+    \newcommand{\vs}{\mathbf{s}}
     \newcommand{\vn}{\mathbf{n}}
     \newcommand{\vi}{\mathbf{i}}
     \newcommand{\vj}{\mathbf{j}}
@@ -48,6 +49,7 @@
     \newcommand{\ds}{\displaystyle}
     \newcommand{\fp}{f\hskip.75pt '}
     \newcommand{\fpp}{f\hskip.75pt ''}
+    \newcommand{\ul}[1]{\underline{#1}}
 
     %  Leibniz notation
     %  Usage: \lz{y}{x}
@@ -151,7 +153,8 @@
     \usepackage{mathtools}
     \usepackage{ulem}
     \usepackage{ifthen}
-
+    \usepackage{xcolor}
+    
     \usepackage{tikz}
     \usepackage{pgfplots, pgfplotstable}
     \pgfplotsset{compat=1.18}

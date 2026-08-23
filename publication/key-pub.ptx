@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Publication file for the Guided Lecture Notes (STUDENT).
-	Difference from the instructor copy: worksheet exercise solutions are
-	HIDDEN here (exercise-worksheet solution="no"), and this file's
-	<source><version include="notes stu"/> keeps component="stu" elements
-	while dropping component="key" (instructor-only) elements.
+
+<!-- Publication file for the Guided Lecture Notes (INSTRUCTOR).
+	Difference from the student copy: worksheet exercise solutions are
+	SHOWN here (exercise-worksheet solution="yes"), and this file's
+	<source><version include="notes key"/> keeps component="key"
+	(instructor-only) elements while dropping component="stu" elements.
 	See CLAUDE.md section 4 for the stu/key pairing conventions.
 -->
 <publication>
-
   <!-- source attributes (default value listed first).
     customizations
       "pretext_root/path_to_custom_elements"
@@ -19,16 +19,15 @@
       customizations="customizations.xml"
       private-solutions="private-solutions.xml">
   -->
-	<source>
-    <directories generated="../generated-assets" />
-		<version include="notes stu" />
-	</source>
-
-	<common>
-		<chunking level="2" />
-		<tableofcontents level="2" />
-
-		<!-- Description
+  <source>
+    <directories generated="../generated-assets"/>
+    <version include="html key"/>
+    <webwork-extraction file="webwork-extraction.xml"/>
+  </source>
+  <common>
+    <chunking level="2"/>
+    <tableofcontents level="2"/>
+    <!-- Description
 		 Visibility of exercise components where they first appear.
 		 There are four components (statement/hint/answer/solution) for each
 		 of five exercise types (inline/divisional/worksheet/reading/
@@ -36,19 +35,17 @@
 		 them defaults to "yes".  The entries below are a plausible example,
 		 not the defaults.
 		 -->
-		<exercise-inline			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-divisional	statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-worksheet		statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-reading			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-		<exercise-project			statement="yes"		hint="yes"		answer="no"	solution="no"	/>
-
-		<!-- fillin attributes
+    <exercise-inline 			statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <exercise-divisional	statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <exercise-worksheet		statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <exercise-reading			statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <exercise-project			statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <!-- fillin attributes
 		 Style of fill-in-the-blanks.
 		 	Attributes:	textstyle|mathstyle
 		 	   Options:	"underline"|"box"|"shade".
 		 -->
-		<fillin textstyle="underline" mathstyle="shade" />
-
+    <fillin textstyle="underline" mathstyle="shade"/>
     <!-- Description
 		 Margins for worksheets and handouts, used by both the LaTeX and
     	html conversions.  Values must carry units, either "in" or "cm".
@@ -56,25 +53,21 @@
     	@right, @bottom, @left override it for that side.
 		 -->
     <!--<worksheet margin="0.75in" />-->
-
-		<!-- Description
+    <!-- Description
     	Worksheet headers and footers are children of that worksheet		 	
     	element, each taking @left, @center, and @right whose values are		
     	the text to place in that position.
     	-->
-		<!-- <worksheet margin="0.75in">
+    <!-- <worksheet margin="0.75in">
 		 <first-page-header left="Name: __________" right="Date: __________"/>
 		 <first-page-footer center="Page 1"/>
 		 <running-header left="Worksheet"/>
 		 <running-footer center="continued"/>
 		 </worksheet>
 		 -->
-
-	</common>
-
-	<numbering>
-
-		<!-- Description
+  </common>
+  <numbering>
+    <!-- Description
     	The divisions element describes the numbering of divisions.
     	@level is the deepest division that gets a number, 0 through
     	6 (chapter, section, subsection, and so on); it is also the
@@ -85,18 +78,16 @@
     	"structural"; the latter restarts chapter numbering within
     	each part.  Parts only matter if your book has them.
 		 -->
-		<divisions chapter-start="1" level="2" />
-
-		<!-- Description
+    <divisions chapter-start="1" level="2"/>
+    <!-- Description
     	How many levels deep the numbering of these items runs.  Values
     	may not exceed the divisions @level above.  Defaults depend on
     	the type of document.
 		-->
-		<blocks 		level="0" />
-		<equations 	level="0" />
-		<footnotes 	level="0" />
-
-		<!-- Description
+    <blocks level="0"/>
+    <equations level="0"/>
+    <footnotes level="0"/>
+    <!-- Description
     	By default the "blocks" sequence above also numbers project-like
     	items, figure-like items (figure/table/listing/list), inline
     	exercises, and open problems.  Set @distinct="yes" (the default
@@ -104,13 +95,11 @@
     	of serial numbers, in which case its own @level applies.  While a
     	group shares the blocks count, its @level is ignored.
 		 -->
-		<projects level="0" />
-
+    <projects level="0"/>
     <!--<figures distinct="no" level="2" />-->
     <!--<exercises distinct="no" level="2" />-->
     <!--<openproblems distinct="no" level="2" />-->
-	</numbering>
-
+  </numbering>
   <!-- latex attributes (default value listed first).
     print
       "no"(electronic PDF)|"yes"(PDF for printing)
@@ -132,16 +121,8 @@
     latex-style
       "AIM"|"chaos"|"CLP"|"dyslexic-font"|"guide"|"texstyle"|etc...
   -->
-  <latex
-		print="no"
-		sides="one"
-		open-odd="no"
-		pageref="no"
-		font-size="11"
-		draft="no"
-		latex-style=""
-	>
-		<!-- Description
+  <latex print="no" sides="one" open-odd="no" pageref="no" font-size="11" draft="no" latex-style="">
+    <!-- Description
     	Page shape.  @right-alignment is "flush" (default) or "ragged";
     	@bottom-alignment is "ragged" (default) or "flush".
     	@crop-marks is "none" (default) or a paper size, which centers
@@ -155,27 +136,23 @@
 		 <geometry></geometry>
 		</page>
   	-->
-
-		<!-- Description
+    <!-- Description
     	The asymptote/@links set to "yes" would produce links to the
     	html version of asymptote graphics.  Requires html/baseurl
     	to be set.  The default is "no".
 		-->
     <!--<asymptote links="no" />-->
-
-		<!-- Description
+    <!-- Description
     	Covers: paths to pdfs for the front and back covers, relative
     	to your external assets directory.
 		-->
-    <cover front="cover-front.pdf" back="cover-back.pdf" />
-
-		<!-- Description
+    <cover front="cover-front.pdf" back="cover-back.pdf"/>
+    <!-- Description
     	Set @formatted to "no" to give worksheets no special formatting
     	and treat them like any other division.  The default is "yes".
 		-->
     <!--<worksheet formatted="yes" />-->
-
-		<!-- Description
+    <!-- Description
     	Force a page break before the elements with the listed xml:id
     	values, given as a whitespace-separated list.  This is only
     	valid for certain element types.  You may repeat the insertions
@@ -183,13 +160,11 @@
 		-->
     <!--<insertions pagebreaks="my-first-id my-second-id" />-->
   </latex>
-
   <!-- pdf(No LaTeX-experimental) attributes (default value listed first).
     font
       "latin-modern"(only option at present)
   -->
   <!--<pdf font="latin-modern" />-->
-
   <!-- html attributes (default value listed first).
     short-answer-responses
       "graded"(show a response area only when it can be scored)|"always"
@@ -208,49 +183,26 @@
         design-width="600"
         >
   -->
-	<html>
-
-		<!-- Description
+  <html>
+    <!-- Description
     	The platform host can be "web" (the default) or "runestone".
     	Setting @portable to "yes" (default "no") produces a single
     	html file with hosted css and javascript and embedded svgs.
 		-->
-		<!--<platform host="web"/>-->
-
-		<!-- Description
+    <!--<platform host="web"/>-->
+    <!-- Description
     	Where css and javascript come from: "local" (the default) puts
     	them in the output directory, "cdn" loads them remotely.  With
     	"cdn" only the basic themes are available, so the color
     	customizations below will not apply.
 		-->
     <!--<resources host="local"/>-->
-
-		<!-- Description
+    <!-- Description
     	Whether a particular element is born in a knowl is set here.
     	Each attribute is "yes" or "no"; the defaults are shown.
 		-->
-    <knowl
-      theorem="no"
-      proof="yes"
-      definition="no"
-      example="no"
-      example-solution="yes"
-      project="no"
-      task="no"
-      remark="no"
-      objectives="no"
-      outcomes="no"
-      figure="no"
-      table="no"
-      listing="no"
-      list="no"
-      exercise-inline="yes"
-      exercise-divisional="no"
-      exercise-worksheet="no"
-      exercise-readingquestion="no"
-    />
-
-		<!-- css Description
+    <knowl theorem="no" proof="yes" definition="no" example="no" example-solution="yes" project="no" task="no" remark="no" objectives="no" outcomes="no" figure="no" table="no" listing="no" list="no" exercise-inline="yes" exercise-divisional="no" exercise-worksheet="no" exercise-readingquestion="no"/>
+    <!-- css Description
     	The theme controls the look of the html.  Which extra attributes
     	apply depends on the theme you choose:
     	  default-modern (the default): @palette is one of blue-red,
@@ -271,17 +223,15 @@
     	https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options
 		-->
     <!--<css theme="default-modern"/>-->
-
-		<!-- search Description
+    <!-- search Description
     	Search.  @variant is "textbook" (the default; the value
     	"default" is a synonym), "reference", or "none".  @google-cx is
     	a Google cx number, and setting it adds a Google search box.  If
     	you use Google search, set @variant to "none", since two search
     	boxes would overlay each other.
 		-->
-		<!--<search variant="default" />-->
-
-		<!-- tableofcontents Description
+    <!--<search variant="default" />-->
+    <!-- tableofcontents Description
     	Table of contents in html.  @focused="yes" makes the table of
     	contents expandable and collapsible and initially hides entries
     	not on the path to the current page; the default is "no".
@@ -289,14 +239,12 @@
     	levels are expanded initially away from that path.
 		-->
     <!--<tableofcontents focused="yes" preexpanded-levels="4" />-->
-
-		<!-- navigation Description
+    <!-- navigation Description
     	Navigation.  @logic is "linear" (the default) or "tree";
     	@upbutton is "yes" (the default) or "no".
 		-->
-		<navigation logic="tree" upbutton="yes" />
-
-		<!-- cross-references Description
+    <navigation logic="tree" upbutton="yes"/>
+    <!-- cross-references Description
     	Whether cross-references become knowls or plain links.
     	@knowled is "maximum" (the default; structural targets are
     	links, smaller targets are knowls), "never" (always links),
@@ -304,8 +252,7 @@
     	otherwise as in "maximum").
 		-->
     <!--<cross-references knowled="maximum" />-->
-		
-		<!-- calculator Description
+    <!-- calculator Description
     	Embedded calculator, available on every page.  @model may be
     	"none" (the default), geogebra-classic, geogebra-graphing,
     	geogebra-geometry, or geogebra-3d.  @activecode opens an
@@ -314,42 +261,36 @@
     	python3, octave.  The default is "none", except that "python"
     	is the default when hosting on a Runestone server.
 		-->
-		<calculator model="none" activecode="none" />
-
-		<!-- annotation Description
+    <calculator model="none" activecode="none"/>
+    <!-- annotation Description
     	A third-party annotation service on every page.  @platform is
     	"none" (the default) or "hypothesis".
 		-->
     <!--<annotation platform="none" />-->
-
-		<!-- baseurl Description
+    <!-- baseurl Description
     	Set the base URL of where the online version is hosted to have
     	links in other formats.  The value is a directory, so it
     	should end with a slash.
 		-->
     <!--<baseurl href="https://changetomywebsite.org/"/>-->
-
-		<!-- brandlogo Description
+    <!-- brandlogo Description
     	An image in the upper-left corner of every page's banner.
     	@source (required) locates the image in your external assets
     	directory; the optional @url makes the image a link.
 		-->
-		<brandlogo source="icons/de-book-icon-7.png" url="https://www.vmi.edu/"/>
-
-		<!-- banner Description
+    <brandlogo url="https://www.vmi.edu/" source="icons/ma301-icon.png"/>
+    <!-- banner Description
     	Whether the subtitle and author byline appear in the banner.
     	Each is "yes" (the default) or "no".
 		-->
     <!--<banner subtitle="yes" byline="yes"/>-->
-
-		<!-- index-page Description
+    <!-- index-page Description
     	Create an index.html that redirects immediately to the page for
     	the division with this xml:id.  The table of contents or the
     	frontmatter are common choices.
 		-->
     <!--<index-page ref="frontmatter"/>-->
-
-		<!-- images Description
+    <!-- images Description
     	Offer download links below images.  The content of an archive
     	element is a space-separated list of file formats, one link
     	each, and you supply the files yourself.  The element is
@@ -360,8 +301,7 @@
       <archive>pdf svg</archive>
       <archive from="chapter-graphs">png</archive>
     </images>-->
-
-		<!-- interactives Description
+    <!-- interactives Description
     	How interactives respond to window resizing.  @resize-behavior
     	is "fixed-height" (the default; a horizontal scrollbar appears
     	when content is too wide) or "responsive" (resizes to keep its
@@ -373,8 +313,7 @@
     <!--<interactives resize-behavior="fixed-height">
       <geogebra resize-behavior="responsive"/>
     </interactives>-->
-
-		<!-- webwork Description
+    <!-- webwork Description
     	Control behavior of online WeBWorK, per type.  Each attribute
     	is "static" or "dynamic"; the defaults are shown.
 		-->
@@ -385,35 +324,30 @@
       worksheet="static"
       project="dynamic"
     />-->
-
     <!-- exercises attributes (default value listed first).
       tabbed-tasks
         "inline|divisional|reading|project" (separated by spaces or commas)
 
       * Exercises inside a worksheet are not eligible.
 		-->
-    <exercises tabbed-tasks="inline"/>
-
-		<!-- video Description
+    <exercises tabbed-tasks="inline divisional"/>
+    <!-- video Description
     	Video privacy: the default value of "yes" disables certain
     	tracking cookies for embedded videos.
 		-->
     <!--<video privacy="yes"/>-->
-
-		<!-- asymptote Description
+    <!-- asymptote Description
     	Asymptote "Link to full-sized image" links below each graphic.
     	Requires baseurl above.  The default is "no".
 		-->
     <!--<asymptote links="no"/>-->
-
-		<!-- feedback Description
+    <!-- feedback Description
     	Feedback button, with a link to an email or form.  @href is
     	required; optional text content replaces the default label
     	on the button and should contain no markup.
     	-->
     <!--<feedback href="mailto:youraddress@yourUni.edu"/>-->
-
-		<!-- analytics Description
+    <!-- analytics Description
     	Magic IDs identify HTML pages to analytics services.
     	Presence implies relevant Javascript will be added.
     	StatCounter requires both of its values to be set.  Obtain
@@ -425,27 +359,23 @@
 		 	statcounter-security="0123456"
     />
 		-->
-	</html>
-
-	<!-- epub class
+  </html>
+  <!-- epub class
 		The cover element takes a @front attribute naming a cover image,
 		as a path relative to your external assets directory.
 	-->
   <!--<epub><cover front="cover.jpg"/></epub>-->
-
-	<!-- jupyter class
+  <!-- jupyter class
   	Conversion to Jupyter notebooks.  @kernel names the kernel that
   	runs the code cells: "sagemath" (the default) or "python3".
 	-->
   <!--<jupyter kernel="sagemath" />-->
-
-	<!-- text class
+  <!-- text class
   	Plain text and markdown conversions.  @characters is "unicode"
   	(the default, using curly quotes and em dashes) or "ascii".
 	-->
   <!--<text characters="unicode" />-->
-
-	<!-- webwork class
+  <!-- webwork class
   	To use WeBWorK you need either a webwork2 server or a local copy
   	of pg.
   	@static-processing is "webwork2" (the default) or "local"; local
