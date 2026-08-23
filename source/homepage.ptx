@@ -8,7 +8,7 @@
 		<subtitle>Advanced Mathematics for Scientists and Engineers</subtitle>
 
     <xi:include href="./bookends/frontmatter.ptx" />
-		<xi:include href="./syllabus.ptx"/>
+		<xi:include href="./homepage/syllabus.ptx"/>
 		<xi:include href="./notes.ptx"/>
 		
 	</book>
