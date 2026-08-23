@@ -25,44 +25,30 @@
   stage="output/stage"
 >
   <targets>
-    <target
-      name="homepage"
-      source="homepage.ptx"
-      format="html"
-      publication="homepage-pub-stu.ptx"
-      output-dir="homepage-stu"
-    />
-    <target
-      name="homepage-key"
-      source="homepage.ptx"
-      format="html"
-      publication="homepage-pub-key.ptx"
-      output-dir="homepage-key"
-      >
-        <stringparams html.annotation="hypothesis"/>
-    </target>
-    <!-- <target
-      name="pdf-key"
-      source="notes.ptx"
-      format="pdf"
-      publication="publication-key.ptx"
-      output-dir="pdf-key"
-      output-filename="ma301-notes-key.pdf"
-    /> -->
+    <target name="homepage"
+            source="homepage.ptx"
+            format="html"
+            publication="homepage-pub-stu.ptx"
+            output-dir="homepage-stu"
+      />
+    <target name="homepage-key"
+            source="homepage.ptx"
+            format="html"
+            publication="homepage-pub-key.ptx"
+            output-dir="homepage-key"
+      />
     <!-- Not yet marked for deploy: the coursebook is the full APEX
          source until Task B2 prunes it to the MA 301 chapter subset.
          Building it in CI on every push is minutes of wasted work for
          content that is not course-ready.  After B2, add
          deploy-dir="book" here and re-enable the Coursebook card in
          site/index.html. -->
-    <target
-      name="text"
-      format="html"
-      source="book.ptx"
-      publication="publication-book.ptx"
-      output-dir="book"
-      >
-        <stringparams html.annotation="hypothesis"/>
-    </target>
+    <target name="text"
+            format="html"
+            source="book.ptx"
+            publication="publication-book.ptx"
+            output-dir="book"
+            deploy-dir="book"
+      />
   </targets>
 </project>
