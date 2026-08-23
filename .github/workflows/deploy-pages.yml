@@ -72,17 +72,30 @@ jobs:
       # PreTeXt locates it by PATH lookup (there is no tracked
       # executables.ptx). Never fail here -- the build step below is the
       # honest signal.
+      #
+      # dvisvgm is installed explicitly and is NOT optional: asy shells out
+      # to it for every html/svg diagram, and without it all 275 coursebook
+      # asymptote diagrams die with
+      #   Cannot execute dvisvgm
+      #   plain_shipout.asy: 116.11: runtime: shipout failed
+      # It is not among asymptote's Depends or Recommends, so relaxing
+      # --no-install-recommends would not pull it in; it has to be named.
       - name: Ensure Asymptote is available
         shell: bash
         run: |
-          if command -v asy >/dev/null 2>&1; then
-            echo "asy found at $(command -v asy)"
+          need=""
+          command -v asy      >/dev/null 2>&1 || need="$need asymptote"
+          command -v dvisvgm  >/dev/null 2>&1 || need="$need dvisvgm"
+          if [ -z "$need" ]; then
+            echo "asy at $(command -v asy); dvisvgm at $(command -v dvisvgm)"
           else
-            echo "asy not on PATH; attempting install"
-            { apt-get update -qq && apt-get install -y --no-install-recommends asymptote; } || true
-            command -v asy >/dev/null 2>&1 \
-              || echo "::warning::asymptote unavailable; asymptote assets will fail to generate"
+            echo "installing:$need"
+            { apt-get update -qq && apt-get install -y --no-install-recommends $need; } || true
           fi
+          command -v asy >/dev/null 2>&1 \
+            || echo "::warning::asymptote unavailable; asymptote assets will fail to generate"
+          command -v dvisvgm >/dev/null 2>&1 \
+            || echo "::warning::dvisvgm unavailable; every asymptote html/svg diagram will fail"
 
       # The `grep` only tidies the log. `set -o pipefail` keeps the step's
       # exit status tied to `pretext`, not to grep, and the `|| true` is
