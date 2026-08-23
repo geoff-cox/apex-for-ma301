@@ -133,14 +133,17 @@ jobs:
       - name: Stage site
         run: |
           pretext deploy --stage-only
-          test -d output/stage || { echo "::error::pretext deploy produced no output/stage — check the deploy config in project.ptx"; exit 1; }
+          # `pretext deploy` stages into the directory named by the `stage`
+          # attribute on <project> in project.ptx (here: pretext-output/deployed),
+          # NOT the PreTeXt default output/stage. Keep this path in sync with it.
+          test -d pretext-output/deployed || { echo "::error::pretext deploy produced no pretext-output/deployed — check the 'stage' attribute in project.ptx"; exit 1; }
           # Stamp the build so previews are unambiguous when reviewing.
-          echo "Built from ${GITHUB_REF_NAME} @ ${GITHUB_SHA} on $(date -u '+%Y-%m-%d %H:%M UTC')" > output/stage/build-info.txt
+          echo "Built from ${GITHUB_REF_NAME} @ ${GITHUB_SHA} on $(date -u '+%Y-%m-%d %H:%M UTC')" > pretext-output/deployed/build-info.txt
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: output/stage
+          path: pretext-output/deployed
 
   deploy:
     needs: build
