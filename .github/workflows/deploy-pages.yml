@@ -53,7 +53,15 @@ jobs:
     runs-on: ubuntu-latest
     # Full PreTeXt image: includes TeX, so <latex-image> assets and any
     # print/PDF deploy targets build without extra setup.
-    container: oscarlevin/pretext-full
+    # Pinned by digest, not by tag. `oscarlevin/pretext-full` alone means
+    # :latest, re-resolved on every run, so the toolchain could change
+    # under a build that had not changed a line of source. This digest is
+    # the image that produced run 110 -- the first green build since the
+    # deploy step stopped masking failures -- so it is known to build all
+    # 23 latex-images. Bump it deliberately, and only after a green run on
+    # the new digest. Registry shows the tag itself last moved
+    # 2025-07-14, and versioned tags 1.0/1.1/1.2 also exist.
+    container: oscarlevin/pretext-full@sha256:c93aca66c779e711a2581a17dc51a904caffb812e098f2bbbfc1b6085cf30f89
     steps:
       - name: Checkout
         uses: actions/checkout@v4
