@@ -78,7 +78,7 @@
 				<m>\va</m> and <m>\vb</m> whose direction is fixed by the
 				right-hand rule.  Then
 				<md>
-					\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn,
+					\va \times \vb = \left(\norm{\va}\,\norm{\vb}\sin\theta\right)\vn.
 				</md>
 			</p>
 			<p component="stu">
