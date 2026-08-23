@@ -82,8 +82,11 @@ proven by grep counts in both builds; nothing else changed visibility.
 **Status: done. No legacy worksheets remain.** All four were migrated in
 PRs #42 (`ws-function-notation`, 6 blocks), #43 (`ws-cross-product`, 8),
 #44 (`ws-dot-product`, 9) and #45 (`ws-vectors`, 9 + 2 task solutions).
-`<commentary>` no longer appears anywhere in `source/`, live or
-commented out, and CLAUDE.md §7 now prohibits reintroducing it.
+No `<commentary>` *element* remains anywhere in `source/`, live or
+commented out, and CLAUDE.md §7 now prohibits reintroducing one. (The
+word still appears in five explanatory XML comments — see the
+completion check below, which tests for the element rather than the
+string.)
 
 The procedure below is retained as the worked reference for what the
 `component="stu"` / `component="key"` split looks like. Do not open a
@@ -116,9 +119,23 @@ other; a reading-check answer that was previously invisible in both
 builds now greps 0 in `output/homepage-stu` and >=1 in
 `output/homepage-key`.
 
-**Verified at completion.** `grep -rn "commentary" source/` returns only
-two header comments recording that none remain, and every migrated file
-has equal `component="stu"` and `component="key"` counts.
+**Verified at completion.** Check for the *element*, not the word — a
+raw `grep -rn "commentary" source/` matches five prose mentions inside
+XML comments (the four migrated worksheets' headers, plus a pointer in
+`ws-review-multivariable-functions`) and would mislead you:
+
+```
+python3 - <<'EOF'
+import glob, xml.etree.ElementTree as ET
+bad = [f for f in glob.glob('source/**/*.ptx', recursive=True)
+       if any(e.tag == 'commentary' for e in ET.parse(f).iter())]
+print(bad or 'no <commentary> elements in source/')
+EOF
+```
+
+At completion this parsed all 81 `.ptx` files and reported none. Every
+migrated file also has equal `component="stu"` and `component="key"`
+counts.
 
 ## Task M7 — Backlog (raised during the §3a refactor)
 
