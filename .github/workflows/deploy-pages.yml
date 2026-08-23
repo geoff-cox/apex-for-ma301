@@ -94,7 +94,28 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          pretext build --deploys 2>&1 | { grep -v 'asset directories' || true; }
+          if pretext build --deploys 2>&1 | { grep -v 'asset directories' || true; }; then
+            exit 0
+          fi
+          # The build failed. PreTeXt prints LaTeX transcripts only at debug
+          # verbosity, so the default log names the images that failed but
+          # never says why. Re-run verbosely and pull out just the LaTeX
+          # error lines, so a red build diagnoses itself instead of costing
+          # a round trip.
+          # `-v debug` prefixes every transcript line with "debug: ", so the
+          # level prefix is stripped before matching -- otherwise the `^! `
+          # anchor never fires and the most common TeX errors ("! Undefined
+          # control sequence.") are missed entirely. Keep the `<argument>`
+          # and `l.NNN` context lines: they name the offending macro and its
+          # line. Dedup with awk rather than `sort -u`, which would separate
+          # each error from the context lines that explain it.
+          echo "::group::LaTeX diagnostics (debug re-run)"
+          pretext build --deploys -v debug 2>&1 \
+            | sed -E 's/\x1b\[[0-9;]*m//g; s/^(debug|info|warning|error): +//' \
+            | grep -E '^! |^l\.[0-9]+ |^<[a-z ]+> |LaTeX Error|Emergency stop|not found' \
+            | awk '!seen[$0]++' | head -40 || true
+          echo "::endgroup::"
+          exit 1
 
       - name: Stage site
         run: |
