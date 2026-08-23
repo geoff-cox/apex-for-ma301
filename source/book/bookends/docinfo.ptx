@@ -118,12 +118,20 @@
     \usepackage[dvipsnames]{xcolor}
     \usepackage{pgfplots}
     \usepackage{tikz-cd}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
-
-    \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
-    \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
-
-    \usepackage{tkz-euclide}
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image ships neither tkz-euclide nor several of the
+         libraries formerly listed here:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir. Probing all 188 for each library's
+         syntax: arrows.meta (250 hits), fillbetween (21) and calc (5) are
+         used; positioning, matrix, shapes, decorations, shadows, fadings,
+         plotmarks, decorations.softclip and polar are not, and no \tkz...
+         command appears anywhere. Re-add a library when a figure needs
+         one, and check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
+    \usepgfplotslibrary{fillbetween}
     %\usetkzobj{all}
     %%% uncomment above line if on TeXLive 2017 or earlier %%%
 
@@ -239,12 +247,20 @@
   <latex-image-preamble component="print">
     \usepackage{pgfplots}
     \usepackage{tikz-cd}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
-
-    \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
-    \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
-
-    \usepackage{tkz-euclide}
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image ships neither tkz-euclide nor several of the
+         libraries formerly listed here:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir. Probing all 188 for each library's
+         syntax: arrows.meta (250 hits), fillbetween (21) and calc (5) are
+         used; positioning, matrix, shapes, decorations, shadows, fadings,
+         plotmarks, decorations.softclip and polar are not, and no \tkz...
+         command appears anywhere. Re-add a library when a figure needs
+         one, and check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
+    \usepgfplotslibrary{fillbetween}
     %\usetkzobj{all}
     %%% uncomment above line if on TeXLive 2017 or earlier %%%
 
