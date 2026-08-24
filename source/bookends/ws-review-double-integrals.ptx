@@ -223,7 +223,7 @@
 					</md>
 				</p>
 				<image width="45%">
-					<shortdescription>The region between the line y equals x above and the parabola y equals x squared below, shaded, from x equals 0 to x equals 1.</shortdescription>
+					<shortdescription>The shaded region between the line y equals x and the parabola y equals x squared, from x equals 0 to x equals 1.</shortdescription>
 					<latex-image>
 	\begin{tikzpicture}[scale=2.6]
 	\draw[->] (-0.12,0) -- (1.35,0) node[right] {$x$};

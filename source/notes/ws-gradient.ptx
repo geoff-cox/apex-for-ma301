@@ -226,7 +226,7 @@
 				curves of <m>f</m> and points toward higher values <ndash/> the
 				direction of steepest ascent.</caption>
 			<image width="52%">
-				<shortdescription>Three nested closed level curves of a scalar function, higher toward the center, with the gradient vector drawn at a point on the middle curve, perpendicular to it and pointing inward toward the higher curves.</shortdescription>
+				<shortdescription>Nested level curves of a function, with the gradient at a point drawn perpendicular to its curve, pointing inward.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.05,>=stealth]
 	% nested level curves of a hill (higher toward the center)

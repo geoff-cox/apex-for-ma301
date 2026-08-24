@@ -63,7 +63,7 @@
 				enclosing a solid <m>T</m>. The Divergence Theorem trades the
 				flux through <m>S</m> for a triple integral over <m>T</m>.</caption>
 			<image width="42%">
-				<shortdescription>A schematic cross-section of a closed surface S enclosing a solid region T in space, with arrows pointing outward all around the surface to indicate the outward normal direction.</shortdescription>
+				<shortdescription>A closed surface S enclosing a solid region T, with arrows all around it pointing outward along the normal.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.0,>=stealth]
 	\fill[blue!8] (0,0) circle (1.5);

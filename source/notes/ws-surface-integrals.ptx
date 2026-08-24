@@ -66,7 +66,7 @@
 				<m>\vr_v</m> and the normal <m>\mathbf{N} = \vr_u\times\vr_v</m>
 				standing perpendicular to it.</caption>
 			<image width="48%">
-				<shortdescription>A skewed parallelogram representing a patch of a surface, with two tangent-vector arrows along its edges from one corner and a third arrow rising perpendicular to the patch, labeled as the normal vector.</shortdescription>
+				<shortdescription>A parallelogram-shaped surface patch with two tangent arrows along its edges and a normal arrow rising from it.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.05,>=stealth]
 	\coordinate (O) at (0,0);

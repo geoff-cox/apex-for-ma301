@@ -237,7 +237,7 @@
 				the rotational field from the last worksheet, pushes along the
 				quarter circle the whole way.</caption>
 			<image width="52%">
-				<shortdescription>A quarter-circle arc in the first quadrant from the point (1,0) to (0,1); at a sample point on the arc a force arrow is drawn tangent to the circle, alongside a short displacement arrow in the same direction.</shortdescription>
+				<shortdescription>A quarter-circle arc from (1,0) to (0,1), with a force arrow and a shorter displacement arrow tangent at one point.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=2.2,>=stealth]
 	% axes

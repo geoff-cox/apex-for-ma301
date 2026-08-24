@@ -245,7 +245,7 @@
 				Divergence is the bookkeeping of flow into and out of a small
 				region.</caption>
 			<image width="70%">
-				<shortdescription>Two small diagrams. On the left, arrows point outward in all directions from a central point, labeled as a source with positive divergence. On the right, arrows point inward toward a central point, labeled as a sink with negative divergence.</shortdescription>
+				<shortdescription>Arrows pointing outward from a central point, labeled a source; beside it, arrows pointing inward, labeled a sink.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.0,>=stealth]
 	% ---- source (left) ----

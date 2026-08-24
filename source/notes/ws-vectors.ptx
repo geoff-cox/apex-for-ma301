@@ -247,12 +247,7 @@
 			<caption>Vector Addition and Scalar Multiplication</caption>
 			<sidebyside widths="26%, 35%" valign="middle">
 				<image xml:id="fig-vector-addition" width="100%">
-					<shortdescription>
-						Two vectors a and b drawn tail-to-tail from a common origin,
-						completed into a parallelogram whose diagonal from the origin is the
-						sum a plus b; a second copy of b is drawn from the tip of a to show
-						the head-to-tail rule.
-					</shortdescription>
+					<shortdescription>Vectors a and b tail to tail spanning a parallelogram whose diagonal is a plus b, with b redrawn from the tip of a.</shortdescription>
 					<latex-image>
 						\begin{tikzpicture}[scale=1.0,&gt;=stealth]
 							% a and b, tail to tail at the origin
@@ -277,12 +272,7 @@
 					</latex-image>
 				</image>
 				<image xml:id="fig-scalar-multiples" width="100%">
-					<shortdescription>
-						Four parallel arrows with their tails on a common baseline: v; then
-						2v, twice as long and in the same direction; then one-half v, half
-						as long and in the same direction; then negative v, the same length
-						as v but pointing the opposite way.
-					</shortdescription>
+					<shortdescription>Four arrows on a common baseline: v; 2v, twice as long; one-half v, half as long; and negative v, reversed.</shortdescription>
 					<latex-image>
 							\begin{tikzpicture}[scale=1.0,&gt;=stealth]
 							% the same direction scaled four ways, tails on a common baseline

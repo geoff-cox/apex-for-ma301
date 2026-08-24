@@ -211,7 +211,7 @@
 			<caption>The velocity <m>\vr'(t)</m> is tangent to the curve at
 				<m>\vr(t)</m>, pointing the way the particle is heading.</caption>
 			<image width="55%">
-				<shortdescription>A curved path in the plane with the position vector drawn from the origin to a point P on the curve, and the velocity vector drawn as an arrow tangent to the curve at P.</shortdescription>
+				<shortdescription>A curve in the plane with the position vector drawn from the origin to a point P and the velocity vector tangent at P.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.1,>=stealth]
 	% axes

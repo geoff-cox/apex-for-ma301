@@ -212,13 +212,7 @@
       </caption>
 
       <image width="40%">
-        <shortdescription>
-          Two vectors a and b drawn in three-dimensional space from the origin
-          with the angle theta between them.
-          A perpendicular dropped from the tip of a meets the line through b,
-          cutting off the segment of length the norm of a times cosine theta,
-          which is the component of a along b.
-        </shortdescription>
+        <shortdescription>Vectors a and b from a common origin, with a perpendicular from the tip of a marking its component along b.</shortdescription>
         <latex-image>
 					\begin{tikzpicture}[
 						scale=1.6,
@@ -667,13 +661,7 @@
       </caption>
 
       <image width="70%">
-        <shortdescription>
-          A crate on a horizontal ground plane in three dimensions.
-          The displacement r runs along the ground; the force F is applied at an
-          angle theta above it.
-          A dashed line drops from the tip of F to the ground, marking the
-          component of F along r, of length the norm of F times cosine theta.
-        </shortdescription>
+        <shortdescription>A crate pulled by a force F applied at an angle theta to the displacement r, with the component of F along r marked.</shortdescription>
         <latex-image>
 					\begin{tikzpicture}[scale=1.6,&gt;=stealth,
 						x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]

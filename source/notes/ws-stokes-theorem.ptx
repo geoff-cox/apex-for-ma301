@@ -69,7 +69,7 @@
 				right-hand rule links the normal <m>\vn</m> to the direction
 				of travel around <m>C</m>.</caption>
 			<image width="42%">
-				<shortdescription>A dome-shaped surface S over its boundary curve C, with an arrowhead on C showing the direction of travel and an arrow at the top of the dome showing the normal direction n.</shortdescription>
+				<shortdescription>A dome-shaped surface S over its boundary curve C, with an arrowhead on C and the normal n rising from the dome.</shortdescription>
 				<!-- Schematic replacement for the deck figures
 					 10_9_Fig1.png / 10_9_Fig2.png in
 					 source/notes/legacy/ (surface-integrals folder). -->
