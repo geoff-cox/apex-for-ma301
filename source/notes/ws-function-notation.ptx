@@ -11,11 +11,17 @@
 		  a numbered outline.
 		- <fillin characters="N"/> draws a blank in every build, in text
 		  and inside <m>/<md> alike.
-		- Every board is followed by an <exercise>: a single problem is an
-		  <exercise> with <statement>/<solution> and a @workspace, and a
-		  set of problems is one <exercise> with an <introduction> and one
-		  <task> per problem.  Solution visibility is controlled by the
-		  publication files' <exercise-worksheet @solution="..."/>.
+		- Exercises are built the same way as in ws-vectors.ptx and
+		  ws-dot-product.ptx: the <statement> carries the shared prompt,
+		  then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  A set of
+		  problems is one <exercise> with an <introduction> and one
+		  <task> per problem, each task's <statement> built the same way.
+		  Neither duplicated <exercise component="stu"/"key"> pairs nor
+		  <solution> elements are used: the student/instructor split is
+		  carried entirely by the component attributes, so it does not
+		  depend on the publication files' <exercise-worksheet @solution>.
 		- Reading-check answers use the shared-conventions split (Task M6,
 		  done): each paragraph carrying <fillin/> blanks is
 		  <p component="stu">, immediately followed by a
@@ -109,51 +115,48 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-fn-a" workspace="0.75in">
+			<task xml:id="task-fn-a">
 				<statement>
 					<p>
 						To each point <m>(x,y)</m> in the plane, assign
 						the number <m>x^2 + y^2</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.75in"/>
+					<p component="key">
 						A function.  Every input <m>(x,y)</m> produces
 						exactly one number.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-fn-b" workspace="0.75in">
+			<task xml:id="task-fn-b">
 				<statement>
 					<p>
 						To each number <m>r > 0</m>, assign every point
 						<m>(x,y)</m> with <m>x^2 + y^2 = r^2</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.75in"/>
+					<p component="key">
 						Not a function.  A single input <m>r</m> produces
 						a whole circle of outputs, and one input can never
 						produce two different outputs.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-fn-c" workspace="0.75in">
+			<task xml:id="task-fn-c">
 				<statement>
 					<p>
 						For the rule in part&#160;(a),
 						<m>f(1,0) = f(0,1) = 1</m>.  Does that violate the
 						definition?
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.75in"/>
+					<p component="key">
 						No.  Two <em>different</em> inputs are allowed to
 						share an output; only the reverse is forbidden.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -283,40 +286,37 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-fn-class-a" workspace="0.5in">
+			<task xml:id="task-fn-class-a">
 				<statement>
 					<p><m>f(x,y,z) = x^2 + yz</m></p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
 						<m>f \colon \R^3 \to \R</m>; a scalar function
 						(three inputs, one number out).
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-fn-class-b" workspace="0.5in">
+			<task xml:id="task-fn-class-b">
 				<statement>
 					<p><m>\vF(x,y) = \langle x+y,\; xy \rangle</m></p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
 						<m>\vF \colon \R^2 \to \R^2</m>; a vector-valued
 						function (a vector field on the plane).
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-fn-class-c" workspace="0.5in">
+			<task xml:id="task-fn-class-c">
 				<statement>
 					<p><m>\vG(x,y,z) = \langle z,\; x,\; y \rangle</m></p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.5in"/>
+					<p component="key">
 						<m>\vG \colon \R^3 \to \R^3</m>; a vector-valued
 						function (a vector field in space).
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -345,15 +345,14 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-eval-a" workspace="1in">
+			<task xml:id="task-eval-a">
 				<statement>
 					<p>
 						<m>f(x,y) = x - x\sqrt{y}</m>; find
 						<m>f(1,4)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<md>
 							<mrow>
 								f(1,4) \amp = (1) - (1)\sqrt{4}		</mrow>
@@ -363,18 +362,17 @@
 						So <m>f(1,4) = -1</m>, which is a scalar;
 						consistent with <m>f \colon \R^2 \to \R</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-eval-b" workspace="1in">
+			<task xml:id="task-eval-b">
 				<statement>
 					<p>
 						<m>g(x,y,z) = \dfrac{\cos z}{x} - x</m>; find
 						<m>g(-1,\,0,\,\pi)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<md>
 							<mrow>
 								g(-1,0,\pi) \amp
@@ -384,55 +382,52 @@
 									= 1 + 1 = 2.					</mrow>
 						</md>
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-eval-c" workspace="1in">
+			<task xml:id="task-eval-c">
 				<statement>
 					<p>
 						<m>f(x,y) = x^2 - 3xy + y^2</m>; find
 						<m>f(2,-1)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<m>f(2,-1) = 4 - 3(2)(-1) + 1 = 4 + 6 + 1
 						= 11</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-eval-d" workspace="1in">
+			<task xml:id="task-eval-d">
 				<statement>
 					<p>
 						<m>h(x,y) = \dfrac{x+y}{x-y}</m>; find
 						<m>h(3,1)</m> and explain why <m>h(2,2)</m> is
 						undefined.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<m>h(3,1) = \dfrac{3+1}{3-1} = \dfrac{4}{2}
 						= 2</m>.  For <m>(2,2)</m> the denominator
 						is <m>2 - 2 = 0</m>, so the formula is
 						undefined there.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-eval-e" workspace="1in">
+			<task xml:id="task-eval-e">
 				<statement>
 					<p>
 						<m>k(x,y,z) = xy + yz + zx</m>; find
 						<m>k(1,2,3)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<m>k(1,2,3) = (1)(2) + (2)(3) + (3)(1)
 						= 2 + 6 + 3 = 11</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -480,26 +475,24 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-dom-a" workspace="1.25in">
+			<task xml:id="task-dom-a">
 				<statement>
 					<p><m>f(x,y) = \sqrt{4 - x^2 - y^2}</m></p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.25in"/>
+					<p component="key">
 						We need <m>4 - x^2 - y^2 \ge 0</m>, equivalently
 						<m>x^2 + y^2 \le 4</m>.  So the natural domain
 						is the closed disk of radius <m>2</m> centered
 						at the origin in <m>\R^2</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-dom-b" workspace="1.5in">
+			<task xml:id="task-dom-b">
 				<statement>
 					<p><m>g(x,y) = \dfrac{\ln(x+y)}{x-y}</m></p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						The logarithm requires <m>x + y > 0</m>;
 						the denominator requires <m>x - y \ne 0</m>,
 						i.e., <m>y \ne x</m>.  So
@@ -511,17 +504,16 @@
 						<m>y = -x</m>, minus the line
 						<m>y = x</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-dom-c" workspace="1.25in">
+			<task xml:id="task-dom-c">
 				<statement>
 					<p>
 						<m>h(x,y,z) = \dfrac{1}{\sqrt{1 - x^2 - y^2 - z^2}}</m>
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.25in"/>
+					<p component="key">
 						We need the radicand strictly positive (it
 						sits in the denominator):
 						<m>1 - x^2 - y^2 - z^2 > 0</m>, i.e.,
@@ -529,7 +521,7 @@
 						domain is the open unit ball in
 						<m>\R^3</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -564,32 +556,30 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-vf-a" workspace="0.75in">
+			<task xml:id="task-vf-a">
 				<statement>
 					<p>
 						With <m>\vF(x,y) = \langle x-y,\, x+y \rangle</m>
 						as above, compute <m>\vF(2,3)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="0.75in"/>
+					<p component="key">
 						<m>\vF(2,3) = \langle 2 - 3,\, 2 + 3 \rangle
 						= \langle -1,\, 5 \rangle</m>, a vector in
 						<m>\R^2</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-vf-b" workspace="1in">
+			<task xml:id="task-vf-b">
 				<statement>
 					<p>
 						Let
 						<m>\vG(x,y,z) = \langle xy,\; y - z,\; xz^2 \rangle</m>.
 						Compute <m>\vG(2,-1,3)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1in"/>
+					<p component="key">
 						<md>
 							<mrow>
 								\vG(2,-1,3) \amp
@@ -601,10 +591,10 @@
 								= \langle -2,\, -4,\, 18 \rangle.	</mrow>
 						</md>
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-vf-c" workspace="2in">
+			<task xml:id="task-vf-c">
 				<statement>
 					<p>
 						Let
@@ -615,9 +605,8 @@
 						the corresponding input point.  What does
 						the picture suggest?
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="2in"/>
+					<p component="key">
 						<m>\vF(1,0) = \langle 0,1 \rangle</m>,
 						<m>\vF(0,1) = \langle -1,0 \rangle</m>,
 						<m>\vF(-1,0) = \langle 0,-1 \rangle</m>,
@@ -627,7 +616,7 @@
 						position vector; the picture is a
 						rotational vector field.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 
