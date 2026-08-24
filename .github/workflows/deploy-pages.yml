@@ -56,9 +56,12 @@ jobs:
     # Pinned by digest, not by tag. `oscarlevin/pretext-full` alone means
     # :latest, re-resolved on every run, so the toolchain could change
     # under a build that had not changed a line of source. This digest is
-    # the image that produced run 110 -- the first green build since the
-    # deploy step stopped masking failures -- so it is known to build all
-    # 23 latex-images. Bump it deliberately, and only after a green run on
+    # the image that produced the first green build since the deploy step
+    # stopped masking failures, so it is known to build all 23
+    # latex-images:
+    #   deploy-pages.yml run 110, id 32641710170, commit e6e24c6
+    #   https://github.com/geoff-cox/vector-calc-course/actions/runs/32641710170
+    # Bump it deliberately, and only after a green run on
     # the new digest. Registry shows the tag itself last moved
     # 2025-07-14, and versioned tags 1.0/1.1/1.2 also exist.
     container: oscarlevin/pretext-full@sha256:c93aca66c779e711a2581a17dc51a904caffb812e098f2bbbfc1b6085cf30f89
