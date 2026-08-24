@@ -24,9 +24,9 @@
 		  set as \underline{...} math.  Math-valued answers are underlined
 		  directly; only plain-word answers are bolded, so a LaTeX build
 		  stays clean.
-		- Every board is followed by an <exercise>, built the same way as
-		  in ws-vectors.ptx / ws-dot-product.ptx: the <statement> carries
-		  the shared prompt, then a <p component="stu" workspace="Xin"/>
+		- Exercises are built the same way as in ws-vectors.ptx and
+		  ws-dot-product.ptx: the <statement> carries the shared prompt,
+		  then a <p component="stu" workspace="Xin"/>
 		  reserving write-in space on the student copy, then a
 		  <p component="key"> holding the worked answer.  A set of
 		  problems is one <exercise> with an <introduction> and one

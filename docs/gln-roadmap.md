@@ -26,11 +26,27 @@ Track C; **each C2 PR flips its row's `status`**
 - **Authoring conventions:** `checklists/worksheet-conventions.md`
   (shared byte-identical with `diff-eqs-course`) for the student/
   instructor split, plus **CLAUDE.md §3a** for this repo's page format
-  (titled `<assemblage>` boards each followed by an `<exercise>`, TikZ
-  figures, no roman-numeral headers). Worksheets 1-7 follow both, so
-  any of them is a usable model; `ws-vectors` and `ws-dot-product` are
-  the reference implementations. The Section 2 worksheets
-  (`ws-line-integrals` onward) are still on the older layout
+  (titled `<assemblage>` boards, TikZ figures, no roman-numeral
+  headers).
+- **Where the two disagree, §3a wins in this repo.** The shared file's
+  mechanism 2 (*Worked problems*) documents a **paired**
+  `<exercise component="stu" workspace="Xin">` /
+  `<exercise component="key">` carrying a `<solution>`. No Section 1
+  worksheet uses that shape. A worked problem here is a **single**
+  `<exercise>` whose `<statement>` holds the prompt, then a
+  `<p component="stu" workspace="Xin"/>`, then a `<p component="key">`
+  with the answer; there are no `<solution>` elements at all, so
+  visibility does not depend on the publication files'
+  `<exercise-worksheet @solution>`. Mechanism 3 (True/False via a
+  bare `<solution component="key">`) is superseded by that same
+  paragraph pattern; mechanisms 1 (reading-check `<fillin>` pairs) and
+  4 still apply as written. The shared file
+  cannot be corrected from this repo alone — any change must be PR'd
+  to `diff-eqs-course` in the same round — so the contradiction is
+  recorded here rather than patched.
+- **Models:** worksheets 1–7 follow §3a; `ws-vectors` and
+  `ws-dot-product` are the reference implementations. The Section 2
+  worksheets (`ws-line-integrals` onward) are still on the older layout
   (roman-numeral `<term>` headers, duplicated
   `<exercise component="stu"/"key">` pairs) and are the remaining
   sweep. `<commentary>` is gone from the repo (Task **M6**, complete)
@@ -38,11 +54,14 @@ Track C; **each C2 PR flips its row's `status`**
 
 ## Status legend
 
-- `done` — drafted and wired into the notes build. (Worksheets 1–7 are
-  also refactored to the CLAUDE.md §3a page format and migrated to the
-  `component="stu"`/`component="key"` split; Task M6 is complete.)
+- `done` — drafted and wired into the notes build.
 - `in-review` — a C2 PR is open for it.
 - `todo` — not yet drafted.
+
+Formatting is tracked **separately** from this status: worksheets 1–7
+all follow the CLAUDE.md §3a page format and the
+`component="stu"`/`component="key"` split (Task M6 is complete),
+whatever their review status.
 
 ## Source scope
 
@@ -94,10 +113,11 @@ on an epsilon–delta treatment.)
 | 6 | `ws-gradient` | The Gradient and Directional Derivatives | `01_05_Gradient` | `sec_partial_derivatives`, `sec_directional_derivative` | in-review |
 | 7 | `ws-vector-fields` | Vector Fields | *(from coursebook; deck material in `01_05_Gradient`)* | `sec_vector_fields` | in-review |
 
-Rows 1–4 are `done`, follow the CLAUDE.md §3a page format (titled
-`<assemblage>` boards, `<exercise>` sets with `@workspace`, TikZ
-figures), and completed Task M6 — their `<commentary>` blocks are now
-paired `component="stu"` / `component="key"` paragraphs, so the
+Rows 1–4 are `done`; rows 5–7 are still `in-review`. All seven follow
+the CLAUDE.md §3a page format (titled `<assemblage>` boards, single
+`<exercise>`s whose `component="stu"` workspace paragraph and
+`component="key"` answer paragraph carry the split, TikZ figures) and
+completed Task M6 — no `<commentary>` blocks remain, so the
 reading-check answers reach the instructor copy.
 
 ## Section 2 — Line Integrals and Green's Theorem
