@@ -1,0 +1,5 @@
+<backmatter xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Syllabus, Review Topics</title>
+  <xi:include href="app-syllabus.ptx"/>
+  <xi:include href="app-review-topics.ptx"/>
+</backmatter>

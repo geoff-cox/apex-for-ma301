@@ -27,7 +27,7 @@
   </source>
   <common>
     <chunking level="2"/>
-    <tableofcontents level="2"/>
+    <tableofcontents level="3" />
     <!-- Description
 		 Visibility of exercise components where they first appear.
 		 There are four components (statement/hint/answer/solution) for each
@@ -36,11 +36,11 @@
 		 them defaults to "yes".  The entries below are a plausible example,
 		 not the defaults.
 		 -->
-    <exercise-inline statement="yes" hint="yes" answer="yes" solution="no"/>
-    <exercise-divisional statement="yes" hint="yes" answer="yes" solution="yes"/>
-    <exercise-worksheet statement="yes" hint="yes" answer="yes" solution="no"/>
-    <exercise-reading statement="yes" hint="yes" answer="yes" solution="no"/>
-    <exercise-project statement="yes" hint="yes" answer="yes" solution="no"/>
+    <exercise-inline 			statement="yes" hint="yes" answer="yes" solution="no"/>
+    <exercise-divisional 	statement="yes" hint="yes" answer="yes" solution="yes"/>
+    <exercise-worksheet 	statement="yes" hint="yes" answer="yes" solution="no"/>
+    <exercise-reading 		statement="yes" hint="yes" answer="yes" solution="no"/>
+    <exercise-project 		statement="yes" hint="yes" answer="yes" solution="no"/>
     <!-- fillin attributes
 		 Style of fill-in-the-blanks.
 		 	Attributes:	textstyle|mathstyle
@@ -232,14 +232,7 @@
     	boxes would overlay each other.
 		-->
     <!--<search variant="default" />-->
-    <!-- tableofcontents Description
-    	Table of contents in html.  @focused="yes" makes the table of
-    	contents expandable and collapsible and initially hides entries
-    	not on the path to the current page; the default is "no".
-    	@preexpanded-levels, 0 through 6 (default 0), says how many
-    	levels are expanded initially away from that path.
-		-->
-    <!--<tableofcontents focused="yes" preexpanded-levels="4" />-->
+
     <!-- navigation Description
     	Navigation.  @logic is "linear" (the default) or "tree";
     	@upbutton is "yes" (the default) or "no".

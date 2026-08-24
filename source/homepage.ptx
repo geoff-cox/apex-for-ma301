@@ -8,8 +8,6 @@
     
     <xi:include href="bookends/frontmatter.ptx"/>
     <xi:include href="notes.ptx"/>
-		<xi:include href="bookends/app-syllabus.ptx"/>
-		<xi:include href="bookends/app-review-topics.ptx"/>
-
+    <xi:include href="bookends/backmatter.ptx"/>
   </book>
 </pretext>

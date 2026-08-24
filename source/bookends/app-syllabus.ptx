@@ -34,7 +34,6 @@
 							A study of vector analysis for scientists and engineers: vector fields, line integrals, conservative vector fields, Green's Theorem, parameterization of curves and surfaces, the Divergence Theorem, and Stokes' Theorem, together with an introduction to Fourier series, complex variables, and partial differential equations.
 						</p>
 					</li>
-					<!-- TODO(geoff): confirm MA 301 room and meeting time for the current term (the 2015 syllabus gave none). -->
 					<li><title>Meetings</title><p>MWF 1330-1420, Room: MH 413</p></li>
 					<li><title>Prerequisite</title><p>Grade of C or better in MA 215 and MA 311</p></li>
 					<li><title>Department Head</title><p>COL Troy Siemers</p></li>
@@ -45,18 +44,6 @@
 
 	<section label="ma301-grades">
 		<title>Grades &amp; Coursework</title>
-
-		<!--
-			TODO(geoff): GRADING SCHEME UNDECIDED. Choose between (a) the
-			traditional weighted scheme transcribed from the 2015 syllabus,
-			rendered below as a provisional default, and (b) the
-			proficiency-based grading (ODP / Pass–Not-yet) scheme used by
-			the MA 311 template this file was adapted from. Both are
-			supplied as ready-to-paste PreTeXt snippets in the PR body. The
-			traditional scheme below is the authoritative 2015 content, NOT
-			a final decision. Replace this whole section with the PBG
-			snippet if you prefer mastery grading.
-		-->
 
 		<subsection label="ma301-final-grade">
 			<title>Final Grades</title>
@@ -90,13 +77,13 @@
 		<subsection label="ma301-homework">
 			<title>Homework</title>
 			<p>
-				Homework is worth 40% of your final grade and consists of both hand-written and online assignments.
-			</p>
-			<p>
-				<term>Hand-written</term> assignments should be organized and rigorous. No scratch-work solutions. Due dates are announced in class and/or posted on the class website.
+				Homework is worth 40% of your final grade.
 			</p>
 			<p>
 				<term>Online</term> homework is assigned for each topic we cover and must be submitted by the posted due date. Most problems require step-by-step work, so you should complete them on paper before entering final answers online. Problems may allow multiple attempts; if you struggle, use it as a chance to learn and ask for help before using all of your attempts.
+			</p>
+			<p>
+				<term>Hand-written</term> assignments should be organized and sufficently justified. No scratch-work solutions.
 			</p>
 		</subsection>
 
@@ -116,7 +103,7 @@
 		</p>
 
 		<table>
-			<title>Course Topics</title>
+			<title>Tentative Course Topics</title>
 			<tabular bottom="minor" top="minor" left="minor" right="minor" valign="top">
 				<col halign="left" width="30%"/>
 				<col halign="left" width="70%"/>
@@ -146,15 +133,6 @@
 				</row>
 			</tabular>
 		</table>
-
-		<!--
-			TODO(geoff): The 2015 syllabus opened MA 301 directly at vector
-			analysis, treating the earlier multivariable material (vectors,
-			vector-valued functions, partial derivatives, multiple
-			integrals) as prerequisite (MA 215 / MA 311). CLAUDE.md frames
-			MA 301 as the fuller vector-calculus course. Decide whether that
-			foundational material should be added as an opening unit here.
-		-->
 	</section>
 
 	<section label="ma301-resources">
@@ -194,41 +172,23 @@
 			</p>
 		</subsection>
 
-		<subsection label="ma301-materials-runestone">
-			<title>Runestone</title>
-			<p>
-				The Runestone platform hosts the interactive online version of the coursebook. To get credit for reading assignments, you must create a Runestone account and enroll with the course code below. Interactive exercises must be answered directly in Runestone so that your progress can be recorded.
-			</p>
-			<p>
-				<dl>
-					<li><title>URL</title>
-						<p>
-							<url href="https://runestone.academy">Runestone Academy</url>
-						</p>
-					</li>
-					<!-- TODO(geoff): set the current MA 301 Runestone course code (the 2015 syllabus predates Runestone; the MA 311 template's DE course code does not apply). -->
-					<li><title>Course Code</title><p>Course code TBD</p></li>
-				</dl>
-			</p>
-		</subsection>
-
 		<subsection label="ma301-materials-webwork">
 			<title>WeBWorK</title>
 			<p>
-				WeBWorK is the online homework system we will use to practice problem solving. It provides immediate feedback and multiple opportunities to correct mistakes. Assignments reinforce concepts from class and the coursebook. You are encouraged to attempt problems multiple times and to use mistakes as learning opportunities.
+				WeBWorK is the online homework system we will use in this course. It provides immediate feedback and multiple opportunities to correct mistakes. Assignments reinforce concepts from class and the coursebook. You are encouraged to attempt problems multiple times and to use mistakes as learning opportunities.
 			</p>
 			<p>
-				<!-- TODO(geoff): set the current MA 301 WeBWorK URL. The 2015 syllabus used https://euler.vmi.edu/webwork2 with section "MA_301_S15" (both dead); the MA 311 template host is vmi-math.com/webwork2. -->
-				The link below will take you to the WeBWorK page for this course.
+				The website will always be accessible through a Canvas link.
 			</p>
 		</subsection>
 
 		<subsection label="ma301-materials-canvas">
 			<title>Canvas</title>
 			<p>
-				Canvas will serve as the central hub for course communication and materials. Announcements, lecture slides, discussion worksheets, and assignment links will be posted here. It is your responsibility to check Canvas regularly and read announcements in a timely manner.
-				<!-- TODO(geoff): insert the current MA 301 Canvas course URL. -->
-				<dl><li><title>URL</title><p>URL TBD</p></li></dl>
+				Canvas will serve as the central hub for course communication and materials.
+				Announcements, lecture slides, discussion worksheets, and assignment links
+				will be posted here. It is your responsibility to check Canvas regularly and
+				read announcements in a timely manner.
 			</p>
 		</subsection>
 	</section>
