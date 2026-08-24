@@ -67,8 +67,8 @@ the PR summary flags every obviously outdated item.
    schedule) — itemized in the PR.
 
 **Verification:** gates 1–2 from `CLAUDE.md` §4 on the homepage target;
-confirm the rendered syllabus page on the Pages preview reads coherently
-with no MA 311/ODE leftovers:
+confirm the rendered syllabus page reads coherently with no MA 311/ODE
+leftovers:
 `grep -in "311\|differential equation" output/<homepage-target>/*.html`
 should return only intentional matches (e.g., MERC tutoring list).
 

@@ -233,8 +233,15 @@ section. A PR without evidence is incomplete.
   (e.g. B2's deletions on `main` without B3's xref reroutes). If a stage
   must be built on an unmerged parent, wait for the parent to reach
   `main`, then branch the next stage from an up-to-date `main`.
-- Add the `preview` label to the PR so `deploy-pages.yml` publishes the
-  branch's rendered HTML to GitHub Pages; link the Actions run in the PR.
+- `deploy-pages.yml` builds every PR and publishes nothing from one.
+  Link its Actions run in the PR: it runs `pretext build --deploys` in a
+  TeX-and-Asymptote image, so it is the authority on gate 3 whenever you
+  could not build locally. GitHub Pages moves only on a push to `main`
+  or a manual `workflow_dispatch`, never from a PR.
+  (Branch previews behind a `preview` label were removed in August 2026,
+  along with the label itself. They published a branch over the live
+  site, and because both jobs sat behind the label, an unlabelled PR
+  built nothing at all.)
 - Respond to review comments on the same branch; re-run all gates after
   every revision.
 

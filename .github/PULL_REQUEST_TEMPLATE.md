@@ -24,10 +24,11 @@ Paste the actual command output, not a summary:
 - [ ] Zero unresolved `<xref>` warnings in the build log
 - [ ] (Worksheets only) sentinel grep: 0 hits in student build, >=1 in instructor build
 
-## Preview
+## CI build
 
-- [ ] `preview` label added so the Pages workflow publishes this branch
-      (reviewer: check the deployed site link in the Actions run)
+- [ ] `deploy-pages.yml` is green on this PR's head commit — link the run
+      (it builds every PR; it publishes nothing from one — Pages moves
+      only on a push to `main` or a manual dispatch)
 
 ## Open questions for the instructor
 

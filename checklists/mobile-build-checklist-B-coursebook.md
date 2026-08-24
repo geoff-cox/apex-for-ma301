@@ -144,8 +144,7 @@ must exactly match the B1 audit list (nothing new broke).
 the B1 `IMPORT` count. Use that exact pattern, not a bare
 `grep -c 'imported-'`: the loose one also counts the four
 `reference-imported*` section ids and reports 24 where the real item
-count is 20; spot-check three rerouted links on the Pages
-preview.
+count is 20; spot-check three rerouted links in the rendered HTML.
 
 ## Task B4 — Prune the appendix
 
@@ -160,8 +159,8 @@ preview.
 2. Itemize every deleted assemblage in the PR so the instructor can
    restore any with one comment.
 
-**Verification:** gates 1–3; the Pages preview appendix contains no
-orphaned headings.
+**Verification:** gates 1–3; the rendered appendix contains no orphaned
+headings.
 
 ## Task B5 — Align the spherical-coordinate convention with the standard
 

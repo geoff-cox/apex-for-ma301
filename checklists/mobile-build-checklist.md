@@ -72,7 +72,7 @@ from a Beamer deck).
 ## Global rules (apply to every task)
 
 1. One task per branch, one branch per PR, PR template filled out
-   completely, `preview` label applied.
+   completely. CI builds the PR automatically — link the run.
 2. All five verification gates from `CLAUDE.md` §4 pass (well-formedness,
    schema, build, xrefs, visibility split), with literal command output
    pasted in the PR.

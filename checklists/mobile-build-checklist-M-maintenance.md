@@ -160,7 +160,7 @@ Small follow-ups, each its own PR. Not blocking anything.
 4. **Page breaks were never previewed.** Every worksheet 1–4 gained
    `@workspace` on its tasks and several gained exercises, so the
    printed student copies are longer than before. Walk the `<page>`
-   boundaries once the Pages preview is being checked again.
+   boundaries next time the rendered output is being checked.
 5. **`jing` is not installed in the CI container.** The schema gate in
    CLAUDE.md §4 catches structural errors the HTML build tolerates
    silently; add `jing` to `.github/workflows/deploy-pages.yml` (or a
