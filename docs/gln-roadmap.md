@@ -40,13 +40,16 @@ Track C; **each C2 PR flips its row's `status`**
   `geoff-cox/diff-eqs-course` moved all 15 of its worksheets onto the
   same mechanism in the paired PR, so the file stays byte-identical in
   both repos. Never change it in one repo alone.
-- **Models:** worksheets 1–7 follow §3a; `ws-vectors` and
-  `ws-dot-product` are the reference implementations. The Section 2
-  worksheets (`ws-line-integrals` onward) are still on the older layout
-  (roman-numeral `<term>` headers, duplicated
-  `<exercise component="stu"/"key">` pairs) and are the remaining
-  sweep. `<commentary>` is gone from the repo (Task **M6**, complete)
-  and must not be reintroduced.
+- **Models:** worksheets 1–11 follow §3a; `ws-vectors` and
+  `ws-dot-product` are the reference implementations. Only the three
+  Section 3 worksheets (`ws-surface-integrals`, `ws-divergence-theorem`,
+  `ws-stokes-theorem`) are still on the older layout — roman-numeral
+  `<term>` headers, duplicated `<exercise component="stu">` /
+  `<exercise component="key">` pairs, and `<solution>` elements — and
+  are the remaining sweep. The four `ws-review-*` worksheets now live in
+  `source/bookends/` (the review-topics appendix) rather than the notes
+  chapter, and have not been swept. `<commentary>` is gone from the repo
+  (Task **M6**, complete) and must not be reintroduced.
 
 ## Status legend
 
@@ -54,7 +57,7 @@ Track C; **each C2 PR flips its row's `status`**
 - `in-review` — a C2 PR is open for it.
 - `todo` — not yet drafted.
 
-Formatting is tracked **separately** from this status: worksheets 1–7
+Formatting is tracked **separately** from this status: worksheets 1–11
 all follow the CLAUDE.md §3a page format and the
 `component="stu"`/`component="key"` split (Task M6 is complete),
 whatever their review status.
