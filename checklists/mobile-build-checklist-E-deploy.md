@@ -3,7 +3,8 @@
 **Goal:** `main` is always published as rendered HTML, and no PR can
 break that silently. `.github/workflows/deploy-pages.yml` builds the
 PreTeXt targets on every push and every pull request, and publishes to
-Pages only on a push to `main`.
+Pages on a push to `main` or a manual `workflow_dispatch` — never from a
+pull request.
 
 Branch previews were removed in August 2026. A PR labeled `preview` used
 to deploy that branch, which — with one Pages site per repo — replaced
@@ -35,6 +36,12 @@ under the old scheme an unlabelled PR ran no build at all.
    Settings → Pages → Source = "GitHub Actions".
 4. Trigger `workflow_dispatch` on the branch; the Actions run must go
    green end-to-end and the landing page must link every target.
+   **This publishes.** Dispatch is not branch-restricted, so a dispatch
+   run on a branch puts that branch on the live site until something
+   re-deploys `main` — the one remaining way to do what `preview` used
+   to do by accident. Prefer reading the PR build's `github-pages`
+   artifact (E2 step 4); dispatch on a branch only when you mean to
+   publish it.
 
 **Acceptance:** dispatch run deploys; `https://<user>.github.io/<repo>/`
 lists all targets with a correct ref/sha stamp.

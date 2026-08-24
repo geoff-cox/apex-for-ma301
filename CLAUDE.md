@@ -236,7 +236,8 @@ section. A PR without evidence is incomplete.
 - `deploy-pages.yml` builds every PR and publishes nothing from one.
   Link its Actions run in the PR: it runs `pretext build --deploys` in a
   TeX-and-Asymptote image, so it is the authority on gate 3 whenever you
-  could not build locally. GitHub Pages only moves on a push to `main`.
+  could not build locally. GitHub Pages moves only on a push to `main`
+  or a manual `workflow_dispatch`, never from a PR.
   (Branch previews behind a `preview` label were removed in August 2026,
   along with the label itself. They published a branch over the live
   site, and because both jobs sat behind the label, an unlabelled PR

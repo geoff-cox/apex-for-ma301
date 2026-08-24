@@ -1,7 +1,7 @@
 # .github/workflows/deploy-pages.yml   (v2)
 #
-# Builds the PreTeXt site, and publishes it to GitHub Pages when the
-# build is of main. Pull requests build without publishing.
+# Builds the PreTeXt site, and publishes it to GitHub Pages on a push
+# to main or a manual dispatch. Pull requests build without publishing.
 #
 # v2 change: instead of a hardcoded TARGETS list, this uses the PreTeXt
 # CLI's own deploy machinery — `pretext build --deploys` builds every
@@ -27,7 +27,11 @@
 # requests entirely. So a PR gets the real `pretext build --deploys`
 # check -- the mandatory gate in CLAUDE.md section 4, and the one a
 # contributor most often cannot run locally, since it needs TeX and
-# Asymptote -- while the live site only ever moves on a push to main.
+# Asymptote -- while the live site never moves for a pull request. It
+# moves on a push to main, or on a manual dispatch (see Triggers above:
+# dispatch is not branch-restricted, so it deploys whatever branch it
+# is run on -- the one remaining way to put a branch on the live site,
+# and now a deliberate act rather than a side effect of a label).
 #
 # Note this is strictly MORE PR coverage than the preview scheme gave.
 # Under that scheme both jobs sat behind the `preview` label, so an

@@ -27,8 +27,8 @@ Paste the actual command output, not a summary:
 ## CI build
 
 - [ ] `deploy-pages.yml` is green on this PR's head commit — link the run
-      (it builds every PR; it publishes nothing from one, and Pages only
-      moves on a push to `main`)
+      (it builds every PR; it publishes nothing from one — Pages moves
+      only on a push to `main` or a manual dispatch)
 
 ## Open questions for the instructor
 

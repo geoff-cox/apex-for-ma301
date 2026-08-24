@@ -89,9 +89,9 @@ see the worksheet conventions for how `component="stu"` /
 `.github/workflows/deploy-pages.yml` builds every target with a
 `deploy-dir` in `project.ptx`, stages them with `pretext deploy
 --stage-only`, copies `site/` over the top, and publishes to GitHub
-Pages on push to `main`. Pull requests run the same build as a check
-but never publish — there is one Pages site per repo, and it tracks
-`main`.
+Pages on a push to `main`, or on a manual `workflow_dispatch` run
+(which can target any branch). Pull requests run the same build as a
+check but never publish — there is one Pages site per repo.
 
 ## License
 
