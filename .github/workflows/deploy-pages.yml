@@ -109,6 +109,50 @@ jobs:
           command -v dvisvgm >/dev/null 2>&1 \
             || echo "::warning::dvisvgm unavailable; every asymptote html/svg diagram will fail"
 
+      # PreTeXt runs the dynamic-substitution extractor on EVERY html build,
+      # whether or not the source has a single dynamic exercise, and that
+      # extractor requires node >= 22.10.  The pretext-full image ships
+      # neither node nor npm:
+      #   Node.js must be installed to extract dynamic substitutions.
+      #   Cannot find npm.  Will try to use prebuilt CSS files instead.
+      #   error: Unable to extract some dynamic exercise substitutions:
+      # The error line is followed by nothing because the exception raised
+      # is a bare FileNotFoundError, whose str() is empty -- which is why
+      # this looked like an empty complaint rather than a missing runtime.
+      # It is fatal: the build exits 1 even though this book has no dynamic
+      # substitutions at all (generated dynamic_substitutions.xml is an
+      # empty 24-byte document).  The missing npm also silently downgrades
+      # CSS to the prebuilt themes.
+      - name: Does the image already ship a new enough node?
+        id: nodecheck
+        shell: bash
+        run: |
+          ok=false
+          if command -v node >/dev/null 2>&1; then
+            v=$(node -v); v=${v#v}
+            maj=${v%%.*}; rest=${v#*.}; min=${rest%%.*}
+            if [ "$maj" -gt 22 ] || { [ "$maj" -eq 22 ] && [ "$min" -ge 10 ]; }; then
+              ok=true
+            fi
+            echo "image has node $v (need >= 22.10) -> ok=$ok"
+          else
+            echo "image has no node -> ok=false"
+          fi
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+
+      - name: Install Node 22 for dynamic substitutions
+        if: steps.nodecheck.outputs.ok != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'
+
+      - name: Confirm node is usable
+        shell: bash
+        run: |
+          command -v node >/dev/null 2>&1 \
+            || { echo "::error::node still unavailable; dynamic-substitution extraction will fail the build"; exit 1; }
+          echo "node $(node -v), npm $(npm -v 2>/dev/null || echo 'absent')"
+
       # The `grep` only tidies the log. `set -o pipefail` keeps the step's
       # exit status tied to `pretext`, not to grep, and the `|| true` is
       # scoped INSIDE the braces so it can only mask grep's "no lines
