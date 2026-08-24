@@ -5,7 +5,7 @@
 	worksheet 14: Stokes' Theorem.
 
 	Ported from the Beamer deck 03_03_StokesTheorem.tex (in
-	outdated-material/notes/, surface-integrals folder): the statement of
+	source/notes/legacy/, surface-integrals folder): the statement of
 	Stokes' Theorem, Green's Theorem as its planar special case, flat
 	surfaces whose normal is found by observation, and the parametrized
 	case (curl F) . N du dv.  Book concepts tracked from
@@ -72,7 +72,7 @@
 				<shortdescription>A dome-shaped surface S over its boundary curve C, with an arrowhead on C showing the direction of travel and an arrow at the top of the dome showing the normal direction n.</shortdescription>
 				<!-- Schematic replacement for the deck figures
 					 10_9_Fig1.png / 10_9_Fig2.png in
-					 outdated-material/notes/ (surface-integrals folder). -->
+					 source/notes/legacy/ (surface-integrals folder). -->
 				<latex-image>
 	\begin{tikzpicture}[scale=1.0,>=stealth]
 	% the rim C, seen in perspective

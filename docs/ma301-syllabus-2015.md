@@ -1,6 +1,6 @@
 # MA 301 Syllabus — 2015 Archive Transcription
 
-Plain-text transcription of `outdated-material/syllabus/MA301_Syllabus_S2015.docx`
+Plain-text transcription of the 2015 syllabus `MA301_Syllabus_S2015.docx`
 (Spring 2015). This is the durable, mobile-readable reference for the
 authoritative 2015 course facts used to rebuild the PreTeXt syllabus
 (Task A1). Section order, the topic list, grading weights, and exam
@@ -23,8 +23,10 @@ document.
 - **Webpage:** www.geoffsmathpages.com/Teaching/ma-301
 - **Office Hours:** By Appointment; Open Door Policy
 
-> NOTE (stale): The current inherited instructor block
-> (`syllabus/common/instructor-info.ptx`) lists Office **MA 425**, email
+> NOTE (stale): The current instructor block
+> (`source/syllabus.ptx`, mirrored in `source/bookends/frontmatter.ptx`;
+> there is no longer a `syllabus/common/instructor-info.ptx`)
+> lists Office **MA 425**, email
 > **coxgeoff@vmi.edu**, and office hours **MWF 1430-1600, By Appointment**.
 > The 2015 office (433 Mallory Hall), phone, and `coxgw10@vmi.edu` address
 > differ. The common include is inherited unchanged, so the syllabus page
@@ -166,11 +168,13 @@ use is determined by the instructor per course.
 - **WeBWorK:** `euler.vmi.edu/webwork2`, section `MA_301_S15` → dead
   host / dead section id.
 - **Instructor block:** 2015 office/phone/email differ from the current
-  inherited `common/instructor-info.ptx`; page shows the current values.
+  values in `source/syllabus.ptx` (mirrored in
+  `source/bookends/frontmatter.ptx`); page shows the current values.
+  There is no longer a `common/instructor-info.ptx`.
 - **Department Head rank:** "LTC Troy Siemers" (2015) vs "COL Troy
   Siemers" (current template).
 - **Disability Services contact:** 2015 director/phone/email are dated;
-  now carried by `common/accessibility.ptx`.
+  now carried by `source/syllabus/common/accessibility.ptx`.
 - **Meeting time/room:** none given in the 2015 document — must be set for
   the current term (placeholder in the PreTeXt syllabus).
 - **Instructor webpage:** `www.geoffsmathpages.com/Teaching/ma-301` —

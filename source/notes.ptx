@@ -15,7 +15,7 @@
 	style the course already uses.
 
 	New chapters/worksheets are added by:
-		1. dropping a new file in source/worksheets/,
+		1. dropping a new file in source/notes/,
 		2. adding an <xi:include/> below.
 -->
 <chapter xml:id="ma301-notes" xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">

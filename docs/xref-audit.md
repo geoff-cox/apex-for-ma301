@@ -1,5 +1,24 @@
 # Coursebook Cross-Boundary Reference Audit (Task B1)
 
+> **Historical record (as of 2026-08-24).** B2 has landed and the ten
+> chapters catalogued here are deleted; a whole-book scan reports **0
+> unresolved `<xref>` targets**. Every `chapter_*.ptx` / `sec_*.ptx`
+> filename below that is not one of the six kept chapters no longer
+> exists in the tree — the paths are deliberately left as written so
+> the audit still reads as the snapshot it was taken from.
+>
+> **B3 did not land exactly as planned here.** The appendix now holds
+> **20** `xml:id="imported-…"` items against the **23** IMPORT rows in
+> the table below; `ex_shell4`, `ex_abc4` and `ex_implicit5` have no
+> `imported-` counterpart, so those three were reworded rather than
+> imported. The zero-xref result does not contradict that — a rewritten
+> reference resolves by having no `<xref>` left. Treat the three rows as
+> open dispositions rather than completed imports.
+>
+> The appendix itself has also moved: it is inline in
+> `source/book/bookends/backmatter.ptx` now, not
+> `source/book/ptx/appendix_back_reference.ptx`.
+
 **Read-only.** This report changes no source files. It catalogs every
 cross-reference from the six **kept** MA 301 chapters (and the appendix)
 into the ten **deleted** chapters, so that B2 (prune) and B3 (reroute)
@@ -72,7 +91,7 @@ Each of these targets a small, self-contained block (definition, theorem,
 worked example, or key-idea insight). B3 copies the smallest enclosing
 element from the deleted source (recover with
 `git show <pre-B2-sha>:source/book/ptx/<file>`) into
-`appendix_back_reference.ptx` under `<section xml:id="reference-imported">`,
+the reference appendix under `<section xml:id="reference-imported">`,
 gives it id `imported-<old-id>`, and reroutes the xref.
 
 | # | old id | target type | source file (deleted) | title | referenced from (file:line) | new appendix id |
@@ -166,7 +185,8 @@ repair on account of cross-boundary references.
 - `<index label="terminology-index">` is built from inline `<idx>`
   entries, not `ref=` targets, so deleted-chapter index terms disappear
   cleanly.
-- The appendix (`appendix_back_reference.ptx`) currently has **no**
+- The appendix (then `appendix_back_reference.ptx`, now inline in
+  `source/book/bookends/backmatter.ptx`) had **no**
   cross-boundary xrefs of its own (all 69 hits originate in kept section
   files), which simplifies B4.
 
@@ -221,7 +241,7 @@ Both B3 editorial questions raised by this audit are settled:
 **B3 — reroute (own PR):**
 1. Create `<section xml:id="reference-imported" label="reference-imported">`
    ("Results Referenced from Earlier Calculus") in
-   `appendix_back_reference.ptx`.
+   the reference appendix.
 2. For the **23 IMPORT** items: `git show <pre-B2-sha>:source/book/ptx/<file>`
    to recover each block, paste under a one-line lead-in
    ("From differential calculus:" / "From integral calculus:"), assign
@@ -240,7 +260,7 @@ Both B3 editorial questions raised by this audit are settled:
    `sec_substitution`). Passing "compare to" mentions get the generic
    phrase only.
 4. Rebuild; the gate is **zero** unresolved xref warnings.
-   `grep -c 'imported-' appendix_back_reference.ptx` should be ≥ 23.
+   `grep -c 'imported-' source/book/bookends/backmatter.ptx` should be >= 23.
 
 ## Acceptance
 

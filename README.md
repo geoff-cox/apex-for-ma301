@@ -2,12 +2,12 @@
 
 The course site and materials for **MA 301** (multivariable/vector
 calculus core) at VMI, authored in [PreTeXt](https://pretextbook.org).
-The 2015-era LaTeX/Beamer/docx originals are archived read-only in
-`outdated-material/` and are being modernized into three content
-streams:
+The 2015-era LaTeX/Beamer originals are archived read-only in the
+`legacy/` directories under `source/` and `assets/`, and are being
+modernized into three content streams:
 
-1. **Homepage/syllabus** — `source/homepage.ptx`, an `<article>` with
-   the syllabus and links to the other materials.
+1. **Homepage/syllabus** — `source/homepage.ptx`, a `<book>` holding
+   the frontmatter, the syllabus, and the guided notes chapter.
 2. **Coursebook** — `source/book.ptx`, an adaptation of *APEX Calculus*
    (CC BY-NC 4.0), pruned to the MA 301 chapter subset.
 3. **Guided Lecture Notes (GLN)** — PreTeXt `<worksheet>`s in
@@ -26,19 +26,24 @@ before editing. Worksheet authoring rules are in
 ```
 .
 ├── CLAUDE.md                <- contributor instructions (read first)
+├── assets/                  <- icons/ + legacy/figures/ (2015-era, read-only)
 ├── checklists/              <- task tracks A–E, M + worksheet conventions
 ├── docs/                    <- roadmaps, audits, 2015 syllabus transcription
-├── outdated-material/       <- 2015-era originals: read-only, never edited
 ├── project.ptx              <- the build targets (authoritative list)
 ├── publication/             <- one publication file per target flavor
 ├── site/                    <- static root landing page for GitHub Pages
 └── source/
     ├── homepage.ptx         <- homepage/syllabus entry point
-    ├── homepage/            <- syllabus, course-materials, bookends, assets
+    ├── syllabus.ptx         <- syllabus body
+    ├── syllabus/common/     <- shared VMI policy text: never edited
+    ├── bookends/            <- docinfo (macros, preambles) + frontmatter
     ├── book.ptx             <- coursebook entry point
     ├── book/                <- APEX chapters (ptx/), bookends, assets
     ├── notes.ptx            <- guided-lecture-notes entry point
-    └── notes/               <- ws-*.ptx worksheets, bookends, assets
+    ├── notes/               <- ws-*.ptx worksheets; legacy/ = 2015 decks
+    ├── homework/legacy/     <- 2015-era homework (read-only)
+    ├── tests/legacy/        <- 2015-era tests (read-only)
+    └── legacy/              <- 2015-era formula sheets (read-only)
 ```
 
 ## Building
@@ -50,23 +55,34 @@ for a venv walkthrough). TeX is needed only for PDF output and
 
 Targets are defined in `project.ptx` (read it — don't assume names):
 
-| Target    | Output | What it is                                  |
-|-----------|--------|---------------------------------------------|
-| `homepage`| HTML   | Course homepage + syllabus                   |
-| `web-stu` | HTML   | Guided notes, student copy                   |
-| `web-key` | HTML   | Guided notes, instructor key                 |
-| `pdf-key` | PDF    | Guided notes, print instructor key           |
-| `book`    | HTML   | Coursebook (not yet marked for deploy)       |
+| Target     | Output dir | What it is                                       |
+|------------|------------|--------------------------------------------------|
+| `homepage` | `stu`      | Homepage + syllabus + guided notes, student copy  |
+| `key`      | `key`      | The same document, instructor key                 |
+| `text`     | `book`     | Coursebook                                        |
+
+All three carry a `deploy-dir`, so all three are built and published on
+every deploy. There is no PDF target.
+
+> **The instructor key is published to a public URL.** `key` deploys to
+> `…/key/`, and `site/index.html` deliberately does not link it — but an
+> unlisted GitHub Pages path is not a protected one. Anyone who guesses
+> or is told the URL gets the full answer key. If that is not intended,
+> drop `deploy-dir` from the `key` target and build it locally instead.
 
 ```
-pretext build homepage       # or: make homepage / make notes / make book
+pretext build homepage       # student copy   (make homepage)
+pretext build key            # instructor key (make key)
+pretext build text           # coursebook     (make book)
+pretext build --deploys      # exactly what CI builds (make deploys)
 pretext view homepage        # open the most recent build
 ```
 
 The student/instructor split is driven by the paired
-`publication/publication-stu.ptx` / `publication-key.ptx` files
-(`<version include>` component filtering) — see the worksheet
-conventions for how `component="stu"` / `component="key"` pairs work.
+`publication/homepage-pub.ptx` (`<version include="html stu"/>`) and
+`publication/key-pub.ptx` (`<version include="html key"/>`) files —
+see the worksheet conventions for how `component="stu"` /
+`component="key"` pairs work.
 
 ## Deployment
 

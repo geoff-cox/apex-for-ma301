@@ -3,7 +3,8 @@
 **Goal:** convert the differential-equations syllabus template
 `source/syllabus.ptx` (written for MA 311) into a syllabus for
 **MA 301 — Advanced Mathematics for Scientists and Engineers**, sourcing
-course facts from `outdated-material/syllabus/MA301_Syllabus_S2015.docx`.
+course facts from `docs/ma301-syllabus-2015.md`, the plain-text
+transcription of the 2015 syllabus.
 
 **Hard constraint:** the common policies included from
 `source/syllabus/common/` (attendance, work-for-grade, MERC,
@@ -14,14 +15,15 @@ Writing Center, AI policy, etc.) are inherited **unchanged** — keep the
 
 ## Task A1 — Extract and archive the 2015 syllabus content
 
-1. Read the docx without adding heavy dependencies. Either:
-   - `pip install python-docx` and dump paragraphs + tables, or
-   - `unzip -p outdated-material/syllabus/MA301_Syllabus_S2015.docx word/document.xml`
+1. Read `docs/ma301-syllabus-2015.md`. It is the plain-text
+   transcription of the 2015 syllabus and the only copy left — the
+   original `.docx` is no longer in the repo, so there is nothing to
+   unzip or parse.
      and strip tags.
 2. Save a clean plain-text transcription to
    `docs/ma301-syllabus-2015.md`, preserving section order, the topic
    list/schedule, grading weights, and exam structure. This file becomes
-   the durable reference (the docx is awkward to read on mobile).
+   the durable reference.
 3. In the PR body, summarize: course description, prerequisites, topic
    list, grading scheme, and anything that looks stale (dead URLs, old
    room numbers, retired policies).
@@ -36,7 +38,8 @@ the PR summary flags every obviously outdated item.
    department style; the 2015 document supplies *content*, not layout.
 2. Replace all course-specific content:
    - Title/intro text, course description, prerequisites, meeting info,
-     department head — from the 2015 docx, updated where clearly stale.
+     department head — from `docs/ma301-syllabus-2015.md`, updated
+     where clearly stale.
      Meeting times/rooms from 2015 are certainly wrong: insert
      placeholders like `<insert>Room/Time TBD</insert>` and a
      `<!-- TODO(geoff) -->`.

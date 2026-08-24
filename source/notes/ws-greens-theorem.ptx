@@ -5,7 +5,7 @@
 	Green's Theorem. LAST worksheet of Section 2.
 
 	Ported from the Beamer deck 02_04_Greens_Theorem.tex (in
-	outdated-material/notes/, line-integrals folder): the circulation
+	source/notes/legacy/, line-integrals folder): the circulation
 	form of Green's Theorem, orientation of the boundary, the conservative
 	special case, area via Green's Theorem, and the synthesis of the three
 	line-integral methods. Book concepts tracked from sec_greensthm.

@@ -5,7 +5,7 @@
 	Divergence and Curl.
 
 	Ported from the Beamer deck 02_02_Divergence_Curl.tex (in
-	outdated-material/notes/, line-integrals folder): divergence, curl,
+	source/notes/legacy/, line-integrals folder): divergence, curl,
 	the Laplacian, incompressible/irrotational fields, the identities
 	curl(grad f)=0 and div(curl F)=0, and physical interpretation. Book
 	concepts tracked from sec_vector_fields (divergence/curl) and

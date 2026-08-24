@@ -1,7 +1,7 @@
 # Guided Lecture Notes (GLN) Roadmap — Track C
 
 The plan for the MA 301 guided-notes worksheets: one PreTeXt `<worksheet>`
-per class meeting under `source/worksheets/`, wired into the notes chapter
+per class meeting under `source/notes/`, wired into the notes chapter
 (`source/notes.ptx`). This roadmap is the authoritative work-list for
 Track C; **each C2 PR flips its row's `status`**
 (`todo` → `in-review` → `done`).
@@ -9,20 +9,20 @@ Track C; **each C2 PR flips its row's `status`**
 ## How the notes are wired
 
 - **Entry point / targets** (`project.ptx`): `homepage` (student HTML,
-  output `output/homepage-stu`) and `homepage-key` (instructor HTML,
-  output `output/homepage-key`), both built from
-  **`source/homepage.ptx`** — a `<book>` that includes the frontmatter,
-  the syllabus, and `source/notes.ptx`. There is no standalone notes
-  target and no enabled PDF target; `pdf-key` is commented out in
-  `project.ptx`.
+  output `output/stu`) and `key` (instructor HTML, output
+  `output/key`), both built from **`source/homepage.ptx`** — a `<book>`
+  that includes the frontmatter, the syllabus, and `source/notes.ptx`.
+  A third target, `text`, builds the coursebook into `output/book`. All
+  three carry a `deploy-dir`. There is no standalone notes target and no
+  PDF target.
 - **Structure:** `source/notes.ptx` is a single `<chapter>` titled
   *Guided Lecture Notes* that `<xi:include>`s every worksheet directly,
-  in teaching order, as `./worksheets/<slug>.ptx`. The per-section
+  in teaching order, as `./notes/<slug>.ptx`. The per-section
   `sec-*.ptx` container files described in earlier revisions of this
   roadmap were never created and are **not** part of the design; the
   "Container:" lines that used to head each section table have been
   removed. Adding a worksheet is: drop the file in
-  `source/worksheets/`, add one `<xi:include>` to `source/notes.ptx`.
+  `source/notes/`, add one `<xi:include>` to `source/notes.ptx`.
 - **Authoring conventions:** `checklists/worksheet-conventions.md`
   (shared byte-identical with `diff-eqs-course`) for the student/
   instructor split, plus **CLAUDE.md §3a** for this repo's page format
@@ -46,7 +46,7 @@ Topic authority is `docs/ma301-syllabus-2015.md`: **Vector Analysis**
 parameterization of curves/surfaces, the Divergence Theorem, Stokes'
 Theorem) plus **Miscellaneous** (Fourier series, complex variables,
 partial differential equations). The old Beamer decks in
-`outdated-material/notes/` follow that same arc, so the worksheet sequence
+`source/notes/legacy/` follow that same arc, so the worksheet sequence
 mirrors the decks, sourced additionally from the kept coursebook
 chapters where they overlap. Foundational multivariable calculus
 (functions of several variables, partial derivatives, multiple
@@ -138,11 +138,11 @@ the decks plus new material (flag figure/exercise sourcing in each C2).
   reviews the multivariable calculus MA 301 builds on — `ma301-syllabus-2015.md`
   lists this as prerequisite (MA 215), so it sits outside the syllabus
   topic list and is included only as a refresher.
-- **Every Beamer deck in `outdated-material/notes/` maps to a row** (the
+- **Every Beamer deck in `source/notes/legacy/` maps to a row** (the
   `05_00` summary folds into `ws-fourier-series`; the two `1-x-notes-*`
   drafts fold into the corresponding Section 1 rows).
 - **No orphan `ws-*.ptx`:** every worksheet file in
-  `source/worksheets/` is `<xi:include>`d by `source/notes.ptx`.
+  `source/notes/` is `<xi:include>`d by `source/notes.ptx`.
 
 ## Open questions for the instructor
 

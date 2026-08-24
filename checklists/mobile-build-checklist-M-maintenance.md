@@ -1,10 +1,11 @@
 # Track M — Maintenance Tasks (ad hoc, repeatable)
 
 Small repeatable jobs that don't belong to the A–E build tracks. These
-replace the retired `BUILD-TASKS.md` catalog; paths and conventions are
-updated for this repo (macros live in the per-stream
-`bookends/docinfo.ptx` files — see Track D — not `main.ptx`; targets
-come from `project.ptx` — read them, don't assume).
+replace a retired task catalog; paths and conventions are updated for
+this repo (macros live in the per-stream docinfo files —
+`source/bookends/docinfo.ptx` for the homepage/notes stream and
+`source/book/bookends/docinfo.ptx` for the coursebook, see Track D;
+targets come from `project.ptx` — read them, don't assume).
 The verification gates (`CLAUDE.md` §4) and PR workflow (§5) apply to
 every task and are not repeated below.
 
@@ -28,7 +29,7 @@ of answer-text-inside-`<fillin>`.
 
 ## Task M2 — Wire in figures (replace placeholders)
 
-**You provide:** image files (for `assets/figures/` or the
+**You provide:** image files (for `assets/` or the
 existing assets path — check what the repo uses), or a description if a
 TikZ `<latex-image>` should be drawn instead.
 
@@ -98,7 +99,7 @@ new M6 PR; there is nothing left to migrate.
    `\underline{\textbf{...}}` math); delete the commentary. The blanks
    inside an `<assemblage>` are migrated in place: the assemblage keeps
    its title and gains the paired paragraphs.
-   `source/worksheets/ws-review-triple-integrals.ptx` is the in-repo
+   `source/notes/ws-review-triple-integrals.ptx` is the in-repo
    model — copy its `<p component="stu">` / `<p component="key">` shape.
 2. Structures must mirror: every `stu` element has its `key` partner.
 3. Worked `<exercise>`s: already in the
@@ -109,15 +110,15 @@ new M6 PR; there is nothing left to migrate.
 4. `<title>` on `<page>`, exercise titles and `<me>`/`<men>`: already
    handled by the §3a refactor. Verify, don't redo.
 5. The `instructor` component is already absent from
-   `publication/homepage-pub-key.ptx`'s `<version include>` list — no
+   `publication/key-pub.ptx`'s `<version include>` list — no
    action needed there.
 
 **Accept:** all gates pass (well-formedness, schema, build, xref,
 sentinel 0 / >=1); no `<commentary>` remains in the migrated worksheet,
 commented out or otherwise; student and instructor copies mirror each
 other; a reading-check answer that was previously invisible in both
-builds now greps 0 in `output/homepage-stu` and >=1 in
-`output/homepage-key`.
+builds now greps 0 in `output/stu` and >=1 in
+`output/key`.
 
 **Verified at completion.** Check for the *element*, not the word — a
 raw `grep -rn "commentary" source/` matches five prose mentions inside

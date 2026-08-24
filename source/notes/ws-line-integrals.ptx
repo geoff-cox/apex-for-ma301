@@ -5,7 +5,7 @@
 	Line Integrals.
 
 	Ported from the Beamer deck 02_01_LineIntegrals.tex (in
-	outdated-material/notes/, line-integrals folder): scalar line
+	source/notes/legacy/, line-integrals folder): scalar line
 	integrals, vector line integrals, work, and the mass of a wire.
 	Book concepts tracked from sec_line_int_intro (scalar fields, mass)
 	and sec_line_int_vf (vector fields, work); the Fundamental Theorem of

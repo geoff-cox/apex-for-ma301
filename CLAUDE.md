@@ -26,15 +26,16 @@ streams live here:
    (CC BY-NC 4.0). It is being pruned to the MA 301 chapter subset.
    Separate entry point, separate target.
 3. **Guided Lecture Notes (GLN)** — PreTeXt `<worksheet>` files in
-   `source/worksheets/`, collected by `source/notes.ptx` (a `<chapter>`)
-   and ported from LaTeX/Beamer decks in `outdated-material/notes/`.
+   `source/notes/`, collected by `source/notes.ptx` (a `<chapter>`)
+   and ported from LaTeX/Beamer decks in `source/notes/legacy/`.
    Student copies have blanks and unworked examples; instructor copies
    reveal everything.
 
-The historical source of truth for course content is the old syllabus
-`outdated-material/syllabus/MA301_Syllabus_S2015.docx` and the old
-LaTeX notes/tests under `outdated-material/notes/` and
-`outdated-material/tests/`.
+The historical source of truth for course content is the old LaTeX
+notes and tests under `source/notes/legacy/` and
+`source/tests/legacy/`. The 2015 syllabus `.docx` itself is no longer
+in the repo; `docs/ma301-syllabus-2015.md` is the transcription that
+replaced it.
 
 ## 2. Repository layout (orient before editing)
 
@@ -44,14 +45,13 @@ LaTeX notes/tests under `outdated-material/notes/` and
 ├── checklists/
 │   ├── mobile-build-checklist.md      <- master index + global rules
 │   └── mobile-build-checklist-*.md    <- per-track task details (A..E, M)
-├── assets/                            <- images referenced by source/
-│   ├── figures/                         (reached as figures/... via the
-│   └── icons/                           docinfo <directories external>)
+├── assets/                            <- external assets dir, declared as
+│   ├── icons/                           <directories external="../assets"/>
+│   └── legacy/figures/                  in source/bookends/docinfo.ptx, so
+│                                         @source is icons/... or
+│                                         legacy/figures/... (2015-era)
 ├── docs/                              <- gln-roadmap.md, xref-audit.md,
 │                                         ma301-syllabus-2015.md
-├── outdated-material/                 <- 2015-era originals (notes/tests/
-│                                         syllabus/homework/figures):
-│                                         read-only historical input
 ├── project.ptx                        <- PreTeXt targets (read FIRST)
 ├── publication/                       <- publication files per target
 ├── site/                              <- static landing page for the deploy
@@ -64,10 +64,16 @@ LaTeX notes/tests under `outdated-material/notes/` and
 │   ├── syllabus/common/               <- shared VMI policies: NEVER edit
 │   ├── book.ptx                       <- coursebook entry point (Task B)
 │   ├── book/bookends/                 <- book docinfo (APEX macros), front/backmatter
-│   ├── book/ptx/                      <- chapters, appendices
+│   ├── book/ptx/                      <- chapters and their sections (the
+│   │                                     reference appendix lives inline in
+│   │                                     book/bookends/backmatter.ptx)
 │   ├── notes.ptx                      <- GLN chapter: <xi:include>s the
 │   │                                     worksheets, included by homepage.ptx
-│   └── worksheets/                    <- GLN worksheets (Task C)
+│   ├── notes/                         <- GLN worksheets (Task C), plus
+│   │                                     legacy/ = the 2015 LaTeX/Beamer decks
+│   ├── homework/legacy/               <- 2015-era homework (read-only)
+│   ├── tests/legacy/                  <- 2015-era tests (read-only)
+│   └── legacy/                        <- 2015-era formula sheets (read-only)
 └── .github/workflows/
     ├── claude.yml                     <- this action
     └── deploy-pages.yml               <- Pages deploy (Task E; builds the
@@ -89,22 +95,28 @@ without PR'ing the same change to the other.
 
 Course parameters for THIS repo (plug into the shared conventions):
 
-- GLN track: **C**. Worksheets live in `source/worksheets/` and are
+- GLN track: **C**. Worksheets live in `source/notes/` and are
   `<xi:include>`d by `source/notes.ptx`, which `source/homepage.ptx`
   includes in turn — so a worksheet change rebuilds the homepage targets.
-- Targets (read `project.ptx`): `homepage` (student HTML, output
-  `output/homepage-stu`), `homepage-key` (instructor HTML, output
-  `output/homepage-key`), and `text` (the coursebook). There is no
-  standalone notes target and no PDF target enabled; the `pdf-key`
-  target is commented out in `project.ptx`.
-- Publication files: `publication/homepage-pub-stu.ptx`
-  (`<version include="notes example-solution stu"/>`) and
-  `publication/homepage-pub-key.ptx`
-  (`<version include="notes example-solution key"/>`);
-  `publication/publication-book.ptx` serves the `text` target. The extra
-  components (`notes`, `example-solution`) are course-specific — keep
-  them. Note neither list carries `instructor`: nothing in the source
-  uses that component any more.
+  `source/notes/legacy/` holds the 2015 LaTeX/Beamer decks they are
+  ported from: historical input, read-only.
+- Targets (read `project.ptx`): `homepage` (student HTML, output and
+  deploy dir `stu`), `key` (instructor HTML, output and deploy dir
+  `key`), and `text` (the coursebook, output and deploy dir `book`).
+  All three carry `deploy-dir`, so `pretext build --deploys` builds all
+  three and the coursebook is now part of every CI run. There is no
+  standalone notes target and no PDF target.
+- Publication files: `publication/homepage-pub.ptx`
+  (`<version include="html stu"/>`) and `publication/key-pub.ptx`
+  (`<version include="html key"/>`); `publication/publication-book.ptx`
+  serves the `text` target. Neither homepage list carries `instructor`,
+  `notes` or `example-solution` — nothing in the source uses those
+  components any more.
+- Output and staging: targets build into `output/<target-dir>`, and
+  `pretext deploy --stage-only` assembles them under the project's
+  `stage` directory — `output/stage` unless `project.ptx` sets a
+  `stage` attribute on `<project>`. Ask the CLI rather than assuming:
+  `Project.parse(Path(".")).stage_abspath()`.
 - The coursebook is IN-REPO (`source/book/`, the APEX adaptation);
   worksheet example equations must never be copied from it.
 
@@ -150,7 +162,7 @@ answers now reach the instructor copy instead of neither build. **No
 out, and none may be added** — the element is dead in this repo, not
 merely legacy. Every worksheet is now a model for the split; for the
 canonical shape see any of the four, or
-`source/worksheets/ws-review-triple-integrals.ptx`. MA 311's
+`source/notes/ws-review-triple-integrals.ptx`. MA 311's
 `source/notes/ws-what-is-a-de.ptx` in `geoff-cox/diff-eqs-course`
 remains the cross-repo reference.
 
@@ -184,11 +196,14 @@ remains the cross-repo reference.
    zero unresolved cross-reference warnings.
 5. **Visibility split** (worksheets) — pick a sentinel phrase that exists
    only in `<solution>` or `component="key"` prose, then:
-   `grep -c "SENTINEL" output/homepage-stu/<file>.html`  -> must be 0
-   `grep -c "SENTINEL" output/homepage-key/<file>.html`  -> must be >= 1
+   `grep -c "SENTINEL" output/stu/<file>.html`  -> must be 0
+   `grep -c "SENTINEL" output/key/<file>.html`  -> must be >= 1
    Structural tags are unreliable sentinels; use answer-specific prose.
-   Also confirm the blanks still render on the student copy: the
-   `<fillin>` count should match between the two builds.
+   Also confirm the blanks still render on the student copy. Do not
+   expect the `<fillin>` counts to match: the M6 stu/key pairs swap a
+   blank for its answer, so the student build legitimately carries more
+   `<fillin>`s than the instructor build. What must hold is that no
+   element with class `solution` reaches the student build.
 
 Paste the literal command output into the PR's "Verification evidence"
 section. A PR without evidence is incomplete.
@@ -231,8 +246,11 @@ from it is prohibited.
 
 - Editing anything under `source/syllabus/common/` (shared VMI
   policy text is inherited unchanged).
-- Editing anything under `outdated-material/` (the 2015-era notes,
-  tests, syllabus, homework, and figures: historical inputs, read-only).
+- Editing anything under a `legacy/` directory — `source/notes/legacy/`,
+  `source/tests/legacy/`, `source/homework/legacy/`, `source/legacy/`
+  and `assets/legacy/`. These are the 2015-era notes, tests, homework,
+  formula sheets and figures: historical inputs, read-only. (They lived
+  under `outdated-material/` before the August 2026 restructuring.)
 - Removing the APEX Calculus attribution, copyright, or CC BY-NC license
   text from the coursebook front matter. The adaptation must stay
   properly attributed.
