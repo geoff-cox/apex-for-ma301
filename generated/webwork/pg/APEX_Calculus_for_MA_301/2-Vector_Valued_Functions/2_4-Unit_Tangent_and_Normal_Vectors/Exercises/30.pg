@@ -1,0 +1,100 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(30)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$aT=Compute("0");
+$aN=Compute("5");
+$aT1=Formula("0");
+$aN1=Formula("5");
+$aT2=Formula("0");
+$aN2=Formula("5");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`a_\text{T}`] and [`a_\text{N}`] given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`] Be sure you can sketch [`\newcommand{\vrt}{\vec r(t)}\vrt`] on the indicated interval, and comment on the relative sizes of [`a_\text{T}`] and [`a_\text{N}`] at the indicated [`t`] values.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la 5\cos(t) ,4\sin(t) , 3\sin(t) \ra`] on [`[0,2\pi]\text{;}`] consider [`t=0`] and [`t=\pi/2\text{.}`]
+
+[@KeyboardInstructions('Find [`a_{T}\text{:}`]')@]**
+
+[_]{$aT}{20}
+
+[@KeyboardInstructions('Find [`a_{N}\text{:}`]')@]**
+
+[_]{$aN}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(0)\text{:}`]')@]**
+
+[_]{$aT1}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(0)\text{:}`]')@]**
+
+[_]{$aN1}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(\pi/2)\text{:}`]')@]**
+
+[_]{$aT2}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(\pi/2)\text{:}`]')@]**
+
+[_]{$aN2}{20}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+The object moves at constant speed, meaning that [`a_\text{T}`] is always 0. Acceleration is thus always perpendicular to the direction of travel; in this particular case, it is always [`5`] times the unit vector pointing orthogonal to the direction of travel.
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-tangent-plane-4" assembly-id="ex-multi-tangent-plane-4">
+  <static seed="210">
+    <statement><p><m>f(x,y) = x^2-2x-y^2+4y\text{,}</m> <m>P=(1,2)</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>z = 3</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_4-Tangent_Lines_Normal_Lines_and_Tangent_Planes/Exercises/20.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(20)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserImplicitPlane.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("ImplicitPlane");
+$t=Compute("z=3");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Find an equation of the tangent plane to [`z=f(x,y)`] at [`P\text{.}`] Note: these are the same functions as in Exercises[$NBSP]*5[$NDASH]*8.
+
+[`f(x,y) = x^2-2x-y^2+4y\text{,}`] [`P=(1,2)`]
+
+[@KeyboardInstructions('Find an equation of the tangent plane to [`z=f(x,y)`] at [`P\text{.}`]')@]**
+
+[_]{$t}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

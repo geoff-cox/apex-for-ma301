@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-critical-4" assembly-id="ex-multi-chain-critical-4">
+  <static seed="185">
+    <statement><p>Given <m>z=\frac{x}{y^2+1}\text{,}</m> <m>x=\cos(t)\text{,}</m> and <m>y=\sin(t)\text{,}</m> at what values of <m>t</m> in <m>[0,2\pi)</m> does <m>\lz{z}{t}=0\text{?}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>0, \pi </m>
+      </p>
+    </answer>
+    <solution><p>We find that</p>
+<p><me>\frac{dz}{dt} = -\frac{2\cos^2(t) \sin(t) }{(1+\sin^2(t) )^2}-\frac{\sin(t) }{1+\sin^2(t) }
+                  \text{.}</me></p>
+<p>Setting this equal to <m>0\text{,}</m> finding a common denominator and factoring out <m>\sin(t)\text{,}</m> we get</p>
+<p><me>\sin(t) \left(\frac{2\cos^2(t) +\sin^2(t) +1}{(1+\sin^2(t) )^2}\right)=0
+                  \text{.}</me></p>
+<p>We have <m>\sin(t) = 0</m> when <m>t = \pi n\text{,}</m> where <m>n</m> is an integer. The expression in the parenthesis above is always positive, and hence never equal <m>0\text{.}</m> So all solutions are <m>t=\pi n\text{,}</m> n is an integer. In <m>[0,2\pi)\text{,}</m> the only solutions are <m>0</m> and <m>\pi\text{.}</m></p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/16.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(16)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$zeros=Compute("0, pi");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)`] are given. Find the values of [`t`] where [`\frac{dz}{dt}=0\text{.}`] Note: these are the same surfaces/curves as found in Exercises[$NBSP]*7[$NDASH]*12.
+
+Given [`z=\frac{x}{y^2+1}\text{,}`] [`x=\cos(t)\text{,}`] and [`y=\sin(t)\text{,}`] at what values of [`t`] in [`[0,2\pi)`] does [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}=0\text{?}`]
+
+[_]{$zeros}{30}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+We find that
+
+[```
+                    \frac{dz}{dt} = -\frac{2\cos^2(t) \sin(t) }{(1+\sin^2(t) )^2}-\frac{\sin(t) }{1+\sin^2(t) }
+                  \text{.}```]
+
+Setting this equal to [`0\text{,}`] finding a common denominator and factoring out [`\sin(t)\text{,}`] we get
+
+[```
+                    \sin(t) \left(\frac{2\cos^2(t) +\sin^2(t) +1}{(1+\sin^2(t) )^2}\right)=0
+                  \text{.}```]
+
+We have [`\sin(t) = 0`] when [`t = \pi n\text{,}`] where [`n`] is an integer. The expression in the parenthesis above is always positive, and hence never equal [`0\text{.}`] So all solutions are [`t=\pi n\text{,}`] n is an integer. In [`[0,2\pi)\text{,}`] the only solutions are [`0`] and [`\pi\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

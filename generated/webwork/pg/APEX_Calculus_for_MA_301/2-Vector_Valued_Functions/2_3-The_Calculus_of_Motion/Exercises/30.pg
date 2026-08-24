@@ -1,0 +1,62 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(30)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$pos=Compute("<t^2-t+5,3t^2/2-t-5/2>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the position function of an object given its acceleration and initial velocity and position.
+
+Given [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vat}{\vec a(t)}\vat = \la 2,3\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v(1) = \la 1,2\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(1) = \la 5,-2\ra\text{,}`] find the position function [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`]
+
+[_]{$pos}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

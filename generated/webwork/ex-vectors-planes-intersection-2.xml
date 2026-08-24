@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vectors-planes-intersection-2" assembly-id="ex-vectors-planes-intersection-2">
+  <static seed="103">
+    <statement><p>Give the equation of the line (in vector form) that is the intersection of the planes <m>5 (x - 5) + 2 (y + 2) + 4 (z - 1)=0\text{,}</m> and <m>3 x - 4 (y - 1) + 2 (z - 1)=0\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left(1,3,3.5\right)+t\mathopen{}\left&lt;20,2,-26\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_6-Planes/Exercises/22.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(22)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->variables->are(t=>"Real");
+$v=Compute("(1,3,3.5)+t<20,2,-26>");
+$vev=$v->cmp(checker=>sub{my($c,$st,$aH)=@_;
+  $ds=Formula($st)->D('t')->reduce;
+  if($ds->isConstant){$ds=Vector("$ds");}else{return 0;};
+  $dc=$c->D('t')->reduce;$dc=Vector("$dc");$par=$ds->isParallel($dc);
+  $sp=Formula($st)->eval(t=>0);$cp=$c->eval(t=>0);
+  $tch=(($sp==$cp) or $dc->isParallel($sp-$cp));
+  return ($par and $tch);
+});
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the line that is the intersection of the given planes.
+
+Give the equation of the line (in vector form) that is the intersection of the planes [`5 (x - 5) + 2 (y + 2) + 4 (z - 1)=0\text{,}`] and [`3 x - 4 (y - 1) + 2 (z - 1)=0\text{.}`]
+
+[_]{$vev}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

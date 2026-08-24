@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">741</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parametrizing a cylindrical surface.</span>
+</h2>
+<div class="para">Find a parametrization of the cylinder <span class="process-math">\(x^2 + z^2/4=1\text{,}\)</span> where <span class="process-math">\(-1\leq y\leq 2\text{,}\)</span> as shown in <a href="subsec-parametrized-surfaces.html#fig_parsurf5" class="xref" data-knowl="./knowl/xref/fig_parsurf5.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 742">Figure 742</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 99.5049504950495%"><iframe src="generated/asymptote/img_parsurf5_3D.html" class="asymptote" title="A cylindrical surface centered along the y axis."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_parsurf5_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_parsurf5-2-description">
+<div class="para" id="fig_parsurf5-2-2-1">The surface is an elliptical cylinder. It is plotted relative to a set of three-dimensional coordinate axes, with the <span class="process-math">\(y\)</span> axis running down the center of the cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_parsurf5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">742<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The cylinder parametrized in <a href="subsec-parametrized-surfaces.html#ex_parsurf5" class="xref" data-knowl="./knowl/xref/ex_parsurf5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 741: Parametrizing a cylindrical surface">Example 741</a><div class="autopermalink" aria-hidden="true" data-description="Figure 742"><a tabindex="-1" href="#fig_parsurf5" title="Copy heading and permalink for Figure 742" aria-label="Copy heading and permalink for Figure 742">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">The equation <span class="process-math">\(x^2+z^2/4=1\)</span> can be envisioned to describe an ellipse in the <span class="process-math">\(xz\)</span>-plane; as the equation lacks a <span class="process-math">\(y\)</span>-term, the equation describes a cylinder (recall <a href="subsec-space-cylinders.html#def_cylinder" class="xref" data-knowl="./knowl/xref/def_cylinder.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 18: Cylinder">Definition 18</a>) that extends without bound parallel to the <span class="process-math">\(y\)</span>-axis. This ellipse has a vertical major axis of length 4, a horizontal minor axis of length 2, and is centered at the origin. We can parametrize this ellipse using sines and cosines; our parametrization can begin with</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_cylinder.html">
+\begin{equation*}
+\vec r(u,v) = \la \cos(u), \text{ ??? } , 2\sin(u)\ra, 0\leq u\leq 2\pi\text{,}
+\end{equation*}
+</div>
+<div class="para">where we still need to determine the <span class="process-math">\(y\)</span> component.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">While the cylinder <span class="process-math">\(x^2+z^2/4=1\)</span> is satisfied by any <span class="process-math">\(y\)</span> value, the problem states that all <span class="process-math">\(y\)</span> values are to be between <span class="process-math">\(y=-1\)</span> and <span class="process-math">\(y=2\text{.}\)</span> Since the value of <span class="process-math">\(y\)</span> does not depend at all on the values of <span class="process-math">\(x\)</span> or <span class="process-math">\(z\text{,}\)</span> we can use another variable, <span class="process-math">\(v\text{,}\)</span> to describe <span class="process-math">\(y\text{.}\)</span> Our final answer is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r(u,v) = \la \cos(u), v, 2\sin(u)\ra,  0\leq u\leq 2\pi, -1\leq v\leq 2\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 741.1"><a tabindex="-1" href="#ex_parsurf5-3" title="Copy heading and permalink for Solution 741.1" aria-label="Copy heading and permalink for Solution 741.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 741: Parametrizing a cylindrical surface"><a tabindex="-1" href="#ex_parsurf5" title="Copy heading and permalink for Example 741: Parametrizing a cylindrical surface" aria-label="Copy heading and permalink for Example 741: Parametrizing a cylindrical surface">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-parametrized-surfaces.html#ex_parsurf5">In Context</a></span>
+</body>
+</html>

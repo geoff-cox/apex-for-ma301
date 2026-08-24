@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-between-points-3" assembly-id="ex-vector-between-points-3">
+  <static seed="11">
+    <introduction><p>If <m>P=(0,3,-1)</m> and <m>Q = (6,2,5)\text{,}</m> write the vector <m>\overrightarrow{PQ}\text{:}</m></p>
+</introduction>
+    <task>
+      <statement><p>in component form.</p>
+<p><fillin characters="10" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\left&lt;6,-1,6\right&gt;</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>using the standard unit vectors.</p>
+<p><fillin characters="10" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>6\boldsymbol{i}-\boldsymbol{j}+6\boldsymbol{k}</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_2-An_Introduction_to_Vectors/1_2-Exercises/1_2_9.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.2.9)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->constants->undefine(i,j,k);
+$comp=Vector("<6,-1,6>");
+Context("Vector");
+Context()->flags->set(ijk=>1);
+Context()->parens->undefine('<','(','{');
+$stan=Vector("6i-j+6k");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Points [`P`] and [`Q`] are given. Write the vector [`\overrightarrow{PQ}`] in component form and using the standard unit vectors.
+
+If [`P=(0,3,-1)`] and [`Q = (6,2,5)\text{,}`] write the vector [`\overrightarrow{PQ}\text{:}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+in component form.
+
+[_]{$comp}{10}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+using the standard unit vectors.
+
+[_]{$stan}{10}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-with-data-4" assembly-id="ex-multi-chain-with-data-4">
+  <static seed="193">
+    <statement><p><m>\plz{z}{x} = 2\text{,}</m> <m>\plz{z}{y} = 1\text{,}</m> <m>\plz{x}{s} = -2\text{,}</m> <m>\plz{x}{t} = 3\text{,}</m> <m>\plz{y}{s} = 2</m> and <m>\plz{y}{t} = -1</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>-2</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/30.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(30)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$dzds=Compute("-2");
+$dzdt=Compute("5");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}\text{,}`] or [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{s}`] and [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{t}\text{,}`] using the supplied information.
+
+[`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{x} = 2\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{y} = 1\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{x}{s} = -2\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{x}{t} = 3\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{y}{s} = 2`] and [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{y}{t} = -1`]
+
+[@KeyboardInstructions('Find [`\plz{z}{s}\text{:}`]')@]**
+
+[_]{$dzds}{20}
+
+[@KeyboardInstructions('Find [`\plz{z}{t}\text{:}`]')@]**
+
+[_]{$dzdt}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

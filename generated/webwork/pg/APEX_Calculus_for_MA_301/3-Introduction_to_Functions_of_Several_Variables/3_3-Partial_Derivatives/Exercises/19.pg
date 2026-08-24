@@ -1,0 +1,89 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(19)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$fx=Compute("2y^2/sqrt(4xy^2+1)");
+$fy=Compute("4xy/sqrt(4xy^2+1)");
+$fxx=Compute("-4y^4/sqrt(4xy^2+1)^3");
+$fxy=Compute("-8xy^3/sqrt(4xy^2+1)^3+4y/sqrt(4xy^2+1)");
+$fyx=Compute("-8xy^3/sqrt(4xy^2+1)^3+4y/sqrt(4xy^2+1)");
+$fyy=Compute("-16x^2y^2/sqrt(4xy^2+1)^3+4x/sqrt(4xy^2+1)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`f_x\text{,}`] [`f_y\text{,}`] [`f_{xx}\text{,}`] [`f_{yy}\text{,}`] [`f_{xy}`] and [`f_{yx}\text{.}`]
+
+[`f(x,y) = \sqrt{4xy^2+1}`]
+
+[@KeyboardInstructions('Find [`f_{x}(x,y)`]')@]**
+
+[_]{$fx}{40}
+
+[@KeyboardInstructions('Find [`f_{y}(x,y)\text{.}`]')@]**
+
+[_]{$fy}{40}
+
+[@KeyboardInstructions('Find [`f_{xx}(x,y)\text{.}`]')@]**
+
+[_]{$fxx}{40}
+
+[@KeyboardInstructions('Find [`f_{xy}(x,y)\text{.}`]')@]**
+
+[_]{$fxy}{40}
+
+[@KeyboardInstructions('Find [`f_{yx}(x,y)`]')@]**
+
+[_]{$fyx}{40}
+
+[@KeyboardInstructions('Find [`f_{yy}(x,y)\text{.}`]')@]**
+
+[_]{$fyy}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

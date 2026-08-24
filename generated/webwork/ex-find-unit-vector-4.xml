@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-find-unit-vector-4" assembly-id="ex-find-unit-vector-4">
+  <static seed="20">
+    <statement><p>Find the unit vector <m>\vec u</m> in the direction of <m>\vec v = \la 2,-2,2\ra\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;\frac{1}{\sqrt{3}},\frac{-1}{\sqrt{3}},\frac{1}{\sqrt{3}}\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_2-An_Introduction_to_Vectors/1_2-Exercises/1_2_25.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.2.25)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstantFunctions=>0,reduceConstants=>0);
+$u=Compute("<1/sqrt(3),-1/sqrt(3),1/sqrt(3)>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the unit vector [`\vec u`] in the direction of [`\vec v\text{.}`]
+
+Find the unit vector [`\vec u`] in the direction of [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 2,-2,2\ra\text{.}`]
+
+[_]{$u}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

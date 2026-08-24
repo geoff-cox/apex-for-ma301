@@ -1,0 +1,65 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(20)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserImplicitPlane.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("ImplicitPlane");
+$t=Compute("z=3");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Find an equation of the tangent plane to [`z=f(x,y)`] at [`P\text{.}`] Note: these are the same functions as in Exercises[$NBSP]*5[$NDASH]*8.
+
+[`f(x,y) = x^2-2x-y^2+4y\text{,}`] [`P=(1,2)`]
+
+[@KeyboardInstructions('Find an equation of the tangent plane to [`z=f(x,y)`] at [`P\text{.}`]')@]**
+
+[_]{$t}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

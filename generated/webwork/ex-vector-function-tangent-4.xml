@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-function-tangent-4" assembly-id="ex-vector-function-tangent-4">
+  <static seed="124">
+    <statement><p><m>\vec r(t) = \la e^t,\tan(t) ,t\ra\text{,}</m> at <m>t=0\text{.}</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left(1,0,0\right)+t\mathopen{}\left&lt;1,1,1\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_2-Calculus_and_VectorValued_Functions/Exercises/24.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(24)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserParametricLine.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$L=ParametricLine("(1,0,0) + t<1,1,1 >");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the line tangent to the graph of [`\vec r(t)`] at the given [`t`] value.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(t) = \la e^t,\tan(t) ,t\ra\text{,}`] at [`t=0\text{.}`]
+
+[@KeyboardInstructions('[`\vec\ell(t)=`]')@]**
+
+[_]{$L}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

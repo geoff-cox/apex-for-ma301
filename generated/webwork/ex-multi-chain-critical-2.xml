@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-critical-2" assembly-id="ex-multi-chain-critical-2">
+  <static seed="184">
+    <statement><p>Given <m>z=x^2-y^2\text{,}</m> <m>x=t\text{,}</m> and <m>y=t^2-1\text{,}</m> at what values of <m>t</m> does <m>\lz{z}{t}=0\text{?}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>-\sqrt{\frac{3}{2}}, 0, \sqrt{\frac{3}{2}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/14.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(14)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$zeros=Compute("-sqrt(3/2), 0, sqrt(3/2)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)`] are given. Find the values of [`t`] where [`\frac{dz}{dt}=0\text{.}`] Note: these are the same surfaces/curves as found in Exercises[$NBSP]*7[$NDASH]*12.
+
+Given [`z=x^2-y^2\text{,}`] [`x=t\text{,}`] and [`y=t^2-1\text{,}`] at what values of [`t`] does [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}=0\text{?}`]
+
+[_]{$zeros}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-acceleration-tangent-normal-6" assembly-id="ex-acceleration-tangent-normal-6">
+  <static seed="151">
+    <statement><p><m>\vrt = \la 5\cos(t) ,4\sin(t) , 3\sin(t) \ra</m> on <m>[0,2\pi]\text{;}</m> consider <m>t=0</m> and <m>t=\pi/2\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+<p><fillin characters="20" name="AnSwEr0003"/></p>
+<p><fillin characters="20" name="AnSwEr0004"/></p>
+<p><fillin characters="20" name="AnSwEr0005"/></p>
+<p><fillin characters="20" name="AnSwEr0006"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>0</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>0</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>0</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5</m>
+      </p>
+    </answer>
+    <solution><p>The object moves at constant speed, meaning that <m>a_\text{T}</m> is always 0. Acceleration is thus always perpendicular to the direction of travel; in this particular case, it is always <m>5</m> times the unit vector pointing orthogonal to the direction of travel.</p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_4-Unit_Tangent_and_Normal_Vectors/Exercises/30.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(30)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$aT=Compute("0");
+$aN=Compute("5");
+$aT1=Formula("0");
+$aN1=Formula("5");
+$aT2=Formula("0");
+$aN2=Formula("5");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`a_\text{T}`] and [`a_\text{N}`] given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`] Be sure you can sketch [`\newcommand{\vrt}{\vec r(t)}\vrt`] on the indicated interval, and comment on the relative sizes of [`a_\text{T}`] and [`a_\text{N}`] at the indicated [`t`] values.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la 5\cos(t) ,4\sin(t) , 3\sin(t) \ra`] on [`[0,2\pi]\text{;}`] consider [`t=0`] and [`t=\pi/2\text{.}`]
+
+[@KeyboardInstructions('Find [`a_{T}\text{:}`]')@]**
+
+[_]{$aT}{20}
+
+[@KeyboardInstructions('Find [`a_{N}\text{:}`]')@]**
+
+[_]{$aN}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(0)\text{:}`]')@]**
+
+[_]{$aT1}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(0)\text{:}`]')@]**
+
+[_]{$aN1}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(\pi/2)\text{:}`]')@]**
+
+[_]{$aT2}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(\pi/2)\text{:}`]')@]**
+
+[_]{$aN2}{20}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+The object moves at constant speed, meaning that [`a_\text{T}`] is always 0. Acceleration is thus always perpendicular to the direction of travel; in this particular case, it is always [`5`] times the unit vector pointing orthogonal to the direction of travel.
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

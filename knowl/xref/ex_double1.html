@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">475</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a double integral.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(f(x,y) = xy+e^y\text{.}\)</span> Find the signed volume under <span class="process-math">\(f\)</span> on the region <span class="process-math">\(R\text{,}\)</span> which is the rectangle with corners <span class="process-math">\((3,1)\)</span> and <span class="process-math">\((4,2)\)</span> pictured in <a href="sec_double_int_volume.html#fig_double1" class="xref" data-knowl="./knowl/xref/fig_double1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 476">Figure 476</a>, using Fubini’s Theorem and both orders of integration.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_double1.html" class="asymptote" title="A ramp-like surface in space, with the portion over a rectangular domain highlighted."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_double1.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_double1-2-description">
+<div class="para" id="fig_double1-2-2-1">The surface given by the graph of <span class="process-math">\(f(x,y)=xy+e^y\)</span> has the appearance of a curved, twisted, and very steep ramp. Along the <span class="process-math">\(x\)</span> axis we have the constant value <span class="process-math">\(z=1\text{.}\)</span> For small, fixed values of <span class="process-math">\(x\text{,}\)</span> the traces are exponential curves that increase with <span class="process-math">\(y\text{.}\)</span> For larger values of <span class="process-math">\(x\text{,}\)</span> the <span class="process-math">\(xy\)</span> term contributes, and the rate of growth is larger.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double1-2-2-2">In the <span class="process-math">\(xy\)</span> plane, a rectangular region <span class="process-math">\(R\)</span> is shown. Dashed lines move upward from the boundary of this region to the surface. Along the surface, a corresponding rectangle-shaped curve is shown. The two rectangular curves, and the dashed lines between corresponding corners, illustrate the region whose volume is computed in this example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double1-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">476<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding the signed volume under a surface in <a href="sec_double_int_volume.html#ex_double1" class="xref" data-knowl="./knowl/xref/ex_double1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 475: Evaluating a double integral">Example 475</a><div class="autopermalink" aria-hidden="true" data-description="Figure 476"><a tabindex="-1" href="#fig_double1" title="Copy heading and permalink for Figure 476" aria-label="Copy heading and permalink for Figure 476">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We wish to evaluate <span class="process-math">\(\iint_R \big(xy+e^y\big)\, dA\text{.}\)</span> As <span class="process-math">\(R\)</span> is a rectangle, the bounds are easily described as <span class="process-math">\(3\leq x\leq 4\)</span> and <span class="process-math">\(1\leq y\leq 2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Using the order <span class="process-math">\(dy\, dx\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\iint_R\big(xy+e^y\big) \, dA \amp = \int_3^4\int_1^2\big(xy+e^y\big)\, dy \, dx\\
+\amp = \int_3^4 \left(\left.\left[\frac12xy^2+e^y\right]\right|_1^2\, \right) dx\\
+\amp = \int_3^4\left(\frac 32x + e^2-e\right)dx\\
+\amp = \left.\left(\frac 34x^2 + \big(e^2-e\big)x\right)\right|_3^4\\
+\amp = \frac {21}4+ e^2-e\approx 9.92\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now we check the validity of Fubini’s Theorem by using the order <span class="process-math">\(dx\, dy\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\iint_R\big(xy+e^y\big) \, dA \amp = \int_1^2\int_3^4\big(xy+e^y\big)\, dx \, dy\\
+\amp = \int_1^2\left(\left.\left[\frac12x^2y+xe^y\right]\right|_3^4\right)dy\\
+\amp = \int_1^2\left(\frac72y+e^y\right)\, dy\\
+\amp = \left.\left(\frac74y^2+e^y\right)\right|_1^2\\
+\amp =\frac{21}4+e^2-e\approx 9.92\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Both orders of integration return the same result, as expected.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 475.1"><a tabindex="-1" href="#ex_double1-3" title="Copy heading and permalink for Solution 475.1" aria-label="Copy heading and permalink for Solution 475.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 475: Evaluating a double integral"><a tabindex="-1" href="#ex_double1" title="Copy heading and permalink for Example 475: Evaluating a double integral" aria-label="Copy heading and permalink for Example 475: Evaluating a double integral">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_double_int_volume.html#ex_double1">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">559</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the volume of a space region with triple integration.</span>
+</h2>
+<div class="para">Set up the triple integrals that find the volume of the space region <span class="process-math">\(D\)</span> bounded by the surfaces <span class="process-math">\(x^2+y^2=1\text{,}\)</span> <span class="process-math">\(z=0\)</span> and <span class="process-math">\(z=-y\text{,}\)</span> as shown in <a href="sec_triple_int-2.html#fig_trip3a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(a)">Figure 560(a)</a>, with the orders of integration <span class="process-math">\(dz\, dy\, dx\text{,}\)</span> <span class="process-math">\(dy\, dx\, dz\)</span> and <span class="process-math">\(dx\, dz\, dy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip3a1_3D.html" class="asymptote" title="A cylindrical wedge in space, resembling a wedge cut from a tree."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip3a1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip3a1_3D-2-description">
+<div class="para" id="fig_trip3a1_3D-2-2-1">An illustration of the region of integration in <a href="sec_triple_int-2.html#ex_trip3" class="xref" data-knowl="./knowl/xref/ex_trip3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 559: Finding the volume of a space region with triple integration">Example 559</a>. The region is a three-dimensional solid cut from a cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip3a1_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip3a1_3D-2-2-2">The plane <span class="process-math">\(z=-y\)</span> meets the <span class="process-math">\(xy\)</span> plane along the <span class="process-math">\(x\)</span> axis. The region that lies between these planes, and within the cylinder <span class="process-math">\(x^2+y^2=1\text{,}\)</span> is a semi-circular wedge. It resembles the shape of a piece cut from a tree that is being cut down.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip3a1_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 560(a)"><a tabindex="-1" href="#fig_trip3a1_3D" title="Copy heading and permalink for Figure 560(a)" aria-label="Copy heading and permalink for Figure 560(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip3a2_3D.html" class="asymptote" title="The projection of the cylindrical wedge in the previous image onto the xy plane. It is a semi-circular region."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip3a2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip3a2_3D-2-description">
+<div class="para" id="fig_trip3a2_3D-2-2-1">In three dimensions, the projection of the solid in <a href="sec_triple_int-2.html#fig_trip3a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(a)">Figure 560(a)</a> onto the <span class="process-math">\(xy\)</span> plane is shown. The projection forms a semi-circular region in the plane, between the <span class="process-math">\(x\)</span> axis and the half of the circle <span class="process-math">\(x^2+y^2=1\)</span> with <span class="process-math">\(y\leq 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip3a2_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 560(b)"><a tabindex="-1" href="#fig_trip3a2_3D" title="Copy heading and permalink for Figure 560(b)" aria-label="Copy heading and permalink for Figure 560(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">560<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The region <span class="process-math">\(D\)</span> in <a href="sec_triple_int-2.html#ex_trip3" class="xref" data-knowl="./knowl/xref/ex_trip3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 559: Finding the volume of a space region with triple integration">Example 559</a> is shown in (a); in (b), it is collapsed onto the <span class="process-math">\(xy\)</span>-plane<div class="autopermalink" aria-hidden="true" data-description="Figure 560"><a tabindex="-1" href="#fig_trip3a" title="Copy heading and permalink for Figure 560" aria-label="Copy heading and permalink for Figure 560">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">The order <span class="process-math">\(dz\, dy\, dx\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The region <span class="process-math">\(D\)</span> is bounded below by the plane <span class="process-math">\(z=0\)</span> and above by the plane <span class="process-math">\(z=-y\text{.}\)</span> The cylinder <span class="process-math">\(x^2+y^2=1\)</span> does not offer any bounds in the <span class="process-math">\(z\)</span>-direction, as that surface is parallel to the <span class="process-math">\(z\)</span>-axis. Thus <span class="process-math">\(0\leq z\leq -y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Collapsing the region into the <span class="process-math">\(xy\)</span>-plane, we get part of the circle with equation <span class="process-math">\(x^2+y^2=1\)</span> as shown in <a href="sec_triple_int-2.html#fig_trip3a2_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a2_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(b)">Figure 560(b)</a>. As a function of <span class="process-math">\(x\text{,}\)</span> this half circle has equation <span class="process-math">\(y=-\sqrt{1-x^2}\text{.}\)</span> Thus <span class="process-math">\(y\)</span> is bounded below by <span class="process-math">\(-\sqrt{1-x^2}\)</span> and above by <span class="process-math">\(y=0\text{:}\)</span> <span class="process-math">\(-\sqrt{1-x^2}\leq y\leq 0\text{.}\)</span> The <span class="process-math">\(x\)</span> bounds of the half circle are <span class="process-math">\(-1\leq x\leq 1\text{.}\)</span> All together, the bounds of integration and triple integral are as follows:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:40% 10% 40%;column-gap:5%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+0 \amp \leq z\leq -y\\
+-\sqrt{1-x^2}\leq \amp y\leq 0\\
+-1 \amp \leq x\leq 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para">
+<span class="process-math">\(\Rightarrow\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{-1}^1\int_{-\sqrt{1-x^2}}^{0}\int_0^{-y}\, dz\, dy\, dx\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="para logical">
+<div class="para">We evaluate this triple integral:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_{-1}^1\int_{-\sqrt{1-x^2}}^{0}\int_0^{-y}\, dz\, dy\, dx \amp = \int_{-1}^1\int_{-\sqrt{1-x^2}}^{0}\big(-y\big)\, dy\, dx\\
+\amp =\int_{-1}^1\big(-\frac12y^2\big)\Big|_{-\sqrt{1-x^2}}^{0}\, dx\\
+\amp = \int_{-1}^1 \frac12\big(1-x^2\big)\, dx\\
+\amp = \left.\left(\frac12\left(x-\frac13x^3\right)\right)\right|_{-1}^1\\
+\amp = \frac23\text{ units } ^3\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">With the order <span class="process-math">\(dy\, dx\, dz\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The region is bounded “below” in the <span class="process-math">\(y\)</span>-direction by the surface <span class="process-math">\(x^2+y^2=1 \Rightarrow y=-\sqrt{1-x^2}\)</span> and “above” by the surface <span class="process-math">\(y=-z\text{.}\)</span> Thus the <span class="process-math">\(y\)</span> bounds are <span class="process-math">\(-\sqrt{1-x^2}\leq y\leq -z\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Collapsing the region onto the <span class="process-math">\(xz\)</span>-plane gives the region shown in <a href="sec_triple_int-2.html#fig_trip3b1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3b1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 561(a)">Figure 561(a)</a>; this half disk is bounded by <span class="process-math">\(z=0\)</span> and <span class="process-math">\(x^2+z^2=1\text{.}\)</span> (We find this curve by solving each surface for <span class="process-math">\(y^2\text{,}\)</span> then setting them equal to each other. We have <span class="process-math">\(y^2=1-x^2\)</span> and <span class="process-math">\(y=-z\Rightarrow y^2=z^2\text{.}\)</span> Thus <span class="process-math">\(x^2+z^2=1\text{.}\)</span>) It is bounded below by <span class="process-math">\(x=-\sqrt{1-z^2}\)</span> and above by <span class="process-math">\(x=\sqrt{1-z^2}\text{,}\)</span> where <span class="process-math">\(z\)</span> is bounded by <span class="process-math">\(0\leq z\leq 1\text{.}\)</span> All together, we have:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:40% 10% 40%;column-gap:5%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+-\sqrt{1-x^2} \amp \leq y\leq -z\\
+-\sqrt{1-z^2} \amp \leq x\leq \sqrt{1-z^2}\\
+0 \amp \leq z\leq 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para">
+<span class="process-math">\(\Rightarrow\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{0}^1\int_{-\sqrt{1-z^2}}^{\sqrt{1-z^2}}\int_{-\sqrt{1-x^2}}^{-z}\, dy\, dx\, dz\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_trip3b1_3D.html" class="asymptote" title="The projection of the solid in this example onto the xy plane; it is a semi-circular region."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip3b1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip3b1_3D-2-description">
+<div class="para" id="fig_trip3b1_3D-2-2-1">On a set of three-dimensional coordinate axes, the projection of the solid in <a href="sec_triple_int-2.html#fig_trip3a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(a)">Figure 560(a)</a> onto the <span class="process-math">\(xz\)</span> plane is shown. It is a semi-circular region, bounded below by the <span class="process-math">\(x\)</span> axis, and bounded above by the semi-circle <span class="process-math">\(x^2+z^2=1\text{,}\)</span> <span class="process-math">\(z\geq 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip3b1_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 561(a)"><a tabindex="-1" href="#fig_trip3b1_3D" title="Copy heading and permalink for Figure 561(a)" aria-label="Copy heading and permalink for Figure 561(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip3b2_3D.html" class="asymptote" title="The projection of the solid in this example onto the yz plane; it is a triangle."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip3b2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip3b2_3D-2-description">
+<div class="para" id="fig_trip3b2_3D-2-2-1">Using the same three-dimensional coordinate system, the projection of the solid in <a href="sec_triple_int-2.html#fig_trip3a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(a)">Figure 560(a)</a> onto the <span class="process-math">\(yz\)</span> plane is shown. This projection is a triangle. The base of the triangle lies along the negative <span class="process-math">\(y\)</span> axis, from the origin to <span class="process-math">\((0,-1,0)\text{.}\)</span> Another side is the vertical line <span class="process-math">\(y=-1\)</span> in the <span class="process-math">\(yz\)</span> plane, from <span class="process-math">\((0,-1,0)\)</span> to <span class="process-math">\((0,-1,1)\text{.}\)</span> The remaining side is the line <span class="process-math">\(z=-y\text{,}\)</span> from <span class="process-math">\((-1,0,1)\)</span> to the origin.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip3b2_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 561(b)"><a tabindex="-1" href="#fig_trip3b2_3D" title="Copy heading and permalink for Figure 561(b)" aria-label="Copy heading and permalink for Figure 561(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">561<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The region <span class="process-math">\(D\)</span> in <a href="sec_triple_int-2.html#ex_trip3" class="xref" data-knowl="./knowl/xref/ex_trip3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 559: Finding the volume of a space region with triple integration">Example 559</a> is shown collapsed onto the <span class="process-math">\(xz\)</span>-plane in (a); in (b), it is collapsed onto the <span class="process-math">\(yz\)</span>-plane<div class="autopermalink" aria-hidden="true" data-description="Figure 561"><a tabindex="-1" href="#fig_trip3b" title="Copy heading and permalink for Figure 561" aria-label="Copy heading and permalink for Figure 561">🔗</a></div></figcaption>
+</figure>
+<div class="para">With the order <span class="process-math">\(dx\, dz\, dy\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<span class="process-math">\(D\)</span> is bounded below by the surface <span class="process-math">\(x=-\sqrt{1-y^2}\)</span> and above by <span class="process-math">\(\sqrt{1-y^2}\text{.}\)</span> We then collapse the region onto the <span class="process-math">\(yz\)</span>-plane and get the triangle shown in <a href="sec_triple_int-2.html#fig_trip3b2_3D" class="xref" data-knowl="./knowl/xref/fig_trip3b2_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 561(b)">Figure 561(b)</a>. (The hypotenuse is the line <span class="process-math">\(z=-y\text{,}\)</span> just as the plane.) Thus <span class="process-math">\(z\)</span> is bounded by <span class="process-math">\(0\leq z\leq -y\)</span> and <span class="process-math">\(y\)</span> is bounded by <span class="process-math">\(-1\leq y\leq 0\text{.}\)</span> This gives:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:40% 10% 40%;column-gap:5%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+-\sqrt{1-y^2} \amp \leq x\leq \sqrt{1-y^2}\\
+0 \amp \leq z\leq -y\\
+-1 \amp \leq y\leq 0
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-13-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para">
+<span class="process-math">\(\Rightarrow\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-13-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{-1}^0\int_{0}^{-y}\int_{-\sqrt{1-y^2}}^{\sqrt{1-y^2}}\, dx\, dz\, dy\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip3-3-13-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 559.1"><a tabindex="-1" href="#ex_trip3-3" title="Copy heading and permalink for Solution 559.1" aria-label="Copy heading and permalink for Solution 559.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 559: Finding the volume of a space region with triple integration"><a tabindex="-1" href="#ex_trip3" title="Copy heading and permalink for Example 559: Finding the volume of a space region with triple integration" aria-label="Copy heading and permalink for Example 559: Finding the volume of a space region with triple integration">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_triple_int-2.html#ex_trip3">In Context</a></span>
+</body>
+</html>

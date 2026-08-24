@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">519</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the weight of a lamina with variable density.</span>
+</h2>
+<div class="para">Find the weight of the lamina represented by the disk with radius <span class="quantity">2 ft</span>, centered at the origin, with density function <span class="process-math">\(\delta(x,y) = (x^2+y^2+1)\,\text{lb/ft}^2\text{.}\)</span> Compare this to the weight of the lamina with the same shape and density <span class="process-math">\(\delta(x,y) = (2\sqrt{x^2+y^2}+1)\,\text{lb/ft}^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">A direct application of <a href="sec_center_of_mass-3.html#def_mass" class="xref" data-knowl="./knowl/xref/def_mass.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 514: Mass of a Lamina with Variable Density">Definition 514</a> states that the weight of the lamina is <span class="process-math">\(\iint_R\delta(x,y)\, dA\text{.}\)</span> Since our lamina is in the shape of a circle, it makes sense to approach the double integral using polar coordinates.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The density function <span class="process-math">\(\delta(x,y) = x^2+y^2+1\)</span> becomes</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\delta(r,\theta) = (r\cos(\theta) )^2+(r\sin(\theta) )^2+1 = r^2+1\text{.}
+\end{equation*}
+</div>
+<div class="para">The circle is bounded by <span class="process-math">\(0\leq r\leq 2\)</span> and <span class="process-math">\(0\leq\theta\leq2\pi\text{.}\)</span> Thus the weight <span class="process-math">\(W\)</span> is:</div>
+<div class="displaymath process-math">
+\begin{align*}
+W \amp = \int_0^{2\pi}\int_0^2 (r^2+1)r\, dr\, d\theta\\
+\amp = \int_0^{2\pi} \left.\left(\frac14r^4+\frac12r^2\right)\right|_0^2d\theta\\
+\amp = \int_0^{2\pi} \left(6\right) d\theta\\
+\amp = 12\pi \approx 37.70\text{ lb } \text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now compare this with the density function <span class="process-math">\(\delta(x,y) = 2\sqrt{x^2+y^2}+1\text{.}\)</span> Converting this to polar coordinates gives</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\delta(r,\theta) = 2\sqrt{(r\cos(\theta) )^2+(r\sin(\theta) )^2}+1 = 2r+1\text{.}
+\end{equation*}
+</div>
+<div class="para">Thus the weight <span class="process-math">\(W\)</span> is:</div>
+<div class="displaymath process-math">
+\begin{align*}
+W \amp = \int_0^{2\pi}\int_0^2 (2r+1)r\, dr\, d\theta\\
+\amp = \int_0^{2\pi} (\frac23r^3+\frac12r^2)\Big|_0^2d\theta\\
+\amp = \int_0^{2\pi} \left(\frac{22}3\right)\, d\theta\\
+\amp = \frac{44}3\pi \approx 46.08\text{ lb } \text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">One would expect different density functions to return different weights, as we have here. The density functions were chosen, though, to be similar: each gives a density of 1 at the origin and a density of 5 at the outside edge of the circle, as seen in <a href="sec_center_of_mass-3.html#fig_mass3" class="xref" data-knowl="./knowl/xref/fig_mass3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 520">Figure 520</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 156.179775280899%"><iframe src="generated/asymptote/img_mass3a_3D.html" class="asymptote" title="A circular paraboloid, opening upward, plotted over a circular domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_mass3a_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass3a_3D-2-description">
+<div class="para" id="fig_mass3a_3D-2-2-1">The graph of <span class="process-math">\(\delta(x,y)=x^2+y^2+1\)</span> is a circular paraboloid, opening upward, with vertex at <span class="process-math">\((0,0,1)\text{.}\)</span> A circle of radius 2, centered at the origin, is also plotted in the <span class="process-math">\(xy\)</span> plane; this is the boundary of the domain for the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass3a_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 520(a)"><a tabindex="-1" href="#fig_mass3a_3D" title="Copy heading and permalink for Figure 520(a)" aria-label="Copy heading and permalink for Figure 520(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 156.179775280899%"><iframe src="generated/asymptote/img_mass3b_3D.html" class="asymptote" title="A circular cone, opening upward, plotted over a circular domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_mass3b_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass3b_3D-2-description">
+<div class="para" id="fig_mass3b_3D-2-2-1">The graph of <span class="process-math">\(\delta(x,y)=2\sqrt{x^2+y^2}+1\)</span> is a circular cone, opening upward, with vertex at <span class="process-math">\((0,0,1)\text{.}\)</span> A circle of radius 2, centered at the origin, is also plotted in the <span class="process-math">\(xy\)</span> plane; this is the boundary of the domain for the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass3b_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 520(b)"><a tabindex="-1" href="#fig_mass3b_3D" title="Copy heading and permalink for Figure 520(b)" aria-label="Copy heading and permalink for Figure 520(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">520<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing the density functions in <a href="sec_center_of_mass-3.html#ex_mass3" class="xref" data-knowl="./knowl/xref/ex_mass3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 519: Finding the weight of a lamina with variable density">Example 519</a>. In (a) is the density function <span class="process-math">\(\delta(x,y) = x^2+y^2+1\text{;}\)</span> in (b) is <span class="process-math">\(\delta(x,y) = 2\sqrt{x^2+y^2}+1\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 520"><a tabindex="-1" href="#fig_mass3" title="Copy heading and permalink for Figure 520" aria-label="Copy heading and permalink for Figure 520">🔗</a></div></figcaption>
+</figure>
+<div class="para">Notice how <span class="process-math">\(x^2+y^2+1 \leq 2\sqrt{x^2+y^2}+1\)</span> over the circle; this results in less weight.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass3-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 519.1"><a tabindex="-1" href="#ex_mass3-3" title="Copy heading and permalink for Solution 519.1" aria-label="Copy heading and permalink for Solution 519.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 519: Finding the weight of a lamina with variable density"><a tabindex="-1" href="#ex_mass3" title="Copy heading and permalink for Example 519: Finding the weight of a lamina with variable density" aria-label="Copy heading and permalink for Example 519: Finding the weight of a lamina with variable density">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_center_of_mass-3.html#ex_mass3">In Context</a></span>
+</body>
+</html>

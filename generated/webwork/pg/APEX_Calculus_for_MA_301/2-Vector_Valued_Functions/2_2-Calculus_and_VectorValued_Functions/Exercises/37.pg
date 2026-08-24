@@ -1,0 +1,62 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(37)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$r=Compute("<t^2/2+2,-cos(t)+3>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Solve the given initial value problems.
+
+Find [`\vec r(t)\text{,}`] given that [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrp}{\vec r\hskip0.75pt '}\vrp(t) = \la t,\sin(t) \ra`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(0) = \la 2,2\ra\text{.}`]
+
+[`\vec r(t)=`][_]{$r}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

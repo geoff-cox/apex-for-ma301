@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-curvature-arc-param-2" assembly-id="ex-curvature-arc-param-2">
+  <static seed="152">
+    <statement><p><m>\vrt = \la 7\cos(t) ,7\sin(t) \ra\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>7t</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;7\cos\mathopen{}\left(\frac{s}{7}\right),7\sin\mathopen{}\left(\frac{s}{7}\right)\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_5-The_Arc_Length_Parameter_and_Curvature/Exercises/8.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(s=>'Real',t=>'Real');
+$s=Formula("7t");
+$rs=Compute("<7cos(s/7),7sin(s/7)>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A position function [`\newcommand{\vrt}{\vec r(t)}\vrt`] is given, where [`t=0`] corresponds to the initial position. Find the arc length parameter [`s\text{,}`] and rewrite [`\newcommand{\vrt}{\vec r(t)}\vrt`] in terms of [`s\text{;}`] that is, find [`\vec r(s)\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la 7\cos(t) ,7\sin(t) \ra\text{.}`]
+
+[@KeyboardInstructions('Find the arc length paramter [`s\text{.}`]')@]**
+
+[_]{$s}{20}
+
+[@KeyboardInstructions('Rewrite [`\vrt`] in terms of [`s\text{.}`]')@]**
+
+[_]{$rs}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

@@ -1,0 +1,110 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.3.31)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserMultiAnswer.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$u=Vector("<1,5,1>");
+$v=Vector("<1,2,3>");
+$num=$u . $v;
+$den=$v . $v;
+@vc=$v->value;
+@nums=map{$_*$num}(@vc);
+$projuv=Compute("<$nums[0]/$den,$nums[1]/$den,$nums[2]/$den>");
+@uc=$u->value;
+@compnums=map{$uc[$_]*$den-$nums[$_]}(0,1,2);
+$comp=Compute("<$compnums[0]/$den,$compnums[1]/$den,$compnums[2]/$den>");
+$multians = MultiAnswer($projuv,$comp)->with(
+    singleResult => 0,
+    checker => sub {
+        my ($correct,$student,$self) = @_;
+        my ($s1, $s2) = @{$student};
+        my ($c1, $c2) = @{$correct};
+        if ((($s1==$c1) and ($s2==$c2)) or (($s1==$c2) and ($s2==$c1)))
+          {return [1,1];}
+        elsif ($s1+$s2 != $u)
+          {$self->setMessage(1,"These vectors do not sum to u.");
+           $self->setMessage(2,"These vectors do not sum to u.");
+           return [0,0];
+           }
+        elsif (abs($s1 . $v) == sqrt($s1 . $s1)*sqrt($v . $v))
+          {$self->setMessage(1,"This vector is parallel to v.");
+           $self->setMessage(2,"But this vector is not orthogonal to v.");
+           return [1,0];
+          }
+        elsif (abs($s2 . $v) == sqrt($s2 . $s2)*sqrt($v . $v))
+          {$self->setMessage(1,"This vector is not orthogonal to v.");
+           $self->setMessage(2,"This vector is parallel to v.");
+           return [0,1];
+          }
+        elsif ($s1 . $v == 0)
+          {$self->setMessage(1,"This vector is orthogonal to v.");
+           $self->setMessage(2,"But this vector is not parallel to v.");
+           return [1,0];
+          }
+        elsif ($s2 . $v == 0)
+          {$self->setMessage(1,"This vector is not parallel to v.");
+           $self->setMessage(2,"This vector is orthogonal to v.");
+           return [0,1];
+          }
+        else {
+          return [0,0];
+        };
+     }
+  );
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Vectors [`\vec u`] and [`\vec v`] are given. Write [`\vec u`] as the sum of two vectors, one of which is parallel to [`\vec v`] (or is zero) and one of which is orthogonal to [`\vec v\text{.}`] Note: these are the same pairs of vectors as found in Exercises[$NBSP]*21[$NDASH]*26.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la 1,5,1\ra`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 1,2,3\ra\text{.}`]
+
+[`\vec u=`][_]{$multians}{15}[`{}+{}`][_]{$multians}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

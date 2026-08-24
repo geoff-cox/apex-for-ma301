@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-compute-evaluate-4" assembly-id="ex-multi-chain-compute-evaluate-4">
+  <static seed="182">
+    <statement><p><m>z=\frac{x}{y^2+1}\text{,}</m> <m>x=\cos(t)\text{,}</m> and <m>y=\sin(t)\text{;}</m> <m>t=\pi/2</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="15" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\frac{-\sin\mathopen{}\left(t\right)}{1+y^{2}}-\frac{2xy\cos\mathopen{}\left(t\right)}{\left(y^{2}+1\right)^{2}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>-{\frac{1}{2}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/10.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(10)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextFraction.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real',t=>'Real');
+$x=Compute("cos(t)");
+$y=Compute("sin(t)");
+$dzdt=Compute("-sin(t)/(1+y^2)-2xycos(t)/(y^2+1)^2");
+$reduced=$dzdt->substitute(x=>$x,y=>$y);
+$ev=$dzdt->cmp(checker => sub {
+  my ($correct,$student,$ansHash) = @_;
+  return 1 if ($correct == $student);
+  my $sreduced=$student->substitute(x=>$x,y=>$y);
+  Value::Error("Mathematically correct, but give the expression that the Multivariable Chair Rule would give if you did not substitute expressions for x and y") if ($reduced == $sreduced);
+  return 0;
+});
+Context("Fraction");
+$dzdt1=Fraction($reduced->eval(t=>pi/2,x=>0,y=>0));
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Given the functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)\text{:}`]
+
+a.  Use the Multivariable Chain Rule to compute [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}\text{.}`]
+
+a.  Evaluate [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}`] at the indicated [`t`]-value.
+
+[`z=\frac{x}{y^2+1}\text{,}`] [`x=\cos(t)\text{,}`] and [`y=\sin(t)\text{;}`] [`t=\pi/2`]
+
+[@KeyboardInstructions('Use the Multivariable Chain Rule to compute [`\lz{z}{t}\text{.}`]')@]**
+
+[_]{$ev}{30}
+
+[@KeyboardInstructions('Evaluate [`\lz{z}{t}`] at the indicated [`t`]-value.')@]**
+
+[_]{$dzdt1}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

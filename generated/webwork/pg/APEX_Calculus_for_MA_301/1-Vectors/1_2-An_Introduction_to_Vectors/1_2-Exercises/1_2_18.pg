@@ -1,0 +1,80 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.2.18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstantFunctions=>0);
+$normu=Formula("sqrt(17)");
+$normv=Formula("sqrt(3)");
+$normupv=Formula("sqrt(14)");
+$normumv=Formula("sqrt(26)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u}\text{,}`] [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec v}\text{,}`] [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u+\vec v}`] and [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u-\vec v}\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u=\la -3,2,2\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 1,-1,1\ra\text{.}`]
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec u}\text{.}`]')@]**
+
+[_]{$normu}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec v}\text{.}`]')@]**
+
+[_]{$normv}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec{u} +\vec{v}}\text{.}`]')@]**
+
+[_]{$normupv}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec{u}-\vec{v}}\text{.}`]')@]**
+
+[_]{$normumv}{5}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

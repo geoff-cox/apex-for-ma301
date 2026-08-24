@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">533</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a lamina.</span>
+</h2>
+<div class="para">Find the center of mass of the lamina represented by the region <span class="process-math">\(R\)</span> shown in <a href="sec_center_of_mass-4.html#fig_mass9" class="xref" data-knowl="./knowl/xref/fig_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 534">Figure 534</a>, half an annulus with outer radius <span class="quantity">6 ft</span> and inner radius <span class="quantity">5 ft</span>, with constant density <span class="quantity">2 <sup>lb</sup>⁄<sub>ft<sup>2</sup></sub></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_mass9.svg" role="img" class="contained" alt="An annular region, between semi-circles of radii 5 and 6 in the upper half-plane."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass9-2-description">
+<div class="para" id="fig_mass9-2-2-1">A sketch of the region occupied by the lamina for this example. It is bounded between two semi-circles and the <span class="process-math">\(x\)</span> axis. The semi-circles have radii 5 and 6, and lie above the <span class="process-math">\(x\)</span> axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass9-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_mass9-2-2-2">The overall shape is that of a relatively thin arch. The center of mass is also marked in the diagram. What is interesting in this example is that the center of mass does not lie within the region of the lamina. Instead, it is located on the <span class="process-math">\(y\)</span> axis, below the region.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass9-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">534<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Illustrating the region <span class="process-math">\(R\)</span> in <a href="sec_center_of_mass-4.html#ex_mass9" class="xref" data-knowl="./knowl/xref/ex_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 533: Finding the center of mass of a lamina">Example 533</a><div class="autopermalink" aria-hidden="true" data-description="Figure 534"><a tabindex="-1" href="#fig_mass9" title="Copy heading and permalink for Figure 534" aria-label="Copy heading and permalink for Figure 534">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">Once again it will be useful to represent <span class="process-math">\(R\)</span> in polar coordinates. Using the description of <span class="process-math">\(R\)</span> and/or the illustration, we see that <span class="process-math">\(R\)</span> is bounded by <span class="process-math">\(5\leq r\leq 6\)</span> and <span class="process-math">\(0\leq\theta\leq\pi\text{.}\)</span> As the lamina is symmetric about the <span class="process-math">\(y\)</span>-axis, we should expect <span class="process-math">\(M_y=0\text{.}\)</span> We compute <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+M \amp = \int_0^{\pi}\int_5^6 (2)r\, dr\, d\theta = 11\pi\,\text{lb}\\
+M_x \amp = \int_0^{\pi}\int_5^6 (r\sin(\theta) )(2)r\, dr\, d\theta = \frac{364}3\approx 121.33\\
+M_y \amp = \int_0^{\pi}\int_5^6 (r\cos(\theta) )(2)r\, dr\, d\theta = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus the center of mass is <span class="process-math">\((\overline{x},\overline{y}) = \left(0,\frac{364}{33\pi}\right) \approx (0,3.51)\text{.}\)</span> The center of mass is indicated in <a href="sec_center_of_mass-4.html#fig_mass9" class="xref" data-knowl="./knowl/xref/fig_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 534">Figure 534</a>; note how it lies outside of <span class="process-math">\(R\text{!}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 533.1"><a tabindex="-1" href="#ex_mass9-3" title="Copy heading and permalink for Solution 533.1" aria-label="Copy heading and permalink for Solution 533.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 533: Finding the center of mass of a lamina"><a tabindex="-1" href="#ex_mass9" title="Copy heading and permalink for Example 533: Finding the center of mass of a lamina" aria-label="Copy heading and permalink for Example 533: Finding the center of mass of a lamina">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_center_of_mass-4.html#ex_mass9">In Context</a></span>
+</body>
+</html>

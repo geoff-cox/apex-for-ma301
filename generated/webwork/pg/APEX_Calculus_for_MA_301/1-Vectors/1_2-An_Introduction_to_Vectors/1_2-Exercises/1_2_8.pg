@@ -1,0 +1,101 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.2.8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->constants->undefine(i,j);
+$comp=Vector("<4,-4>");
+Context("Vector2D");
+Context()->flags->set(ijk=>1);
+Context()->parens->undefine('<','(','{');
+$stan=Vector("4i-4j");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Points [`P`] and [`Q`] are given. Write the vector [`\overrightarrow{PQ}`] in component form and using the standard unit vectors.
+
+If [`P=(3,2)`] and [`Q = (7,-2)\text{,}`] write the vector [`\overrightarrow{PQ}\text{:}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+in component form.
+
+[_]{$comp}{10}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+using the standard unit vectors.
+
+[_]{$stan}{10}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

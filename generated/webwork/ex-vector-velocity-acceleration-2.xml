@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-velocity-acceleration-2" assembly-id="ex-vector-velocity-acceleration-2">
+  <static seed="132">
+    <statement><p><m>\vrt = \la 3t^2-2t+1, -t^2+t+14\ra</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="30" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;6t-2,-2t+1\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;6,-2\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_3-The_Calculus_of_Motion/Exercises/8.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$velocity=Vector("<6t-2,-2t+1>");
+$acceleration=Vector("<6,-2>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A position function [`\newcommand{\vrt}{\vec r(t)}\vrt`] is given. Find [`\newcommand{\vvt}{\vec v(t)}\vvt`] and [`\newcommand{\vat}{\vec a(t)}\vat\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la 3t^2-2t+1, -t^2+t+14\ra`]
+
+[@KeyboardInstructions('The velocity function [`\vvt`] is:')@]**
+
+[_]{$velocity}{30}
+
+[@KeyboardInstructions('The acceleration function [`\vat`] is:')@]**
+
+[_]{$acceleration}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

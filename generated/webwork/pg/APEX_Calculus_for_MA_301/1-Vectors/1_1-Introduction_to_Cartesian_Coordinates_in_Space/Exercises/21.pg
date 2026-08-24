@@ -1,0 +1,63 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(21)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserImplicitEquation.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("ImplicitEquation");
+Context()->variables->are(x=>'Real',y=>'Real',z=>'Real');
+$eq=ImplicitEquation("x^2+y^2=z");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the surface of revolution described.
+
+Give the equation of the surface formed by revolving [`z=x^2`] in the [`xz`]-plane about the [`z`]-axis.
+
+[_]{$eq}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

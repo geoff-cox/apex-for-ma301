@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">709</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding flux across curves in the plane.</span>
+</h2>
+<div class="para">Curves <span class="process-math">\(C_1\)</span> and <span class="process-math">\(C_2\)</span> each start at <span class="process-math">\((1,0)\)</span> and end at <span class="process-math">\((0,1)\text{,}\)</span> where <span class="process-math">\(C_1\)</span> follows the line <span class="process-math">\(y=1-x\)</span> and <span class="process-math">\(C_2\)</span> follows the unit circle, as shown in <a href="sec_greensthm-2.html#fig_flux1" class="xref" data-knowl="./knowl/xref/fig_flux1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 710">Figure 710</a>. Find the flux across both curves for the vector fields <span class="process-math">\(\vec F_1 = \la y, -x+1\ra\)</span> and <span class="process-math">\(\vec F_2 = \la -x, 2y-x\ra\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.038033254111%"><iframe src="generated/asymptote/img_flux1a.html" class="asymptote" title="Two paths in the plane are plotted relative to a vector field."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_flux1a.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_flux1a-2-description">
+<div class="para" id="fig_flux1a-2-2-1">The first quadrant in a two-dimensional coordinate system is shown, with <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> axes, and the origin at the bottom-left of the image.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1a-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_flux1a-2-2-2">There are two curves plotted; both are paths from the point <span class="process-math">\((1,0)\)</span> to the point <span class="process-math">\((0,1)\text{.}\)</span> The curve <span class="process-math">\(C_1\)</span> is a straight line, while <span class="process-math">\(C_2\)</span> is a quarter of the unit circle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1a-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_flux1a-2-2-3">A vector field is also shown in the image. The vectors in the vector field appear to lie tangent to a family of circles centered at the point <span class="process-math">\((1,0)\text{.}\)</span> The vectors indicate a clockwise direction of travel, and their magnitude is smallest near <span class="process-math">\((1,0)\text{.}\)</span> Near the two curves, the vectors all cross the curves in a direction that is up and to the right.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1a-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 710(a)"><a tabindex="-1" href="#fig_flux1a" title="Copy heading and permalink for Figure 710(a)" aria-label="Copy heading and permalink for Figure 710(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.038033254111%"><iframe src="generated/asymptote/img_flux1b.html" class="asymptote" title="Two paths in the plane are plotted relative to a vector field."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_flux1b.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_flux1b-2-description">
+<div class="para" id="fig_flux1b-2-2-1">The first quadrant in a two-dimensional coordinate system is shown, with <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> axes, and the origin at the bottom-left of the image.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_flux1b-2-2-2">There are two curves plotted; both are paths from the point <span class="process-math">\((1,0)\)</span> to the point <span class="process-math">\((0,1)\text{.}\)</span> The curve <span class="process-math">\(C_1\)</span> is a straight line, while <span class="process-math">\(C_2\)</span> is a quarter of the unit circle. (These are same curves as in <a href="sec_greensthm-2.html#fig_flux1a" class="xref" data-knowl="./knowl/xref/fig_flux1a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 710(a)">Figure 710(a)</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1b-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_flux1b-2-2-3">A vector field is also shown in the image. The vectors in the vector field appear to lie tangent to a family of hyperbolas centered at the origin. Unlike in <a href="sec_greensthm-2.html#fig_flux1a" class="xref" data-knowl="./knowl/xref/fig_flux1a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 710(a)">Figure 710(a)</a>, the orientations of the vectors relative to the curves change along the curve. Near <span class="process-math">\((1,0)\text{,}\)</span> the vectors are pointing down and to the left, while near the point <span class="process-math">\((0,1)\text{,}\)</span> the vectors are pointing up and to the left.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_flux1b-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 710(b)"><a tabindex="-1" href="#fig_flux1b" title="Copy heading and permalink for Figure 710(b)" aria-label="Copy heading and permalink for Figure 710(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">710<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Illustrating the curves and vector fields in <a href="sec_greensthm-2.html#ex_flux1" class="xref" data-knowl="./knowl/xref/ex_flux1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 709: Finding flux across curves in the plane">Example 709</a>. In (a) the vector field is <span class="process-math">\(\vec F_1\text{,}\)</span> and in (b) the vector field is <span class="process-math">\(\vec F_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 710"><a tabindex="-1" href="#fig_flux1" title="Copy heading and permalink for Figure 710" aria-label="Copy heading and permalink for Figure 710">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We begin by finding parametrizations of <span class="process-math">\(C_1\)</span> and <span class="process-math">\(C_2\text{.}\)</span> As done in <a href="sec_line_int_vf-4.html#ex_livf3" class="xref" data-knowl="./knowl/xref/ex_livf3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 689: Using properties of line integrals over vector fields">Example 689</a>, parametrize <span class="process-math">\(C_1\)</span> by creating the line that starts at <span class="process-math">\((1,0)\)</span> and moves in the <span class="process-math">\(\la -1,1\ra\)</span> direction: <span class="process-math">\(\vec r_1(t) = \la 1,0\ra + t\la -1,1\ra = \la 1-t, t\ra\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 1\text{.}\)</span> We parametrize <span class="process-math">\(C_2\)</span> with the familiar <span class="process-math">\(\vec r_2(t) = \la \cos(t),\sin(t)\ra\)</span> on <span class="process-math">\(0\leq t\leq \pi/2\text{.}\)</span> For reference later, we give each function and its derivative below:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_livf3.html">
+\begin{equation*}
+\vec r_1(t) = \la 1-t, t\ra,  \vrp_1(t) = \la -1,1\ra\text{.}
+\end{equation*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_livf3.html">
+\begin{equation*}
+\vec r_2(t) = \la \cos(t), \sin(t)\ra,  \vrp_2(t) = \la -\sin(t) ,\cos(t)\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">When <span class="process-math">\(\vec F = \vec F_1 = \la y, -x+1\ra\)</span> (as shown in <a href="sec_greensthm-2.html#fig_flux1a" class="xref" data-knowl="./knowl/xref/fig_flux1a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 710(a)">Figure 710(a)</a>), over <span class="process-math">\(C_1\)</span> we have <span class="process-math">\(M = y =t\)</span> and <span class="process-math">\(N = -x+1 = -(1-t)+1 = t\text{.}\)</span> Using <a href="sec_greensthm-2.html#def_flowflux" class="xref" data-knowl="./knowl/xref/def_flowflux.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 708: Flow, Flux">Definition 708</a>, we compute the flux:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_flux1a.html ./knowl/xref/def_flowflux.html">
+\begin{align*}
+\int_{C_1} \vec F\cdot \vec n\, ds \amp  = \int_{C_1} \Big(M\,\gp(t) - N\,\fp(t)\Big)\, dt\\
+\amp = \int_0^1 \Big( t(1) - t(-1)\Big)\, dt\\
+\amp = \int_0^1 2t\, dt\\
+\amp = 1\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Over <span class="process-math">\(C_2\text{,}\)</span> we have <span class="process-math">\(M = y = \sin(t)\)</span> and <span class="process-math">\(N = -x+1 = 1-\cos(t)\text{.}\)</span> Thus the flux across <span class="process-math">\(C_2\)</span> is:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_{C_1} \vec F\cdot \vec n\, ds \amp  = \int_{C_1} \Big(M\,\gp(t) - N\,\fp(t)\Big)\, dt\\
+\amp = \int_0^{\pi/2}\Big((\sin(t))(\cos(t)) - (1-\cos(t))(-\sin(t))\Big)\, dt\\
+\amp = \int_0^{\pi/2} \sin(t)\, dt\\
+\amp =1\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Notice how the flux was the same across both curves. This won’t hold true when we change the vector field.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">When <span class="process-math">\(\vec F = \vec F_2 = \la -x,2y-x\ra\)</span> (as shown in <a href="sec_greensthm-2.html#fig_flux1b" class="xref" data-knowl="./knowl/xref/fig_flux1b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 710(b)">Figure 710(b)</a>), over <span class="process-math">\(C_1\)</span> we have <span class="process-math">\(M = -x = t-1\)</span> and <span class="process-math">\(N = 2y-x = 2t-(1-t) = 3t-1\text{.}\)</span> Computing the flux across <span class="process-math">\(C_1\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_flux1b.html">
+\begin{align*}
+\int_{C_1} \vec F\cdot \vec n\, ds \amp  = \int_{C_1} \Big(M\,\gp(t) - N\,\fp(t)\Big)\, dt\\
+\amp = \int_0^1 \Big( (t-1)(1) - (3t-1)(-1)\Big)\, dt\\
+\amp = \int_0^1 (4t-2)\, dt\\
+\amp = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Over <span class="process-math">\(C_2\text{,}\)</span> we have <span class="process-math">\(M = -x = -\cos(t)\)</span> and <span class="process-math">\(N = 2y-x = 2\sin(t)-\cos(t)\text{.}\)</span> Thus the flux across <span class="process-math">\(C_2\)</span> is:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_{C_1} \vec F\cdot \vec n\, ds \amp  = \int_{C_1} \Big(M\,\gp(t) - N\,\fp(t)\Big)\, dt\\
+\amp = \int_0^{\pi/2}\Big((-\cos(t))(\cos(t)) - (2\sin(t)-\cos(t))(-\sin(t))\Big)\, dt\\
+\amp = \int_0^{\pi/2} \big(2\sin^2 t-\sin(t)\cos(t)-\cos^2t\big)\, dt\\
+\amp =\pi/4 - 1/2\approx 0.285\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We analyze the results of this example below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_flux1-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 709.1"><a tabindex="-1" href="#ex_flux1-3" title="Copy heading and permalink for Solution 709.1" aria-label="Copy heading and permalink for Solution 709.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 709: Finding flux across curves in the plane"><a tabindex="-1" href="#ex_flux1" title="Copy heading and permalink for Example 709: Finding flux across curves in the plane" aria-label="Copy heading and permalink for Example 709: Finding flux across curves in the plane">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_greensthm-2.html#ex_flux1">In Context</a></span>
+</body>
+</html>

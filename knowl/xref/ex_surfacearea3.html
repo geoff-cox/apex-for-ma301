@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">540</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the surface area of a cone.</span>
+</h2>
+<div class="para logical">
+<div class="para">The general formula for a right cone with height <span class="process-math">\(h\)</span> and base radius <span class="process-math">\(a\)</span> is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_surfacearea3.html">
+\begin{equation*}
+\ds f(x,y) = h-\frac{h}a\sqrt{x^2+y^2}\text{,}
+\end{equation*}
+</div>
+<div class="para">shown in <a href="sec_surface_area.html#fig_surfacearea3" class="xref" data-knowl="./knowl/xref/fig_surfacearea3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 541">Figure 541</a>. Find the surface area of this cone.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_surfacearea3.html" class="asymptote" title="A downward-opening circular cone, with vertex on the z axis."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_surfacearea3.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_surfacearea3-2-description">
+<div class="para" id="fig_surfacearea3-2-2-1">A circular cone, with vertex on the <span class="process-math">\(z\)</span> axis at a point <span class="process-math">\((0,0,h)\text{.}\)</span> The cone opens downward toward the <span class="process-math">\(xy\)</span> plane, and ends at the <span class="process-math">\(xy\)</span> plane with a circular base of radius <span class="process-math">\(a\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfacearea3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">541<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding the surface area of a cone in <a href="sec_surface_area.html#ex_surfacearea3" class="xref" data-knowl="./knowl/xref/ex_surfacearea3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 540: Finding the surface area of a cone">Example 540</a><div class="autopermalink" aria-hidden="true" data-description="Figure 541"><a tabindex="-1" href="#fig_surfacearea3" title="Copy heading and permalink for Figure 541" aria-label="Copy heading and permalink for Figure 541">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We begin by computing partial derivatives.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f_x(x,y) = -\frac{xh}{a\sqrt{x^2+y^2}} \text{ and }  f_y(x,y)=-\frac{yh}{a\sqrt{x^2+y^2}}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Since we are integrating over the disk bounded by <span class="process-math">\(x^2+y^2=a^2\text{,}\)</span> we again use polar coordinates. Using the standard substitutions, our integrand becomes</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\sqrt{1+ \left(\frac{hr\cos(\theta) }{a\sqrt{r^2}}\right)^2 + \left(\frac{hr\sin(\theta) }{a\sqrt{r^2}}\right)^2}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">This may look intimidating at first, but there are lots of simple simplifications to be done. It amazingly reduces to just</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\sqrt{1+\frac{h^2}{a^2}} = \frac1a\sqrt{a^2+h^2}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Our polar bounds are <span class="process-math">\(0\leq\theta\leq2\pi\)</span> and <span class="process-math">\(0\leq r\leq a\text{.}\)</span> Thus</div>
+<div class="displaymath process-math">
+\begin{align*}
+S \amp =  \int_0^{2\pi}\int_0^ar\frac1a\sqrt{a^2+h^2}\, dr\, d\theta\\
+\amp = \int_0^{2\pi} \left.\left(\frac12r^2\frac1a\sqrt{a^2+h^2}\right)\right|_0^ad\theta\\
+\amp =  \int_0^{2\pi} \frac12a\sqrt{a^2+h^2} \, d\theta\\
+\amp = \pi a\sqrt{a^2+h^2}\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">This matches the formula found in the back of this text.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Aside</span></h4></summary>
+<aside class="aside aside-like knowl__content">
+<div class="para">Note that once again <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\)</span> are not continuous on the domain of <span class="process-math">\(f\text{,}\)</span> as both are undefined at <span class="process-math">\((0,0)\text{.}\)</span> (A similar problem occurred in the previous example.) Once again the resulting improper integral converges and the computation of the surface area is valid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfacearea3-3-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</aside></details><div class="autopermalink" aria-hidden="true" data-description="Solution 540.1"><a tabindex="-1" href="#ex_surfacearea3-3" title="Copy heading and permalink for Solution 540.1" aria-label="Copy heading and permalink for Solution 540.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 540: Finding the surface area of a cone"><a tabindex="-1" href="#ex_surfacearea3" title="Copy heading and permalink for Example 540: Finding the surface area of a cone" aria-label="Copy heading and permalink for Example 540: Finding the surface area of a cone">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_surface_area.html#ex_surfacearea3">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,79 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(10)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$max=List("(-1,-2)");
+$min=List("(1,2)");
+$sad=List("(1,-2), (-1,2)");
+$inc=List("None");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the critical points of the given function. Use the Second Derivative Test to determine if each critical point corresponds to a relative maximum, minimum, or saddle point.
+
+[`f(x,y) = \frac13x^3-x+\frac13y^3-4y`]
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a relative maximum.')@]**
+
+[_]{$max}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a relative minimum.')@]**
+
+[_]{$min}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a saddle point.')@]**
+
+[_]{$sad}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test is inconclusive.')@]**
+
+[_]{$inc}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

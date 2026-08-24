@@ -1,0 +1,87 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(21)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$vvf=Formula("<2 cos(t)+1, 2 sin(t) + 2>");
+Context()->flags->set(tolType=>'absolute',tolerance=>0.001);
+$vvfev=$vvf->cmp(checker=>sub{
+    my ($correct,$student,$self)=@_;
+    my ($sx,$sy)=$student->value;
+    my ($cx,$cy)=$correct->value;
+    my $eliminated=Formula("(($sx-1)/2)^2 + (($sy-2)/2)^2");
+    return 0 unless ($eliminated == Formula("1"));
+    #normalize answers
+    $sx=($sx-1)/2;
+    $sy=($sy-2)/2;
+    $cx=($cx-1)/2;
+    $cy=($cy-2)/2;
+    #shift student answers
+    my $sx0=$sx->eval(t=>0);
+    my $sy0=$sy->eval(t=>0);
+    my $phi=($sx0 >= 0)?Compute("arcsin($sy0)"):Compute("pi-arcsin($sy0)");
+    $sx=$sx->substitute(t=>Formula("t-$phi"));
+    $sy=$sy->substitute(t=>Formula("t-$phi"));
+    return ($sx == $cx and $sy == $cy);
+  }
+);
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Create a vector-valued function whose graph matches the given description.
+
+A circle of radius [`2\text{,}`] centered at [`(1,2)\text{,}`] traced counter-clockwise once at constant speed on [`[0,2\pi)\text{.}`]
+
+[@KeyboardInstructions('[`\vec r(t)=`]')@]**
+
+[_]{$vvfev}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

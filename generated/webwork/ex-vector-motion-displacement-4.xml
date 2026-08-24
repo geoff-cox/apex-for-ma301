@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-motion-displacement-4" assembly-id="ex-vector-motion-displacement-4">
+  <static seed="140">
+    <statement><p>An object has velocity function <m>\vvt = \la 1,2,-1 \ra\text{,}</m> where distances are measured in feet and time is in seconds. Over <m>[0,10]\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+<p><fillin characters="20" name="AnSwEr0003"/></p>
+<p><fillin characters="20" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;10,20,-10\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>10\sqrt{6}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;1,2,-1\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\sqrt{6}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_3-The_Calculus_of_Motion/Exercises/36.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(36)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$disp=Compute("<10,20,-10>");
+$dist=Compute("10sqrt(6)");
+$avvel=Compute("<1,2,-1>");
+$avspe=Compute("sqrt(6)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the displacement, distance traveled, average velocity and average speed of the described object on the given interval.
+
+An object has velocity function [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vvt}{\vec v(t)}\vvt = \la 1,2,-1 \ra\text{,}`] where distances are measured in feet and time is in seconds. Over [`[0,10]\text{.}`]
+
+[@KeyboardInstructions('What is the displacement?')@]**
+
+[_]{$disp}{20}
+
+[@KeyboardInstructions('What is the distance traveled?')@]**
+
+[_]{$dist}{20}
+
+[@KeyboardInstructions('What is the average velocity?')@]**
+
+[_]{$avvel}{20}
+
+[@KeyboardInstructions('What is the average speed?')@]**
+
+[_]{$avspe}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

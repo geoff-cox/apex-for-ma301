@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">383</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding directional tangent lines.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(f(x,y) = 4xy-x^4-y^4\text{.}\)</span> Find the equations of <em class="emphasis">all</em> directional tangent lines to <span class="process-math">\(f\)</span> at <span class="process-math">\((1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">First note that <span class="process-math">\(f(1,1) = 2\text{.}\)</span> We need to compute directional derivatives, so we need <span class="process-math">\(\nabla f\text{.}\)</span> We begin by computing partial derivatives.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f_x = 4y-4x^3 \Rightarrow f_x(1,1) = 0; f_y = 4x-4y^3\Rightarrow f_y(1,1) = 0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus <span class="process-math">\(\nabla f(1,1) = \la 0,0\ra\text{.}\)</span> Let <span class="process-math">\(\vec u = \la u_1,u_2\ra\)</span> be any unit vector. The directional derivative of <span class="process-math">\(f\)</span> at <span class="process-math">\((1,1)\)</span> will be <span class="process-math">\(D_{\vec u\,}f(1,1) = \la 0,0\ra\cdot \la u_1,u_2\ra = 0\text{.}\)</span> It does not matter what direction we choose; the directional derivative is always 0. Therefore</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\ell_{\vec u}(t) = \left\{\begin{array}{l} x= 1 +u_1t\\ y = 1+ u_2 t\\ z= 2
+\end{array} \right.\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<a href="subsec-tangent-lines-surface.html#fig_tpl2" class="xref" data-knowl="./knowl/xref/fig_tpl2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 384">Figure 384</a> shows a graph of <span class="process-math">\(f\)</span> and the point <span class="process-math">\((1,1,2)\text{.}\)</span> Note that this point comes at the top of a “hill,” and therefore every tangent line through this point will have a “slope” of 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_tpl2.html" class="asymptote" title="A graph of the function in this example; it has the shape of a steep hill."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_tpl2.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_tpl2-2-description">
+<div class="para" id="fig_tpl2-2-2-1">The graph <span class="process-math">\(z = 4xy-x^4-y^4\)</span> is plotted against a set of three-dimensional coordinate axes. The shape of the surface given by the graph is that of a steep hill: the degree-four terms in the function result in a surface that descends more rapidly than a paraboloid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_tpl2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_tpl2-2-2-2">The peak of the hill appears to be at the point <span class="process-math">\((1,1,2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_tpl2-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">384<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing <span class="process-math">\(f\)</span> in <a href="subsec-tangent-lines-surface.html#ex_tpl2" class="xref" data-knowl="./knowl/xref/ex_tpl2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 383: Finding directional tangent lines">Example 383</a><div class="autopermalink" aria-hidden="true" data-description="Figure 384"><a tabindex="-1" href="#fig_tpl2" title="Copy heading and permalink for Figure 384" aria-label="Copy heading and permalink for Figure 384">🔗</a></div></figcaption>
+</figure>
+<div class="para">That is, consider any curve on the surface that goes through this point. Each curve will have a relative maximum at this point, hence its tangent line will have a slope of 0. The following section investigates the points on surfaces where all tangent lines have a slope of 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl2-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 383.1"><a tabindex="-1" href="#ex_tpl2-3" title="Copy heading and permalink for Solution 383.1" aria-label="Copy heading and permalink for Solution 383.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 383: Finding directional tangent lines"><a tabindex="-1" href="#ex_tpl2" title="Copy heading and permalink for Example 383: Finding directional tangent lines" aria-label="Copy heading and permalink for Example 383: Finding directional tangent lines">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-tangent-lines-surface.html#ex_tpl2">In Context</a></span>
+</body>
+</html>

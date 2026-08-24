@@ -1,0 +1,62 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(43)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstatnFunctions=>0);
+$l=Formula("1/54(22^(3/2)-8)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the arc length of [`\vec r(t)`] on the indicated interval.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(t) = \la t^3,t^2,t^3 \ra`] on [`[0,1]\text{.}`]
+
+[_]{$l}{10}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

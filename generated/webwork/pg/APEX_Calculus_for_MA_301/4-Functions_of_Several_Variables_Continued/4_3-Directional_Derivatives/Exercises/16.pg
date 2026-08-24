@@ -1,0 +1,97 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(16)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$a=Compute("-9/sqrt(10)");
+$b=Compute("27/sqrt(34)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Find the directional derivative of [`f`] in the indicated directions. Note: these are the same functions as in Exercises[$NBSP]*7[$NDASH]*12.
+
+Consider [`f(x,y) = -4x+3y\text{,}`] at [`P = (5,2)\text{.}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+In the direction of [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la 3,1\ra\text{.}`]
+
+[_]{$a}{15}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+In the direction toward the point [`Q = (2,7)\text{.}`]
+
+[_]{$b}{15}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

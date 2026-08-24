@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">734</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parametrizing a surface over a circular disk.</span>
+</h2>
+<div class="para">Parametrize the surface <span class="process-math">\(z=x^2+2y^2\)</span> over the circular region <span class="process-math">\(R\)</span> enclosed by the circle of radius 2 that is centered at the origin.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We can parametrize the circular boundary of <span class="process-math">\(R\)</span> with the vector-valued function <span class="process-math">\(\la 2\cos(u),2\sin(u)\ra\text{,}\)</span> where <span class="process-math">\(0\leq u\leq 2\pi\text{.}\)</span> We can obtain the interior of <span class="process-math">\(R\)</span> by scaling this function by a variable amount, i.e., by multiplying by <span class="process-math">\(v\text{:}\)</span> <span class="process-math">\(\la 2v\cos(u),2v\sin(u)\ra\text{,}\)</span> where <span class="process-math">\(0\leq v\leq 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">It is important to understand the role of <span class="process-math">\(v\)</span> in the above function. When <span class="process-math">\(v=1\text{,}\)</span> we get the boundary of <span class="process-math">\(R\text{,}\)</span> a circle of radius 2. When <span class="process-math">\(v=0\text{,}\)</span> we simply get the point <span class="process-math">\((0,0)\text{,}\)</span> the center of <span class="process-math">\(R\)</span> (which can be thought of as a circle with radius of 0). When <span class="process-math">\(v=1/2\text{,}\)</span> we get the circle of radius <span class="process-math">\(1\)</span> that is centered at the origin, which is the circle <em class="emphasis">halfway</em> between the boundary and the center. As <span class="process-math">\(v\)</span> varies from 0 to 1, we create a series of concentric circles that fill out all of <span class="process-math">\(R\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/fig_parsurf2_3D.html" class="asymptote" title="An elliptic paraboloid plotted over a circular domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/fig_parsurf2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_parsurf2-2-description">
+<div class="para" id="fig_parsurf2-2-2-1">A set of three-dimensional coordinate axes are shown, with the <span class="process-math">\(z\)</span> axis pointing up. In the <span class="process-math">\(xy\)</span> plane a shaded circle is plotted, with its center at the origin; this represents the parameter domain. Sitting above the circle is a portion of an elliptic paraboloid, opening upward. Because the domain is circular, the surface appears more bowl-shaped than in the previous example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_parsurf2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">735<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surface parametrized in <a href="subsec-parametrized-surfaces.html#ex_parsurf2" class="xref" data-knowl="./knowl/xref/ex_parsurf2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 734: Parametrizing a surface over a circular disk">Example 734</a><div class="autopermalink" aria-hidden="true" data-description="Figure 735"><a tabindex="-1" href="#fig_parsurf2" title="Copy heading and permalink for Figure 735" aria-label="Copy heading and permalink for Figure 735">🔗</a></div></figcaption>
+</figure>
+<div class="para logical">
+<div class="para">Thus far, we have determined the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> components of our parametrization of the surface: <span class="process-math">\(x=2v\cos(u)\)</span> and <span class="process-math">\(y=2v\sin(u)\text{.}\)</span> We find the <span class="process-math">\(z\)</span> component simply by using <span class="process-math">\(z = f(x,y) = x^2+2y^2\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+z = (2v\cos(u))^2+2(2v\sin(u))^2 = 4v^2\cos^2u+8v^2\sin^2u\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus <span class="process-math">\(\vec r(u,v) = \langle 2v\cos(u),2v\sin(u),4v^2\cos^2u+8v^2\sin^2u\rangle\text{,}\)</span> <span class="process-math">\(0\leq u\leq 2\pi\text{,}\)</span> <span class="process-math">\(0\leq v\leq 1\text{,}\)</span> which is graphed in <a href="subsec-parametrized-surfaces.html#fig_parsurf2" class="xref" data-knowl="./knowl/xref/fig_parsurf2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 735">Figure 735</a>. The way that this graphic was generated highlights how the surface was parametrized. When viewing from above, one can see lines emanating from the origin; they represent different values of <span class="process-math">\(u\)</span> as <span class="process-math">\(u\)</span> sweeps from an angle of 0 up to <span class="process-math">\(2\pi\text{.}\)</span> One can also see concentric circles, each corresponding to a different value of <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf2-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 734.1"><a tabindex="-1" href="#ex_parsurf2-3" title="Copy heading and permalink for Solution 734.1" aria-label="Copy heading and permalink for Solution 734.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 734: Parametrizing a surface over a circular disk"><a tabindex="-1" href="#ex_parsurf2" title="Copy heading and permalink for Example 734: Parametrizing a surface over a circular disk" aria-label="Copy heading and permalink for Example 734: Parametrizing a surface over a circular disk">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-parametrized-surfaces.html#ex_parsurf2">In Context</a></span>
+</body>
+</html>

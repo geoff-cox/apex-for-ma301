@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-unit-tangent-compute-2" assembly-id="ex-unit-tangent-compute-2">
+  <static seed="142">
+    <statement><p><m>\vrt = \la t,\cos(t) \ra\text{,}</m> <m>t=\pi/4\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="30" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;\frac{1}{\sqrt{1+\sin^{2}\mathopen{}\left(t\right)}},\frac{-\sin\mathopen{}\left(t\right)}{\sqrt{1+\sin^{2}\mathopen{}\left(t\right)}}\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;\sqrt{\frac{2}{3}},\frac{-1}{\sqrt{3}}\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_4-Unit_Tangent_and_Normal_Vectors/Exercises/6.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(6)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$T=Compute("<1/sqrt(1+sin^2(t)),-sin(t)/sqrt(1+sin^2(t))>");
+$Ta=Compute("<sqrt(2/3),-1/sqrt(3)>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{,}`] find [`\newcommand{\unittangent}{\vec{{}T}}\unittangent(t)`] and evaluate it at the indicated value of [`t\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t,\cos(t) \ra\text{,}`] [`t=\pi/4\text{.}`]
+
+[@KeyboardInstructions('Find [`\unittangent(t)\text{.}`]')@]**
+
+[_]{$T}{30}
+
+[@KeyboardInstructions('Find [`\unittangent(\pi/4)\text{.}`]')@]**
+
+[_]{$Ta}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

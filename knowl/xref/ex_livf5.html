@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">701</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using the Fundamental Theorem of Line Integrals.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(\vec F = \la 3x^2y+2x,
+x^3+1\ra\text{,}\)</span> <span class="process-math">\(A = (0,1)\)</span> and <span class="process-math">\(B = (1,4)\text{.}\)</span> Use the first part of the Fundamental Theorem of Line Integrals to show that <span class="process-math">\(\vec F\)</span> is conservative, then choose any path from <span class="process-math">\(A\)</span> to <span class="process-math">\(B\)</span> and confirm the second part of the theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">To show <span class="process-math">\(\vec F\)</span> is conservative, we need to find <span class="process-math">\(z = f(x,y)\)</span> such that <span class="process-math">\(\vec F = \nabla f = \la f_x, f_y\ra\text{.}\)</span> That is, we need to find <span class="process-math">\(f\)</span> such that <span class="process-math">\(f_x = 3x^2y+2x\)</span> and <span class="process-math">\(f_y = x^3+1\text{.}\)</span> As all we know about <span class="process-math">\(f\)</span> are its partial derivatives, we recover <span class="process-math">\(f\)</span> by integration:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int \frac{\partial f}{\partial x}\, dx = f(x,y) + C(y)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Note how the constant of integration is more than “just a constant”: it is anything that acts as a constant when taking a derivative with respect to <span class="process-math">\(x\text{.}\)</span> Any function that is a function of <span class="process-math">\(y\)</span> (containing no <span class="process-math">\(x\)</span>’s) acts as a constant when deriving with respect to <span class="process-math">\(x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Integrating <span class="process-math">\(f_x\)</span> in this example gives:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int \frac{\partial f}{\partial x}\, dx = \int (3x^2y+2x)\, dx = x^3y+x^2 + C_1(y)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Likewise, integrating <span class="process-math">\(f_y\)</span> with respect to <span class="process-math">\(y\)</span> gives:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int \frac{\partial f}{\partial y}\, dy = \int( x^3+1)\, dy = x^3y+ y + C_2(x)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">These two results should be equal with appropriate choices of <span class="process-math">\(C_1(y)\)</span> and <span class="process-math">\(C_2(x)\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+x^3y+x^2 + C_1(y) = x^3y+ y + C_2(x) \Rightarrow C_2(x) = x^2  \text{ and }  C_1(y) = y\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We find <span class="process-math">\(f(x,y) = x^3y+x^2+y\text{,}\)</span> a potential function of <span class="process-math">\(\vec F\text{.}\)</span> (If <span class="process-math">\(\vec F\)</span> were not conservative, no choice of <span class="process-math">\(C_2(x)\)</span> and <span class="process-math">\(C_1(y)\)</span> would give equality.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">By the Fundamental Theorem of Line Integrals, regardless of the path from <span class="process-math">\(A\)</span> to <span class="process-math">\(B\text{,}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_A^B\vec F\cdot d\vec r \amp = f(B) - f(A)\\
+\amp = f(1,4) - f(0,1)\\
+\amp = 9 - 1 = 8\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To illustrate the validity of the Fundamental Theorem, we pick a path from <span class="process-math">\(A\)</span> to <span class="process-math">\(B\text{.}\)</span> The line between these two points would be simple to construct; we choose a slightly more complicated path by choosing the parabola <span class="process-math">\(y = x^2+2x+1\text{.}\)</span> This leads to the parametrization <span class="process-math">\(\vrt = \la t, t^2+2t+1\ra\text{,}\)</span> <span class="process-math">\(0\leq t\leq 1\text{,}\)</span> with <span class="process-math">\(\vrp(t) = \la t, 2t+2\ra\text{.}\)</span> Thus</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_C \vec F\cdot d\vec r \amp = \int_C\vec F\big(\vrt\big)\cdot\vrp(t)\, dt\\
+\amp = \int_0^1\la 3(t)(t^2+2t+1)+2t, t^3+1\ra\cdot\la t,2t+2\ra\, dt\\
+\amp = \int_0^1 \big(5t^4+8t^3+3t^2+4t+2\big)\, dt\\
+\amp = \big(t^5+2t^4+t^3+2t^2+2t\big)\Big|_0^1\\
+\amp = 8\text{,}
+\end{align*}
+</div>
+<div class="para">which matches our previous result.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf5-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 701.1"><a tabindex="-1" href="#ex_livf5-3" title="Copy heading and permalink for Solution 701.1" aria-label="Copy heading and permalink for Solution 701.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 701: Using the Fundamental Theorem of Line Integrals"><a tabindex="-1" href="#ex_livf5" title="Copy heading and permalink for Example 701: Using the Fundamental Theorem of Line Integrals" aria-label="Copy heading and permalink for Example 701: Using the Fundamental Theorem of Line Integrals">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_line_int_vf-5.html#ex_livf5">In Context</a></span>
+</body>
+</html>

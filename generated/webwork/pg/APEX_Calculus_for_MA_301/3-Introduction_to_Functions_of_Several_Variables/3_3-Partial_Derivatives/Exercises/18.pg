@@ -1,0 +1,89 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$fx=Compute("10x cos(5x^2+2y^3)");
+$fy=Compute("6y^2 cos(5x^2+2y^3)");
+$fxx=Compute("10 cos(5x^2+2y^3)-100x^2 sin(5x^2+2y^3)");
+$fxy=Compute("-60xy^2 sin(5x^2+2y^3)");
+$fyx=Compute("-60xy^2 sin(5x^2+2y^3)");
+$fyy=Compute("12y cos(5x^2+2y^3)-36y^4 sin(5x^2+2y^3)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`f_x\text{,}`] [`f_y\text{,}`] [`f_{xx}\text{,}`] [`f_{yy}\text{,}`] [`f_{xy}`] and [`f_{yx}\text{.}`]
+
+[`f(x,y) = \sin\mathopen{}\left(5x^2+2y^3\right)\mathclose{}`]
+
+[@KeyboardInstructions('Find [`f_{x}(x,y)`]')@]**
+
+[_]{$fx}{40}
+
+[@KeyboardInstructions('Find [`f_{y}(x,y)\text{.}`]')@]**
+
+[_]{$fy}{40}
+
+[@KeyboardInstructions('Find [`f_{xx}(x,y)\text{.}`]')@]**
+
+[_]{$fxx}{40}
+
+[@KeyboardInstructions('Find [`f_{xy}(x,y)\text{.}`]')@]**
+
+[_]{$fxy}{40}
+
+[@KeyboardInstructions('Find [`f_{yx}(x,y)`]')@]**
+
+[_]{$fyx}{40}
+
+[@KeyboardInstructions('Find [`f_{yy}(x,y)\text{.}`]')@]**
+
+[_]{$fyy}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

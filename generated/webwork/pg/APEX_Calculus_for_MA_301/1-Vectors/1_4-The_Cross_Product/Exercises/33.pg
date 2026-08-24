@@ -1,0 +1,61 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(33)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$volume=Compute("2");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the volume of the parallelepiped defined by the given vectors.
+
+Find the volume of the parallelepiped defined by [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la 1,1,1\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la 1,2,3\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec w = \la 1,0,1\ra\text{.}`]
+
+[_]{$volume}{10}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

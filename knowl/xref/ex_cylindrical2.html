@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">585</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a triple integral with cylindrical coordinates.</span>
+</h2>
+<div class="para">Find the mass of the solid represented by the region in space bounded by <span class="process-math">\(z=0\text{,}\)</span> <span class="process-math">\(z=\sqrt{4-x^2-y^2}+3\)</span> and the cylinder <span class="process-math">\(x^2+y^2=4\)</span> (as shown in <a href="sec_cylindrical_spherical-3.html#fig_cylindrical2" class="xref" data-knowl="./knowl/xref/fig_cylindrical2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 586">Figure 586</a>), with density function <span class="process-math">\(\delta(x,y,z) = x^2+y^2+z+1\text{,}\)</span> using a triple integral in cylindrical coordinates. Distances are measured in centimeters and density is measured in grams per cubic centimeter.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_cylindrical2_3D.html" class="asymptote" title="A circular cylinder capped by a spherical dome."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_cylindrical2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_cylindrical2-2-description">
+<div class="para" id="fig_cylindrical2-2-2-1">The surface depicted in this image looks like the top of a grain silo, or like the end of a pill capsule. It consists of a circular cylinder, centered on the <span class="process-math">\(z\)</span> axis, extending from the <span class="process-math">\(xy\)</span> plane to the plane <span class="process-math">\(z=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_cylindrical2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_cylindrical2-2-2-2">When <span class="process-math">\(z=3\text{,}\)</span> the cylinder meets a hemisphere of the same radius as the cylinder. The peak of the hemisphere lies on the <span class="process-math">\(z\)</span> axis, at the point <span class="process-math">\((0,0,5)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_cylindrical2-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">586<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Visualizing the solid used in <a href="sec_cylindrical_spherical-3.html#ex_cylindrical2" class="xref" data-knowl="./knowl/xref/ex_cylindrical2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 585: Evaluating a triple integral with cylindrical coordinates">Example 585</a><div class="autopermalink" aria-hidden="true" data-description="Figure 586"><a tabindex="-1" href="#fig_cylindrical2" title="Copy heading and permalink for Figure 586" aria-label="Copy heading and permalink for Figure 586">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We begin by describing this region of space with cylindrical coordinates. The plane <span class="process-math">\(z=0\)</span> is left unchanged; with the identity <span class="process-math">\(r=\sqrt{x^2+y^2}\text{,}\)</span> we convert the hemisphere of radius 2 to the equation <span class="process-math">\(z=\sqrt{4-r^2}\text{;}\)</span> the cylinder <span class="process-math">\(x^2+y^2=4\)</span> is converted to <span class="process-math">\(r^2=4\text{,}\)</span> or, more simply, <span class="process-math">\(r=2\text{.}\)</span> We also convert the density function: <span class="process-math">\(\delta(r,\theta,z) = r^2+z+1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">To describe this solid with the bounds of a triple integral, we bound <span class="process-math">\(z\)</span> with <span class="process-math">\(0\leq z\leq \sqrt{4-r^2}+3\text{;}\)</span> we bound <span class="process-math">\(r\)</span> with <span class="process-math">\(0 \leq r \leq 2\text{;}\)</span> we bound <span class="process-math">\(\theta\)</span> with <span class="process-math">\(0 \leq \theta \leq 2\pi\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Using <a href="sec_triple_int-4.html#def_mass_3d" class="xref" data-knowl="./knowl/xref/def_mass_3d.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 573: Mass, Center of Mass of Solids">Definition 573</a> and <a href="sec_cylindrical_spherical-3.html#thm_triple_int_cylindrical" class="xref" data-knowl="./knowl/xref/thm_triple_int_cylindrical.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 583: Triple Integration in Cylindrical Coordinates">Theorem 583</a>, we have the mass of the solid is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_mass_3d.html ./knowl/xref/thm_triple_int_cylindrical.html">
+\begin{align*}
+M=\iiint_D\delta(x,y,z)\, dV \amp = \int_0^{2\pi}\int_0^2\int_0^{\sqrt{4-r^2}+3}\big(r^2+z+1\big)r\,dz\,dr\,d\theta\\
+\amp = \int_0^{2\pi}\int_0^2\big((r^3+4r)\sqrt{4-r^2}+\frac52r^3+\frac{19}2r\big)\,dr\,d\theta\\
+\amp = \frac{1318\pi}{15} \approx 276.04\,\text{g} \text{,}
+\end{align*}
+</div>
+<div class="para">where we leave the details of the remaining double integral to the reader.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 585.1"><a tabindex="-1" href="#ex_cylindrical2-3" title="Copy heading and permalink for Solution 585.1" aria-label="Copy heading and permalink for Solution 585.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 585: Evaluating a triple integral with cylindrical coordinates"><a tabindex="-1" href="#ex_cylindrical2" title="Copy heading and permalink for Example 585: Evaluating a triple integral with cylindrical coordinates" aria-label="Copy heading and permalink for Example 585: Evaluating a triple integral with cylindrical coordinates">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_cylindrical_spherical-3.html#ex_cylindrical2">In Context</a></span>
+</body>
+</html>

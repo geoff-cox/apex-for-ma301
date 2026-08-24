@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-cross-product-compute-8" assembly-id="ex-cross-product-compute-8">
+  <static seed="54">
+    <statement><p><m>\vec u = \hat\imath\text{,}</m> <m>\vec v = \hat\jmath\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p>Check this is orthogonal to both <m>\vec u</m> and <m>\vec v\text{.}</m></p>
+</statement>
+    <answer>
+      <p>
+        <m>\boldsymbol{k}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_4-The_Cross_Product/Exercises/14.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(14)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(ijk=>1);
+$cp=Vector("k");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Vectors [`\vec u`] and [`\vec v`] are given. Compute [`\vec u\times\vec v`] and check that this vector is orthogonal to both [`\vec u`] and [`\vec v\text{.}`]
+
+[`\vec u = \hat\imath\text{,}`] [`\vec v = \hat\jmath\text{.}`]
+
+[_]{$cp}{20}
+
+Check this is orthogonal to both [`\vec u`] and [`\vec v\text{.}`]
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

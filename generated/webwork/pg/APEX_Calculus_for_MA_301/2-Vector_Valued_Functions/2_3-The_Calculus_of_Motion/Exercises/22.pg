@@ -1,0 +1,76 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(22)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$speed=Formula("sqrt(8t^2+3)");
+$mins=List("0");
+$maxs=Compute("1");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A position function [`\newcommand{\vrt}{\vec r(t)}\vrt`] of an object is given. Find the speed of the object in terms of [`t\text{,}`] and find where the speed is minimized/maximized on the indicated interval.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt=\la t^2-t,t^2+t,t \ra`] on [`[0,1]\text{.}`]
+
+[@KeyboardInstructions('Find the speed of the object in terms of [`t\text{.}`]')@]**
+
+[_]{$speed}{30}
+
+[@KeyboardInstructions('Find where the speed is minimized on the given interval.')@]**
+
+[_]{$mins}{10}
+
+[@KeyboardInstructions('Find where the speed is maximized on the given interval.')@]**
+
+[_]{$maxs}{10}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

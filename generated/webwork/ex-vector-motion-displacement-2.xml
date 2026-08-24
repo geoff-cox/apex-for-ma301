@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-motion-displacement-2" assembly-id="ex-vector-motion-displacement-2">
+  <static seed="139">
+    <statement><p>An object has position function <m>\vrt = \la 5\cos(t) ,-5\sin(t) \ra\text{,}</m> where distances are measured in feet and time is in seconds. Over <m>[0,\pi]\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+<p><fillin characters="20" name="AnSwEr0003"/></p>
+<p><fillin characters="20" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;-10,0\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5\pi </m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;\frac{-10}{\pi },0\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>5</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_3-The_Calculus_of_Motion/Exercises/34.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(34)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+$disp=Compute("<-10,0>");
+$dist=Compute("5pi");
+$avvel=Compute("<-10/pi,0>");
+$avspe=Compute("5");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the displacement, distance traveled, average velocity and average speed of the described object on the given interval.
+
+An object has position function [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la 5\cos(t) ,-5\sin(t) \ra\text{,}`] where distances are measured in feet and time is in seconds. Over [`[0,\pi]\text{.}`]
+
+[@KeyboardInstructions('What is the displacement?')@]**
+
+[_]{$disp}{20}
+
+[@KeyboardInstructions('What is the distance traveled?')@]**
+
+[_]{$dist}{20}
+
+[@KeyboardInstructions('What is the average velocity?')@]**
+
+[_]{$avvel}{20}
+
+[@KeyboardInstructions('What is the average speed?')@]**
+
+[_]{$avspe}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

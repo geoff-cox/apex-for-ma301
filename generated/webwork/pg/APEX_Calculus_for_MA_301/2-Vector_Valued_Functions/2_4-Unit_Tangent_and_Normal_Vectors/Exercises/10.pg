@@ -1,0 +1,65 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(10)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$L=Compute("(pi/4,sqrt(2)/2) + t*<sqrt(2/3),-1/sqrt(3)>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the equation of the line tangent to the curve at the indicated [`t`]-value using the unit tangent vector. Note: these are the same problems as in Exercises[$NBSP]*5[$NDASH]*8.
+
+Find the vector equation of the line tangent to [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t,\cos(t) \ra`] at [`t=\pi/4`] using the unit tangent vector.
+
+[@KeyboardInstructions('[`\ell(t)=`]')@]**
+
+[_]{$L}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-extreme-values-absolute-1" assembly-id="ex-multi-extreme-values-absolute-1">
+  <static seed="218">
+    <statement><p>Let <m>f(x,y) = x^2+y^2+y+1\text{,}</m> constrained to the triangle with vertices <m>(0,1)\text{,}</m> <m>(-1,-1)</m> and <m>(1,-1)\text{.}</m></p>
+<p><fillin characters="5" name="AnSwEr0001"/></p>
+<p><fillin characters="10" name="AnSwEr0002"/></p>
+<p><fillin characters="5" name="AnSwEr0003"/></p>
+<p><fillin characters="10" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>3</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left(0,1\right)</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{3}{4}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left(0,\frac{-1}{2}\right)</m>
+      </p>
+    </answer>
+    <solution><p>The triangle is bound by the lines <m>y=-1\text{,}</m> <m>y=2x+1</m> and <m>y=-2x+1\text{.}</m></p>
+<p>Along <m>y=-1\text{,}</m> there is a critical point at <m>(0,-1)\text{.}</m></p>
+<p>Along <m>y=2x+1\text{,}</m> there is a critical point at <m>(-3/5,-1/5)\text{.}</m></p>
+<p>Along <m>y=-2x+1\text{,}</m> there is a critical point at <m>(3/5,-1/5)\text{.}</m></p>
+<p>The function <m>f</m> has one critical point, irrespective of the constraint, at <m>(0,-1/2)\text{.}</m></p>
+<p>Checking the value of <m>f</m> at these four points, along with the three vertices of the triangle, we find the absolute maximum is at <m>(0,1,3)</m> and the absolute minimum is at <m>(0,-1/2,3/4)\text{.}</m></p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_5-Extreme_Values/Exercises/15.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(15)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$maxout = Compute("3");
+$maxin = Compute("(0,1)");
+$minout = Compute("3/4");
+$minin = Compute("(0,-1/2)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the absolute maximum and minimum of the function subject to the given constraint.
+
+Let [`f(x,y) = x^2+y^2+y+1\text{,}`] constrained to the triangle with vertices [`(0,1)\text{,}`] [`(-1,-1)`] and [`(1,-1)\text{.}`]
+
+[@KeyboardInstructions('The absolute maximum value is:')@]**
+
+[_]{$maxout}{5}
+
+[@KeyboardInstructions('The absolute maximum happens for input:')@]**
+
+[_]{$maxin}{10}
+
+[@KeyboardInstructions('The absolute minimum value is:')@]**
+
+[_]{$minout}{5}
+
+[@KeyboardInstructions('The absolute minimum happens for input:')@]**
+
+[_]{$minin}{10}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+The triangle is bound by the lines [`y=-1\text{,}`] [`y=2x+1`] and [`y=-2x+1\text{.}`]
+
+Along [`y=-1\text{,}`] there is a critical point at [`(0,-1)\text{.}`]
+
+Along [`y=2x+1\text{,}`] there is a critical point at [`(-3/5,-1/5)\text{.}`]
+
+Along [`y=-2x+1\text{,}`] there is a critical point at [`(3/5,-1/5)\text{.}`]
+
+The function [`f`] has one critical point, irrespective of the constraint, at [`(0,-1/2)\text{.}`]
+
+Checking the value of [`f`] at these four points, along with the three vertices of the triangle, we find the absolute maximum is at [`(0,1,3)`] and the absolute minimum is at [`(0,-1/2,3/4)\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

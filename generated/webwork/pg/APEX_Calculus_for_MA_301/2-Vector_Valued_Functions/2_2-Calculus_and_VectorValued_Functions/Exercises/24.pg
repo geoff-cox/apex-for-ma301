@@ -1,0 +1,67 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(24)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserParametricLine.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$L=ParametricLine("(1,0,0) + t<1,1,1 >");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the line tangent to the graph of [`\vec r(t)`] at the given [`t`] value.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(t) = \la e^t,\tan(t) ,t\ra\text{,}`] at [`t=0\text{.}`]
+
+[@KeyboardInstructions('[`\vec\ell(t)=`]')@]**
+
+[_]{$L}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

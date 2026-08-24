@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-directional-derivative-compute-4" assembly-id="ex-directional-derivative-compute-4">
+  <static seed="198">
+    <introduction><p>Consider <m>f(x,y) = -4x+3y\text{,}</m> at <m>P = (5,2)\text{.}</m></p>
+</introduction>
+    <task>
+      <statement><p>In the direction of <m>\vec v=\la 3,1\ra\text{.}</m></p>
+<p><fillin characters="15" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\frac{-9}{\sqrt{10}}</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>In the direction toward the point <m>Q = (2,7)\text{.}</m></p>
+<p><fillin characters="15" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\frac{27}{\sqrt{34}}</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_3-Directional_Derivatives/Exercises/16.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(16)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$a=Compute("-9/sqrt(10)");
+$b=Compute("27/sqrt(34)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Find the directional derivative of [`f`] in the indicated directions. Note: these are the same functions as in Exercises[$NBSP]*7[$NDASH]*12.
+
+Consider [`f(x,y) = -4x+3y\text{,}`] at [`P = (5,2)\text{.}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+In the direction of [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la 3,1\ra\text{.}`]
+
+[_]{$a}{15}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+In the direction toward the point [`Q = (2,7)\text{.}`]
+
+[_]{$b}{15}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

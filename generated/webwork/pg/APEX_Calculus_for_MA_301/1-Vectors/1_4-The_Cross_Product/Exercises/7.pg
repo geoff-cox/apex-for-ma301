@@ -1,0 +1,61 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(7)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+$cp=Vector("<12, -15, 3>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Vectors [`\vec u`] and [`\vec v`] are given. Compute [`\vec u\times\vec v`] and check that this vector is orthogonal to both [`\vec u`] and [`\vec v\text{.}`]
+
+Let [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la 3,2,-2\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 0,1,5\ra\text{.}`]
+
+[_]{$cp}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

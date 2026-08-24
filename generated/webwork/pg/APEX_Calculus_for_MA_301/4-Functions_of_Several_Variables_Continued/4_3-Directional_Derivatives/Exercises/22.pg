@@ -1,0 +1,133 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(22)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->flags->set(reduceConstants=>0,redcuceConstantFunctions=>0);
+$maxdir=Compute("<-4, 3>");
+$maxdirev=$maxdir->cmp(parallel=>1,sameDirection=>1);
+$maxval=Compute("5");
+$mindir=Compute("<4,-3>");
+$mindirev=$mindir->cmp(parallel=>1,sameDirection=>1);
+$nochange=Compute("<3,4>");
+$nochangeev=$nochange->cmp(parallel=>1);
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Investigate the directions of maximal increase and decrease, as indicated.
+
+Note: these are the same functions and points as in Exercises[$NBSP]*13[$NDASH]*18.
+
+[`f(x,y) = -4x+3y\text{,}`] [`P = (5,4)`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find the direction of maximal increase of [`f`] at [`P\text{.}`]
+
+[_]{$maxdirev}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+What is the maximal value of [`D_{\vec u}\,f`] at [`P\text{?}`]
+
+[_]{$maxval}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find the direction of maximal decrease in [`f`] at [`P\text{.}`]
+
+[_]{$mindirev}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Give a direction [`\vec u`] such that [`D_{\vec u}\,f=0`] at [`P\text{.}`]
+
+[_]{$nochangeev}{30}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

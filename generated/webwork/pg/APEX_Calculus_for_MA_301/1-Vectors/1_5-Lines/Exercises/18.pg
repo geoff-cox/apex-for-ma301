@@ -1,0 +1,65 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+Context()->strings->add(same=>{},parallel=>{},skew=>{});
+$answer=Compute("same");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Determine if the described lines are the same line, parallel lines, intersecting or skew lines. If intersecting, give the point of intersection.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec\ell_1(t) = \la 1,1,1\ra + t\la 3,1,3\ra`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec\ell_2(t) = \la 7,3,7\ra + t\la 6,2,6\ra\text{.}`]
+
+[@KeyboardInstructions('You can answer with "[|same|]*", "[|parallel|]*", "[|skew|]*", or give the point of intersection.')@]**
+
+[_]{$answer}{10}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

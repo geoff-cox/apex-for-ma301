@@ -1,0 +1,78 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(29)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->variables->are(t=>'Real');
+$vvf=Formula("<2 cos(t), 2 sin(t), 2t>");
+Context()->flags->set(tolType=>'absolute',tolerance=>0.001);
+$vvfev=$vvf->cmp(checker=>sub{
+    my ($correct,$student,$self)=@_;
+    my ($sx,$sy,$sz)=$student->value;
+    my ($cx,$cy,$cz)=$correct->value;
+    return 0 unless ($sx == $cx and $sy == $cy);
+    $szd=$sz->reduce->D('t');
+    return 0 unless ($szd == Formula("2"));
+    my $r = ($sz->eval(t=>0))/(4*pi);
+    return 0 unless ($r == int($r));
+  }
+);
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Create a vector-valued function whose graph matches the given description.
+
+A vertically oriented helix with radius of [`2`] that starts at [`(2,0,0)`] and ends at [`(2,0,4\pi)`] after one revolution on [`[0,2\pi]\text{.}`]
+
+[@KeyboardInstructions('[`\vec r(t)=`]')@]**
+
+[_]{$vvfev}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

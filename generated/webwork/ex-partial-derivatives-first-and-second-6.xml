@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-partial-derivatives-first-and-second-6" assembly-id="ex-partial-derivatives-first-and-second-6">
+  <static seed="170">
+    <statement><p><m>f(x,y) = e^{x+2y}</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+<p><fillin characters="40" name="AnSwEr0002"/></p>
+<p><fillin characters="40" name="AnSwEr0003"/></p>
+<p><fillin characters="40" name="AnSwEr0004"/></p>
+<p><fillin characters="40" name="AnSwEr0005"/></p>
+<p><fillin characters="40" name="AnSwEr0006"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>e^{x+2y}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2e^{x+2y}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>e^{x+2y}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2e^{x+2y}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2e^{x+2y}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>4e^{x+2y}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/3-Introduction_to_Functions_of_Several_Variables/3_3-Partial_Derivatives/Exercises/14.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(14)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$fx=Compute("e^(x+2y)");
+$fy=Compute("2e^(x+2y)");
+$fxx=Compute("e^(x+2y)");
+$fxy=Compute("2e^(x+2y)");
+$fyx=Compute("2e^(x+2y)");
+$fyy=Compute("4e^(x+2y)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`f_x\text{,}`] [`f_y\text{,}`] [`f_{xx}\text{,}`] [`f_{yy}\text{,}`] [`f_{xy}`] and [`f_{yx}\text{.}`]
+
+[`f(x,y) = e^{x+2y}`]
+
+[@KeyboardInstructions('Find [`f_{x}(x,y)`]')@]**
+
+[_]{$fx}{40}
+
+[@KeyboardInstructions('Find [`f_{y}(x,y)\text{.}`]')@]**
+
+[_]{$fy}{40}
+
+[@KeyboardInstructions('Find [`f_{xx}(x,y)\text{.}`]')@]**
+
+[_]{$fxx}{40}
+
+[@KeyboardInstructions('Find [`f_{xy}(x,y)\text{.}`]')@]**
+
+[_]{$fxy}{40}
+
+[@KeyboardInstructions('Find [`f_{yx}(x,y)`]')@]**
+
+[_]{$fyx}{40}
+
+[@KeyboardInstructions('Find [`f_{yy}(x,y)\text{.}`]')@]**
+
+[_]{$fyy}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

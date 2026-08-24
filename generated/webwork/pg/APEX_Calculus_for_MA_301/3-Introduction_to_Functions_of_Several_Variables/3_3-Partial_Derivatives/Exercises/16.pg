@@ -1,0 +1,89 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(16)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$fx=Compute("3(x+y)^2");
+$fy=Compute("3(x+y)^2");
+$fxx=Compute("6(x+y)");
+$fxy=Compute("6(x+y)");
+$fyx=Compute("6(x+y)");
+$fyy=Compute("6(x+y)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`f_x\text{,}`] [`f_y\text{,}`] [`f_{xx}\text{,}`] [`f_{yy}\text{,}`] [`f_{xy}`] and [`f_{yx}\text{.}`]
+
+[`f(x,y) = (x+y)^3`]
+
+[@KeyboardInstructions('Find [`f_{x}(x,y)`]')@]**
+
+[_]{$fx}{40}
+
+[@KeyboardInstructions('Find [`f_{y}(x,y)\text{.}`]')@]**
+
+[_]{$fy}{40}
+
+[@KeyboardInstructions('Find [`f_{xx}(x,y)\text{.}`]')@]**
+
+[_]{$fxx}{40}
+
+[@KeyboardInstructions('Find [`f_{xy}(x,y)\text{.}`]')@]**
+
+[_]{$fxy}{40}
+
+[@KeyboardInstructions('Find [`f_{yx}(x,y)`]')@]**
+
+[_]{$fyx}{40}
+
+[@KeyboardInstructions('Find [`f_{yy}(x,y)\text{.}`]')@]**
+
+[_]{$fyy}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

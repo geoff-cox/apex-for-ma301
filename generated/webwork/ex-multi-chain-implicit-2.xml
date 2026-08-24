@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-implicit-2" assembly-id="ex-multi-chain-implicit-2">
+  <static seed="190">
+    <statement><p><m>\left(3x^2+2y^3\right)^4=2</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\frac{-x}{y^{2}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/24.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(24)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$dydx=Compute("-x/y^2");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+The given equation defines [`y`] implicitly as a function of [`x\text{.}`] Find [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{y}{x}`] using Implicit Differentiation and Theorem[$NBSP]*356.
+
+[`\left(3x^2+2y^3\right)^4=2`]
+
+[@KeyboardInstructions('Find [`\lz{y}{x}\text{:}`]')@]**
+
+[_]{$dydx}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

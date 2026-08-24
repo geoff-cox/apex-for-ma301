@@ -1,0 +1,102 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(22)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real',s=>'Real', t=>'Real');
+$x=Compute("st^2");
+$y=Compute("s^2t");
+$dzds=Compute("-2 y t^2 e^(-(x^2+y^2))");
+$dzdt=Compute("-2 x e^(-(x^2+y^2)) - 4 s t y e^(-(x^2+y^2))");
+$dzdsreduced=$dzds->substitute(x=>$x,y=>$y);
+$dzdtreduced=$dzdt->substitute(x=>$x,y=>$y);
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$dzds1=Compute("-2/e^2");
+$dzdt1=Compute("-6/e^2");
+$dzdsev=$dzds->cmp(checker => sub {
+  my ($correct,$student,$ansHash) = @_;
+  return 1 if ($correct == $student);
+  my $sreduced=$student->substitute(x=>$x,y=>$y);
+  Value::Error("Mathematically correct, but give the expression that the Multivariable Chair Rule would give if you did not substitute expressions for x and y") if ($dzdsreduced == $sreduced);
+  return 0;
+});
+$dzdtev=$dzdt->cmp(checker => sub {
+  my ($correct,$student,$ansHash) = @_;
+  return 1 if ($correct == $student);
+  my $sreduced=$student->substitute(x=>$x,y=>$y);
+  Value::Error("Mathematically correct, but give the expression that the Multivariable Chair Rule would give if you did not substitute expressions for x and y") if ($dzdtreduced == $sreduced);
+  return 0;
+});
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Given the functions [`z=f(x,y)\text{,}`] [`x=g(s,t)`] and [`y=h(s,t)\text{:}`]
+
+a.  Use the Multivariable Chain Rule to compute [`\frac{\partial z}{\partial s}`] and [`\frac{\partial z}{\partial t}\text{.}`]
+
+a.  Evaluate [`\frac{\partial z}{\partial s}`] and [`\frac{\partial z}{\partial t}`] at the indicated [`s`] and [`t`] values.
+
+[`z=e^{-(x^2+y^2)}\text{,}`] [`x=t\text{,}`] and [`y=st^2\text{,}`] [`s=1\text{,}`] [`t=1`]
+
+[@KeyboardInstructions('Use the Multivariable Chain Rule to compute [`\plz{z}{s}\text{.}`]')@]**
+
+[_]{$dzdsev}{50}
+
+[@KeyboardInstructions('Use the Multivariable Chain Rule to compute [`\plz{z}{t}\text{.}`]')@]**
+
+[_]{$dzdtev}{50}
+
+[@KeyboardInstructions('Evaluate [`\plz{z}{s}`] at [`s=1\text{,}`] [`t=1\text{.}`]')@]**
+
+[_]{$dzds1}{15}
+
+[@KeyboardInstructions('Evaluate [`\plz{z}{t}`] at [`s=1\text{,}`] [`t=1\text{.}`]')@]**
+
+[_]{$dzdt1}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

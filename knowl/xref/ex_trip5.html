@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">566</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the volume of a space region.</span>
+</h2>
+<div class="para">Set up a triple integral that gives the volume of the space region <span class="process-math">\(D\)</span> bounded by <span class="process-math">\(z= 2x^2+2\)</span> and <span class="process-math">\(z=6-2x^2-y^2\text{.}\)</span> These surfaces are plotted in <a href="sec_triple_int-2.html#fig_trip5a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(a)">Figure 567(a)</a> and <a href="sec_triple_int-2.html#fig_trip5a2_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a2_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(b)">Figure 567(b)</a>, respectively; the region <span class="process-math">\(D\)</span> is shown in <a href="sec_triple_int-2.html#fig_trip5a3_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a3_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(c)">Figure 567(c)</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:31% 31% 31%;column-gap:3.5%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.502512562814%"><iframe src="generated/asymptote/img_trip5a1_3D.html" class="asymptote" title="An elliptic paraboloid, opening downward, is plotted over a rectangular domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip5a1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip5a1_3D-2-description">
+<div class="para" id="fig_trip5a1_3D-2-2-1">A three-dimensional sketch of a surface in space. The surface is the elliptic paraboloid <span class="process-math">\(z=6-2x^2-y^2\text{,}\)</span> which opens downward and has its vertex at <span class="process-math">\((0,0,6)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5a1_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 567(a)"><a tabindex="-1" href="#fig_trip5a1_3D" title="Copy heading and permalink for Figure 567(a)" aria-label="Copy heading and permalink for Figure 567(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.502512562814%"><iframe src="generated/asymptote/img_trip5a2_3D.html" class="asymptote" title="A parabolic cylinder in space. It opens upward, and is symmetric about the y axis."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip5a2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip5a2_3D-2-description">
+<div class="para" id="fig_trip5a2_3D-2-2-1">The surface <span class="process-math">\(z=2x^2+2\)</span> is a parabolic cylinder: it has the shape of a long trough with parabolic cross-sections. It opens upward, and is symmetric about the <span class="process-math">\(y\)</span> axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5a2_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 567(b)"><a tabindex="-1" href="#fig_trip5a2_3D" title="Copy heading and permalink for Figure 567(b)" aria-label="Copy heading and permalink for Figure 567(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip5a3_3D.html" class="asymptote" title="The region in space bounded by the paraboloid and cylinder in the previous two images."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip5a3_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip5a3_3D-2-description">
+<div class="para" id="fig_trip5a3_3D-2-2-1">A solid in space. It is bounded above by the elliptic paraboloid in <a href="sec_triple_int-2.html#fig_trip5a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(a)">Figure 567(a)</a>, and below by the parabolic cylinder in <a href="sec_triple_int-2.html#fig_trip5a2_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a2_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(b)">Figure 567(b)</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5a3_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip5a3_3D-2-2-2">The overall shape of the solid is interesting. The portion of the parabolic cylinder on the bottom looks like a taco shell. The paraboloid on top is like an elongated dome. Perhaps the shape is what you get if you completely fill a taco with a scoop of ice cream, or make a really thick madeline cookie.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5a3_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(c)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 567(c)"><a tabindex="-1" href="#fig_trip5a3_3D" title="Copy heading and permalink for Figure 567(c)" aria-label="Copy heading and permalink for Figure 567(c)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">567<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The region <span class="process-math">\(D\)</span> is bounded by the surfaces shown in (a) and (b); <span class="process-math">\(D\)</span> is shown in (c)<div class="autopermalink" aria-hidden="true" data-description="Figure 567"><a tabindex="-1" href="#fig_trip5" title="Copy heading and permalink for Figure 567" aria-label="Copy heading and permalink for Figure 567">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">The main point of this example is this: integrating with respect to <span class="process-math">\(z\)</span> first is rather straightforward; integrating with respect to <span class="process-math">\(x\)</span> first is not.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The order <span class="process-math">\(dz\, dy\, dx\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The bounds on <span class="process-math">\(z\)</span> are clearly <span class="process-math">\(2x^2+2\leq z\leq 6-2x^2-y^2\text{.}\)</span> Collapsing <span class="process-math">\(D\)</span> onto the <span class="process-math">\(xy\)</span>-plane gives the ellipse shown in <a href="sec_triple_int-2.html#fig_trip5a3_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a3_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(c)">Figure 567(c)</a>. The equation of this ellipse is found by setting the two surfaces equal to each other:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_trip5a3_3D.html">
+\begin{equation*}
+2x^2+2 = 6-2x^2-y^2 \Rightarrow 4x^2+y^2=4 \Rightarrow x^2+\frac{y^2}4=1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We can describe this ellipse with the bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-\sqrt{4-4x^2} \leq y\leq \sqrt{4-4x^2} \text{ and }  -1\leq x\leq 1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus we find volume as<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:40% 10% 40%;column-gap:5%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+2x^2+2 \amp \leq z\leq 6-2x^2-y^2\\
+-\sqrt{4-4x^2} \amp \leq y\leq \sqrt{4-4x^2}\\
+-1 \amp \leq x\leq 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para">
+<span class="process-math">\(\Rightarrow\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{-1}^1\int_{-\sqrt{4-4x^2}}^{\sqrt{4-4x^2}}\int_{2x^2+2}^{6-2x^2-y^2}\, dz\, dy\, dx\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-6-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<div class="para">The order <span class="process-math">\(dy\, dz\, dx\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Integrating with respect to <span class="process-math">\(y\)</span> is not too difficult. Since the surface <span class="process-math">\(z=2x^2+2\)</span> is a cylinder whose directrix is the <span class="process-math">\(y\)</span>-axis, it does not create a border for <span class="process-math">\(y\text{.}\)</span> The paraboloid <span class="process-math">\(z=6-2x^2-y^2\)</span> does; solving for <span class="process-math">\(y\text{,}\)</span> we get the bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-\sqrt{6-2x^2-z}\leq y\leq \sqrt{6-2x^2-z}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Collapsing <span class="process-math">\(D\)</span> onto the <span class="process-math">\(xz\)</span>-plane gives the region shown in <a href="sec_triple_int-2.html#fig_trip5b1_3D" class="xref" data-knowl="./knowl/xref/fig_trip5b1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 568(a)">Figure 568(a)</a>; the lower curve is from the cylinder, with equation <span class="process-math">\(z=2x^2+2\text{.}\)</span> The upper curve is from the paraboloid; with <span class="process-math">\(y=0\text{,}\)</span> the curve is <span class="process-math">\(z=6-2x^2\text{.}\)</span> Thus bounds on <span class="process-math">\(z\)</span> are <span class="process-math">\(2x^2+2\leq z\leq 6-2x^2\text{;}\)</span> the bounds on <span class="process-math">\(x\)</span> are <span class="process-math">\(-1\leq x\leq 1\text{.}\)</span> Thus we have:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:40% 10% 40%;column-gap:5%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{align*}
+-\sqrt{6-2x^2-z} \amp \leq y\leq \sqrt{6-2x^2-z}\\
+2x^2+2 \amp \leq z\leq 6-2x^2\\
+-1 \amp \leq x\leq 1
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para">
+<span class="process-math">\(\Rightarrow\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-10-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para logical">
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{-1}^1\int_{2x^2+2}^{6-2x^2}\int_{-\sqrt{6-2x^2-z}}^{\sqrt{6-2x^2-z}}\, dy\, dz\, dx\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-10-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_trip5b1_3D.html" class="asymptote" title="The shadow of the solid for this example on the plane y=0."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip5b1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip5b1_3D-2-description">
+<div class="para" id="fig_trip5b1_3D-2-2-1">In a three-dimensional coordinate system, a sketch is given of the shadow obtained by projecting the solid in <a href="sec_triple_int-2.html#fig_trip5a3_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a3_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(c)">Figure 567(c)</a> onto the <span class="process-math">\(xz\)</span> plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5b1_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip5b1_3D-2-2-2">It is a plane region, drawn in perspective. The region is bounded above by a parabola opening downward, with its vertex at <span class="process-math">\((0,0,6)\text{,}\)</span> and is bounded below by a parabola opening upward, with its vertex at <span class="process-math">\((0,0,2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5b1_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 568(a)"><a tabindex="-1" href="#fig_trip5b1_3D" title="Copy heading and permalink for Figure 568(a)" aria-label="Copy heading and permalink for Figure 568(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip5b2_3D.html" class="asymptote" title="The shadow of the solid for this example on the plane x=0. It is divided into two regions."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip5b2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip5b2_3D-2-description">
+<div class="para" id="fig_trip5b2_3D-2-2-1">In a three-dimensional coordinate system, a sketch is given of the shadow obtained by projecting the solid in <a href="sec_triple_int-2.html#fig_trip5a3_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a3_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(c)">Figure 567(c)</a> onto the <span class="process-math">\(yz\)</span> plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5b2_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip5b2_3D-2-2-2">It is a plane region, drawn in perspective. The region is divided into two parts. The bottom part is labeled <span class="process-math">\(R_1\text{.}\)</span> It is bounded below by a horizontal line parallel to the <span class="process-math">\(y\)</span> axis, with <span class="process-math">\(z=2\text{.}\)</span> This corresponds to the bottom of the parabolic cylinder. The upper bound of <span class="process-math">\(R_1\)</span> is a parabola that opens downward, with its vertex at <span class="process-math">\((0,0,4)\text{.}\)</span> This parabola comes from the curve that is formed by the intersection of the two surfaces; it is labeled with the equation <span class="process-math">\(z=4-y^2/2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5b2_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip5b2_3D-2-2-3">The upper part is labeled <span class="process-math">\(R_2\text{.}\)</span> This region is bounded below by the parabola that forms the upper bound of <span class="process-math">\(R_1\text{.}\)</span> It is bounded above by a second parabola that also opens downward, with its vertex at <span class="process-math">\((0,0,6)\text{.}\)</span> This parabola corresponds to the <span class="process-math">\(x=0\)</span> trace through the elliptic paraboloid. It is labeled with the equation <span class="process-math">\(z=6-y^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip5b2_3D-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 568(b)"><a tabindex="-1" href="#fig_trip5b2_3D" title="Copy heading and permalink for Figure 568(b)" aria-label="Copy heading and permalink for Figure 568(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">568<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The region <span class="process-math">\(D\)</span> in <a href="sec_triple_int-2.html#ex_trip5" class="xref" data-knowl="./knowl/xref/ex_trip5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 566: Finding the volume of a space region">Example 566</a> is collapsed onto the <span class="process-math">\(xz\)</span>-plane in (a); in (b), it is collapsed onto the <span class="process-math">\(yz\)</span>-plane<div class="autopermalink" aria-hidden="true" data-description="Figure 568"><a tabindex="-1" href="#fig_trip5b" title="Copy heading and permalink for Figure 568" aria-label="Copy heading and permalink for Figure 568">🔗</a></div></figcaption>
+</figure>
+<div class="para">The order <span class="process-math">\(dx\, dz\, dy\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">This order takes more effort as <span class="process-math">\(D\)</span> must be split into two subregions. The two surfaces create two sets of upper/lower bounds in terms of <span class="process-math">\(x\text{;}\)</span> the cylinder creates bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-\sqrt{z/2-1}\leq x\leq \sqrt{z/2-1}
+\end{equation*}
+</div>
+<div class="para">for region <span class="process-math">\(D_1\)</span> and the paraboloid creates bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-\sqrt{3-y^2/2-z^2/2}\leq x\leq \sqrt{3-y^2/2-z^2/2}
+\end{equation*}
+</div>
+<div class="para">for region <span class="process-math">\(D_2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Collapsing <span class="process-math">\(D\)</span> onto the <span class="process-math">\(yz\)</span>-axes gives the regions shown in <a href="sec_triple_int-2.html#fig_trip5b2_3D" class="xref" data-knowl="./knowl/xref/fig_trip5b2_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 568(b)">Figure 568(b)</a>. We find the equation of the curve <span class="process-math">\(z=4-y^2/2\)</span> by noting that the equation of the ellipse seen in <a href="sec_triple_int-2.html#fig_trip5a3_3D" class="xref" data-knowl="./knowl/xref/fig_trip5a3_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 567(c)">Figure 567(c)</a> has equation</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_trip5b2_3D.html ./knowl/xref/fig_trip5a3_3D.html">
+\begin{equation*}
+x^2+y^2/4=1  \Rightarrow  x = \sqrt{1-y^2/4}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Substitute this expression for <span class="process-math">\(x\)</span> in either surface equation, <span class="process-math">\(z=6-2x^2-y^2\)</span> or <span class="process-math">\(z=2x^2+2\text{.}\)</span> In both cases, we find</div>
+<div class="displaymath process-math">
+\begin{equation*}
+z=4-\frac12y^2\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Region <span class="process-math">\(R_1\text{,}\)</span> corresponding to <span class="process-math">\(D_1\text{,}\)</span> has bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+2\leq z\leq 4-y^2/2, -2\leq y\leq 2
+\end{equation*}
+</div>
+<div class="para">and region <span class="process-math">\(R_2\text{,}\)</span> corresponding to <span class="process-math">\(D_2\text{,}\)</span> has bounds</div>
+<div class="displaymath process-math">
+\begin{equation*}
+4-y^2/2\leq z\leq 6-y^2, -2\leq y\leq 2\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus the volume of <span class="process-math">\(D\)</span> is given by:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int_{-2}^2\int_2^{4-y^2/2}\int_{-\sqrt{z/2-1}}^{\sqrt{z/2-1}}\, dx\, dz\, dy \, +\, \int_{-2}^2\int_{4-y^2/2}^{6-y^2}\int_{-\sqrt{3-y^2/2-z^2/2}}^{\sqrt{3-y^2/2-z^2/2}}\, dx\, dz\, dy\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip5-3-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 566.1"><a tabindex="-1" href="#ex_trip5-3" title="Copy heading and permalink for Solution 566.1" aria-label="Copy heading and permalink for Solution 566.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 566: Finding the volume of a space region"><a tabindex="-1" href="#ex_trip5" title="Copy heading and permalink for Example 566: Finding the volume of a space region" aria-label="Copy heading and permalink for Example 566: Finding the volume of a space region">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_triple_int-2.html#ex_trip5">In Context</a></span>
+</body>
+</html>

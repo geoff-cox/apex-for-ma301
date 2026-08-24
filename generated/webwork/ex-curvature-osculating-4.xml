@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-curvature-osculating-4" assembly-id="ex-curvature-osculating-4">
+  <static seed="165">
+    <statement><p><m>\vrt = \la t^2-t,t^2+t\ra</m> at <m>t=0</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left(x-\frac{1}{2}\right)^{2}+\left(y-\frac{1}{2}\right)^{2} = \frac{1}{2}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_5-The_Arc_Length_Parameter_and_Curvature/Exercises/34.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(34)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserImplicitEquation.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("ImplicitEquation");
+Context()->variables->set(x=>{limits=>[-1,2]});
+Context()->variables->set(y=>{limits=>[-1,2]});
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$osc=ImplicitEquation("(x-1/2)^2+(y-1/2)^2 = 1/2");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the equation of the osculating circle to the curve at the indicated [`t`]-value.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t^2-t,t^2+t\ra`] at [`t=0`]
+
+[_]{$osc}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

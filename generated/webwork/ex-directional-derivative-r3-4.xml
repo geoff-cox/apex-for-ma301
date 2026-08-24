@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-directional-derivative-r3-4" assembly-id="ex-directional-derivative-r3-4">
+  <static seed="204">
+    <introduction><p>Given <m>F(x,y,z) = \frac{2}{x^2+y^2+z^2}\text{,}</m> <m>\vec v = \la 1,1,-2\ra\text{,}</m> <m>P = (1,1,1)\text{:}</m></p>
+</introduction>
+    <task>
+      <statement><p>Find <m>\nabla F(x,y,z)\text{.}</m></p>
+<p><fillin characters="50" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\left&lt;\frac{-4x}{\left(x^{2}+y^{2}+z^{2}\right)^{2}},\frac{-4y}{\left(x^{2}+y^{2}+z^{2}\right)^{2}},\frac{-4z}{\left(x^{2}+y^{2}+z^{2}\right)^{2}}\right&gt;</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>Find <m>D_{\vec u}\,F</m> at <m>P\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>0</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_3-Directional_Derivatives/Exercises/28.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(28)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0,redcuceConstantFunctions=>0);
+$gradient=Compute("<-4x/(x^2+y^2+z^2)^2, -4y/(x^2+y^2+z^2)^2, -4z/(x^2+y^2+z^2)^2>");
+$directional=Compute("0");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`F(x,y,z)\text{,}`] a vector [`\vec v`] and a point [`P`] are given.
+
+Compute the gradient of [`F\text{,}`] and the derivative of [`F`] in the direction of [`\vec v`] at [`P\text{.}`]
+
+Given [`F(x,y,z) = \frac{2}{x^2+y^2+z^2}\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 1,1,-2\ra\text{,}`] [`P = (1,1,1)\text{:}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find [`\nabla F(x,y,z)\text{.}`]
+
+[_]{$gradient}{50}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find [`D_{\vec u}\,F`] at [`P\text{.}`]
+
+[_]{$directional}{20}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

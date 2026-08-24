@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-iterated-integrals-evaluate-2" assembly-id="ex-iterated-integrals-evaluate-2">
+  <static seed="220">
+    <introduction/>
+    <task>
+      <statement><p><m>\ds \int_0^{\pi} (2x\cos(y) + \sin(x) )\,dx</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>2+\pi ^{2}\cos\mathopen{}\left(y\right)</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p><m>\ds \int_{0}^{\pi/2} \int_0^{\pi} (2x\cos(y) + \sin(x) )\,dx\,dy</m></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\pi ^{2}+\pi </m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/5-Multiple_Integration/5_1-Iterated_Integrals_and_Area/Exercises/6.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(6)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(x=>'Real',y=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$a=Compute("2+pi^2cos(y)");
+$b=Formula("pi^2+pi");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Evaluate the integral and subsequent iterated integral.
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+[`\newcommand{\ds}{\displaystyle}\ds \int_0^{\pi} (2x\cos(y) + \sin(x) )\,dx`]
+
+[_]{$a}{20}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+[`\newcommand{\ds}{\displaystyle}\ds \int_{0}^{\pi/2} \int_0^{\pi} (2x\cos(y) + \sin(x) )\,dx\,dy`]
+
+[_]{$b}{20}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

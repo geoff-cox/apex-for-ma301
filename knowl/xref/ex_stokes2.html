@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">782</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Stokes’ Theorem and surfaces that share a boundary.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(C\)</span> be the curve given in <a href="sec_stokes_divergence-3.html#ex_stokes1" class="xref" data-knowl="./knowl/xref/ex_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 779: Verifying Stokes’ Theorem">Example 779</a> and note that it lies on the surface <span class="process-math">\(z = 6-x^2-y^2\text{.}\)</span> Let <span class="process-math">\(\surfaceS\)</span> be the region of this surface bounded by <span class="process-math">\(C\text{,}\)</span> and let <span class="process-math">\(\vec F = \langle x+y,2y,y^2\rangle\)</span> as in the previous example. Compute <span class="process-math">\(\iint_\surfaceS (\curl\vec F)\cdot \vec n\, dS\)</span> to show it equals the result found in the previous example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_stokes2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_stokes2a_3D.html" class="asymptote" title="The portion of a circular paraboloid in the first octant, and an elliptical curve that lies on the surface."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_stokes2a_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_stokes2a_3D-2-description">
+<div class="para" id="fig_stokes2a_3D-2-2-1">This image has elements in common with <a href="sec_stokes_divergence-3.html#fig_stokes1" class="xref" data-knowl="./knowl/xref/fig_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 780">Figure 780</a>. We have the same three-dimensional coordinate axes, and the same circle in the <span class="process-math">\(xy\)</span> plane, centered at <span class="process-math">\((1,1,0)\text{,}\)</span> of radius <span class="process-math">\(1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_stokes2a_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_stokes2a_3D-2-2-2">The portion of the circular paraboloid <span class="process-math">\(z=6-x^2-y^2\)</span> that lies in the first octant is plotted. It has its vertex at <span class="process-math">\((0,0,6)\text{,}\)</span> and opens downward. On the surface is an ellipse. Although the surface is curved, the ellipse is the same ellipse that was drawn in <a href="sec_stokes_divergence-3.html#fig_stokes1" class="xref" data-knowl="./knowl/xref/fig_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 780">Figure 780</a>. The surface <span class="process-math">\(\surfaceS\)</span> is the portion of the paraboloid on and inside the ellipse.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_stokes2a_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 783(a)"><a tabindex="-1" href="#fig_stokes2a_3D" title="Copy heading and permalink for Figure 783(a)" aria-label="Copy heading and permalink for Figure 783(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_stokes2b_3D.html" class="asymptote" title="The parabolic surface from the previous image is shown intersecting a plane along a common elliptical curve."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_stokes2b_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_stokes2b_3D-2-description">
+<div class="para" id="fig_stokes2b_3D-2-2-1">This image shows both the circular paraboloid from <a href="sec_stokes_divergence-3.html#fig_stokes2a_3D" class="xref" data-knowl="./knowl/xref/fig_stokes2a_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 783(a)">Figure 783(a)</a> and the plane from <a href="sec_stokes_divergence-3.html#fig_stokes1" class="xref" data-knowl="./knowl/xref/fig_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 780">Figure 780</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_stokes2b_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_stokes2b_3D-2-2-2">The two surfaces are shown intersecting along the same ellipse. This illustrates how the curve <span class="process-math">\(C\)</span> is the boundary of both surfaces.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_stokes2b_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 783(b)"><a tabindex="-1" href="#fig_stokes2b_3D" title="Copy heading and permalink for Figure 783(b)" aria-label="Copy heading and permalink for Figure 783(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">783<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>As given in <a href="sec_stokes_divergence-3.html#ex_stokes2" class="xref" data-knowl="./knowl/xref/ex_stokes2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 782: Stokes’ Theorem and surfaces that share a boundary">Example 782</a>, the surface <span class="process-math">\(\surfaceS\)</span> is the portion of the plane bounded by the curve<div class="autopermalink" aria-hidden="true" data-description="Figure 783"><a tabindex="-1" href="#fig_stokes2" title="Copy heading and permalink for Figure 783" aria-label="Copy heading and permalink for Figure 783">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We begin by demonstrating that <span class="process-math">\(C\)</span> lies on the surface <span class="process-math">\(z=6-x^2-y^2\text{.}\)</span> We can parametrize the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> components of <span class="process-math">\(C\)</span> with <span class="process-math">\(x=\cos(t)+1\text{,}\)</span> <span class="process-math">\(y=\sin(t)+1\)</span> as before. Lifting these components to the surface <span class="process-math">\(z=6-x^2-y^2\)</span> gives the <span class="process-math">\(z\)</span> component as <span class="process-math">\(z = 6-x^2-y^2 = 6-(\cos(t)+1)^2-(\sin(t)+1)^2 = 3-2\cos(t)-2\sin(t)\text{,}\)</span> which is the same <span class="process-math">\(z\)</span> component as found in <a href="sec_stokes_divergence-3.html#ex_stokes1" class="xref" data-knowl="./knowl/xref/ex_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 779: Verifying Stokes’ Theorem">Example 779</a>. Thus the curve <span class="process-math">\(C\)</span> lies on the surface <span class="process-math">\(z=6-x^2-y^2\text{,}\)</span> as illustrated in <a href="sec_stokes_divergence-3.html#fig_stokes2" class="xref" data-knowl="./knowl/xref/fig_stokes2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 783">Figure 783</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_stokes2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Since <span class="process-math">\(C\)</span> and <span class="process-math">\(\vec F\)</span> are the same as in the previous example, we already know that <span class="process-math">\(\oint_C\vec F\cdot\, d\vec r = 3\pi\text{.}\)</span> We confirm that this is also the value of <span class="process-math">\(\iint_\surfaceS (\curl\vec F)\cdot \vec n\, dS\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_stokes2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We parametrize <span class="process-math">\(\surfaceS\)</span> with</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r(u,v) = \langle v\cos(u)+1,v\sin(u)+1, 6-(v\cos(u)+1)^2-(v\sin(u)+1)^2\rangle\text{,}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(0\leq u\leq 2\pi\)</span> and <span class="process-math">\(0\leq v\leq 1\text{,}\)</span> and leave it to the reader to confirm that</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r_u\times \vec r_v = \la 2v\big(v\cos(u)+1\big), 2v\big(v\sin(u)+1\big),v\ra\text{,}
+\end{equation*}
+</div>
+<div class="para">which also conforms to the right-hand rule with regard to the orientation of <span class="process-math">\(C\text{.}\)</span> With <span class="process-math">\(\curl \vec F = \langle 2y,0,-1\rangle\)</span> as before, we have</div>
+<div class="displaymath process-math">
+\begin{align*}
+\amp\iint_\surfaceS (\curl\vec F)\cdot \vec n\, dS\\
+\quad\quad\amp = \int_0^1\int_0^{2\pi} \la 2v\sin(u)+2,0,-1\ra\cdot \la 2v\big(v\cos(u)+1\big), 2v\big(v\sin(u)+1\big),v\ra\, du\, dv \\
+\quad\quad\amp =3\pi\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_stokes2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Even though the surfaces used in this example and in <a href="sec_stokes_divergence-3.html#ex_stokes1" class="xref" data-knowl="./knowl/xref/ex_stokes1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 779: Verifying Stokes’ Theorem">Example 779</a> are very different, because they share the same boundary, Stokes’ Theorem guarantees they have equal “sum of curls” across their respective surfaces.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_stokes2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 782.1"><a tabindex="-1" href="#ex_stokes2-3" title="Copy heading and permalink for Solution 782.1" aria-label="Copy heading and permalink for Solution 782.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 782: Stokes’ Theorem and surfaces that share a boundary"><a tabindex="-1" href="#ex_stokes2" title="Copy heading and permalink for Example 782: Stokes’ Theorem and surfaces that share a boundary" aria-label="Copy heading and permalink for Example 782: Stokes’ Theorem and surfaces that share a boundary">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_stokes_divergence-3.html#ex_stokes2">In Context</a></span>
+</body>
+</html>

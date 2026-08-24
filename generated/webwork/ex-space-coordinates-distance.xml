@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-space-coordinates-distance" assembly-id="ex-space-coordinates-distance">
+  <static seed="1">
+    <statement><p>The points <m>A=(1,4,2)\text{,}</m> <m>B=(2,6,3)</m> and <m>C=(4,3,1)</m> form a triangle in space. Find the distances between each pair of points and determine if the triangle is a right triangle.</p>
+<p><fillin characters="10" name="AnSwEr0001"/></p>
+<p><fillin characters="10" name="AnSwEr0002"/></p>
+<p><fillin characters="10" name="AnSwEr0003"/></p>
+<p><fillin name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\sqrt{6}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\sqrt{17}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\sqrt{11}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\text{do}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_1-Introduction_to_Cartesian_Coordinates_in_Space/Exercises/7.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(7)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "parserPopUp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$A=Point("(1,4,2)");
+$B=Point("(2,6,3)");
+$C=Point("(4,3,1)");
+$AB=$B-$A;
+$BC=$C-$B;
+$CA=$A-$C;
+@ABcoords=$AB->value;
+@BCcoords=$BC->value;
+@CAcoords=$CA->value;
+Context()->flags->set(reduceConstantFunctions=>0);
+$magAB=Formula("sqrt(($ABcoords[0])^2+($ABcoords[1])^2+($ABcoords[2])^2)");
+$magBC=Formula("sqrt(($BCcoords[0])^2+($BCcoords[1])^2+($BCcoords[2])^2)");
+$magCA=Formula("sqrt(($CAcoords[0])^2+($CAcoords[1])^2+($CAcoords[2])^2)");
+($a,$b,$c)=num_sort($magAB,$magBC,$magCA);
+$dodonot=(($a)**2+($b)**2==($c)**2)?'do':'do not';
+$yn=DropDown(['do','do not'],$dodonot,showInStatic=>0);
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+The points [`A=(1,4,2)\text{,}`] [`B=(2,6,3)`] and [`C=(4,3,1)`] form a triangle in space. Find the distances between each pair of points and determine if the triangle is a right triangle.
+
+[@KeyboardInstructions('Find the distance [`\left\lVert\overline{AB}\right\rVert`]')@]**
+
+[_]{$magAB}{10}
+
+[@KeyboardInstructions('Find the distance [`\left\lVert\overline{BC}\right\rVert`]')@]**
+
+[_]{$magBC}{10}
+
+[@KeyboardInstructions('Find the distance [`\left\lVert\overline{CA}\right\rVert`]')@]**
+
+[_]{$magCA}{10}
+
+[@KeyboardInstructions('Use the drop-down to indicate whether or not the three points form a right triangle.')@]**
+
+[_]{$yn}{5}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

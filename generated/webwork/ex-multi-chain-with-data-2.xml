@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-with-data-2" assembly-id="ex-multi-chain-with-data-2">
+  <static seed="192">
+    <statement><p><m>\plz{z}{x} = 1\text{,}</m> <m>\plz{z}{y} = -3\text{,}</m> <m>\lz{x}{t} = 6\text{,}</m> and <m>\lz{y}{t} = 2\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>0</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/28.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(28)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$dzdt=Compute("0");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}\text{,}`] or [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{s}`] and [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{t}\text{,}`] using the supplied information.
+
+[`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{x} = 1\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{y} = -3\text{,}`] [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{x}{t} = 6\text{,}`] and [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{y}{t} = 2\text{.}`]
+
+[@KeyboardInstructions('Find [`\lz{z}{t}\text{:}`]')@]**
+
+[_]{$dzdt}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

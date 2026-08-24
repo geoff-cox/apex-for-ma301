@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">490</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Changing the order of integration.</span>
+</h2>
+<div class="para">Rewrite the iterated integral <span class="process-math">\(\ds \int_0^3\int_y^3 e^{-x^2}\, dx\, dy\)</span> with the order <span class="process-math">\(dy\, dx\text{.}\)</span> Comment on the feasibility to evaluate each integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">Once again we make a sketch of the region over which we are integrating to facilitate changing the order. The bounds on <span class="process-math">\(x\)</span> are from <span class="process-math">\(x=y\)</span> to <span class="process-math">\(x=3\text{;}\)</span> the bounds on <span class="process-math">\(y\)</span> are from <span class="process-math">\(y=0\)</span> to <span class="process-math">\(y=3\text{.}\)</span> These curves are sketched in <a href="sec_double_int_volume.html#fig_double6" class="xref" data-knowl="./knowl/xref/fig_double6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 491">Figure 491</a>, enclosing the region <span class="process-math">\(R\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_double6.svg" role="img" class="contained" alt="Several lines are plotted in the plane. Three of these lines form a triangle."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_double6-2-description">
+<div class="para" id="fig_double6-2-2-1">The <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes are plotted in the plane, with the origin to the bottom-left of the image, so that the first quadrant is shown.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double6-2-2-2">Four lines are plotted: the horizontal lines <span class="process-math">\(y=0\)</span> (along the <span class="process-math">\(x\)</span> axis) and <span class="process-math">\(y=3\text{,}\)</span> the vertical line <span class="process-math">\(x=3\text{,}\)</span> and the diagonal line <span class="process-math">\(y=x\text{.}\)</span> The line <span class="process-math">\(y=x\)</span> divides the square <span class="process-math">\(0\leq x,y\leq 3\)</span> into two triangles, one below the line, and one above.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double6-2-2-3">The line <span class="process-math">\(y=3\)</span> illustrates that the upper bound for <span class="process-math">\(y\)</span> is <span class="process-math">\(3\text{,}\)</span> but this line is otherwise not really needed. The remaining lines <span class="process-math">\(y=0\text{,}\)</span> <span class="process-math">\(x=3\text{,}\)</span> and <span class="process-math">\(y=x\)</span> form a triangle with vertices at <span class="process-math">\((0,0)\text{,}\)</span> <span class="process-math">\((3,0)\text{,}\)</span> and <span class="process-math">\((3,3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double6-2-2-4">A label <span class="process-math">\(R\)</span> placed inside the triangle hepls to illustrate that the region lies below <span class="process-math">\(y=x\text{,}\)</span> and not above.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6-2-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">491<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Determining the region <span class="process-math">\(R\)</span> determined by the bounds of integration in <a href="sec_double_int_volume.html#ex_double6" class="xref" data-knowl="./knowl/xref/ex_double6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 490: Changing the order of integration">Example 490</a><div class="autopermalink" aria-hidden="true" data-description="Figure 491"><a tabindex="-1" href="#fig_double6" title="Copy heading and permalink for Figure 491" aria-label="Copy heading and permalink for Figure 491">🔗</a></div></figcaption>
+</figure>
+<div class="para">To change the bounds, note that the curves bounding <span class="process-math">\(y\)</span> are <span class="process-math">\(y=0\)</span> up to <span class="process-math">\(y=x\text{;}\)</span> the triangle is enclosed between <span class="process-math">\(x=0\)</span> and <span class="process-math">\(x=3\text{.}\)</span> Thus the new bounds of integration are <span class="process-math">\(0\leq y\leq x\)</span> and <span class="process-math">\(0\leq x\leq 3\text{,}\)</span> giving the iterated integral <span class="process-math">\(\ds \int_0^3\int_0^x e^{-x^2}\, dy\, dx\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">How easy is it to evaluate each iterated integral? Consider the order of integrating <span class="process-math">\(dx\, dy\text{,}\)</span> as given in the original problem. The first indefinite integral we need to evaluate is <span class="process-math">\(\int e^{-x^2}\, dx\text{;}\)</span> we have stated before that this integral cannot be evaluated in terms of elementary functions. We are stuck.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Changing the order of integration makes a big difference here. In the second iterated integral, we are faced with <span class="process-math">\(\int e^{-x^2}\, dy\text{;}\)</span> integrating with respect to <span class="process-math">\(y\)</span> gives us <span class="process-math">\(ye^{-x^2}+C\text{,}\)</span> and the first definite integral evaluates to</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int_0^x e^{-x^2}\, dy = xe^{-x^2}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\int_0^3\int_0^x e^{-x^2}\, dy\, dx = \int_0^3\Big(xe^{-x^2}\Big)dx\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">This last integral is easy to evaluate with substitution, giving a final answer of <span class="process-math">\(\frac12(1-e^{-9})\approx 0.5\text{.}\)</span> <a href="sec_double_int_volume.html#fig_double6b" class="xref" data-knowl="./knowl/xref/fig_double6b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 492">Figure 492</a> shows the surface over <span class="process-math">\(R\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_double6b.html" class="asymptote" title="A wave-like surface in three dimensions, and a curve on the surface illustrating a triangular domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_double6b.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_double6b-2-description">
+<div class="para" id="fig_double6b-2-2-1">In two dimensions, the graph <span class="process-math">\(y=e^{-x^2}\)</span> is a bell  curve, with a peak at <span class="process-math">\((0,1)\text{.}\)</span> The surface <span class="process-math">\(z=e^{-x^2}\)</span> is a cylinder through this curve. We are shown a portion of this surface with <span class="process-math">\(x\geq 0\text{,}\)</span> which has the appearance of a wave parallel to the <span class="process-math">\(y\)</span> axis that reaches its crest when <span class="process-math">\(x=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double6b-2-2-2">The triangular domain is sketched in the <span class="process-math">\(xy\)</span> plane, with vertices at <span class="process-math">\((0,0,0)\text{,}\)</span> <span class="process-math">\((3,0,0)\text{,}\)</span> and <span class="process-math">\((3,3,0)\text{,}\)</span> but it is mostly obscured by the surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6b-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double6b-2-2-3">On the surface itself we see the corresponding triangular curve, illustrating the region under which we are computing a volume with this integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double6b-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">492<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Showing the surface <span class="process-math">\(z=f(x,y)\)</span> defined in <a href="sec_double_int_volume.html#ex_double6" class="xref" data-knowl="./knowl/xref/ex_double6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 490: Changing the order of integration">Example 490</a> over its region <span class="process-math">\(R\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 492"><a tabindex="-1" href="#fig_double6b" title="Copy heading and permalink for Figure 492" aria-label="Copy heading and permalink for Figure 492">🔗</a></div></figcaption>
+</figure>
+<div class="para">In short, evaluating one iterated integral is impossible; the other iterated integral is relatively simple.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double6-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 490.1"><a tabindex="-1" href="#ex_double6-3" title="Copy heading and permalink for Solution 490.1" aria-label="Copy heading and permalink for Solution 490.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 490: Changing the order of integration"><a tabindex="-1" href="#ex_double6" title="Copy heading and permalink for Example 490: Changing the order of integration" aria-label="Copy heading and permalink for Example 490: Changing the order of integration">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_double_int_volume.html#ex_double6">In Context</a></span>
+</body>
+</html>

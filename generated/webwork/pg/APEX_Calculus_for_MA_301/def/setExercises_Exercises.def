@@ -1,0 +1,23 @@
+openDate          = 01/01/2027 at 12:00am
+dueDate           = 12/31/2027 at 10:00pm
+answerDate        = 12/31/2027 at 10:00pm
+paperHeaderFile   = APEX_Calculus_for_MA_301/header/Exercises_Exercises.pg
+screenHeaderFile  = APEX_Calculus_for_MA_301/header/Exercises_Exercises.pg
+description       = Exercises
+problemListV2
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_6-Volume_Between_Surfaces_and_Triple_Integration/Exercises/6.pg
+problem_id = 6
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_6-Volume_Between_Surfaces_and_Triple_Integration/Exercises/8.pg
+problem_id = 8
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_6-Volume_Between_Surfaces_and_Triple_Integration/Exercises/18.pg
+problem_id = 18
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_6-Volume_Between_Surfaces_and_Triple_Integration/Exercises/20.pg
+problem_id = 20
+problem_end

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-cross-product-parallelepiped-2" assembly-id="ex-cross-product-parallelepiped-2">
+  <static seed="72">
+    <statement><p>Find the volume of the parallelepiped defined by <m>\vec u = \la -1,2,1\ra\text{,}</m> <m>\vec v=\la 2,2,1\ra\text{,}</m> and <m>\vec w = \la 3,1,3\ra\text{.}</m></p>
+<p><fillin characters="10" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>15</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_4-The_Cross_Product/Exercises/34.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(34)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$volume=Compute("15");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the volume of the parallelepiped defined by the given vectors.
+
+Find the volume of the parallelepiped defined by [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la -1,2,1\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la 2,2,1\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec w = \la 3,1,3\ra\text{.}`]
+
+[_]{$volume}{10}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

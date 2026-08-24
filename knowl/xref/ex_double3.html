@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">484</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a double integral.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(f(x,y) = \sin(x) \cos(y)\)</span> and <span class="process-math">\(R\)</span> be the triangle with vertices <span class="process-math">\((-1,0)\text{,}\)</span> <span class="process-math">\((1,0)\)</span> and <span class="process-math">\((0,1)\)</span> (see <a href="sec_double_int_volume.html#fig_double3" class="xref" data-knowl="./knowl/xref/fig_double3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 485">Figure 485</a>). Evaluate the double integral <span class="process-math">\(\iint_Rf(x,y)\, dA\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_double3.html" class="asymptote" title="A wave-like surface on which a triangular curve is drawn, corresponding to a domain in the plane z=0 below."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_double3.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_double3-2-description">
+<div class="para" id="fig_double3-2-2-1">The graph <span class="process-math">\(z=\sin(x)\cos(y)\)</span> is plotted against a set of three-dimensional coordinate axes. It is a wave-like surface, but no crests or troughs are visible, as we only see the portion of the surface with <span class="process-math">\(-1\leq x\leq 1\)</span> and <span class="process-math">\(0\leq y\leq 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double3-2-2-2">In the <span class="process-math">\(xy\)</span> plane, the domain of <span class="process-math">\(f(x,y)\)</span> for this integral is shown as a triangle, with vertices at <span class="process-math">\((-1,0,0)\text{,}\)</span> <span class="process-math">\((1,0,0)\text{,}\)</span> and <span class="process-math">\((0,1,0)\text{.}\)</span> In the default view of the image, this triangle is only partially visible below the surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_double3-2-2-3">On the surface, we can see a triangular curve given by the points on the graph that lie above the boundary of the domain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_double3-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">485<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding the signed volume under a surface in <a href="sec_double_int_volume.html#ex_double3" class="xref" data-knowl="./knowl/xref/ex_double3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 484: Evaluating a double integral">Example 484</a><div class="autopermalink" aria-hidden="true" data-description="Figure 485"><a tabindex="-1" href="#fig_double3" title="Copy heading and permalink for Figure 485" aria-label="Copy heading and permalink for Figure 485">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">If we attempt to integrate using an iterated integral with the order <span class="process-math">\(dy\, dx\text{,}\)</span> note how there are two upper bounds on <span class="process-math">\(R\)</span> meaning we’ll need to use two iterated integrals. We would need to split the triangle into two regions along the <span class="process-math">\(y\)</span>-axis, then use <a href="sec_double_int_volume.html#thm_double_prop" class="xref" data-knowl="./knowl/xref/thm_double_prop.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 481: Properties of Double Integrals">Theorem 481</a>, <a href="sec_double_int_volume.html#thm_double_prop_regions" class="xref" data-knowl="./knowl/xref/thm_double_prop_regions.html" data-reveal-label="Reveal" data-close-label="Close" title="Item 5">Part 5</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Instead, let’s use the order <span class="process-math">\(dx\, dy\text{.}\)</span> The curves bounding <span class="process-math">\(x\)</span> are <span class="process-math">\(y-1\leq x\leq 1-y\text{;}\)</span> the bounds on <span class="process-math">\(y\)</span> are <span class="process-math">\(0\leq y\leq 1\text{.}\)</span> This gives us:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\iint_R f(x,y)\, dA \amp = \int_0^1\int_{y-1}^{1-y}\sin(x) \cos(y) \, dx\, dy\\
+\amp = \int_0^1\left.\Big( -\cos(x) \cos(y) \Big)\right|_{y-1}^{1-y}\,dy\\
+\amp = \int_0^1 \cos(y) \Big(-\cos(1-y) + \cos(y-1)\Big)dy\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Recall that the cosine function is an even function; that is, <span class="process-math">\(\cos(x) = \cos(-x)\text{.}\)</span> Therefore, from the last integral above, we have <span class="process-math">\(\cos(y-1) = \cos(1-y)\text{.}\)</span> Thus the integrand simplifies to 0, and we have</div>
+<div class="displaymath process-math">
+\begin{align*}
+\iint_R f(x,y)\, dA \amp = \int_0^1 0\, dy\\
+\amp = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">It turns out that over <span class="process-math">\(R\text{,}\)</span> there is just as much volume above the <span class="process-math">\(xy\)</span>-plane as below (look again at <a href="sec_double_int_volume.html#fig_double3" class="xref" data-knowl="./knowl/xref/fig_double3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 485">Figure 485</a>), giving a final signed volume of 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_double3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 484.1"><a tabindex="-1" href="#ex_double3-3" title="Copy heading and permalink for Solution 484.1" aria-label="Copy heading and permalink for Solution 484.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 484: Evaluating a double integral"><a tabindex="-1" href="#ex_double3" title="Copy heading and permalink for Example 484: Evaluating a double integral" aria-label="Copy heading and permalink for Example 484: Evaluating a double integral">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_double_int_volume.html#ex_double3">In Context</a></span>
+</body>
+</html>

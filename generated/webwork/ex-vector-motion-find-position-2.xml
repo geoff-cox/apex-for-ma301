@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-motion-find-position-2" assembly-id="ex-vector-motion-find-position-2">
+  <static seed="137">
+    <statement><p>Given <m>\vat = \la 2,3\ra\text{,}</m> <m>\vec v(1) = \la 1,2\ra\text{,}</m> and <m>\vec r(1) = \la 5,-2\ra\text{,}</m> find the position function <m>\vrt\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;t^{2}-t+5,\frac{3t^{2}}{2}-t-\frac{5}{2}\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_3-The_Calculus_of_Motion/Exercises/30.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(30)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+$pos=Compute("<t^2-t+5,3t^2/2-t-5/2>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the position function of an object given its acceleration and initial velocity and position.
+
+Given [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vat}{\vec a(t)}\vat = \la 2,3\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v(1) = \la 1,2\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(1) = \la 5,-2\ra\text{,}`] find the position function [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`]
+
+[_]{$pos}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

@@ -1,0 +1,71 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$T=Compute("<-sin(t), cos(t)>");
+$Ta=Compute("<0,-1>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{,}`] find [`\newcommand{\unittangent}{\vec{{}T}}\unittangent(t)`] and evaluate it at the indicated value of [`t\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la \cos(t) , \sin(t) \ra\text{,}`] [`t=\pi\text{.}`]
+
+[@KeyboardInstructions('Find [`\unittangent(t)\text{.}`]')@]**
+
+[_]{$T}{30}
+
+[@KeyboardInstructions('Find [`\unittangent(\pi)\text{.}`]')@]**
+
+[_]{$Ta}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

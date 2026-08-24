@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vectors-planes-equation-11" assembly-id="ex-vectors-planes-equation-11">
+  <static seed="99">
+    <statement><p>A plane contains the point <m>(5,7,3)</m> and is orthogonal to the line <m>\vec\ell(t) = \la 4,5,6\ra+ t\la 1,1,1\ra\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="30" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>x-5+y-7+z-3 = 0</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>x+y+z = 15</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_6-Planes/Exercises/17.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(17)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserImplicitEquation.pl",
+  "parserOneOf.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+sub grouped {
+  my $op = shift;
+  return 1 if ($op->{name} or $op->{isConstant});
+  if ($op->{uop}) {return grouped($op->{op});};
+  my $context=Context();
+  my $lft=$context->Package("Formula")->new($context,$op->{lop});
+  my $rgt=$context->Package("Formula")->new($context,$op->{rop});
+  return 0 if (($lft->usesOneOf('x') and $rgt->usesOneOf('x')) or ($lft->usesOneOf('y') and $rgt->usesOneOf('y')) or ($lft->usesOneOf('z') and $rgt->usesOneOf('z')));
+  if ($op->{bop} eq '+' or $op->{bop} eq '-') {
+    return 0 unless (($lft->usesOneOf('x','y','z') and $rgt->usesOneOf('x','y','z')) or ($op->{lop}{name} and $op->{rop}{isConstant}) or ($op->{rop}{name} and $op->{lop}{isConstant}));
+  };
+  return (grouped($op->{lop}) and grouped($op->{rop}));
+};
+Context("ImplicitEquation");
+Context()->variables->are(x=>'Real',y=>'Real',z=>'Real');
+Context()->variables->set(x=>{limits=>[-100,100]},y=>{limits=>[-100,100]},z=>{limits=>[-100,100]});
+$st=ImplicitEquation("(x-5)+(y-7)+(z-3)=0");
+$stev=$st->cmp(checker=>sub{
+  my ( $correct, $student, $ansHash ) = @_;
+  #return 0 if $ansHash->{isPreview} || $correct != $student;
+  my $context = Context();
+  my $left=$context->Package("Formula")->new($context,$student->{tree}{lop});
+  my $right=$context->Package("Formula")->new($context,$student->{tree}{rop});
+  Value::Error("Your answer is not in standard form") unless ($right == 0 and grouped($left->{tree}));
+  return $correct == $student;
+});
+$ge=ImplicitEquation("x+y+z=15");
+$geev=$ge->cmp(checker=>sub{
+  my ( $correct, $student, $ansHash ) = @_;
+  return 0 if $ansHash->{isPreview} || $correct != $student;
+  my $context = Context();
+  my $left=$context->Package("Formula")->new($context,$student->{tree}{lop});
+  my $right=$context->Package("Formula")->new($context,$student->{tree}{rop});
+  Value::Error("Your answer is not in general form") unless ($left->eval(x=>0,y=>0,z=>0)==0);
+  Value::Error("Your answer is not in general form") unless $right->isConstant;
+  return $correct == $student;
+});
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the described plane in standard and general forms.
+
+A plane contains the point [`(5,7,3)`] and is orthogonal to the line [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec\ell(t) = \la 4,5,6\ra+ t\la 1,1,1\ra\text{.}`]
+
+[@KeyboardInstructions('An equation for this plane in standard form is:')@]**
+
+[_]{$stev}{30}
+
+[@KeyboardInstructions('An equation for this plane in general form is:')@]**
+
+[_]{$geev}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

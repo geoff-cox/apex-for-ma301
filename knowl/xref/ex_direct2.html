@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">369</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding directions of maximal and minimal increase.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(f(x,y) = \sin(x) \cos(y)\)</span> and let <span class="process-math">\(P=(\pi/3,\pi/3)\text{.}\)</span> Find the directions of maximal/minimal increase, and find a direction where the instantaneous rate of <span class="process-math">\(z\)</span> change is 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We begin by finding the gradient. <span class="process-math">\(f_x = \cos(x) \cos(y)\)</span> and <span class="process-math">\(f_y = -\sin(x) \sin(y)\text{,}\)</span> thus</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\nabla f = \la \cos(x) \cos(y) ,-\sin(x) \sin(y) \ra  \text{ and, at \(P\), }   \nabla f\left(\frac{\pi}3,\frac{\pi}3\right) = \la\frac14,-\frac34\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus the direction of maximal increase is <span class="process-math">\(\la 1/4, -3/4\ra\text{.}\)</span> In this direction, the instantaneous rate of <span class="process-math">\(z\)</span> change is <span class="process-math">\(\norm{\la 1/4,-3/4\ra} = \sqrt{10}/4 \approx 0.79\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">
+<a href="sec_directional_derivative-3.html#fig_direct2" class="xref" data-knowl="./knowl/xref/fig_direct2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 370">Figure 370</a> shows the surface plotted from two different perspectives. In each, the gradient is drawn at <span class="process-math">\(P\)</span> with a dashed line (because of the nature of this surface, the gradient points “into” the surface). Let <span class="process-math">\(\vec u = \la u_1, u_2\ra\)</span> be the unit vector in the direction of <span class="process-math">\(\nabla f\)</span> at <span class="process-math">\(P\text{.}\)</span> Each graph of the figure also contains the vector <span class="process-math">\(\la u_1, u_2, \norm{\nabla f\,}\ra\text{.}\)</span> This vector has a “run” of 1 (because in the <span class="process-math">\(xy\)</span>-plane it moves 1 unit) and a “rise” of <span class="process-math">\(\norm{\nabla f}\text{,}\)</span> hence we can think of it as a vector with slope of <span class="process-math">\(\norm{\nabla f}\)</span> in the direction of <span class="process-math">\(\nabla f\text{,}\)</span> helping us visualize how “steep” the surface is in its steepest direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 99.5049504950495%"><iframe src="generated/asymptote/img_direct2a_3D.html" class="asymptote" title="A portion of the graph f(x,y) = sin(x)cos(y), along with a trace curve, and tangent and gradient vectors."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_direct2a_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_direct2a_3D-2-description">
+<div class="para logical" id="fig_direct2a_3D-2-2-1">
+<div class="para">The surface given by the graph <span class="process-math">\(z=\sin(x)\cos(y)\)</span> resembles rolling hills, with sinusoidal oscillations in both the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> directions. One of the peaks is shown; near the top of the peak a trace of constant <span class="process-math">\(z\)</span> value is drawn. At one point on this curve, a point is marked, and at this point there are three vectors plotted:</div>
+<ul class="disc" id="fig_direct2a_3D-2-2-1-5">
+<li id="fig_direct2a_3D-2-2-1-5-1">
+<div class="para" id="fig_direct2a_3D-2-2-1-5-1-1">A vector tangent to the curve given by the trace.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="fig_direct2a_3D-2-2-1-5-2">
+<div class="para" id="fig_direct2a_3D-2-2-1-5-2-1">A copy of the gradient vector. This vector is dashed and is covered by the surface, making it somewhat hard to see in the default perspective. (Note that the actual gradient vector is a vector in the plane; a copy of it is drawn at ths point on the surface, parallel to the <span class="process-math">\(xy\)</span> plane.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="fig_direct2a_3D-2-2-1-5-3">
+<div class="para" id="fig_direct2a_3D-2-2-1-5-3-1">A vector whose <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> components correspond to the gradient, but whose <span class="process-math">\(z\)</span> component is given by the magnitude of the gradient. This vector lies tangent to the surface, but is orthogonal to the tangent vector. It points in a direction moving “up” along the surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1-5-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct2a_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 370(a)"><a tabindex="-1" href="#fig_direct2a_3D" title="Copy heading and permalink for Figure 370(a)" aria-label="Copy heading and permalink for Figure 370(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_direct2b_3D.html" class="asymptote" title="A zoomed-in view of the same surface, curve, and vectors as the previous image."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_direct2b_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_direct2b_3D-2-description">
+<div class="para" id="fig_direct2b_3D-2-2-1">This is the same image as <a href="sec_directional_derivative-3.html#fig_direct2a_3D" class="xref" data-knowl="./knowl/xref/fig_direct2a_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 370(a)">Figure 370(a)</a>. The only difference is that this image is zoomed in closer to the point at which the three vectors are drawn, and the perspective is changed slightly.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct2b_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 370(b)"><a tabindex="-1" href="#fig_direct2b_3D" title="Copy heading and permalink for Figure 370(b)" aria-label="Copy heading and permalink for Figure 370(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">370<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing the surface and important directions in <a href="sec_directional_derivative-3.html#ex_direct2" class="xref" data-knowl="./knowl/xref/ex_direct2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 369: Finding directions of maximal and minimal increase">Example 369</a><div class="autopermalink" aria-hidden="true" data-description="Figure 370"><a tabindex="-1" href="#fig_direct2" title="Copy heading and permalink for Figure 370" aria-label="Copy heading and permalink for Figure 370">🔗</a></div></figcaption>
+</figure>
+<div class="para">The direction of minimal increase is <span class="process-math">\(\la -1/4,3/4\ra\text{;}\)</span> in this direction the instantaneous rate of <span class="process-math">\(z\)</span> change is <span class="process-math">\(-\sqrt{10}/4 \approx -0.79\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Any direction orthogonal to <span class="process-math">\(\nabla f\)</span> is a direction of no <span class="process-math">\(z\)</span> change. We have two choices: the direction of <span class="process-math">\(\la 3,1\ra\)</span> and the direction of <span class="process-math">\(\la -3,-1\ra\text{.}\)</span> The unit vector in the direction of <span class="process-math">\(\la 3,1\ra\)</span> is shown in each graph of the figure as well. The level curve at <span class="process-math">\(z=\sqrt{3}/4\)</span> is drawn: recall that along this curve the <span class="process-math">\(z\)</span>-values do not change. Since <span class="process-math">\(\la 3,1\ra\)</span> is a direction of no <span class="process-math">\(z\)</span>-change, this vector is tangent to the level curve at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct2-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 369.1"><a tabindex="-1" href="#ex_direct2-3" title="Copy heading and permalink for Solution 369.1" aria-label="Copy heading and permalink for Solution 369.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 369: Finding directions of maximal and minimal increase"><a tabindex="-1" href="#ex_direct2" title="Copy heading and permalink for Example 369: Finding directions of maximal and minimal increase" aria-label="Copy heading and permalink for Example 369: Finding directions of maximal and minimal increase">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_directional_derivative-3.html#ex_direct2">In Context</a></span>
+</body>
+</html>

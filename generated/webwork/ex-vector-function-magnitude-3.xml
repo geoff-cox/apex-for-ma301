@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-function-magnitude-3" assembly-id="ex-vector-function-magnitude-3">
+  <static seed="109">
+    <statement><p>If <m>\vec r(t) = \la 2\cos(t) ,2\sin(t) ,t\ra\text{,}</m> then <m>\norm{\vec r(t)}=</m><fillin characters="30" name="AnSwEr0001"/>.</p>
+</statement>
+    <answer>
+      <p>
+        <m>\sqrt{4+t^{2}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_1-VectorValued_Functions/Exercises/19.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(19)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+$norm=Formula("sqrt(4+t^2)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec r(t)}\text{.}`]
+
+If [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(t) = \la 2\cos(t) ,2\sin(t) ,t\ra\text{,}`] then [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec r(t)}=`][_]{$norm}{30}.
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

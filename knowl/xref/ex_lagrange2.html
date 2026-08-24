@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">442</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exploring Lagrange Multipliers Geometrically.</span>
+</h2>
+<div class="para">Use Lagrange multipliers to locate the extrema of <span class="process-math">\(f(x,y)=2x^2+y^2\text{,}\)</span> subject to the constraint <span class="process-math">\(x+y=3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">Let’s see what happens if we dive right in and apply our machinery. With <span class="process-math">\(g(x,y)=x+y\text{,}\)</span> we need to have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\nabla f(x,y) = \la 4x, 2y\ra = \lambda\la 1,1\ra = \lambda\nabla g(x,y)\text{,}
+\end{equation*}
+</div>
+<div class="para">so <span class="process-math">\(x+y=4\text{,}\)</span> from our constraint, and <span class="process-math">\(4x=\lambda=2y\text{,}\)</span> giving us <span class="process-math">\(y=3-x\)</span> and <span class="process-math">\(y=2x\text{,}\)</span> so <span class="process-math">\(2x=3-x\text{,}\)</span> giving <span class="process-math">\(x=1\text{,}\)</span> and <span class="process-math">\(y=2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We get only one solution: the value <span class="process-math">\(f(1,2)=6\text{.}\)</span> But is this a maximum or a minimum? And shouldn’t we get both?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Rather than blindly attacking the equations, perhaps it would do to take a step back and think about the problem. First, consider the constraint equation: <span class="process-math">\(x+y=3\text{.}\)</span> This is a line; it certainly is not the boundary of a closed, bounded reason in the plane. Thus, we haven’t satisfied the conditions of the Extreme Value Theorem, and have no reason to expect both an absolute maximum and an absolute minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Now, since the line <span class="process-math">\(x+y=3\)</span> extends without bound, it’s clear that there can be no maximum value <span class="process-math">\(c\)</span> beyond which the ellipse <span class="process-math">\(2x^2+y^2=c\)</span> does not intersect the line. There is, however, a minimum value: when <span class="process-math">\(c=6\text{,}\)</span> the ellipse <span class="process-math">\(2x^2+y^2=6\)</span> has gradient <span class="process-math">\(\nabla f(x,y)=\la 4,4\ra\text{,}\)</span> giving us the tangent line</div>
+<div class="displaymath process-math">
+\begin{equation*}
+4(x-1)+4(y-2)=0, \text{ or } x+y=3\text{,}
+\end{equation*}
+</div>
+<div class="para">the equation of our constraint. For value of <span class="process-math">\(c\)</span> less than 3, the ellipse <span class="process-math">\(2x^2+y^2=c\)</span> does not intersect the line <span class="process-math">\(x+y=3\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 442.1"><a tabindex="-1" href="#ex_lagrange2-3" title="Copy heading and permalink for Solution 442.1" aria-label="Copy heading and permalink for Solution 442.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 442: Exploring Lagrange Multipliers Geometrically"><a tabindex="-1" href="#ex_lagrange2" title="Copy heading and permalink for Example 442: Exploring Lagrange Multipliers Geometrically" aria-label="Copy heading and permalink for Example 442: Exploring Lagrange Multipliers Geometrically">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec-multi_extreme_further.html#ex_lagrange2">In Context</a></span>
+</body>
+</html>

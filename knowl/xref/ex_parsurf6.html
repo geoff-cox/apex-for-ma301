@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">743</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Parametrizing an elliptic cone.</span>
+</h2>
+<div class="para">Find a parametrization of the elliptic cone <span class="process-math">\(z^2 = \frac{x^2}{4}+\frac{y^2}{9}\text{,}\)</span> where <span class="process-math">\(-2\leq z\leq 3\text{,}\)</span> as shown in <a href="subsec-parametrized-surfaces.html#fig_parsurf6a" class="xref" data-knowl="./knowl/xref/fig_parsurf6a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 744">Figure 744</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_parsurf6a.html" class="asymptote" title="An elliptic cone with its cusp at the origin, including portions above and below the x,y plane."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_parsurf6a.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_parsurf6a-2-description">
+<div class="para" id="fig_parsurf6a-2-2-1">An elliptic cone is plotted relative to three-dimensional coordinate axes. The cone is centered along the <span class="process-math">\(z\)</span> axis, and has its cusp at the origin. Portions of both halves of the cone (both above and below the <span class="process-math">\(xy\)</span> plane) are included.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_parsurf6a-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">744<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The elliptic cone as described in  <a href="subsec-parametrized-surfaces.html#ex_parsurf6" class="xref" data-knowl="./knowl/xref/ex_parsurf6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 743: Parametrizing an elliptic cone">Example 743</a><div class="autopermalink" aria-hidden="true" data-description="Figure 744"><a tabindex="-1" href="#fig_parsurf6a" title="Copy heading and permalink for Figure 744" aria-label="Copy heading and permalink for Figure 744">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">One way to parametrize this cone is to recognize that given a <span class="process-math">\(z\)</span> value, the cross section of the cone at that <span class="process-math">\(z\)</span> value is an ellipse with equation <span class="process-math">\(\frac{x^2}{(2z)^2} + \frac{y^2}{(3z)^2}=1\text{.}\)</span> We can let <span class="process-math">\(z=v\text{,}\)</span> for <span class="process-math">\(-2\leq v\leq 3\)</span> and then parametrize the above ellipses using sines, cosines and <span class="process-math">\(v\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We can parametrize the <span class="process-math">\(x\)</span> component of our surface with <span class="process-math">\(x=2z\cos(u)\)</span> and the <span class="process-math">\(y\)</span> component with <span class="process-math">\(y=3z\sin(u)\text{,}\)</span> where <span class="process-math">\(0\leq u\leq 2\pi\text{.}\)</span> Putting all components together, we have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r(u,v) = \la 2v\cos(u), 3v\sin(u), v\ra, 0\leq u\leq 2\pi, -2\leq v\leq 3\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf6-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">When <span class="process-math">\(v\)</span> takes on negative values, the radii of the cross-sectional ellipses become “negative,” which can lead to some surprising results. Consider <a href="subsec-parametrized-surfaces.html#fig_parsurf6b_3D" class="xref" data-knowl="./knowl/xref/fig_parsurf6b_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 745">Figure 745</a>, where the cone is graphed for <span class="process-math">\(0\leq u\leq \pi\text{.}\)</span> Because <span class="process-math">\(v\)</span> is negative below the <span class="process-math">\(xy\)</span>-plane, the radii of the cross-sectional ellipses are negative, and the opposite side of the cone is sketched below the <span class="process-math">\(xy\)</span>-plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_parsurf6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_parsurf6b_3D.html" class="asymptote" title="A cone plotted parametrically with restricted domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_parsurf6b_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_parsurf6b_3D-2-description">
+<div class="para" id="fig_parsurf6b_3D-2-2-1">A plot of part of the cone illustrated in <a href="subsec-parametrized-surfaces.html#fig_parsurf6a" class="xref" data-knowl="./knowl/xref/fig_parsurf6a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 744">Figure 744</a>. This image shows the effect of both the restricted domain, and the fact that the cross-sectional ellipses have negative “radius” when <span class="process-math">\(z\lt 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_parsurf6b_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_parsurf6b_3D-2-2-2">With <span class="process-math">\(0\leq u\leq \pi\text{,}\)</span> the result is that above the <span class="process-math">\(xy\)</span> plane, we get the half of the cone where <span class="process-math">\(y\geq 0\text{,}\)</span> while below the <span class="process-math">\(xy\)</span> plane, we get the half of the cone where <span class="process-math">\(y\leq 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_parsurf6b_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">745<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The elliptic cone as described in  <a href="subsec-parametrized-surfaces.html#ex_parsurf6" class="xref" data-knowl="./knowl/xref/ex_parsurf6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 743: Parametrizing an elliptic cone">Example 743</a> with restricted domain<div class="autopermalink" aria-hidden="true" data-description="Figure 745"><a tabindex="-1" href="#fig_parsurf6b_3D" title="Copy heading and permalink for Figure 745" aria-label="Copy heading and permalink for Figure 745">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Solution 743.1"><a tabindex="-1" href="#ex_parsurf6-3" title="Copy heading and permalink for Solution 743.1" aria-label="Copy heading and permalink for Solution 743.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 743: Parametrizing an elliptic cone"><a tabindex="-1" href="#ex_parsurf6" title="Copy heading and permalink for Example 743: Parametrizing an elliptic cone" aria-label="Copy heading and permalink for Example 743: Parametrizing an elliptic cone">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-parametrized-surfaces.html#ex_parsurf6">In Context</a></span>
+</body>
+</html>

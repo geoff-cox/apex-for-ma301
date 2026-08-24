@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">771</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using the Divergence Theorem in space.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(\surfaceS\)</span> be the surface formed by the paraboloid <span class="process-math">\(z=1-x^2-y^2\text{,}\)</span> <span class="process-math">\(z\geq 0\text{,}\)</span> and the unit disk centered at the origin in the <span class="process-math">\(xy\)</span>-plane, graphed in <a href="sec_stokes_divergence-2.html#fig_divthm_space1" class="xref" data-knowl="./knowl/xref/fig_divthm_space1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 772">Figure 772</a>, and let <span class="process-math">\(\vec F = \langle 0,0,z\rangle\text{.}\)</span> (This surface and vector field were used in <a href="sec_surface_integral-4.html#ex_surfflux2" class="xref" data-knowl="./knowl/xref/ex_surfflux2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 763: Flux across surfaces with shared boundaries">Example 763</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_divthm_space1_3D.html" class="asymptote" title="A circular paraboloid, opening downward, meets the x,y plane along the unit circle. The interior of the circle is a disk."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_divthm_space1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_divthm_space1-2-description">
+<div class="para" id="fig_divthm_space1-2-2-1">This is the same image used in <a href="sec_surface_integral-4.html#fig_surfflux2" class="xref" data-knowl="./knowl/xref/fig_surfflux2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 764">Figure 764</a>. A circular paraboloid has its vertex at <span class="process-math">\((0,0,1)\)</span> on the <span class="process-math">\(z\)</span> axis and opens downward, meeting the <span class="process-math">\(xy\)</span> plane along the unit circle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_divthm_space1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_divthm_space1-2-2-2">The interior of the unit circle is a disk that serves as a cap at the bottom of the paraboloid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_divthm_space1-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">772<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surfaces used in  <a href="sec_stokes_divergence-2.html#ex_divthm_space1" class="xref" data-knowl="./knowl/xref/ex_divthm_space1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 771: Using the Divergence Theorem in space">Example 771</a><div class="autopermalink" aria-hidden="true" data-description="Figure 772"><a tabindex="-1" href="#fig_divthm_space1" title="Copy heading and permalink for Figure 772" aria-label="Copy heading and permalink for Figure 772">🔗</a></div></figcaption>
+</figure> 
+<div class="para">Verify the Divergence Theorem; find the total outward flux across <span class="process-math">\(\surfaceS\)</span> and evaluate the triple integral of <span class="process-math">\(\divv \vec F\text{,}\)</span> showing that these two quantities are equal.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We find the flux across <span class="process-math">\(\surfaceS\)</span> first. As <span class="process-math">\(\surfaceS\)</span> is piecewise-smooth, we decompose it into smooth components <span class="process-math">\(\surfaceS_1\text{,}\)</span> the disk, and <span class="process-math">\(\surfaceS_2\text{,}\)</span> the paraboloid, and find the flux across each.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">In <a href="sec_surface_integral-4.html#ex_surfflux2" class="xref" data-knowl="./knowl/xref/ex_surfflux2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 763: Flux across surfaces with shared boundaries">Example 763</a>, we found the flux across <span class="process-math">\(\surfaceS_1\)</span> is 0. We also found that the flux across <span class="process-math">\(\surfaceS_2\)</span> is <span class="process-math">\(\pi/2\text{.}\)</span> (In that example, the normal vector had a positive <span class="process-math">\(z\)</span> component hence was an outer normal.) Thus the total outward flux is <span class="process-math">\(0+\pi/2 = \pi/2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We now compute <span class="process-math">\(\iiint_D \divv \vec F\, dV\text{.}\)</span> We can describe <span class="process-math">\(D\)</span> as the domain bounded by (think “surface to surface, curve to curve, point to point”):</div>
+<div class="displaymath process-math">
+\begin{equation*}
+0\leq z\leq 1-x^2-y^2,  -\sqrt{1-x^2}\leq y\leq \sqrt{1-x^2}, -1\leq x\leq 1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">This description of <span class="process-math">\(D\)</span> is not very easy to integrate. With polar, we can do better. Let <span class="process-math">\(R\)</span> represent the unit disk, which can be described in polar simply as <span class="process-math">\(r\text{,}\)</span> where <span class="process-math">\(0\leq r\leq 1\)</span> and <span class="process-math">\(0\leq \theta\leq 2\pi\text{.}\)</span> With <span class="process-math">\(x=r\cos \theta\)</span> and <span class="process-math">\(y=r\sin\theta\text{,}\)</span> the surface <span class="process-math">\(\surfaceS_2\)</span> becomes</div>
+<div class="displaymath process-math">
+\begin{equation*}
+z=1-x^2-y^2 \Rightarrow 1-(r\cos\theta)^2-(r\sin\theta)^2 \Rightarrow 1-r^2\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus <span class="process-math">\(D\)</span> can be described as the domain bounded by:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+0\leq z\leq 1-r^2, 0\leq r\leq 1, 0\leq \theta\leq 2\pi\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">With <span class="process-math">\(\divv \vec F = 1\text{,}\)</span> we can integrate, recalling that <span class="process-math">\(dV = r\, dz\, dr\, d\theta\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\iiint_D\divv \vec F\, dV = \int_0^{2\pi}\int_0^1\int_0^{1-r^2} r\, dz\, dr\, d\theta = \frac{\pi}2\text{,}
+\end{equation*}
+</div>
+<div class="para">which matches our flux computation above.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_divthm_space1-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 771.1"><a tabindex="-1" href="#ex_divthm_space1-3" title="Copy heading and permalink for Solution 771.1" aria-label="Copy heading and permalink for Solution 771.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 771: Using the Divergence Theorem in space"><a tabindex="-1" href="#ex_divthm_space1" title="Copy heading and permalink for Example 771: Using the Divergence Theorem in space" aria-label="Copy heading and permalink for Example 771: Using the Divergence Theorem in space">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_stokes_divergence-2.html#ex_divthm_space1">In Context</a></span>
+</body>
+</html>

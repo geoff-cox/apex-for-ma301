@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-curvature-compare-10" assembly-id="ex-curvature-compare-10">
+  <static seed="157">
+    <statement><p><m>C</m> is defined by <m>\vrt = \la t^3-t,t^3-4,t^2-1\ra\text{;}</m> points given  at <m>t=0</m> and <m>t=1\text{.}</m></p>
+<p>The curvature at <m>t=0</m> is <fillin name="AnSwEr0001"/> the curvature at <m>t=1\text{.}</m></p>
+<p><fillin characters="40" name="AnSwEr0002"/></p>
+<p><m>\kappa(0)=</m><fillin characters="15" name="AnSwEr0003"/></p>
+<p><fillin characters="15" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\text{greater than}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{2\sqrt{18t^{4}+15t^{2}+1}}{\left(18t^{4}-2t^{2}+1\right)^{\frac{3}{2}}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{2\sqrt{2}}{17}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_5-The_Arc_Length_Parameter_and_Curvature/Exercises/20.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(20)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "parserPopUp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$comp=DropDown(['greater than', 'equal to', 'less than'],0,showInStatic=>0);
+$kappa=Compute("2sqrt(18t^4+15t^2+1)/(18t^4-2t^2+1)^(3/2)");
+$k[0]=Formula("2");
+$k[1]=Formula("2sqrt(2)/17");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A curve [`C`] is described along with 2 points on [`C\text{.}`]
+
+a.  Using a sketch, determine at which of these points the curvature is greater.
+
+a.  Find the curvature [`\kappa`] of [`C\text{,}`] and evaluate [`\kappa`] at each of the 2 given points.
+
+[`C`] is defined by [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t^3-t,t^3-4,t^2-1\ra\text{;}`] points given  at [`t=0`] and [`t=1\text{.}`]
+
+The curvature at [`t=0`] is [_]{$comp}{5} the curvature at [`t=1\text{.}`]
+
+[@KeyboardInstructions('Give the curvature as a function of [`t\text{.}`]')@]**
+
+[_]{$kappa}{40}
+
+[@KeyboardInstructions('Give the value of [`\kappa(0)\text{.}`]')@]**
+
+[`\kappa(0)=`][_]{$k[0]}{15}
+
+[@KeyboardInstructions('Give the value of [`\kappa(1)\text{.}`]')@]**
+
+[_]{$k[1]}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

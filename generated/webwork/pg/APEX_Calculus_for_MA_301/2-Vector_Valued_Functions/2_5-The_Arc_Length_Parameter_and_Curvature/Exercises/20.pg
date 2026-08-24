@@ -1,0 +1,84 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(20)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "parserPopUp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$comp=DropDown(['greater than', 'equal to', 'less than'],0,showInStatic=>0);
+$kappa=Compute("2sqrt(18t^4+15t^2+1)/(18t^4-2t^2+1)^(3/2)");
+$k[0]=Formula("2");
+$k[1]=Formula("2sqrt(2)/17");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A curve [`C`] is described along with 2 points on [`C\text{.}`]
+
+a.  Using a sketch, determine at which of these points the curvature is greater.
+
+a.  Find the curvature [`\kappa`] of [`C\text{,}`] and evaluate [`\kappa`] at each of the 2 given points.
+
+[`C`] is defined by [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t^3-t,t^3-4,t^2-1\ra\text{;}`] points given  at [`t=0`] and [`t=1\text{.}`]
+
+The curvature at [`t=0`] is [_]{$comp}{5} the curvature at [`t=1\text{.}`]
+
+[@KeyboardInstructions('Give the curvature as a function of [`t\text{.}`]')@]**
+
+[_]{$kappa}{40}
+
+[@KeyboardInstructions('Give the value of [`\kappa(0)\text{.}`]')@]**
+
+[`\kappa(0)=`][_]{$k[0]}{15}
+
+[@KeyboardInstructions('Give the value of [`\kappa(1)\text{.}`]')@]**
+
+[_]{$k[1]}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

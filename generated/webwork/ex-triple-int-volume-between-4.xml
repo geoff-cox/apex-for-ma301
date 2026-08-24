@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-triple-int-volume-between-4" assembly-id="ex-triple-int-volume-between-4">
+  <static seed="228">
+    <statement><p><m>f_1(x,y) = 2x^2+2y^2+3</m> and <m>f_2(x,y) = 6-x^2-y^2\text{;}</m></p>
+<p><m>R</m> is the disc <m>x^2+y^2\leq1\text{.}</m></p>
+<p><fillin characters="15" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\frac{3\pi }{2}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/5-Multiple_Integration/5_6-Volume_Between_Surfaces_and_Triple_Integration/Exercises/8.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$int=Compute("3pi/2");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Two functions [`f_1(x,y)`] and [`f_2(x,y)`] and a region [`R`] in the [`x\text{,}`] [`y`] plane are given. Set up and evaluate the double integral that finds the volume between the surfaces given by the graphs of these two functions over [`R\text{.}`]
+
+[`f_1(x,y) = 2x^2+2y^2+3`] and [`f_2(x,y) = 6-x^2-y^2\text{;}`]
+
+[`R`] is the disc [`x^2+y^2\leq1\text{.}`]
+
+[_]{$int}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

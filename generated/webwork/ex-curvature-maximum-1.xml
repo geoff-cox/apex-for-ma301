@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-curvature-maximum-1" assembly-id="ex-curvature-maximum-1">
+  <static seed="159">
+    <statement><p><m>y=\frac{1}{6}x^3</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\frac{\sqrt{2}}{\sqrt[4]{5}}, \frac{-\sqrt{2}}{\sqrt[4]{5}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_5-The_Arc_Length_Parameter_and_Curvature/Exercises/23.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(23)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserRoot.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+parser::Root->Enable;
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$max=List(Formula("sqrt(2)/root(4,5)"), Formula("-sqrt(2)/root(4,5)"));
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the value of [`x`] or [`t`] where curvature is maximized.
+
+[`y=\frac{1}{6}x^3`]
+
+[_]{$max}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

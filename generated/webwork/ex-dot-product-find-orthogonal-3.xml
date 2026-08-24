@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-dot-product-find-orthogonal-3" assembly-id="ex-dot-product-find-orthogonal-3">
+  <static seed="34">
+    <statement><p>Find two nonzero vectors orthogonal to <m>\vec v = \la 1,1,1\ra\text{.}</m></p>
+<p><fillin characters="10" name="AnSwEr0001"/></p>
+<p><fillin characters="10" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;1,0,-1\right&gt;</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left&lt;1,1,1\right&gt;</m>
+      </p>
+    </answer>
+    <solution><p>Answers will vary; two possible answers are <m>\la 1,0,-1\ra</m> and <m>\la 4,5,-9\ra\text{.}</m></p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_3-The_Dot_Product/1_3-Exercises/1_3_19.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.3.19)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserMultiAnswer.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+$v=Vector("<1,1,1>");
+$u=Vector("<1,0,-1>");
+$w=Vector("<4,5,-9>");
+$multians = MultiAnswer($u,$v)->with(
+    singleResult => 0,
+    checker => sub {
+        my ($correct,$student,$self) = @_;
+        my ($s1, $s2) = @{$student};
+        $ret[0] = (($s1 . $v == 0) and ($s1 != Vector("<0,0>")));
+        $ret[1] = (($s2 . $v == 0) and ($s2 != Vector("<0,0>")) and ($s1 != $s2));
+        return ~~@ret;
+     }
+  );
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A vector [`\vec v`] is given. Give two vectors that are orthogonal to [`\vec v\text{.}`]
+
+Find two nonzero vectors orthogonal to [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 1,1,1\ra\text{.}`]
+
+[_]{$multians}{10}
+
+[_]{$multians}{10}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+Answers will vary; two possible answers are [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\la 1,0,-1\ra`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\la 4,5,-9\ra\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

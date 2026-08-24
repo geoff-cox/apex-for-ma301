@@ -1,0 +1,94 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(16)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$maxout = Compute("25/28");
+$maxin = Compute("(5/14,25/196)");
+$minout = Compute("-12");
+$minin = Compute("(-1,1)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the absolute maximum and minimum of the function subject to the given constraint.
+
+Let [`f(x,y) = 5x-7y\text{,}`] constrained to the region bounded by [`y=x^2`] and [`y=1\text{.}`]
+
+[@KeyboardInstructions('The absolute maximum value is:')@]**
+
+[_]{$maxout}{5}
+
+[@KeyboardInstructions('The absolute maximum happens for input:')@]**
+
+[_]{$maxin}{10}
+
+[@KeyboardInstructions('The absolute minimum value is:')@]**
+
+[_]{$minout}{5}
+
+[@KeyboardInstructions('The absolute minimum happens for input:')@]**
+
+[_]{$minin}{10}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+The region has two "corners" at [`(1,1)`] and [`(-1,1)\text{.}`]
+
+Along [`y=1\text{,}`] there is no critical point.
+
+Along [`y=x^2\text{,}`] there is a critical point at [`(5/14,25/196)\approx (0.357,0.128)\text{.}`]
+
+The function [`f`] itself has no critical points. Checking the value of [`f`] at the corners [`(1,1)\text{,}`] [`(-1,1)`] and the critical point [`(5/14,25/196)\text{,}`] we find the absolute maximum is at [`(5/14,25/196,25/28) \approx (0.357,0.128,0.893)`] and the absolute minimum is at [`(-1,1,-12)\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

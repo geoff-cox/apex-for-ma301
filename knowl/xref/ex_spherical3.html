@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">600</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass using spherical coordinates.</span>
+</h2>
+<div class="para">Find the center of mass of the solid with constant density enclosed above by <span class="process-math">\(\rho=4\)</span> and below by <span class="process-math">\(\varphi = \pi/6\text{,}\)</span> as illustrated in <a href="sec_cylindrical_spherical-4.html#fig_spherical3" class="xref" data-knowl="./knowl/xref/fig_spherical3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 601">Figure 601</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_spherical3_3D.html" class="asymptote" title="A gem-like solid, bounded below by the top half of a circular cone, and above by a spherical cap."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_spherical3_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_spherical3-2-description">
+<div class="para" id="fig_spherical3-2-2-1">The solid depicted in this image is reminiscent of a gemstone. It is bounded below by a circular cone with its vertex at the origin, that opens upwards along the <span class="process-math">\(z\)</span> axis. The solid is bounded above by a spherical cap. (Perhaps the solid also resembles a snow cone.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_spherical3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_spherical3-2-2-2">Also depicted (but only barely visible) is a point marked on the <span class="process-math">\(z\)</span> axis to indicate the location of the center of mass.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_spherical3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">601<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing the solid, and its center of mass, from <a href="sec_cylindrical_spherical-4.html#ex_spherical3" class="xref" data-knowl="./knowl/xref/ex_spherical3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 600: Finding the center of mass using spherical coordinates">Example 600</a><div class="autopermalink" aria-hidden="true" data-description="Figure 601"><a tabindex="-1" href="#fig_spherical3" title="Copy heading and permalink for Figure 601" aria-label="Copy heading and permalink for Figure 601">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We will set up the four triple integrals needed to find the center of mass (i.e., to compute <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_{yz}\text{,}\)</span> <span class="process-math">\(M_{xz}\)</span> and <span class="process-math">\(M_{xy}\)</span>) and leave it to the reader to evaluate each integral. Because of symmetry, we expect the <span class="process-math">\(x\)</span>- and <span class="process-math">\(y\)</span>- coordinates of the center of mass to be 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">While the surfaces describing the solid are given in the statement of the problem, to describe the full solid <span class="process-math">\(D\text{,}\)</span> we use the following bounds: <span class="process-math">\(0 \leq \rho \leq 4\text{,}\)</span> <span class="process-math">\(0 \leq \theta \leq 2\pi\)</span> and <span class="process-math">\(0 \leq \varphi \leq \pi/6\text{.}\)</span> Since density <span class="process-math">\(\delta\)</span> is constant, we assume <span class="process-math">\(\delta =1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The mass of the solid:</div>
+<div class="displaymath process-math">
+\begin{align*}
+M \amp = \iiint_D\, dm = \iiint_D\, dV\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4\big(\rho^2\sin(\varphi)\big)\, d\rho\, d\theta\, d\varphi\\
+\amp = \frac{64}3\big(2-\sqrt{3}\big)\pi \approx 17.958\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To compute <span class="process-math">\(M_{yz}\text{,}\)</span> the integrand is <span class="process-math">\(x\text{;}\)</span> using <a href="sec_cylindrical_spherical-4.html#idea_convert_coords" class="xref" data-knowl="./knowl/xref/idea_convert_coords.html" data-reveal-label="Reveal" data-close-label="Close" title="Key Idea 592: Converting Between Rectangular, Cylindrical and Spherical Coordinates">Key Idea 592</a>, we have <span class="process-math">\(x = \rho\sin(\varphi)\cos(\theta)\text{.}\)</span> This gives:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/idea_convert_coords.html">
+\begin{align*}
+M_{yz} \amp = \iiint_D x\, dm\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big((\rho\sin(\varphi)\cos(\theta))\rho^2\sin(\varphi)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big(\rho^3\sin^2(\varphi)\cos(\theta)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp =0\text{,}
+\end{align*}
+</div>
+<div class="para">which we expected as we expect <span class="process-math">\(\overline{x} = 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To compute <span class="process-math">\(M_{xz}\text{,}\)</span> the integrand is <span class="process-math">\(y\text{;}\)</span> using <a href="sec_cylindrical_spherical-4.html#idea_convert_coords" class="xref" data-knowl="./knowl/xref/idea_convert_coords.html" data-reveal-label="Reveal" data-close-label="Close" title="Key Idea 592: Converting Between Rectangular, Cylindrical and Spherical Coordinates">Key Idea 592</a>, we have <span class="process-math">\(y = \rho\sin(\varphi)\sin(\theta)\text{.}\)</span> This gives:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/idea_convert_coords.html">
+\begin{align*}
+M_{xz} \amp = \iiint_D y\, dm\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big((\rho\sin(\varphi)\sin(\theta))\rho^2\sin(\varphi)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big(\rho^3\sin^2(\varphi)\sin(\theta)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp = 0\text{,}
+\end{align*}
+</div>
+<div class="para">which we also expected as we expect <span class="process-math">\(\overline{y} = 0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To compute <span class="process-math">\(M_{xy}\text{,}\)</span> the integrand is <span class="process-math">\(z\text{;}\)</span> using <a href="sec_cylindrical_spherical-4.html#idea_convert_coords" class="xref" data-knowl="./knowl/xref/idea_convert_coords.html" data-reveal-label="Reveal" data-close-label="Close" title="Key Idea 592: Converting Between Rectangular, Cylindrical and Spherical Coordinates">Key Idea 592</a>, we have <span class="process-math">\(z = \rho\cos(\varphi)\text{.}\)</span> This gives:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/idea_convert_coords.html">
+\begin{align*}
+M_{xy} \amp = \iiint_D z\, dm\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big((\rho\cos(\varphi))\rho^2\sin(\varphi)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp = \int_0^{\pi/6}\int_0^{2\pi}\int_0^4 \big(\rho^3\sin(\varphi)\cos(\varphi)\big) \, d\rho\, d\theta\, d\varphi\\
+\amp =16\pi \approx 50.266\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Thus the center of mass is <span class="process-math">\((0,0,M_{xy}/M) \approx (0,0,2.799)\text{,}\)</span> as indicated in <a href="sec_cylindrical_spherical-4.html#fig_spherical3" class="xref" data-knowl="./knowl/xref/fig_spherical3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 601">Figure 601</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_spherical3-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 600.1"><a tabindex="-1" href="#ex_spherical3-3" title="Copy heading and permalink for Solution 600.1" aria-label="Copy heading and permalink for Solution 600.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 600: Finding the center of mass using spherical coordinates"><a tabindex="-1" href="#ex_spherical3" title="Copy heading and permalink for Example 600: Finding the center of mass using spherical coordinates" aria-label="Copy heading and permalink for Example 600: Finding the center of mass using spherical coordinates">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_cylindrical_spherical-4.html#ex_spherical3">In Context</a></span>
+</body>
+</html>

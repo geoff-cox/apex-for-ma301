@@ -1,0 +1,23 @@
+openDate          = 01/01/2027 at 12:00am
+dueDate           = 12/31/2027 at 10:00pm
+answerDate        = 12/31/2027 at 10:00pm
+paperHeaderFile   = APEX_Calculus_for_MA_301/header/5_3-Double_Integration_with_Polar_Coordinates_Exercises.pg
+screenHeaderFile  = APEX_Calculus_for_MA_301/header/5_3-Double_Integration_with_Polar_Coordinates_Exercises.pg
+description       = Double Integration with Polar Coordinates
+problemListV2
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_3-Double_Integration_with_Polar_Coordinates/5_3-Exercises/5_3_3.pg
+problem_id = 3
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_3-Double_Integration_with_Polar_Coordinates/5_3-Exercises/5_3_5.pg
+problem_id = 5
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_3-Double_Integration_with_Polar_Coordinates/5_3-Exercises/5_3_8.pg
+problem_id = 8
+problem_end
+problem_start
+source_file = APEX_Calculus_for_MA_301/5-Multiple_Integration/5_3-Double_Integration_with_Polar_Coordinates/5_3-Exercises/5_3_12.pg
+problem_id = 12
+problem_end

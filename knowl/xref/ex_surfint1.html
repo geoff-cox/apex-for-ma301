@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">756</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the mass of a thin sheet.</span>
+</h2>
+<div class="para">Find the mass of a thin sheet modeled by the plane <span class="process-math">\(2x+y+z=3\)</span> over the triangular region of the <span class="process-math">\(xy\)</span>-plane bounded by the coordinate axes and the line <span class="process-math">\(y=2-2x\text{,}\)</span> as shown in <a href="subsec-surfint-scalar.html#fig_surfint1" class="xref" data-knowl="./knowl/xref/fig_surfint1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 757">Figure 757</a>, with density function <span class="process-math">\(\delta(x,y,z) = x^2+5y+z\text{,}\)</span> where all distances are measured in cm and the density is given as gm/cm<span class="process-math">\(^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_surfint1_3D.html" class="asymptote" title="A triangular portion of a plane in space. It is the graph of a linear function over a triangular domain in the plane."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_surfint1_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_surfint1-2-description">
+<div class="para" id="fig_surfint1-2-2-1">The positive <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> axes are shown in space, with the <span class="process-math">\(z\)</span> axis pointing up. In the <span class="process-math">\(xy\)</span> plane, a triangular domain is shaded. It is the region in the plane <span class="process-math">\(z=0\)</span> bounded by the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> axes, and the line segment from <span class="process-math">\((1,0,0)\)</span> to <span class="process-math">\((0,2,0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfint1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_surfint1-2-2-2">Above the <span class="process-math">\(xy\)</span> plane is another triangle. This triangle lies in the plane <span class="process-math">\(2x+y+z=3\text{,}\)</span> and can be viewed as the graph <span class="process-math">\(z=3-2x-y\)</span> over the triangular domain in the plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfint1-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_surfint1-2-2-3">The vertices of this triangular surface in space are <span class="process-math">\((1,0,1)\text{,}\)</span> <span class="process-math">\((0,2,1)\text{,}\)</span> and <span class="process-math">\((0,0,3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfint1-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">757<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surface whose mass is computed in <a href="subsec-surfint-scalar.html#ex_surfint1" class="xref" data-knowl="./knowl/xref/ex_surfint1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 756: Finding the mass of a thin sheet">Example 756</a><div class="autopermalink" aria-hidden="true" data-description="Figure 757"><a tabindex="-1" href="#fig_surfint1" title="Copy heading and permalink for Figure 757" aria-label="Copy heading and permalink for Figure 757">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We begin by parametrizing the planar surface <span class="process-math">\(\surfaceS\text{.}\)</span> Using the techniques of the previous section, we can let <span class="process-math">\(x=u\)</span> and <span class="process-math">\(y=v(2-2u)\text{,}\)</span> where <span class="process-math">\(0\leq u\leq 1\)</span> and <span class="process-math">\(0\leq v\leq 1\text{.}\)</span> Solving for <span class="process-math">\(z\)</span> in the equation of the plane, we have <span class="process-math">\(z=3-2x-y\text{,}\)</span> hence <span class="process-math">\(z = 3-2u-v(2-2u)\text{,}\)</span> giving the parametrization <span class="process-math">\(\vec r(u,v) = \langle u, v(2-2u), 3-2u-v(2-2u)\rangle\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We need <span class="process-math">\(dS=\snorm{\vec r_u\times \vec r_v}dA\text{,}\)</span> so we need to compute <span class="process-math">\(\vec r_u\text{,}\)</span> <span class="process-math">\(\vec r_v\)</span> and the norm of their cross product. We leave it to the reader to confirm the following:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r_u = \langle 1,-2v,2v-2\rangle, \vec r_v = \langle 0,2-2u, 2u-2\rangle\text{,}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r_u\times \vec r_v = \langle 4-4u,2-2u,2-2u\rangle \text{ and }  \snorm{\vec r_u\times \vec r_v} = 2\sqrt{6}\sqrt{(u-1)^2}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We need to be careful to not “simplify” <span class="process-math">\(\snorm{\vec r_u\times \vec r_v} = 2\sqrt{6}\sqrt{(u-1)^2}\)</span> as <span class="process-math">\(2\sqrt{6}(u-1)\text{;}\)</span> rather, it is <span class="process-math">\(2\sqrt{6}|u-1|\text{.}\)</span> In this example, <span class="process-math">\(u\)</span> is bounded by <span class="process-math">\(0\leq u\leq 1\text{,}\)</span> and on this interval <span class="process-math">\(|u-1| = 1-u\text{.}\)</span> Thus <span class="process-math">\(dS = 2\sqrt{6}(1-u)dA\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The density is given as a function of <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\)</span> and <span class="process-math">\(z\text{,}\)</span> for which we’ll substitute the corresponding components of <span class="process-math">\(\vec r\)</span> (with the slight abuse of notation that we used in previous sections):</div>
+<div class="displaymath process-math">
+\begin{align*}
+\delta(x,y,z) \amp = \delta\big(\vec r(u,v)\big)\\
+\amp = u^2 + 5v(2-2u)+3-2u-v(2-2u)\\
+\amp = u^2-8uv-2u+8v+3\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus the mass of the sheet is:</div>
+<div class="displaymath process-math">
+\begin{align*}
+M \amp = \iint_\surfaceS\, dm\\
+\amp = \iint_R \delta\big(\vec r(u,v)\big)\snorm{\vec r_u\times \vec r_v}\, dA\\
+\amp = \int_0^1\int_0^1 \big(u^2-8uv-2u+8v+3\big)\big(2\sqrt{6}(1-u)\big)\, du\, dv\\
+\amp = \frac{31}{\sqrt{6}} \approx 12.66 \text{ gm. }
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfint1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 756.1"><a tabindex="-1" href="#ex_surfint1-3" title="Copy heading and permalink for Solution 756.1" aria-label="Copy heading and permalink for Solution 756.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 756: Finding the mass of a thin sheet"><a tabindex="-1" href="#ex_surfint1" title="Copy heading and permalink for Example 756: Finding the mass of a thin sheet" aria-label="Copy heading and permalink for Example 756: Finding the mass of a thin sheet">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-surfint-scalar.html#ex_surfint1">In Context</a></span>
+</body>
+</html>

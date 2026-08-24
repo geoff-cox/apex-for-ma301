@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">719</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using Green’s Theorem to find area.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(C\)</span> be the closed curve parametrized by <span class="process-math">\(\vrt = \la t-t^3,t^2\ra\)</span> on <span class="process-math">\(-1\leq t\leq 1\text{,}\)</span> enclosing the region <span class="process-math">\(R\text{,}\)</span> as shown in <a href="sec_greensthm-3.html#fig_green3" class="xref" data-knowl="./knowl/xref/fig_green3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 720">Figure 720</a>. Find the area of <span class="process-math">\(R\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_green3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_green3.svg" role="img" class="contained" alt="A teardrop-shaped region in the plane."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_green3-2-description">
+<div class="para" id="fig_green3-2-2-1">The region <span class="process-math">\(R\)</span> is plotted in two dimensions, with the <span class="process-math">\(x\)</span> axis at the bottom of the image, and the <span class="process-math">\(y\)</span> axis in the center.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_green3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_green3-2-2-2">The region <span class="process-math">\(R\)</span> is a teardrop shape. It is symmetric about the <span class="process-math">\(y\)</span> axis, with a cusp at <span class="process-math">\((0,1)\text{,}\)</span> and a fairly flat bottom at the origin.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_green3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">720<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The region <span class="process-math">\(R\text{,}\)</span> whose area is found in <a href="sec_greensthm-3.html#ex_green3" class="xref" data-knowl="./knowl/xref/ex_green3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 719: Using Green’s Theorem to find area">Example 719</a><div class="autopermalink" aria-hidden="true" data-description="Figure 720"><a tabindex="-1" href="#fig_green3" title="Copy heading and permalink for Figure 720" aria-label="Copy heading and permalink for Figure 720">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We can choose any field <span class="process-math">\(\vec F\text{,}\)</span> as long as <span class="process-math">\(\curl \vec F = 1\text{.}\)</span> We choose <span class="process-math">\(\vec F = \la -y,0\ra\text{.}\)</span> We also confirm (left to the reader) that <span class="process-math">\(\vrt\)</span> traverses the region <span class="process-math">\(R\)</span> in a counterclockwise fashion. Thus</div>
+<div class="displaymath process-math">
+\begin{align*}
+\text{ Area of \(R\) }  \amp = \iint_R\, dA\\
+\amp = \oint_C \vec F\cdot d\vec r\\
+\amp = \int_{-1}^1 \la -t^2,0\ra\cdot \la 1-3t^2,2t\ra\, dt\\
+\amp = \int_{-1}^1 (-t^2)(1-3t^2)\, dt\\
+\amp = \frac8{15}\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_green3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 719.1"><a tabindex="-1" href="#ex_green3-3" title="Copy heading and permalink for Solution 719.1" aria-label="Copy heading and permalink for Solution 719.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 719: Using Green’s Theorem to find area"><a tabindex="-1" href="#ex_green3" title="Copy heading and permalink for Example 719: Using Green’s Theorem to find area" aria-label="Copy heading and permalink for Example 719: Using Green’s Theorem to find area">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_greensthm-3.html#ex_green3">In Context</a></span>
+</body>
+</html>

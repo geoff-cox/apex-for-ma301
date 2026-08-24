@@ -1,0 +1,64 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(24)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real');
+$dydx=Compute("-x/y^2");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+The given equation defines [`y`] implicitly as a function of [`x\text{.}`] Find [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{y}{x}`] using Implicit Differentiation and Theorem[$NBSP]*356.
+
+[`\left(3x^2+2y^3\right)^4=2`]
+
+[@KeyboardInstructions('Find [`\lz{y}{x}\text{:}`]')@]**
+
+[_]{$dydx}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

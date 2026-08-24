@@ -1,0 +1,71 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(10)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->variables->are(s=>'Real',t=>'Real');
+$s=Formula("13t");
+$rs=Compute("<5cos(s/13),13sin(s/13),12cos(s/13)>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A position function [`\newcommand{\vrt}{\vec r(t)}\vrt`] is given, where [`t=0`] corresponds to the initial position. Find the arc length parameter [`s\text{,}`] and rewrite [`\newcommand{\vrt}{\vec r(t)}\vrt`] in terms of [`s\text{;}`] that is, find [`\vec r(s)\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \vrt = \la 5\cos(t) ,13\sin(t) , 12\cos(t) \ra\text{.}`]
+
+[@KeyboardInstructions('Find the arc length paramter [`s\text{.}`]')@]**
+
+[_]{$s}{30}
+
+[@KeyboardInstructions('Rewrite [`\vrt`] in terms of [`s\text{.}`]')@]**
+
+[_]{$rs}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

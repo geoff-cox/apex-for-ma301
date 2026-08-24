@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">373</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The flow of water downhill.</span>
+</h2>
+<div class="para">Consider the surface given by the graph of <span class="process-math">\(f(x,y)= 20-x^2-2y^2\text{.}\)</span> Water is poured on the surface at <span class="process-math">\((1,1/4)\text{.}\)</span> What path does it take as it flows downhill?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">Let <span class="process-math">\(\vrt = \la x(t),
+y(t)\ra\)</span> be the vector-valued function describing the path of the water in the <span class="process-math">\(xy\)</span>-plane; we seek <span class="process-math">\(x(t)\)</span> and <span class="process-math">\(y(t)\text{.}\)</span> We know that water will always flow downhill in the steepest direction; therefore, at any point on its path, it will be moving in the direction of <span class="process-math">\(-\nabla f\text{.}\)</span> (We ignore the physical effects of momentum on the water.) Thus <span class="process-math">\(\vrp(t)\)</span> will be parallel to <span class="process-math">\(\nabla f\text{,}\)</span> and there is some constant <span class="process-math">\(c\)</span> such that <span class="process-math">\(c\nabla f = \vrp(t) = \la x'(t),
+\yp(t)\ra\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We find <span class="process-math">\(\nabla f = \la -2x, -4y\ra\)</span> and write <span class="process-math">\(x'(t)\)</span> as <span class="process-math">\(\frac{dx}{dt}\)</span> and <span class="process-math">\(\yp(t)\)</span> as <span class="process-math">\(\frac{dy}{dt}\text{.}\)</span> Then</div>
+<div class="displaymath process-math">
+\begin{align*}
+c\nabla f \amp = \la x'(t), \yp(t)\ra\\
+\la -2cx, -4cy \ra \amp  = \la \frac{dx}{dt}, \frac{dy}{dt}\ra\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">This implies</div>
+<div class="displaymath process-math">
+\begin{equation*}
+-2cx = \frac{dx}{dt}  \text{ and }    -4cy =\frac{dy}{dt}, \text{i.e.,}
+\end{equation*}
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+c = -\frac{1}{2x}\frac{dx}{dt}  \text{ and }    c =-\frac{1}{4y}\frac{dy}{dt}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">As <span class="process-math">\(c\)</span> equals both expressions, we have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\frac{1}{2x}\frac{dx}{dt} =\frac{1}{4y}\frac{dy}{dt}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To find an explicit relationship between <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> we can integrate both sides with respect to <span class="process-math">\(t\text{.}\)</span> Recall from our study of differentials that <span class="process-math">\(\frac{dx}{dt}dt = dx\text{.}\)</span> Thus:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int \frac{1}{2x}\frac{dx}{dt}\,dt \amp =\int \frac{1}{4y}\frac{dy}{dt}\,dt\\
+\int \frac{1}{2x}\,dx \amp =\int\frac{1}{4y}\,dy\\
+\frac 12\ln\abs{x} \amp = \frac14\ln\abs{y} +C_1\\
+2\ln\abs{x} \amp = \ln\abs{y} +C_1\\
+\ln\abs{x^2} \amp = \ln\abs{y}+C_1
+\end{align*}
+</div>
+<div class="para intertext">Now raise both sides as a power of <span class="process-math">\(e\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+x^2 \amp = e^{\ln\abs{y}+C_1}\\
+x^2 \amp = e^{\ln\abs{y}}e^{C_1}\qquad \text{(Note that \(e^{C_1}\) is just a constant.)}\\
+x^2 \amp = yC_2\\
+\frac1{C_2}x^2 \amp =y   \qquad \text{ (Note that \(1/C_2\) is just a constant.) }\\
+Cx^2 \amp = y\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">As the water started at the point <span class="process-math">\((1,1/4)\text{,}\)</span> we can solve for <span class="process-math">\(C\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+C(1)^2 = \frac14  \Rightarrow  C = \frac14\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--bottom bottom" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_direct3a_3D.html" class="asymptote" title="A sector of a downward-opening elliptic paraboloid, along with a path that begins near the top, and travels downward."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_direct3a_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_direct3a_3D-2-description">
+<div class="para" id="fig_direct3a_3D-2-2-1">The surface is an elliptic paraboloid, opening downward, with a vertex at <span class="process-math">\((0,0,20)\text{.}\)</span> A point is marked on the surface, a little bit below the vertex. A curve originating at this point shows the trajectory, down along the surface, followed by water flowing downhill due to gravity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct3a_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 374(a)"><a tabindex="-1" href="#fig_direct3a_3D" title="Copy heading and permalink for Figure 374(a)" aria-label="Copy heading and permalink for Figure 374(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--bottom bottom" style="">
+<figure class="figure figure-like"><div class="image-box">
+<img src="generated/latex-image/img_direct3b.svg" role="img" class="contained" alt="A contour plot of the paraboloid in this example, and the corresponding trajectory in the plane."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_direct3b-2-description">
+<div class="para" id="fig_direct3b-2-2-1">The contour plot for the function <span class="process-math">\(f(x,y)=20-x^2-2y^2\)</span> consists of a family of concentric ellipses, centered at the origin. The path followed along the surface by the water projects to a path in the <span class="process-math">\(xy\)</span> plane; we see that this path appears to be parabolic, and intersects each level curve orthogonally.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_direct3b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 374(b)"><a tabindex="-1" href="#fig_direct3b" title="Copy heading and permalink for Figure 374(b)" aria-label="Copy heading and permalink for Figure 374(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">374<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A sketch of the surface described in <a href="sec_directional_derivative-3.html#ex_direct3" class="xref" data-knowl="./knowl/xref/ex_direct3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 373: The flow of water downhill">Example 373</a> along with the path in the <span class="process-math">\(xy\)</span>-plane with the level curves<div class="autopermalink" aria-hidden="true" data-description="Figure 374"><a tabindex="-1" href="#fig_direct3" title="Copy heading and permalink for Figure 374" aria-label="Copy heading and permalink for Figure 374">🔗</a></div></figcaption>
+</figure>
+<div class="para">Thus the water follows the curve <span class="process-math">\(y=x^2/4\)</span> in the <span class="process-math">\(xy\)</span>-plane. The surface and the path of the water is graphed in <a href="sec_directional_derivative-3.html#fig_direct3a_3D" class="xref" data-knowl="./knowl/xref/fig_direct3a_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 374(a)">Figure 374(a)</a>. In <a href="sec_directional_derivative-3.html#fig_direct3b" class="xref" data-knowl="./knowl/xref/fig_direct3b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 374(b)">Figure 374(b)</a>, the level curves of the surface are plotted in the <span class="process-math">\(xy\)</span>-plane, along with the curve <span class="process-math">\(y=x^2/4\text{.}\)</span> Notice how the path intersects the level curves at right angles. As the path follows the gradient downhill, this reinforces the fact that the gradient is orthogonal to level curves.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_direct3-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 373.1"><a tabindex="-1" href="#ex_direct3-3" title="Copy heading and permalink for Solution 373.1" aria-label="Copy heading and permalink for Solution 373.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 373: The flow of water downhill"><a tabindex="-1" href="#ex_direct3" title="Copy heading and permalink for Example 373: The flow of water downhill" aria-label="Copy heading and permalink for Example 373: The flow of water downhill">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_directional_derivative-3.html#ex_direct3">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-function-ivp-3" assembly-id="ex-vector-function-ivp-3">
+  <static seed="129">
+    <statement><p>Find <m>\vec r(t)\text{,}</m> given that <m>\vrp'(t) = \la t^2,t,1\ra\text{,}</m> <m>\vrp(0) = \la 1,2,3\ra</m> and <m>\vec r(0) = \la 4,5,6\ra\text{.}</m></p>
+<p><m>\vec r(t)=</m><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;\frac{t^{4}}{12}+t+4,\frac{t^{3}}{6}+2t+5,\frac{t^{2}}{2}+3t+6\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_2-Calculus_and_VectorValued_Functions/Exercises/39.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(39)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->variables->are(t=>'Real');
+$r=Compute("<t^4/12+t+4,t^3/6+2t+5,t^2/2+3t+6>");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Solve the given initial value problems.
+
+Find [`\vec r(t)\text{,}`] given that [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrp}{\vec r\hskip0.75pt '}\vrp'(t) = \la t^2,t,1\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrp}{\vec r\hskip0.75pt '}\vrp(0) = \la 1,2,3\ra`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(0) = \la 4,5,6\ra\text{.}`]
+
+[`\vec r(t)=`][_]{$r}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

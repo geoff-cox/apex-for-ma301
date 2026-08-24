@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">439</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using Lagrange multipliers.</span>
+</h2>
+<div class="para">Find the absolute maximum and minimum values of <span class="process-math">\(f(x,y) = x^2-8x-3y^2\)</span> on the disc <span class="process-math">\(x^2+y^2\leq 4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">This is the same problem as <a href="sec-multi_extreme_further.html#ex_optimize_param_bound" class="xref" data-knowl="./knowl/xref/ex_optimize_param_bound.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 435: Constrained optimization by parametrization">Example 435</a>, but this time, we will attempt to solve it using the method of Lagrange multipliers. Again, since <span class="process-math">\(\nabla f(x,y) = \la 2x-8,-6y\ra\text{,}\)</span> the only critical point for <span class="process-math">\(f\)</span> is outside the given disc. It remains to find the maximum and minimum of <span class="process-math">\(f\)</span> subject to the constraint <span class="process-math">\(x^2+y^2=4\text{,}\)</span> so our constraint function is <span class="process-math">\(g(x,y)=x^2+y^2\text{.}\)</span> We have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_optimize_param_bound.html">
+\begin{equation*}
+\nabla f(x,y) = \la 2x-8, -6y\ra = \lambda \la 2x,2y\ra = \lambda\nabla g(x,y)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Together with  the constraint, we have three equations:</div>
+<div class="displaymath process-math">
+\begin{align*}
+2x-8 \amp  = 2\lambda x \quad \Rightarrow\, (1-\lambda)x=4\\
+-6y \amp  = 2\lambda y \quad \Rightarrow\, y=0 \text{ or } \lambda = -3\\
+x^2+y^2=4\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Now we encounter the primary difficulty with Lagrange multipliers. While the idea is simple, the equations it leads to frequently are not. The equations are rarely linear, so there is no systematic method for solving them: solving a Lagrange multiplier problem requires a certain amount of patience and creativity!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">One of the possibilities we see above is <span class="process-math">\(y=0\text{.}\)</span> If <span class="process-math">\(y=0\text{,}\)</span> the constraint equation requires <span class="process-math">\(x=\pm 2\text{,}\)</span> and in either case we can choose a value for <span class="process-math">\(\lambda\)</span> (<span class="process-math">\(-1\)</span> and <span class="process-math">\(3\text{,}\)</span> respectively) that solves the equation <span class="process-math">\((1-\lambda)x=4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We find <span class="process-math">\(f(2,0)=-12\text{,}\)</span> and <span class="process-math">\(f(-2,0)=20\text{.}\)</span> If <span class="process-math">\(y\neq 0\text{,}\)</span> then we must have <span class="process-math">\(\lambda=-3\text{.}\)</span> Putting this into the equation <span class="process-math">\((1-\lambda)x=4\)</span> gives us <span class="process-math">\(4x=4\text{,}\)</span> or <span class="process-math">\(x=1\text{.}\)</span> If <span class="process-math">\(x=1\text{,}\)</span> the constraint equation gives us <span class="process-math">\(1+y^2=4\text{,}\)</span> so <span class="process-math">\(y=\pm \sqrt{3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We find <span class="process-math">\(f(1,\sqrt{3})=f(1,-\sqrt{3}) = -16\text{.}\)</span> There are no other points that satisfy all three equations, so we compare values to complete the problem: the maximum is <span class="process-math">\(f(-2,0)=20\text{,}\)</span> and the minimum is <span class="process-math">\(f(1,\pm\sqrt{3})=-16\text{,}\)</span> as before.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_lagrange1-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 439.1"><a tabindex="-1" href="#ex_lagrange1-3" title="Copy heading and permalink for Solution 439.1" aria-label="Copy heading and permalink for Solution 439.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 439: Using Lagrange multipliers"><a tabindex="-1" href="#ex_lagrange1" title="Copy heading and permalink for Example 439: Using Lagrange multipliers" aria-label="Copy heading and permalink for Example 439: Using Lagrange multipliers">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec-multi_extreme_further.html#ex_lagrange1">In Context</a></span>
+</body>
+</html>

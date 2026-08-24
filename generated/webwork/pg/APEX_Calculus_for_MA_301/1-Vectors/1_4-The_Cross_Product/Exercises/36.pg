@@ -1,0 +1,64 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(36)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserOneOf.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0, reduceConstantFunctions=>0);
+$w=Compute("<-2/sqrt(21),1/sqrt(21),4/sqrt(21)>");
+$w=OneOf("$w,-$w");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find a unit vector orthogonal to both [`\vec u`] and [`\vec v\text{.}`]
+
+Find a unit vector orthogonal to both [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la 1,-2,1\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la 3,2,1\ra\text{.}`]
+
+[_]{$w}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

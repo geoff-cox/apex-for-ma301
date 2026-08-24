@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-extreme-values-classify-critical-8" assembly-id="ex-multi-extreme-values-classify-critical-8">
+  <static seed="216">
+    <statement><p><m>f(x,y) = x^4-2x^2+y^3-27y-15</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="30" name="AnSwEr0002"/></p>
+<p><fillin characters="30" name="AnSwEr0003"/></p>
+<p><fillin characters="30" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left(0,-3\right)</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left(-1,3\right), \left(1,3\right)</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\left(-1,-3\right), \left(0,3\right), \left(1,-3\right)</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\text{NONE}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_5-Extreme_Values/Exercises/12.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(12)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$max=List("(0,-3)");
+$min=List("(-1,3), (1,3)");
+$sad=List("(-1,-3), (0,3), (1,-3)");
+$inc=List("None");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the critical points of the given function. Use the Second Derivative Test to determine if each critical point corresponds to a relative maximum, minimum, or saddle point.
+
+[`f(x,y) = x^4-2x^2+y^3-27y-15`]
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a relative maximum.')@]**
+
+[_]{$max}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a relative minimum.')@]**
+
+[_]{$min}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test indicates the critical point is a saddle point.')@]**
+
+[_]{$sad}{30}
+
+[@KeyboardInstructions('List all critical points (or report that there are [|none|]*) of [`f`] where the Second Derivative Test is inconclusive.')@]**
+
+[_]{$inc}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

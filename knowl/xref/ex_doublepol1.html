@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">501</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a double integral with polar coordinates.</span>
+</h2>
+<div class="para">Find the signed volume under the plane <span class="process-math">\(z= 4-x-2y\)</span> over the disk bounded by the circle with equation <span class="process-math">\(x^2+y^2=1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_doublepol1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">The bounds of the integral are determined solely by the region <span class="process-math">\(R\)</span> over which we are integrating. In this case, it is a disk with boundary <span class="process-math">\(x^2+y^2=1\text{.}\)</span> We need to find polar bounds for this region. It may help to review polar coordinates; bounds for this disk are <span class="process-math">\(0\leq r\leq 1\)</span> and <span class="process-math">\(0\leq \theta\leq 2\pi\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_doublepol1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We replace <span class="process-math">\(f(x,y)\)</span> with <span class="process-math">\(f(r\cos(\theta) ,r\sin(\theta) )\text{.}\)</span> That means we make the following substitutions:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+4-x-2y  \Rightarrow  4-r\cos(\theta) -2r\sin(\theta)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_doublepol1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Finally, we replace <span class="process-math">\(dA\)</span> in the double integral with <span class="process-math">\(r\, dr\, d\theta\text{.}\)</span> This gives the final iterated integral, which we evaluate:</div>
+<div class="displaymath process-math">
+\begin{align*}
+\iint_Rf(x,y)\, dA \amp = \int_0^{2\pi}\int_0^1\big(4-r\cos(\theta) -2r\sin(\theta) \big)r\, dr\, d\theta\\
+\amp = \int_0^{2\pi}\int_0^1\big(4r-r^2(\cos(\theta) -2\sin(\theta) )\big)\, dr\, d\theta\\
+\amp = \int_0^{2\pi}\left.\left(2r^2-\frac13r^3(\cos(\theta) -2\sin(\theta) )\right)\right|_0^1d\theta\\
+\amp = \int_0^{2\pi} \left(2-\frac13\big(\cos(\theta) -2\sin(\theta) \big)\right)\, d\theta\\
+\amp = \left.\left(2\theta -\frac13\big(\sin(\theta) +2\cos(\theta) \big)\right)\right|_0^{2\pi}\\
+\amp = 4\pi \approx 12.566\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_doublepol1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 99.5049504950495%"><iframe src="generated/asymptote/img_doublepol1.html" class="asymptote" title="An ellipse on a plane in space corresponds to a circle drawn below it in the xy plane. "></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_doublepol1.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_doublepol1-2-description">
+<div class="para" id="fig_doublepol1-2-2-1">Three-dimensional coordinate axes are drawn in space. In the <span class="process-math">\(xy\)</span> plane, a unit circle is drawn. The plane <span class="process-math">\(z=4-x-2y\)</span> lies above the <span class="process-math">\(xy\)</span> plane. On the plane, we see the curve corresponding to the unit circle; since the plane lies at an angle relative to the <span class="process-math">\(xy\)</span> plane, the image of the unit circle on the plane is an ellipse.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_doublepol1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">502<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Evaluating a double integral with polar coordinates in <a href="sec_double_int_polar.html#ex_doublepol1" class="xref" data-knowl="./knowl/xref/ex_doublepol1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 501: Evaluating a double integral with polar coordinates">Example 501</a><div class="autopermalink" aria-hidden="true" data-description="Figure 502"><a tabindex="-1" href="#fig_doublepol1" title="Copy heading and permalink for Figure 502" aria-label="Copy heading and permalink for Figure 502">🔗</a></div></figcaption>
+</figure>
+<div class="para">The surface and region <span class="process-math">\(R\)</span> are shown in <a href="sec_double_int_polar.html#fig_doublepol1" class="xref" data-knowl="./knowl/xref/fig_doublepol1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 502">Figure 502</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_doublepol1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 501.1"><a tabindex="-1" href="#ex_doublepol1-3" title="Copy heading and permalink for Solution 501.1" aria-label="Copy heading and permalink for Solution 501.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 501: Evaluating a double integral with polar coordinates"><a tabindex="-1" href="#ex_doublepol1" title="Copy heading and permalink for Example 501: Evaluating a double integral with polar coordinates" aria-label="Copy heading and permalink for Example 501: Evaluating a double integral with polar coordinates">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_double_int_polar.html#ex_doublepol1">In Context</a></span>
+</body>
+</html>

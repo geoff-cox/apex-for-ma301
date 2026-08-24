@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-function-tangent-2" assembly-id="ex-vector-function-tangent-2">
+  <static seed="123">
+    <statement><p><m>\vec r(t) = \la 3\cos(t) ,\sin(t) \ra\text{,}</m> at <m>t=\pi/4</m></p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left(\frac{3\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right)+t\mathopen{}\left&lt;\frac{-3\sqrt{2}}{2},\frac{\sqrt{2}}{2}\right&gt;</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_2-Calculus_and_VectorValued_Functions/Exercises/22.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(22)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "parserParametricLine.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$L=ParametricLine("(3sqrt(2)/2,sqrt(2)/2) + t<-3sqrt(2)/2,sqrt(2)/2 >");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the line tangent to the graph of [`\vec r(t)`] at the given [`t`] value.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec r(t) = \la 3\cos(t) ,\sin(t) \ra\text{,}`] at [`t=\pi/4`]
+
+[@KeyboardInstructions('[`\vec\ell(t)=`]')@]**
+
+[_]{$L}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

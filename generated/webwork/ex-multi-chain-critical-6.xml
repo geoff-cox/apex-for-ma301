@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-critical-6" assembly-id="ex-multi-chain-critical-6">
+  <static seed="186">
+    <statement><p>Given <m>z=\cos(x) \sin(y)\text{,}</m> <m>x=\pi t\text{,}</m> and <m>y=2\pi t+\pi/2\text{,}</m> at what values of <m>t</m> in <m>[0,2)</m> does <m>\lz{z}{t}=0\text{?}</m></p>
+<p><fillin characters="50" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>0, \frac{1}{\pi }\tan^{-1}\mathopen{}\left(\sqrt{5}\right), 1-\frac{1}{\pi }\tan^{-1}\mathopen{}\left(\sqrt{5}\right), 1, 1+\frac{1}{\pi }\tan^{-1}\mathopen{}\left(\sqrt{5}\right), 2-\frac{1}{\pi }\tan^{-1}\mathopen{}\left(\sqrt{5}\right)</m>
+      </p>
+    </answer>
+    <solution><p>We find that</p>
+<p><me>\frac{dz}{dt} = -\pi\sin(\pi t)\sin(2\pi t+\pi/2)+2\pi\cos(\pi t)\cos(2\pi t+\pi/2)
+                  \text{.}</me></p>
+<p>One can <lq/>easily<rq/> see that when <m>t</m> is an integer, <m>\sin(\pi t) =0</m> and <m>\cos(2\pi t+\pi/2)=0\text{,}</m> hence <m>\frac{dz}{dt}=0</m> when <m>t</m> is an integer. There are other places where <m>z</m> has a relative max/min that require more work. First, verify that <m>\sin(2\pi t+\pi/2) = \cos(2\pi t)\text{,}</m> and <m>\cos(2\pi t+\pi/2) = -\sin(2\pi t)\text{.}</m> This lets us rewrite <m>\frac{dz}{dt} = 0</m> as</p>
+<p><me>-\sin(\pi t)\cos(2\pi t)-2\cos(\pi t)\sin(2\pi t)=0
+                  \text{.}</me></p>
+<p>By bringing one term to the other side of the equality then dividing, we can get</p>
+<p><me>2\tan(2\pi t) = -\tan(\pi t)
+                  \text{.}</me></p>
+<p>Using the angle sum/difference formula for tangent, we know</p>
+<p><me>\tan(2\pi t) = \tan(\pi t + \pi t) = \frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)}
+                  \text{.}</me></p>
+<p>Thus we write</p>
+<p><me>2\frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)} = -\tan(\pi t)
+                  \text{.}</me></p>
+<p>Solving for <m>\tan^2(\pi t)\text{,}</m> we find</p>
+<p><me>\tan^2(\pi t) = 5  \implies  \tan(\pi t) = \pm\sqrt{5}
+                  \text{,}</me></p>
+<p>and so</p>
+<p><me>\pi t = \tan^{-1}(\pm\sqrt{5}) = \pm\tan^{-1}(\sqrt{5})
+                  \text{.}</me></p>
+<p>Since the period of tangent is <m>\pi\text{,}</m> we can adjust our answer to be</p>
+<p><me>\pi t = \pm\tan^{-1}(\sqrt{5})+ n\pi,\text{ where \(n\) is an integer. }</me></p>
+<p>Dividing by <m>\pi\text{,}</m> we find</p>
+<p><me>t = \pm\frac1\pi\tan^{-1}(\sqrt{5})+ n,\text{ where \(n\) is an integer. }</me></p>
+<p>So the solutions in <m>[0,2)</m> are <m>0\text{,}</m> <m>\frac{1}{pi}\arctan(sqrt{5})\text{,}</m> <m>1-\frac{1}{pi}\arctan(sqrt{5})\text{,}</m> <m>1\text{,}</m> <m>1+\frac{1}{pi}\arctan(sqrt{5})\text{,}</m> and <m>2-\frac{1}{pi}\arctan(sqrt{5})\text{.}</m></p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/18.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$zeros=Compute("0, 1/pi*arctan(sqrt(5)), 1- 1/pi*arctan(sqrt(5)), 1, 1+1/pi*arctan(sqrt(5)), 2-1/pi*arctan(sqrt(5))");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)`] are given. Find the values of [`t`] where [`\frac{dz}{dt}=0\text{.}`] Note: these are the same surfaces/curves as found in Exercises[$NBSP]*7[$NDASH]*12.
+
+Given [`z=\cos(x) \sin(y)\text{,}`] [`x=\pi t\text{,}`] and [`y=2\pi t+\pi/2\text{,}`] at what values of [`t`] in [`[0,2)`] does [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}=0\text{?}`]
+
+[_]{$zeros}{50}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+We find that
+
+[```
+                    \frac{dz}{dt} = -\pi\sin(\pi t)\sin(2\pi t+\pi/2)+2\pi\cos(\pi t)\cos(2\pi t+\pi/2)
+                  \text{.}```]
+
+One can "easily" see that when [`t`] is an integer, [`\sin(\pi t) =0`] and [`\cos(2\pi t+\pi/2)=0\text{,}`] hence [`\frac{dz}{dt}=0`] when [`t`] is an integer. There are other places where [`z`] has a relative max/min that require more work. First, verify that [`\sin(2\pi t+\pi/2) = \cos(2\pi t)\text{,}`] and [`\cos(2\pi t+\pi/2) = -\sin(2\pi t)\text{.}`] This lets us rewrite [`\frac{dz}{dt} = 0`] as
+
+[```
+                    -\sin(\pi t)\cos(2\pi t)-2\cos(\pi t)\sin(2\pi t)=0
+                  \text{.}```]
+
+By bringing one term to the other side of the equality then dividing, we can get
+
+[```
+                    2\tan(2\pi t) = -\tan(\pi t)
+                  \text{.}```]
+
+Using the angle sum/difference formula for tangent, we know
+
+[```
+                    \tan(2\pi t) = \tan(\pi t + \pi t) = \frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)}
+                  \text{.}```]
+
+Thus we write
+
+[```
+                    2\frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)} = -\tan(\pi t)
+                  \text{.}```]
+
+Solving for [`\tan^2(\pi t)\text{,}`] we find
+
+[```
+                    \tan^2(\pi t) = 5  \implies  \tan(\pi t) = \pm\sqrt{5}
+                  \text{,}```]
+
+and so
+
+[```
+                    \pi t = \tan^{-1}(\pm\sqrt{5}) = \pm\tan^{-1}(\sqrt{5})
+                  \text{.}```]
+
+Since the period of tangent is [`\pi\text{,}`] we can adjust our answer to be
+
+[```
+                    \pi t = \pm\tan^{-1}(\sqrt{5})+ n\pi,\text{ where \(n\) is an integer. }
+                  ```]
+
+Dividing by [`\pi\text{,}`] we find
+
+[```
+                    t = \pm\frac1\pi\tan^{-1}(\sqrt{5})+ n,\text{ where \(n\) is an integer. }
+                  ```]
+
+So the solutions in [`[0,2)`] are [`0\text{,}`] [`\frac{1}{pi}\arctan(sqrt{5})\text{,}`] [`1-\frac{1}{pi}\arctan(sqrt{5})\text{,}`] [`1\text{,}`] [`1+\frac{1}{pi}\arctan(sqrt{5})\text{,}`] and [`2-\frac{1}{pi}\arctan(sqrt{5})\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

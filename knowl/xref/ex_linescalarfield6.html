@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">655</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a line integral: calculating mass.</span>
+</h2>
+<div class="para">A thin wire follows the path <span class="process-math">\(\vrt = \langle 1+\cos(t),1+\sin(t), 1+ \sin(2t)\rangle\text{,}\)</span> <span class="process-math">\(0\leq t\leq 2\pi\text{.}\)</span> The density of the wire is determined by its position in space: <span class="process-math">\(\delta(x,y,z) = y+z\)</span> gm/cm. The wire is shown in <a href="sec_line_int_intro-5.html#fig_linescalarfield6" class="xref" data-knowl="./knowl/xref/fig_linescalarfield6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 656">Figure 656</a>, where a light color indicates low density and a dark color represents high density. Find the mass and center of mass of the wire.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_linescalarfield6.html" class="asymptote" title="A curve in space representing a wire, and a point representing its center of mass."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_linescalarfield6.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_linescalarfield6-2-description">
+<div class="para" id="fig_linescalarfield6-2-2-1">A curve in space is drawn in the first octant, relative to a set of three-dimensional coordinate axes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_linescalarfield6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_linescalarfield6-2-2-2">The curve looks like it could be the intersection of a hyperbolic paraboloid with a cylinder. From above, the curve appears to be circular, but from the side, we can see that the curve oscillates up and down.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_linescalarfield6-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_linescalarfield6-2-2-3">The center of mass is shown as a point in space. This point is not on the curve, but it is surrounded by the curve.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_linescalarfield6-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">656<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding the mass of a thin wire in <a href="sec_line_int_intro-5.html#ex_linescalarfield6" class="xref" data-knowl="./knowl/xref/ex_linescalarfield6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 655: Evaluating a line integral: calculating mass">Example 655</a><div class="autopermalink" aria-hidden="true" data-description="Figure 656"><a tabindex="-1" href="#fig_linescalarfield6" title="Copy heading and permalink for Figure 656" aria-label="Copy heading and permalink for Figure 656">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We compute the density of the wire as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\delta(x,y,z) = \delta\big(1+\cos(t),1+\sin(t), 1+\sin(2t)\big) = 2+\sin(t)+\sin(2t)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We compute <span class="process-math">\(ds\)</span> as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+ds = \norm{\vrp(t)}\, dt = \sqrt{\sin^2t+\cos^2t+4\cos^2(2t)}\, dt = \sqrt{1+4\cos^2(2t)}\, dt\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus the mass is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+M = \oint_C \delta(s)\, ds = \int_0^{2\pi} \big(2+\sin(t)+\sin(2t)\big)\sqrt{1+4\cos^2(2t)}\, dt \approx 21.08\text{ gm }\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We compute the moments about the coordinate planes:</div>
+<div class="displaymath process-math">
+\begin{align*}
+M_{yz} \amp = \oint_C x\delta(s)\, ds\\
+\amp = \int_0^{2\pi}(1+\cos(t))\big(2+\sin(t)+\sin(2t)\big)\sqrt{1+4\cos^2(2t)}\, dt\\
+\amp \approx 21.08.\\
+M_{xz} \amp = \oint_C y\delta(s)\, ds\\
+\amp = \int_0^{2\pi}(1+\sin(t))\big(2+\sin(t)+\sin(2t)\big)\sqrt{1+4\cos^2(2t)}\, dt\\
+\amp \approx 26.35\\
+M_{xy} \amp = \oint_C z\delta(s)\, ds\\
+\amp = \int_0^{2\pi}\big(1+\sin(2 t)\big)\big(2+\sin(t)+\sin(2t)\big)\sqrt{1+4\cos^2(2t)}\, dt\\
+\amp \approx 25.40
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus the center of mass of the wire is located at</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_linescalarfield6.html">
+\begin{equation*}
+(\overline{x},\overline{y},\overline{z}) = \left(\frac{M_{yz}}M, \frac{M_{xz}}M,\frac{M_{xy}}M\right) \approx (1,1.25,1.20)\text{,}
+\end{equation*}
+</div>
+<div class="para">as indicated by the dot in <a href="sec_line_int_intro-5.html#fig_linescalarfield6" class="xref" data-knowl="./knowl/xref/fig_linescalarfield6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 656">Figure 656</a>. Note how in this example, the curve <span class="process-math">\(C\)</span> is “centered” about the point <span class="process-math">\((1,1,1)\text{,}\)</span> though the variable density of the wire pulls the center of mass out along the <span class="process-math">\(y\)</span> and <span class="process-math">\(z\)</span> axes.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield6-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 655.1"><a tabindex="-1" href="#ex_linescalarfield6-3" title="Copy heading and permalink for Solution 655.1" aria-label="Copy heading and permalink for Solution 655.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 655: Evaluating a line integral: calculating mass"><a tabindex="-1" href="#ex_linescalarfield6" title="Copy heading and permalink for Example 655: Evaluating a line integral: calculating mass" aria-label="Copy heading and permalink for Example 655: Evaluating a line integral: calculating mass">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_line_int_intro-5.html#ex_linescalarfield6">In Context</a></span>
+</body>
+</html>

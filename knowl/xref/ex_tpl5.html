@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">389</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding a point a set distance from a surface.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(f(x,y) = x-y^2+3\text{.}\)</span> Let <span class="process-math">\(P = \big(2,1,f(2,1)\big) = (2,1,4)\text{.}\)</span> Find points <span class="process-math">\(Q\)</span> in space that are 4 units from the graph of <span class="process-math">\(f\)</span> at <span class="process-math">\(P\text{.}\)</span> That is, find <span class="process-math">\(Q\)</span> such that <span class="process-math">\(\norm{\overrightarrow{PQ}}=4\)</span> and <span class="process-math">\(\overrightarrow{PQ}\)</span> is orthogonal to <span class="process-math">\(f\)</span> at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">We begin by finding partial derivatives:</div>
+<div class="displaymath process-math">
+\begin{align*}
+f_x(x,y)  =1  \qquad \amp \Rightarrow \qquad f_x(2,1) = 1\\
+f_y(x,y) = -2y \qquad \amp \Rightarrow \qquad  f_y(2,1) = -2
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The vector <span class="process-math">\(\vec n=\la 1,-2,-1\ra\)</span> is orthogonal to <span class="process-math">\(f\)</span> at <span class="process-math">\(P\text{.}\)</span> For reasons that will become more clear in a moment, we find the unit vector in the direction of <span class="process-math">\(\vec n\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec u = \frac{\vec n}{\vnorm n} = \la 1/\sqrt{6},-2/\sqrt{6},-1/\sqrt{6}\ra \approx \la 0.408,-0.816,-0.408\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Thus a the normal line to <span class="process-math">\(f\)</span> at <span class="process-math">\(P\)</span> can be written as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\ell_n(t) = \la 2,1,4\ra + t\la  0.408,-0.816,-0.408 \ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">An advantage of this parametrization of the line is that letting <span class="process-math">\(t=t_0\)</span> gives a point on the line that is <span class="process-math">\(\abs{t_0}\)</span> units from <span class="process-math">\(P\text{.}\)</span> (This is because the direction of the line is given in terms of a unit vector.) There are thus two points in space 4 units from <span class="process-math">\(P\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+Q_1 \amp = \ell_n(4) \amp  Q_2 \amp = \ell_n(-4)\\
+\amp \approx \la 3.63, -2.27, 2.37\ra \amp  \amp  \approx\la 0.37, 4.27, 5.63\ra
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_tpl5.html" class="asymptote" title="A parabolic cylinder, and a normal line to the surface at one point."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_tpl5.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_tpl5-2-description">
+<div class="para" id="fig_tpl5-2-2-1">The surface is a parabolic cylinder: the shape one would obtain by bending a sheet of paper so that its cross-sections are parabolas. At one point on the surface, a normal line has been drawn. The normal line extends a distance of four units on either side of the surface; additional points are plotted at the two ends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_tpl5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">390<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing the surface in <a href="sec_multi_tangent-3.html#ex_tpl5" class="xref" data-knowl="./knowl/xref/ex_tpl5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 389: Finding a point a set distance from a surface">Example 389</a> along with points 4 units from the surface<div class="autopermalink" aria-hidden="true" data-description="Figure 390"><a tabindex="-1" href="#fig_tpl5" title="Copy heading and permalink for Figure 390" aria-label="Copy heading and permalink for Figure 390">🔗</a></div></figcaption>
+</figure>
+<div class="para">The surface is graphed along with points <span class="process-math">\(P\text{,}\)</span> <span class="process-math">\(Q_1\text{,}\)</span> <span class="process-math">\(Q_2\)</span> and a portion of the normal line to <span class="process-math">\(f\)</span> at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tpl5-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 389.1"><a tabindex="-1" href="#ex_tpl5-3" title="Copy heading and permalink for Solution 389.1" aria-label="Copy heading and permalink for Solution 389.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 389: Finding a point a set distance from a surface"><a tabindex="-1" href="#ex_tpl5" title="Copy heading and permalink for Example 389: Finding a point a set distance from a surface" aria-label="Copy heading and permalink for Example 389: Finding a point a set distance from a surface">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_multi_tangent-3.html#ex_tpl5">In Context</a></span>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-acceleration-tangent-normal-4" assembly-id="ex-acceleration-tangent-normal-4">
+  <static seed="150">
+    <statement><p><m>\vrt = \la \cos(t^2),\sin(t^2) \ra</m> on <m>(0,2\pi]\text{;}</m> consider <m>t=\pi/2</m> and <m>t=\pi\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+<p><fillin characters="20" name="AnSwEr0003"/></p>
+<p><fillin characters="20" name="AnSwEr0004"/></p>
+<p><fillin characters="20" name="AnSwEr0005"/></p>
+<p><fillin characters="20" name="AnSwEr0006"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>2</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>4t^{2}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2\pi </m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>2</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>4\pi </m>
+      </p>
+    </answer>
+    <solution><p>The object moves at increasing speed (increasing at a constant rate of acceleration), hence <m>a_\text{T}=2\text{.}</m> Since the object is increasing speed yet always traveling in a circle of radius 1, the direction must change more quickly; the amount of acceleration that changes direction increases over time.</p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_4-Unit_Tangent_and_Normal_Vectors/Exercises/28.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(28)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$aT=Compute("2");
+$aN=Compute("4t^2");
+$aT1=Formula("2");
+$aN1=Formula("2pi");
+$aT2=Formula("2");
+$aN2=Formula("4pi");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`a_\text{T}`] and [`a_\text{N}`] given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`] Be sure you can sketch [`\newcommand{\vrt}{\vec r(t)}\vrt`] on the indicated interval, and comment on the relative sizes of [`a_\text{T}`] and [`a_\text{N}`] at the indicated [`t`] values.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la \cos(t^2),\sin(t^2) \ra`] on [`(0,2\pi]\text{;}`] consider [`t=\pi/2`] and [`t=\pi\text{.}`]
+
+[@KeyboardInstructions('Find [`a_{T}\text{:}`]')@]**
+
+[_]{$aT}{20}
+
+[@KeyboardInstructions('Find [`a_{N}\text{:}`]')@]**
+
+[_]{$aN}{20}
+
+[@KeyboardInstructions('Find [`a_{T}\mathopen{}\left(\sqrt{\pi/2}\right)\mathclose{}\text{:}`]')@]**
+
+[_]{$aT1}{20}
+
+[@KeyboardInstructions('Find [`a_{N}\mathopen{}\left(\sqrt{\pi/2}\right)\mathclose{}\text{:}`]')@]**
+
+[_]{$aN1}{20}
+
+[@KeyboardInstructions('Find [`a_{T}\mathopen{}\left(\sqrt{\pi}\right)\mathclose{}\text{:}`]')@]**
+
+[_]{$aT2}{20}
+
+[@KeyboardInstructions('[`a_{N}\mathopen{}\left(\sqrt{\pi}\right)\mathclose{}\text{:}`]')@]**
+
+[_]{$aN2}{20}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+The object moves at increasing speed (increasing at a constant rate of acceleration), hence [`a_\text{T}=2\text{.}`] Since the object is increasing speed yet always traveling in a circle of radius 1, the direction must change more quickly; the amount of acceleration that changes direction increases over time.
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

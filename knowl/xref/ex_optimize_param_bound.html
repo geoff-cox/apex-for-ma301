@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">435</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Constrained optimization by parametrization.</span>
+</h2>
+<div class="para">Find the absolute maximum and minimum values of <span class="process-math">\(f(x,y) = x^2-8x-3y^2\)</span> on the disc <span class="process-math">\(x^2+y^2\leq 4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_optimize_param_bound-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<div class="para">First, we check for critical points: We have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\nabla f(x,y) = \la 2x-8,-6y\ra\text{,}
+\end{equation*}
+</div>
+<div class="para">which vanishes when <span class="process-math">\((x,y) = (4,0)\text{.}\)</span> This critical point is outside our region, so we do not consider it.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_optimize_param_bound-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Next, we look for extreme values on the boundary. The boundary of our region is the circle <span class="process-math">\(x^2+y^2=4\text{,}\)</span> which we can parametrize using <span class="process-math">\(x=2\cos(t)\text{,}\)</span> <span class="process-math">\(y=2\sin(t)\text{,}\)</span> for <span class="process-math">\(t\in [0,2\pi]\text{.}\)</span> For <span class="process-math">\((x,y)\)</span> on the boundary, we have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+f(x,y) = x^2-8x-3y^2 = 4\cos^2(t)-16\cos(t)-12\sin^2(t) = h(t)\text{,}
+\end{equation*}
+</div>
+<div class="para">a function of one variable, with domain <span class="process-math">\([0,2\pi]\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_optimize_param_bound-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We learned how to find the extreme values of such a function back in our first course in calculus. We have <span class="process-math">\(h(0)=h(2\pi)=-12\text{,}\)</span> and</div>
+<div class="displaymath process-math">
+\begin{equation*}
+h'(t) = -8\cos(t)\sin(t)+16\sin(t)-24\sin(t)\cos(t) = 16\sin(t) (1-2\cos(t))\text{.}
+\end{equation*}
+</div>
+<div class="para">Thus, <span class="process-math">\(h'(t)=0\)</span> if <span class="process-math">\(\sin(t) = 0\)</span> (<span class="process-math">\(t=0,\pi,2\pi\)</span>) or <span class="process-math">\(\cos =\frac12\)</span> (<span class="process-math">\(t=\pi/3, 5\pi/3\)</span>). We have already checked that <span class="process-math">\(h(0)=h(2\pi)=-12\text{,}\)</span> so we check the remaining points:</div>
+<div class="displaymath process-math">
+\begin{align*}
+h(\pi) \amp = 4(-1)^2-16(-1) = 20\\
+h(\pi/3)=h(5\pi/3) \amp  = 4\left(\frac14\right)-16\left(\frac{1}{2}\right)-12\left(\frac34\right) = -16\text{.}
+\end{align*}
+</div>
+<div class="para">We see that the absolute maximum is when <span class="process-math">\(t=\pi\text{:}\)</span> <span class="process-math">\(h(\pi) = f(-2,0)=20\text{,}\)</span> and the absolute minimum is <span class="process-math">\(-16\text{,}\)</span> which occurs when <span class="process-math">\(t=\pi/3\)</span> and <span class="process-math">\(t=5\pi/3\text{,}\)</span> corresponding to the points <span class="process-math">\((1,\sqrt{3})\)</span> and <span class="process-math">\((1,-\sqrt{3})\text{,}\)</span> respectively.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_optimize_param_bound-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 435.1"><a tabindex="-1" href="#ex_optimize_param_bound-3" title="Copy heading and permalink for Solution 435.1" aria-label="Copy heading and permalink for Solution 435.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 435: Constrained optimization by parametrization"><a tabindex="-1" href="#ex_optimize_param_bound" title="Copy heading and permalink for Example 435: Constrained optimization by parametrization" aria-label="Copy heading and permalink for Example 435: Constrained optimization by parametrization">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec-multi_extreme_further.html#ex_optimize_param_bound">In Context</a></span>
+</body>
+</html>

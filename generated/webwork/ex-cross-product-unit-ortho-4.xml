@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-cross-product-unit-ortho-4" assembly-id="ex-cross-product-unit-ortho-4">
+  <static seed="76">
+    <statement><p>Find a unit vector orthogonal to both <m>\vec u = \la 1,-2,1\ra\text{,}</m> and <m>\vec v=\la -2,4,-2\ra\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\left&lt;\frac{2}{\sqrt{5}},\frac{1}{\sqrt{5}},0\right&gt;</m>
+      </p>
+    </answer>
+    <solution><p>Since <m>\vec u</m> and <m>\vec v</m> are parallel, any unit vector orthogonal to <m>\vec u</m> works (such as <m>\frac{1}{\sqrt{2}}\la 1,0,-1\ra</m>).</p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_4-The_Cross_Product/Exercises/38.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(38)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector");
+Context()->flags->set(reduceConstants=>0, reduceConstantFunctions=>0);
+$u=Compute("<1,-2,1>");
+$w=Compute("<2/sqrt(5),1/sqrt(5),0>");
+$ev=$w->cmp(checker => sub {
+        my ($correct,$student,$self) = @_;
+        return 1 if (($student . $student == 1) and ($student . $u == 0));
+     });
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find a unit vector orthogonal to both [`\vec u`] and [`\vec v\text{.}`]
+
+Find a unit vector orthogonal to both [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u = \la 1,-2,1\ra\text{,}`] and [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v=\la -2,4,-2\ra\text{.}`]
+
+[_]{$ev}{30}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+Since [`\vec u`] and [`\vec v`] are parallel, any unit vector orthogonal to [`\vec u`] works (such as [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\frac{1}{\sqrt{2}}\la 1,0,-1\ra`]).
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

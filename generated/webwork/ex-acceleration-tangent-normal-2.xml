@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-acceleration-tangent-normal-2" assembly-id="ex-acceleration-tangent-normal-2">
+  <static seed="149">
+    <statement><p><m>\vrt = \la t,1/t \ra</m> on <m>(0,4]\text{;}</m> consider <m>t=1</m> and <m>t=2\text{.}</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+<p><fillin characters="20" name="AnSwEr0003"/></p>
+<p><fillin characters="20" name="AnSwEr0004"/></p>
+<p><fillin characters="20" name="AnSwEr0005"/></p>
+<p><fillin characters="20" name="AnSwEr0006"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\frac{\frac{-2}{t^{5}}}{\sqrt{1+\frac{1}{t^{4}}}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{\frac{2}{t^{3}}}{\sqrt{1+\frac{1}{t^{4}}}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>-\sqrt{2}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\sqrt{2}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{-1}{4\sqrt{17}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{1}{\sqrt{17}}</m>
+      </p>
+    </answer>
+    <solution><p>At <m>t=1\text{,}</m> acceleration comes from changing speed and changing direction in <lq/>equal measure;<rq/> at <m>t=2\text{,}</m> acceleration is nearly <m>\vec 0</m> as it is; the low value of <m>a_\text{T}</m> shows that the speed is nearly constant and the low value of <m>a_\text{N}</m> shows the direction is not changing quickly.</p>
+</solution>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_4-Unit_Tangent_and_Normal_Vectors/Exercises/26.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(26)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(t=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->set(t=>{limits=>[0.1,4]});
+$aT=Compute("-2/t^5/sqrt(1+1/t^4)");
+$aN=Compute("2/t^3/sqrt(1+1/t^4)");
+$aT1=Formula("-sqrt(2)");
+$aN1=Formula("sqrt(2)");
+$aT2=Formula("-1/(4sqrt(17))");
+$aN2=Formula("1/sqrt(17)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`a_\text{T}`] and [`a_\text{N}`] given [`\newcommand{\vrt}{\vec r(t)}\vrt\text{.}`] Be sure you can sketch [`\newcommand{\vrt}{\vec r(t)}\vrt`] on the indicated interval, and comment on the relative sizes of [`a_\text{T}`] and [`a_\text{N}`] at the indicated [`t`] values.
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la t,1/t \ra`] on [`(0,4]\text{;}`] consider [`t=1`] and [`t=2\text{.}`]
+
+[@KeyboardInstructions('Find [`a_{T}\text{:}`]')@]**
+
+[_]{$aT}{20}
+
+[@KeyboardInstructions('Find [`a_{N}\text{:}`]')@]**
+
+[_]{$aN}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(1)\text{:}`]')@]**
+
+[_]{$aT1}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(1)\text{:}`]')@]**
+
+[_]{$aN1}{20}
+
+[@KeyboardInstructions('Find [`a_{T}(2)\text{:}`]')@]**
+
+[_]{$aT2}{20}
+
+[@KeyboardInstructions('Find [`a_{N}(2)\text{:}`]')@]**
+
+[_]{$aN2}{20}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+At [`t=1\text{,}`] acceleration comes from changing speed and changing direction in "equal measure;" at [`t=2\text{,}`] acceleration is nearly [`\vec 0`] as it is; the low value of [`a_\text{T}`] shows that the speed is nearly constant and the low value of [`a_\text{N}`] shows the direction is not changing quickly.
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

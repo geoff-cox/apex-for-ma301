@@ -1,0 +1,61 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(14)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$zeros=Compute("-sqrt(3/2), 0, sqrt(3/2)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)`] are given. Find the values of [`t`] where [`\frac{dz}{dt}=0\text{.}`] Note: these are the same surfaces/curves as found in Exercises[$NBSP]*7[$NDASH]*12.
+
+Given [`z=x^2-y^2\text{,}`] [`x=t\text{,}`] and [`y=t^2-1\text{,}`] at what values of [`t`] does [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}=0\text{?}`]
+
+[_]{$zeros}{30}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

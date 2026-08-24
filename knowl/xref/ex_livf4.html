@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">692</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a line integral over a vector field in space.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(\vec F = \la -y, x, 1\ra\text{,}\)</span> and let <span class="process-math">\(C\)</span> be the portion of the helix given by <span class="process-math">\(\vrt = \langle \cos(t),\sin(t), t/(2\pi)\rangle\)</span> on <span class="process-math">\([0,2\pi]\text{,}\)</span> as shown in <a href="sec_line_int_vf-4.html#fig_livf4" class="xref" data-knowl="./knowl/xref/fig_livf4.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 693">Figure 693</a>. Evaluate <span class="process-math">\(\int_C\vec F\cdot d\vec r\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 99.5049504950495%"><iframe src="generated/asymptote/img_livf4_3D.html" class="asymptote" title="A three-dimensional vector field and a portion of a helix curve."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_livf4_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_livf4-2-description">
+<div class="para" id="fig_livf4-2-2-1">A set of three-dimensional coordinate axes is plotted, with the origin at the center. Relative to these axes there is a vector field and a curve.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_livf4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_livf4-2-2-2">From the default perspective, the vector field appears to be rather chaotic. It is difficult to tell what is going on; we can tell that all vectors have an upward slope, but the left and right orientation of the vectors seems random. When the image is rotated to show the perspective from the positive <span class="process-math">\(z\)</span> axis, the vectors in the vector field appear to follow circular trajectories.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_livf4-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_livf4-2-2-3">Also plotted is the helix given by the vector-valued function <span class="process-math">\(\vec{r}(t) = \la \cos(t),\sin(t),t/(2\pi)\ra\text{.}\)</span> The image shows one revolution of the helix, beginning on the <span class="process-math">\(x\)</span> axis at <span class="process-math">\((1,0,0)\)</span> and ending at <span class="process-math">\((1,0,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_livf4-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_livf4-2-2-4">Collectively, the vectors in the vector field appear as though they could be tangent vectors to a family of such helix curves.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_livf4-2-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">693<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The graph of <span class="process-math">\(\vec r(t)\)</span> in <a href="sec_line_int_vf-4.html#ex_livf4" class="xref" data-knowl="./knowl/xref/ex_livf4.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 692: Evaluating a line integral over a vector field in space">Example 692</a><div class="autopermalink" aria-hidden="true" data-description="Figure 693"><a tabindex="-1" href="#fig_livf4" title="Copy heading and permalink for Figure 693" aria-label="Copy heading and permalink for Figure 693">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">A parametrization is already given for <span class="process-math">\(C\text{,}\)</span> so we just need to find <span class="process-math">\(\vec F\big(\vec r(t)\big)\)</span> and \vec r ’(t).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We have <span class="process-math">\(\vec F\big(\vec r(t)\big) = \la -\sin(t), \cos(t), 1\ra\)</span> and <span class="process-math">\(\vrp(t) = \la -\sin(t), \cos(t), 1/(2\pi)\ra\text{.}\)</span> Thus</div>
+<div class="displaymath process-math">
+\begin{align*}
+\int_C \vec F\cdot d\vec r \amp = \int_0^{2\pi} \la -\sin(t), \cos(t), 1\ra\cdot \la -\sin(t), \cos(t), 1/(2\pi)\ra dt\\
+\amp = \int_0^{2\pi} \Big(\sin^2t+\cos^2t + \frac1{2\pi}\Big)dt\\
+\amp = 2\pi + 1 \approx 7.28
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_livf4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 692.1"><a tabindex="-1" href="#ex_livf4-3" title="Copy heading and permalink for Solution 692.1" aria-label="Copy heading and permalink for Solution 692.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 692: Evaluating a line integral over a vector field in space"><a tabindex="-1" href="#ex_livf4" title="Copy heading and permalink for Example 692: Evaluating a line integral over a vector field in space" aria-label="Copy heading and permalink for Example 692: Evaluating a line integral over a vector field in space">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_line_int_vf-4.html#ex_livf4">In Context</a></span>
+</body>
+</html>

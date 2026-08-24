@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-curvature-compare-8" assembly-id="ex-curvature-compare-8">
+  <static seed="156">
+    <statement><p><m>C</m> is defined by <m>\vrt = \la \tan(t) ,\sec(t) \ra\text{;}</m> points given at <m>t=0</m> and <m>t=\pi/6\text{.}</m></p>
+<p>The curvature at <m>t=0</m> is <fillin name="AnSwEr0001"/> the curvature at <m>t=\pi/6\text{.}</m></p>
+<p><fillin characters="40" name="AnSwEr0002"/></p>
+<p><m>\kappa(0)=</m><fillin characters="15" name="AnSwEr0003"/></p>
+<p><fillin characters="15" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>\text{greater than}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{\left|\sec^{3}\mathopen{}\left(t\right)\right|}{\left(\sec^{4}\mathopen{}\left(t\right)+\sec^{2}\mathopen{}\left(t\right)\tan^{2}\mathopen{}\left(t\right)\right)^{\frac{3}{2}}}</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>1</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>\frac{3\sqrt{3}}{5\sqrt{5}}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_5-The_Arc_Length_Parameter_and_Curvature/Exercises/18.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "parserPopUp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+Context()->variables->are(t=>'Real');
+$comp=DropDown(['greater than', 'equal to', 'less than'],0,showInStatic=>0);
+$kappa=Compute("|sec^3(t)|/(sec^4(t)+sec^2(t)tan^2(t))^(3/2)");
+$k[0]=Formula("1");
+$k[1]=Formula("3sqrt(3)/(5sqrt(5))");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A curve [`C`] is described along with 2 points on [`C\text{.}`]
+
+a.  Using a sketch, determine at which of these points the curvature is greater.
+
+a.  Find the curvature [`\kappa`] of [`C\text{,}`] and evaluate [`\kappa`] at each of the 2 given points.
+
+[`C`] is defined by [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\newcommand{\vrt}{\vec r(t)}\vrt = \la \tan(t) ,\sec(t) \ra\text{;}`] points given at [`t=0`] and [`t=\pi/6\text{.}`]
+
+The curvature at [`t=0`] is [_]{$comp}{5} the curvature at [`t=\pi/6\text{.}`]
+
+[@KeyboardInstructions('Give the curvature as a function of [`t\text{.}`]')@]**
+
+[_]{$kappa}{40}
+
+[@KeyboardInstructions('Give the value of [`\kappa(0)\text{.}`]')@]**
+
+[`\kappa(0)=`][_]{$k[0]}{15}
+
+[@KeyboardInstructions('Give the value of [`\kappa(\pi/6)\text{.}`]')@]**
+
+[_]{$k[1]}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

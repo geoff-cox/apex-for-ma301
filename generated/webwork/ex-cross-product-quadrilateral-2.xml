@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-cross-product-quadrilateral-2" assembly-id="ex-cross-product-quadrilateral-2">
+  <static seed="70">
+    <statement><p>Find the area of the quadrilateral with vertices <m>(0,0,0)\text{,}</m> <m>(2,1,1)\text{,}</m> <m>(-1,2,-8)\text{,}</m> and <m>(1,-1,5)\text{.}</m></p>
+<p><fillin characters="10" name="AnSwEr0001"/></p>
+</statement>
+    <hint><p>Break the quadrilateral into two triangles.</p>
+</hint>
+    <answer>
+      <p>
+        <m>4\sqrt{14}</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_4-The_Cross_Product/Exercises/32.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(32)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0, reduceConstantFunctions=>0);
+$area=Formula("4sqrt(14)");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find the area of the quadrilateral with the given vertices. (Hint: break the quadrilateral into two triangles.)
+
+Find the area of the quadrilateral with vertices [`(0,0,0)\text{,}`] [`(2,1,1)\text{,}`] [`(-1,2,-8)\text{,}`] and [`(1,-1,5)\text{.}`]
+
+[_]{$area}{10}
+
+END_PGML
+
+############################################################
+# Hint
+############################################################
+#Set value of $showHint in PGcourse.pl for course-wide attempt threshhold for revealing hints
+
+BEGIN_PGML_HINT
+Break the quadrilateral into two triangles.
+
+END_PGML_HINT
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

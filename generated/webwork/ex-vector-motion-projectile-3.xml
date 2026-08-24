@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-motion-projectile-3" assembly-id="ex-vector-motion-projectile-3">
+  <static seed="141">
+    <introduction><p>A hunter aims at a deer which is <m>40</m> yards away. Her crossbow is at a height of <m>5</m> ft, and she aims for a spot on the deer <m>4</m> ft above the ground. The crossbow fires her arrows at <m>300</m> ft/s.</p>
+</introduction>
+    <task>
+      <statement><p>At what angle of elevation should she hold the crossbow to hit her target?</p>
+<p><fillin characters="15" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>0.013\ {\rm radians}</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>If the deer is moving perpendicularly to her line of sight at a rate of <m>20</m> mph, by approximately how much should she lead the deer in order to hit it in the desired location? (How far ahead of the deer should she aim?)</p>
+<p><fillin characters="15" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>11.7\ {\rm ft}</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/2-Vector_Valued_Functions/2_3-The_Calculus_of_Motion/Exercises/39.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(39)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "parserNumberWithUnits.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(tolerance=>0.005);
+$angle=NumberWithUnits("0.013 radians");
+$lead=NumberWithUnits("11.7 ft");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+The following exercises ask you to solve a variety of problems based on the principles of projectile motion.
+
+A hunter aims at a deer which is [`40`] yards away. Her crossbow is at a height of [`5`] ft, and she aims for a spot on the deer [`4`] ft above the ground. The crossbow fires her arrows at [`300`] ft/s.
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+At what angle of elevation should she hold the crossbow to hit her target?
+
+[_]{$angle}{15}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+If the deer is moving perpendicularly to her line of sight at a rate of [`20`] mph, by approximately how much should she lead the deer in order to hit it in the desired location? (How far ahead of the deer should she aim?)
+
+[_]{$lead}{15}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

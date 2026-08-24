@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-iterated-integrals-evaluate-4" assembly-id="ex-iterated-integrals-evaluate-4">
+  <static seed="221">
+    <introduction/>
+    <task>
+      <statement><p><m>\ds \int_y^{y^2} (x-y)\,dx</m></p>
+<p><fillin characters="20" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\frac{y^{4}}{2}-y^{3}+\frac{y^{2}}{2}</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p><m>\ds \int_{-1}^1\int_y^{y^2} (x-y)\,dx\,dy</m></p>
+<p><fillin characters="20" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\frac{8}{15}</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/5-Multiple_Integration/5_1-Iterated_Integrals_and_Area/Exercises/8.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(8)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->are(x=>'Real',y=>'Real');
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$a=Compute("y^4/2-y^3+y^2/2");
+$b=Formula("8/15");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Evaluate the integral and subsequent iterated integral.
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+[`\newcommand{\ds}{\displaystyle}\ds \int_y^{y^2} (x-y)\,dx`]
+
+[_]{$a}{20}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+[`\newcommand{\ds}{\displaystyle}\ds \int_{-1}^1\int_y^{y^2} (x-y)\,dx\,dy`]
+
+[_]{$b}{20}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

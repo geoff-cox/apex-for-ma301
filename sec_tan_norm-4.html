@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>APEX Application to Acceleration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: true,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta property="og:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta name="twitter:image:alt" content="Document Logo">
+<meta property="og:image:alt" content="Document Logo">
+<meta name="twitter:title" content="APEX Calculus (for MA 301)">
+<meta property="og:title" content="APEX Calculus (for MA 301)">
+<meta property="book:title" content="APEX Calculus (for MA 301)">
+<meta name="twitter:description" content="Vector Calculus">
+<meta property="og:description" content="Vector Calculus">
+<meta name="twitter:card" content="summary_large_image">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.49"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.49"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.2.7';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.7d3f08d51c2b60f8.bundle.js"></script><script src="_static/prefix-926.5c7038c8ef173faf.bundle.js"></script><script src="_static/prefix-runestone.bb5ac777721d4056.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-926.229729d09512acc9.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.efe427683fc41f98.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="_static/pretext/js/dist/pretext-webwork.js"></script><script src="https://webwork-ptx.aimath.org/webwork2_files/node_modules/iframe-resizer/js/iframeResizer.min.js"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="http://www.apexcalculus.com"><img src="external/images/APEX.png" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="apex-calculus.html"><span class="title">APEX Calculus (for MA 301)</span> <span class="subtitle">Vector Calculus</span></a></div>
+<p class="byline">Gregory Hartman, Ph.D., Sean Fitzpatrick, Ph.D. (Editor)</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="terminology-index.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button type="button" id="ptx-calculator-toggle" class="ptx-calculator-toggle button" title="Calculator"><span class="icon material-symbols-outlined" aria-hidden="true">&#xea5f;</span><span class="name">Calculator</span></button><dialog id="ptx-calculator-container" class="ptx-dialog ptx-calculator-container" aria-label="Calculator"><div id="ptx-geogebra-calculator" class="ptx-geogebra-calculator"></div>
+<script id="ptx-geogebra-calculator-params">
+let ggbParams = {
+    "appName": "graphing"
+};
+</script></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec_tan_norm-3.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="sec_tan_norm.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_tan_norm-5.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{cancel}\newcommand\blank[2]{\,\colorbox{gray}{$\phantom{\rule{#1pt}{#2pt}}$}\,}
+\newcommand{\highlight}[1]{{\color{blue}{#1}}}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\fp}{f\hskip.75pt '}
+\newcommand{\fpp}{f\hskip.75pt ''}
+
+\newcommand{\lz}[2]{\frac{d#1}{d#2}}
+\newcommand{\lzn}[3]{\frac{d^{#1}#2}{d#3^{#1}}}
+\newcommand{\lzo}[1]{\frac{d}{d#1}}
+\newcommand{\lzoo}[2]{{\frac{d}{d#1}}{\left(#2\right)}}
+\newcommand{\lzon}[2]{\frac{d^{#1}}{d#2^{#1}}}
+\newcommand{\lzoa}[3]{\left.{\frac{d#1}{d#2}}\right|_{#3}}
+\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}
+\newcommand{\plzoa}[3]{\left.{\frac{\partial#1}{\partial#2}}\right|_{#3}}
+
+\newcommand{\inflim}[1][n]{\lim\limits_{#1 \to \infty}}
+
+\newcommand{\primeskip}{\hskip.75pt }
+\newcommand{\infser}[1][1]{\sum_{n=#1}^\infty}
+\newcommand{\Fp}{F\hskip.75pt '}
+\newcommand{\Fpp}{F\hskip.75pt ''}
+\newcommand{\yp}{y\hskip.75pt '}
+\newcommand{\gp}{g\hskip.75pt '}
+\newcommand{\dx}{\Delta x}
+\newcommand{\dy}{\Delta y}
+\newcommand{\ddz}{\Delta z}
+\newcommand{\thet}{\theta}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\vnorm}[1]{\left\lVert\vec #1\right\rVert}
+\newcommand{\snorm}[1]{\left|\left|\,#1\,\right|\right|}
+\newcommand{\la}{\left\langle}
+\newcommand{\ra}{\right\rangle}
+\newcommand{\dotp}[2]{\vec #1 \cdot \vec #2}
+\newcommand{\proj}[2]{\text{proj}_{\,\vec #2}{\,\vec #1}}
+\newcommand{\crossp}[2]{\vec #1 \times \vec #2}
+\newcommand{\veci}{\vec i}
+\newcommand{\vecj}{\vec j}
+\newcommand{\veck}{\vec k}
+\newcommand{\vecu}{\vec u}
+\newcommand{\vecv}{\vec v}
+\newcommand{\vecw}{\vec w}
+\newcommand{\vecx}{\vec x}
+\newcommand{\vecy}{\vec y}
+\newcommand{\vrp}{\vec r\hskip0.75pt '}
+\newcommand{\vrpp}{\vec r\hskip0.75pt ''}
+\newcommand{\vsp}{\vec s\hskip0.75pt '}
+\newcommand{\vrt}{\vec r(t)}
+\newcommand{\vst}{\vec s(t)}
+\newcommand{\vvt}{\vec v(t)}
+\newcommand{\vat}{\vec a(t)}
+\newcommand{\px}{\partial x}
+\newcommand{\py}{\partial y}
+\newcommand{\pz}{\partial z}
+\newcommand{\pf}{\partial f}
+\newcommand{\unittangent}{\vec{{}T}}
+\newcommand{\unitnormal}{\vec{N}}
+\newcommand{\unittangentprime}{\vec{{}T}\hskip0.75pt '}
+\newcommand{\R}{mathbb{R}}
+\newcommand{\mathN}{\mathbb{N}}
+\newcommand{\surfaceS}{\mathcal{S}}
+\newcommand{\zerooverzero}{\displaystyle \raisebox{8pt}{\text{``\ }}\frac{0}{0}\raisebox{8pt}{\textit{ ''}}}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\csch}{\operatorname{csch}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\divv}{\operatorname{div}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth3 focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="apex-preface.html" class="internal"><span class="title">Preface</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-history.html" class="internal"><span class="title">A Brief History of Calculus</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vectors.html" class="internal"><span class="codenumber">1</span> <span class="title">Vectors</span></a></div>
+<ul id="ptx-toc-group-chapter_vectors" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vectors-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_space_coord.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Introduction to Cartesian Coordinates in Space</span></a></div>
+<ul id="ptx-toc-group-sec_space_coord" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_space_coord-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-3.html" class="internal"><span class="title">Measuring Distances</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-4.html" class="internal"><span class="title">Spheres</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-planes-in-space.html" class="internal"><span class="title">Introduction to Planes in Space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-cylinders.html" class="internal"><span class="title">Cylinders</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-surface-revolution.html" class="internal"><span class="title">Surfaces of Revolution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-quadric.html" class="internal"><span class="title">Quadric Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_space_coord-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_intro.html" class="internal"><span class="codenumber">1.2</span> <span class="title">An Introduction to Vectors</span></a></div>
+<ul id="ptx-toc-group-sec_vector_intro" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_intro-59.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_dot_product.html" class="internal"><span class="codenumber">1.3</span> <span class="title">The Dot Product</span></a></div>
+<ul id="ptx-toc-group-sec_dot_product" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_dot_product-55.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cross_product.html" class="internal"><span class="codenumber">1.4</span> <span class="title">The Cross Product</span></a></div>
+<ul id="ptx-toc-group-sec_cross_product" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cross_product-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-3.html" class="internal"><span class="title">Properties of the Cross Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-4.html" class="internal"><span class="title">Applications of the Cross Product</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cross_product-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_lines.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Lines</span></a></div>
+<ul id="ptx-toc-group-sec_lines" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_lines-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_lines_space_def.html" class="internal"><span class="title">Lines in space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-lines-compare.html" class="internal"><span class="title">Parallel, Intersecting and Skew Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_lines-5.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_lines-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_planes.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Planes</span></a></div>
+<ul id="ptx-toc-group-sec_planes" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_planes-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_planes_distances.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_planes-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="chap_vvf.html" class="internal"><span class="codenumber">2</span> <span class="title">Vector Valued Functions</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-chap_vvf">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chap_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-eval-vvf.html" class="internal"><span class="title">Evaluating and Graphing Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf-4.html" class="internal"><span class="title">Algebra of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_displacement.html" class="internal"><span class="title">Displacement</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_calc.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Calculus and Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_limits.html" class="internal"><span class="title">Limits of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_continuity.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-5.html" class="internal"><span class="title">Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-6.html" class="internal"><span class="title">Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_calc-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_motion.html" class="internal"><span class="codenumber">2.3</span> <span class="title">The Calculus of Motion</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_motion" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_motion-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_projectile.html" class="internal"><span class="title">Projectile Motion</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_motion-4.html" class="internal"><span class="title">Distance Traveled</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_motion-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_tan_norm.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Unit Tangent and Normal Vectors</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-sec_tan_norm">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-2.html" class="internal"><span class="title">Unit Tangent Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-3.html" class="internal"><span class="title">Unit Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection active"><div class="toc-title-box"><a href="sec_tan_norm-4.html" class="internal"><span class="title">Application to Acceleration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_tan_norm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_curvature.html" class="internal"><span class="codenumber">2.5</span> <span class="title">The Arc Length Parameter and Curvature</span></a></div>
+<ul id="ptx-toc-group-sec_curvature" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-2.html" class="internal"><span class="title">The Arc Length Parametrization</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-3.html" class="internal"><span class="title">Curvature</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-4.html" class="internal"><span class="title">Curvature and Motion</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_curvature-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_multi_UL3.html" class="internal"><span class="codenumber">3</span> <span class="title">Introduction to Functions of Several Variables</span></a></div>
+<ul id="ptx-toc-group-chapter_multi_UL3" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL3-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Introduction to Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-3.html" class="internal"><span class="title">Graphing Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-4.html" class="internal"><span class="title">Level Curves</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-5.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-6.html" class="internal"><span class="title">Level Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_intro-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_limit.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity of Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_limit" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_limit-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multivariable-topology.html" class="internal"><span class="title">Open and Closed Subsets in Higher Dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-4.html" class="internal"><span class="title">Limits</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-5.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-6.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_limit-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_partial_derivatives.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_partial_derivatives" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_partial_derivatives-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-first-partial.html" class="internal"><span class="title">First-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-second-partial.html" class="internal"><span class="title">Second-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-6.html" class="internal"><span class="title">Understanding Second Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-7.html" class="internal"><span class="title">Partial Derivatives and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-8.html" class="internal"><span class="title">Higher Order Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_partial_derivatives-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_multi_UL4.html" class="internal"><span class="codenumber">4</span> <span class="title">Functions of Several Variables, Continued</span></a></div>
+<ul id="ptx-toc-group-chapter_multi_UL4" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL4-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_total_differential.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Differentiability and the Total Differential</span></a></div>
+<ul id="ptx-toc-group-sec_total_differential" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_total_differential-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-intro.html" class="internal"><span class="title">The Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-approx.html" class="internal"><span class="title">Approximating with the Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane-approximation.html" class="internal"><span class="title">Tangent Plane Approximation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-error-analysis-total-diff.html" class="internal"><span class="title">Error/Sensitivity Analysis</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-differentiable-three-var.html" class="internal"><span class="title">Differentiability of Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_total_differential-8.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_chain.html" class="internal"><span class="codenumber">4.2</span> <span class="title">The Multivariable Chain Rule</span></a></div>
+<ul id="ptx-toc-group-sec_multi_chain" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_chain-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-chain-intro.html" class="internal"><span class="title">Multivariable Chain Rule, Part I</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-implicit-diff.html" class="internal"><span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_chain-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_directional_derivative.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Directional Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_directional_derivative" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_directional_derivative-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-3.html" class="internal"><span class="title">Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-4.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_directional_derivative-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_tangent.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Tangent Lines, Normal Lines, and Tangent Planes</span></a></div>
+<ul id="ptx-toc-group-sec_multi_tangent" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-lines-surface.html" class="internal"><span class="title">Tangent Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-3.html" class="internal"><span class="title">Normal Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-4.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-5.html" class="internal"><span class="title">The Gradient and Normal Lines, Tangent Planes</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_tangent-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_extreme_values.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Extreme Values</span></a></div>
+<ul id="ptx-toc-group-sec_multi_extreme_values" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-critical.html" class="internal"><span class="title">Critical Points of Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_extreme_values-3.html" class="internal"><span class="title">Constrained Optimization</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_extreme_values-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_deriv_matrix.html" class="internal"><span class="codenumber">4.6</span> <span class="title">The Derivative as a Linear Transformation</span></a></div>
+<ul id="ptx-toc-group-sec_deriv_matrix" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_deriv_matrix-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-derivative.html" class="internal"><span class="title">The Definition of the Derivative</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-real-valued.html" class="internal"><span class="title">Real-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-deriv-matrix.html" class="internal"><span class="title">Vector-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_chain_rule_general.html" class="internal"><span class="title">The General Chain Rule</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-multi_extreme_further.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Constrained Optimization and Lagrange Multipliers</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hessian.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Hessians and the General Second Derivative Test</span></a></div>
+<ul id="ptx-toc-group-sec-hessian" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec-hessian-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-taylor-poly-multi.html" class="internal"><span class="title">Taylor Polynomials in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-quadratic.html" class="internal"><span class="title">Quadratic Functions in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-hessian.html" class="internal"><span class="title">The Hessian Matrix of a Real-Valued Function</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_mult_int.html" class="internal"><span class="codenumber">5</span> <span class="title">Multiple Integration</span></a></div>
+<ul id="ptx-toc-group-chapter_mult_int" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_mult_int-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_iterated_integrals.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Iterated Integrals and Area</span></a></div>
+<ul id="ptx-toc-group-sec_iterated_integrals" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_iterated_integrals-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-iterated.html" class="internal"><span class="title">Iterated integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_iterated_integrals-4.html" class="internal"><span class="title">Area of a plane region</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-changing-order.html" class="internal"><span class="title">Changing Order of Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_iterated_integrals-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_volume.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Double Integration and Volume</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_volume" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_volume-50.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_polar.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Double Integration with Polar Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_polar" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_polar-24.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_center_of_mass.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Center of Mass</span></a></div>
+<ul id="ptx-toc-group-sec_center_of_mass" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_center_of_mass-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_center_of_mass-3.html" class="internal"><span class="title">Mass and Weight</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_center_of_mass-4.html" class="internal"><span class="title">Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_center_of_mass-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_area.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_surface_area" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_area-24.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_triple_int.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Volume Between Surfaces and Triple Integration</span></a></div>
+<ul id="ptx-toc-group-sec_triple_int" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-2.html" class="internal"><span class="title">Volume between surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-3.html" class="internal"><span class="title">Triple Integration and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-4.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_triple_int-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cylindrical_spherical.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Triple Integration with Cylindrical and Spherical Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_cylindrical_spherical" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cylindrical_spherical-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-3.html" class="internal"><span class="title">Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-4.html" class="internal"><span class="title">Spherical Coordinates</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cylindrical_spherical-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_transformations.html" class="internal"><span class="codenumber">5.8</span> <span class="title">Change of Variables in Multiple Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_transformations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_transformations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-sub-review.html" class="internal"><span class="title">Review of substitution techniques</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-general-transforms.html" class="internal"><span class="title">General transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsect-jacobian.html" class="internal"><span class="title">The Jacobian of a transformation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-change-variables-formula.html" class="internal"><span class="title">The Change of Variables Formula</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-understanding-transformation.html" class="internal"><span class="title">Understanding the change of variables formula</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vector_calc.html" class="internal"><span class="codenumber">6</span> <span class="title">Vector Analysis</span></a></div>
+<ul id="ptx-toc-group-chapter_vector_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vector_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_intro.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Introduction to Line Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-scalar.html" class="internal"><span class="title">Line Integrals of Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-4.html" class="internal"><span class="title">Properties of Line Integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-5.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_intro-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_fields.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_vector_fields" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vector_fields-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-3.html" class="internal"><span class="title">Vector Field Notation and Del Operator</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-4.html" class="internal"><span class="title">Divergence and Curl</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_fields-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_vf.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Line Integrals over Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_vf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_vf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-vector-eval.html" class="internal"><span class="title">Evaluating Line Integrals over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-4.html" class="internal"><span class="title">Properties of Line Integrals Over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-5.html" class="internal"><span class="title">The Fundamental Theorem of Line Integrals</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_vf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_greensthm.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Flow, Flux, Green’s Theorem and the Divergence Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_greensthm" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-2.html" class="internal"><span class="title">Flow and Flux</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-3.html" class="internal"><span class="title">Green’s Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-4.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_greensthm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_parametric_surfaces.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Parametrized Surfaces and Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_parametric_surfaces" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_parametric_surfaces-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-parametrized-surfaces.html" class="internal"><span class="title">Parametrizing surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_parametric_surfaces-4.html" class="internal"><span class="title">Surface Area</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_parametric_surfaces-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_integral.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Surface Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_surface_integral" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_surface_integral-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-surfint-scalar.html" class="internal"><span class="title">Surface integrals of scalar fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_surface_integral-4.html" class="internal"><span class="title">Flux</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_integral-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_stokes_divergence.html" class="internal"><span class="codenumber">6.7</span> <span class="title">The Divergence Theorem and Stokes’ Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_stokes_divergence" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-2.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-3.html" class="internal"><span class="title">Stokes’ Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-common-thread.html" class="internal"><span class="title">A Common Thread of Calculus</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_stokes_divergence-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-solutions"><div class="toc-title-box"><a href="selected-answers.html" class="internal"><span class="codenumber">A.</span> <span class="title">Answers to Selected Exercises</span></a></div></li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="appendix-reference.html" class="internal"><span class="codenumber">B.</span> <span class="title">Quick Reference</span></a></div>
+<ul id="ptx-toc-group-appendix-reference" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-derivatives.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Differentiation Formulas</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-integration.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Integration Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-trigonometry.html" class="internal"><span class="codenumber">B.3</span> <span class="title">Trigonometry Reference</span></a></div>
+<ul id="ptx-toc-group-reference-trigonometry" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-trigonometry-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-definitions.html" class="internal"><span class="title">Definitions of the Trigonometric Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-identities.html" class="internal"><span class="title">Common Trigonometric Identities</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-area-volume.html" class="internal"><span class="codenumber">B.4</span> <span class="title">Areas and Volumes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-algebra.html" class="internal"><span class="codenumber">B.5</span> <span class="title">Algebra</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-formulas.html" class="internal"><span class="codenumber">B.6</span> <span class="title">Additional Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-imported.html" class="internal"><span class="codenumber">B.7</span> <span class="title">Results Referenced from Earlier Calculus</span></a></div>
+<ul id="ptx-toc-group-reference-imported" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-imported-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-limits.html" class="internal"><span class="title">From Limits and Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-diff.html" class="internal"><span class="title">From Differential Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-int.html" class="internal"><span class="title">From Integral Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-parampolar.html" class="internal"><span class="title">From Parametric Equations and Polar Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="terminology-index.html" class="internal"><span class="title">Index</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="subsection" id="sec_tan_norm-4">
+<h1 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Application to Acceleration</span>
+</h1>
+<div class="para logical" id="sec_tan_norm-4-2">
+<div class="para">Let <span class="process-math">\(\vrt\)</span> be a position function. It is a fact (stated later in <a href="sec_tan_norm-4.html#thm_acc_plane" class="xref" data-knowl="./knowl/xref/thm_acc_plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 248: Acceleration in the Plane Defined by \unittangent and \unitnormal">Theorem 248</a>) that acceleration, <span class="process-math">\(\vat\text{,}\)</span> lies in the plane defined by <span class="process-math">\(\unittangent\)</span> and <span class="process-math">\(\unitnormal\text{.}\)</span> That is, there are scalar functions <span class="process-math">\(a_\text{T}(t)\)</span> and <span class="process-math">\(a_\text{N}(t)\)</span> such that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_acc_plane.html" id="sec_tan_norm-4-2-8">
+\begin{equation*}
+\vat = a_\text{T}(t)\unittangent(t) + a_\text{N}(t)\unitnormal(t)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-3">We generally drop the “of <span class="process-math">\(t\)</span>” part of the notation and just write <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-4">The scalar <span class="process-math">\(a_\text{T}\)</span> measures “how much” acceleration is in the direction of travel, that is, it measures the component of acceleration that affects the speed. The scalar <span class="process-math">\(a_\text{N}\)</span> measures “how much” acceleration is perpendicular to the direction of travel, that is, it measures the component of acceleration that affects the direction of travel. <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_tan_norm-4-5">
+<div class="para">We can find <span class="process-math">\(a_\text{T}\)</span> using the orthogonal projection of <span class="process-math">\(\vec a(t)\)</span> onto <span class="process-math">\(\unittangent(t)\)</span> (review <a href="sec_dot_product.html#def_orthogonal_projection" class="xref" data-knowl="./knowl/xref/def_orthogonal_projection.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 87: Orthogonal Projection">Definition 87</a> in <a href="sec_dot_product.html" class="internal" title="Section 1.3: The Dot Product">Section 1.3</a> if needed). Recalling that since <span class="process-math">\(\unittangent(t)\)</span> is a unit vector, <span class="process-math">\(\unittangent(t)\cdot\unittangent(t)=1\text{,}\)</span> so we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_orthogonal_projection.html ./knowl/xref/sec_dot_product.html" id="sec_tan_norm-4-5-8">
+\begin{equation*}
+\proj{a(t)}{T(t)} = \frac{\vec a(t)\cdot\unittangent(t)}{\unittangent(t)\cdot\unittangent(t)}\unittangent(t) = \underbrace{\big(\vec a(t)\cdot\unittangent(t)\big)}_{a_\text{T}}\unittangent(t)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-6">Thus the amount of <span class="process-math">\(\vat\)</span> in the direction of <span class="process-math">\(\unittangent(t)\)</span> is <span class="process-math">\(a_\text{T}=\vat\cdot\unittangent(t)\text{.}\)</span> The same logic gives <span class="process-math">\(a_\text{N} = \vat\cdot\unitnormal(t)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-7">While this is a fine way of computing <span class="process-math">\(a_\text{T}\text{,}\)</span> there are simpler ways of finding <span class="process-math">\(a_\text{N}\)</span> (as finding <span class="process-math">\(\unitnormal\)</span> itself can be complicated). The following theorem gives alternate formulas for <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec_tan_norm-4-8" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Aside</span></h2></summary>
+<aside class="aside aside-like knowl__content">
+<div class="para" id="sec_tan_norm-4-8-1">Keep in mind that both <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\)</span> are functions of <span class="process-math">\(t\text{;}\)</span> that is, the scalar changes depending on <span class="process-math">\(t\text{.}\)</span> It is convention to drop the “<span class="process-math">\((t)\)</span>” notation from <span class="process-math">\(a_\text{T} (t)\)</span> and simply write <span class="process-math">\(a_\text{T}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</aside></details>
+<article class="theorem theorem-like" id="thm_acc_plane"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">248</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Acceleration in the Plane Defined by <span class="process-math">\(\unittangent\)</span> and <span class="process-math">\(\unitnormal\)</span>.</span>
+</h2>
+<div class="para logical" id="thm_acc_plane-2-1">
+<div class="para">Let <span class="process-math">\(\vrt\)</span> be a position function with acceleration <span class="process-math">\(\vat\)</span> and unit tangent and normal vectors <span class="process-math">\(\unittangent(t)\)</span> and <span class="process-math">\(\unitnormal(t)\text{.}\)</span> Then <span class="process-math">\(\vat\)</span> lies in the plane defined by <span class="process-math">\(\unittangent(t)\)</span> and <span class="process-math">\(\unitnormal(t)\text{;}\)</span> that is, there exists scalars <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\)</span> such that</div>
+<div class="displaymath process-math" id="thm_acc_plane-2-1-10">
+\begin{equation*}
+\vat = a_\text{T} \unittangent(t) + a_\text{N} \unitnormal(t)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_acc_plane-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="thm_acc_plane-2-2">
+<div class="para">Moreover,</div>
+<div class="displaymath process-math" id="thm_acc_plane-2-2-1">
+\begin{align*}
+a_\text{T}  \amp = \vat\cdot\unittangent(t) = \frac{d}{dt}\Big(\norm{\vec v(t)}\Big)\\
+a_\text{N}  \amp = \vat\cdot \unitnormal(t) = \sqrt{\norm{\vec a(t)}^2-a_\text{T} ^2} = \frac{\norm{\vat\times\vvt}}{\norm{\vvt}} = \norm{\vvt}\,\norm{\unittangentprime(t)}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_acc_plane-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 248: Acceleration in the Plane Defined by \unittangent and \unitnormal"><a tabindex="-1" href="#thm_acc_plane" title="Copy heading and permalink for Theorem 248: Acceleration in the Plane Defined by \unittangent and \unitnormal" aria-label="Copy heading and permalink for Theorem 248: Acceleration in the Plane Defined by \unittangent and \unitnormal">🔗</a></div>
+</article>
+<div class="para" id="sec_tan_norm-4-10"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="para" id="sec_tan_norm-4-11">Note the second formula for <span class="process-math">\(a_\text{T}\text{:}\)</span> <span class="process-math">\(\ds \frac{d}{dt}\Big(\norm{\vvt}\Big)\text{.}\)</span> This measures the rate of change of speed, which again is the amount of acceleration in the direction of travel.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="vid-vvf-tannorm-accel"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/mRKDo_rot7Y?&amp;modestbranding=1&amp;rel=0" id="vid-vvf-tannorm-accel"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">249<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Video presentation of acceleration in the plane defined by the unit tangent and unit normal vectors<div class="autopermalink" aria-hidden="true" data-description="Figure 249"><a tabindex="-1" href="#vid-vvf-tannorm-accel" title="Copy heading and permalink for Figure 249" aria-label="Copy heading and permalink for Figure 249">🔗</a></div></figcaption>
+</figure>
+<article class="example example-like" id="ex_tannorm5"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">250</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing <span class="process-math">\(a_T\)</span> and <span class="process-math">\(a_N\)</span>.</span>
+</h2>
+<div class="para" id="ex_tannorm5-2-1">Let <span class="process-math">\(\vrt = \la 3\cos(t) , 3\sin(t) , 4t\ra\)</span> as in <a href="sec_tan_norm-2.html#ex_tannorm1" class="xref" data-knowl="./knowl/xref/ex_tannorm1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 236: Computing the unit tangent vector">Examples 236</a> and <a href="sec_tan_norm-3.html#ex_tannorm3" class="xref" data-knowl="./knowl/xref/ex_tannorm3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 243: Computing the unit normal vector">243</a>. Find <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_tannorm5-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_tannorm5-3-1">
+<div class="para">The previous examples give <span class="process-math">\(\vat = \la -3\cos(t) ,-3\sin(t) ,0\ra\)</span> and</div>
+<div class="displaymath process-math" id="ex_tannorm5-3-1-2">
+\begin{equation*}
+\unittangent(t) = \la -\frac35\sin(t) ,\frac35\cos(t) ,\frac45\ra  \text{ and }  \unitnormal(t) = \la -\cos(t) ,-\sin(t) ,0\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_tannorm5-3-2">
+<div class="para">We can find <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\)</span> directly with dot products:</div>
+<div class="displaymath process-math" id="ex_tannorm5-3-2-3">
+\begin{align*}
+a_\text{T}  \amp = \vat\cdot \unittangent(t) = \frac95\cos(t) \sin(t) -\frac95\cos(t) \sin(t) +0 = 0.\\
+a_\text{N}  \amp = \vat\cdot \unitnormal(t) = 3\cos^2(t) +3\sin^2(t) + 0 = 3\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_tannorm5-3-3">Thus <span class="process-math">\(\vat = 0\unittangent(t) + 3\unitnormal(t) = 3\unitnormal(t)\text{,}\)</span> which is clearly the case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_tannorm5-3-4">What is the practical interpretation of these numbers? <span class="process-math">\(a_\text{T} =0\)</span> means the object is moving at a constant speed, and hence all acceleration comes in the form of direction change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 250.1"><a tabindex="-1" href="#ex_tannorm5-3" title="Copy heading and permalink for Solution 250.1" aria-label="Copy heading and permalink for Solution 250.1">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_tannorm5-4">
+<h3 class="heading"><span class="title">Video solution</span></h3>
+<div class="video-box" style="width: 98%;padding-top: 55.125%; margin-left: 1%; margin-right: 1%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/qA776vEHYM0?&amp;modestbranding=1&amp;rel=0" id="vid-vvf-tannorm-accel-eg1"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 250.2: Video solution"><a tabindex="-1" href="#ex_tannorm5-4" title="Copy heading and permalink for Solution 250.2: Video solution" aria-label="Copy heading and permalink for Solution 250.2: Video solution">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 250: Computing a_T and a_N"><a tabindex="-1" href="#ex_tannorm5" title="Copy heading and permalink for Example 250: Computing a_T and a_N" aria-label="Copy heading and permalink for Example 250: Computing a_T and a_N">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_tannorm6"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">251</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing <span class="process-math">\(a_T\)</span> and <span class="process-math">\(a_N\)</span>.</span>
+</h2>
+<div class="para" id="ex_tannorm6-2-1">Let <span class="process-math">\(\vrt=\la t^2-t,t^2+t\ra\)</span> as in <a href="sec_tan_norm-2.html#ex_tannorm2" class="xref" data-knowl="./knowl/xref/ex_tannorm2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 238: Computing the unit tangent vector">Examples 238</a> and <a href="sec_tan_norm-3.html#ex_tannorm4" class="xref" data-knowl="./knowl/xref/ex_tannorm4.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 245: Computing the unit normal vector">245</a>. Find <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_tannorm6-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_tannorm6-3-1">
+<div class="para">The previous examples give <span class="process-math">\(\vat = \la 2,2\ra\)</span> and</div>
+<div class="displaymath process-math" id="ex_tannorm6-3-1-2">
+\begin{equation*}
+\unittangent(t) = \la \frac{2t-1}{\sqrt{8t^2+2}},\frac{2t+1}{\sqrt{8t^2+2}}\ra  \text{ and }  \unitnormal(t) = \la \frac{2t+1}{\sqrt{8t^2+2}},-\frac{2t-1}{\sqrt{8t^2+2}}\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_tannorm6-3-2">
+<div class="para">While we can compute <span class="process-math">\(a_\text{N}\)</span> using <span class="process-math">\(\unitnormal(t)\text{,}\)</span> we instead demonstrate using another formula from <a href="sec_tan_norm-4.html#thm_acc_plane" class="xref" data-knowl="./knowl/xref/thm_acc_plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 248: Acceleration in the Plane Defined by \unittangent and \unitnormal">Theorem 248</a>.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_acc_plane.html" id="ex_tannorm6-3-2-4">
+\begin{align*}
+a_\text{T}  \amp = \vat\cdot\unittangent(t) = \frac{4t-2}{\sqrt{8t^2+2}}+\frac{4t+2}{\sqrt{8t^2+2}} = \frac{8t}{\sqrt{8t^2+2}}.\\
+a_\text{N}  \amp = \sqrt{\norm{\vat}^2-a_\text{T} ^2} = \sqrt{8-\left(\frac{8t}{\sqrt{8t^2+2}}\right)^2}=\frac{4}{\sqrt{8t^2+2}}\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm6-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_tannorm6-3-3">When <span class="process-math">\(t=2\text{,}\)</span> <span class="process-math">\(\ds a_\text{T} = \frac{16}{\sqrt{34}}\approx 2.74\)</span> and <span class="process-math">\(\ds a_\text{N} = \frac{4}{\sqrt{34}} \approx 0.69\text{.}\)</span> We interpret this to mean that at <span class="process-math">\(t=2\text{,}\)</span> the particle is accelerating mostly by increasing speed, not by changing direction. As the path near <span class="process-math">\(t=2\)</span> is relatively straight, this should make intuitive sense. <a href="sec_tan_norm-4.html#fig_tannorm6" class="xref" data-knowl="./knowl/xref/fig_tannorm6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 252">Figure 252</a> gives a graph of the path for reference.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_tannorm6"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_tannorm6.svg" role="img" class="contained" alt="A rotated parabola, with two points marked, corresponding to parameter values t=0 and t=2."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_tannorm6-2-description">
+<div class="para" id="fig_tannorm6-2-2-1">The curve is again a rotated parabola that is symmetric about <span class="process-math">\(y=x\text{.}\)</span> There are two marked points: the origin, which is labeled with the parameter value <span class="process-math">\(t=0\text{,}\)</span> and the point <span class="process-math">\((2,6)\text{,}\)</span> which is labeled with the parameter value <span class="process-math">\(t=2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_tannorm6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">252<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing <span class="process-math">\(\vec r(t)\)</span> in <a href="sec_tan_norm-4.html#ex_tannorm6" class="xref" data-knowl="./knowl/xref/ex_tannorm6.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 251: Computing a_T and a_N">Example 251</a><div class="autopermalink" aria-hidden="true" data-description="Figure 252"><a tabindex="-1" href="#fig_tannorm6" title="Copy heading and permalink for Figure 252" aria-label="Copy heading and permalink for Figure 252">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_tannorm6-3-5">Contrast this with <span class="process-math">\(t=0\text{,}\)</span> where <span class="process-math">\(a_\text{T} = 0\)</span> and <span class="process-math">\(a_\text{N} = 4/\sqrt{2}\approx 2.82\text{.}\)</span> Here the particle’s speed is not changing and all acceleration is in the form of direction change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm6-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 251.1"><a tabindex="-1" href="#ex_tannorm6-3" title="Copy heading and permalink for Solution 251.1" aria-label="Copy heading and permalink for Solution 251.1">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_tannorm6-4">
+<h3 class="heading"><span class="title">Video solution</span></h3>
+<div class="video-box" style="width: 98%;padding-top: 55.125%; margin-left: 1%; margin-right: 1%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/8LTqjQPvh-A?&amp;modestbranding=1&amp;rel=0" id="vid-vvf-tannorm-accel-eg2"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 251.2: Video solution"><a tabindex="-1" href="#ex_tannorm6-4" title="Copy heading and permalink for Solution 251.2: Video solution" aria-label="Copy heading and permalink for Solution 251.2: Video solution">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 251: Computing a_T and a_N"><a tabindex="-1" href="#ex_tannorm6" title="Copy heading and permalink for Example 251: Computing a_T and a_N" aria-label="Copy heading and permalink for Example 251: Computing a_T and a_N">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_tannorm7"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">253</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Analyzing projectile motion.</span>
+</h2>
+<div class="para" id="ex_tannorm7-2-1">A ball is thrown from a height of <span class="quantity">240 ft</span> with an initial speed of <span class="quantity">64 <sup>ft</sup>⁄<sub>s</sub></span> and an angle of elevation of <span class="process-math">\(30^\circ\text{.}\)</span> Find the position function <span class="process-math">\(\vrt\)</span> of the ball and analyze <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span> <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_tannorm7-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_tannorm7-3-1">
+<div class="para">Using <a href="subsec_vvf_projectile.html#idea_projectile" class="xref" data-knowl="./knowl/xref/idea_projectile.html" data-reveal-label="Reveal" data-close-label="Close" title="Key Idea 226: Projectile Motion">Key Idea 226</a> of <a href="sec_vvf_motion.html" class="internal" title="Section 2.3: The Calculus of Motion">Section 2.3</a> we form the position function of the ball:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/idea_projectile.html ./knowl/xref/sec_vvf_motion.html ./knowl/xref/fig_tannorm7b.html" id="ex_tannorm7-3-1-3">
+\begin{equation*}
+\vrt = \la \big(64\cos(30^\circ) \big)t, -16t^2+\big(64\sin(30^\circ) \big)t+240\ra\text{,}
+\end{equation*}
+</div>
+<div class="para">which we plot in <a href="sec_tan_norm-4.html#fig_tannorm7b" class="xref" data-knowl="./knowl/xref/fig_tannorm7b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 254">Figure 254</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_tannorm7b"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_tannorm7b.svg" role="img" class="contained" alt="An inverted parabola with vertex in the first quadrant. Points corresponding to several parameter values are marked."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_tannorm7b-2-description">
+<div class="para" id="fig_tannorm7b-2-2-1">The path of a ball is shown; the ball travels in a parabolic arc, beginning, when <span class="process-math">\(t=0\)</span> at the point <span class="process-math">\((0,240)\text{.}\)</span> It reaches its vertex when <span class="process-math">\(t=1\text{,}\)</span> at the point <span class="process-math">\((32\sqrt{3},256)\text{,}\)</span> and then travels down and to the right, meeting the <span class="process-math">\(x\)</span> axis at the point <span class="process-math">\((160\sqrt{3},0)\text{,}\)</span> when <span class="process-math">\(t=5\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_tannorm7b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">254<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Plotting the position of a thrown ball, with 1s increments shown<div class="autopermalink" aria-hidden="true" data-description="Figure 254"><a tabindex="-1" href="#fig_tannorm7b" title="Copy heading and permalink for Figure 254" aria-label="Copy heading and permalink for Figure 254">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="ex_tannorm7-3-3">
+<div class="para">From this we find <span class="process-math">\(\vvt = \la 64\cos(30^\circ) , -32t+64\sin(30^\circ) \ra\)</span> and <span class="process-math">\(\vat = \la 0,-32\ra\text{.}\)</span> Computing <span class="process-math">\(\unittangent(t)\)</span> is not difficult, and with some simplification we find</div>
+<div class="displaymath process-math" id="ex_tannorm7-3-3-4">
+\begin{equation*}
+\unittangent(t) = \la \frac{\sqrt{3}}{\sqrt{t^2-2t+4}}, \frac{1-t}{\sqrt{t^2-2t+4}}\ra\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_tannorm7-3-4">
+<div class="para">With <span class="process-math">\(\vat\)</span> as simple as it is, finding <span class="process-math">\(a_\text{T}\)</span> is also simple:</div>
+<div class="displaymath process-math" id="ex_tannorm7-3-4-3">
+\begin{equation*}
+a_\text{T}  = \vat\cdot \unittangent(t) = \frac{32t-32}{\sqrt{t^2-2t+4}}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_tannorm7-3-5">
+<div class="para">We choose to not find <span class="process-math">\(\unitnormal(t)\)</span> and find <span class="process-math">\(a_\text{N}\)</span> through the formula <span class="process-math">\(a_\text{N}  = \sqrt{\norm{\vat}^2-a_\text{T}^2\,}\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_tannorm7-3-5-4">
+\begin{equation*}
+a_\text{N}  = \sqrt{32^2-\left(\frac{32t-32}{\sqrt{t^2-2t+4}}\right)^2} = \frac{32\sqrt{3}}{\sqrt{t^2-2t+4}}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_tannorm7-3-6">
+<a href="sec_tan_norm-4.html#fig_tannorm7a" class="xref" data-knowl="./knowl/xref/fig_tannorm7a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 255">Figure 255</a> gives a table of values of <span class="process-math">\(a_\text{T}\)</span> and <span class="process-math">\(a_\text{N}\text{.}\)</span> When <span class="process-math">\(t=0\text{,}\)</span> we see the ball’s speed is decreasing; when <span class="process-math">\(t=1\)</span> the speed of the ball is unchanged. This corresponds to the fact that at <span class="process-math">\(t=1\)</span> the ball reaches its highest point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_tannorm7-3-7">After <span class="process-math">\(t=1\)</span> we see that <span class="process-math">\(a_\text{N}\)</span> is decreasing in value. This is because as the ball falls, its path becomes straighter and most of the acceleration is in the form of speeding up the ball, and not in changing its direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_tannorm7-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_tannorm7a"><div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(t\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a_\text{T}\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(a_\text{N}\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(0\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(-16\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(27.7\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(0\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(32\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(16\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(27.7\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(24.2\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(20.9\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(27.7\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(16\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(29.4\)</span></td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(12.7\)</span></td>
+</tr>
+</table></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">255<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A table of values of <span class="process-math">\(a_T\)</span> and <span class="process-math">\(a_N\)</span> in <a href="sec_tan_norm-4.html#ex_tannorm7" class="xref" data-knowl="./knowl/xref/ex_tannorm7.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 253: Analyzing projectile motion">Example 253</a><div class="autopermalink" aria-hidden="true" data-description="Figure 255"><a tabindex="-1" href="#fig_tannorm7a" title="Copy heading and permalink for Figure 255" aria-label="Copy heading and permalink for Figure 255">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Solution 253.1"><a tabindex="-1" href="#ex_tannorm7-3" title="Copy heading and permalink for Solution 253.1" aria-label="Copy heading and permalink for Solution 253.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 253: Analyzing projectile motion"><a tabindex="-1" href="#ex_tannorm7" title="Copy heading and permalink for Example 253: Analyzing projectile motion" aria-label="Copy heading and permalink for Example 253: Analyzing projectile motion">🔗</a></div>
+</article>
+<div class="para" id="sec_tan_norm-4-16">Our understanding of the unit tangent and normal vectors is aiding our understanding of motion. The work in <a href="sec_tan_norm-4.html#ex_tannorm7" class="xref" data-knowl="./knowl/xref/ex_tannorm7.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 253: Analyzing projectile motion">Example 253</a> gave quantitative analysis of what we intuitively knew.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-17">The next section provides two more important steps towards this analysis. We currently describe position only in terms of time. In everyday life, though, we often describe position in terms of distance (“The gas station is about 2 miles ahead, on the left.”). The <em class="emphasis">arc length parameter</em> allows us to reference position in terms of distance traveled.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_tan_norm-4-18">We also intuitively know that some paths are straighter than others — and some are curvier than others, but we lack a measurement of “curviness.” The arc length parameter provides a way for us to compute <em class="emphasis">curvature</em>, a quantitative measurement of how curvy a curve is.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_tan_norm-4-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Application to Acceleration"><a tabindex="-1" href="#sec_tan_norm-4" title="Copy heading and permalink for Subsection: Application to Acceleration" aria-label="Copy heading and permalink for Subsection: Application to Acceleration">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec_tan_norm-3.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_tan_norm-5.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

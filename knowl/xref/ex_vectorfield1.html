@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">669</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Computing divergence and curl of planar vector fields.</span>
+</h2>
+<div class="para logical">
+<div class="para">For each of the planar vector fields given below, view its graph and try to visually determine if its divergence and curl are 0. Then compute the divergence and curl.</div>
+<ol class="decimal" id="ex_vectorfield1-2-1-1">
+<li>
+<div class="para">
+<span class="process-math">\(\vec F = \langle y,0\rangle\)</span> (see <a href="sec_vector_fields-4.html#fig_vectorfield1a_a" class="xref" data-knowl="./knowl/xref/fig_vectorfield1a_a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 670(a)">Figure 670(a)</a>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\vec F = \langle -y,x\rangle\)</span> (see <a href="sec_vector_fields-4.html#fig_vectorfield1a_b" class="xref" data-knowl="./knowl/xref/fig_vectorfield1a_b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 670(b)">Figure 670(b)</a>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\vec F = \langle x,y\rangle\)</span> (see <a href="sec_vector_fields-4.html#fig_vectorfield1b_a" class="xref" data-knowl="./knowl/xref/fig_vectorfield1b_a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 671(a)">Figure 671(a)</a>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li>
+<div class="para">
+<span class="process-math">\(\vec F = \langle \cos(y), \sin(x)\rangle\)</span> (see <a href="sec_vector_fields-4.html#fig_vectorfield1b_b" class="xref" data-knowl="./knowl/xref/fig_vectorfield1b_b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 671(b)">Figure 671(b)</a>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex_vectorfield1-2-1-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para"><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#solution-vectorfield-break" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div></div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<ol class="decimal" id="ex_vectorfield1-3-1-1">
+<li>
+<div class="para logical">
+<div class="para">The arrow sizes are constant along any horizontal line, so if one were to draw a small box anywhere on the graph, it would seem that the same amount of fluid would enter the box as exit. Therefore it seems the divergence is zero; it is, as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\divv\vec F = \nabla \cdot \vec F = M_x + N_y = \frac{\partial}{\partial x}(y) + \frac{\partial}{\partial y}(0) = 0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.076095449798%"><iframe src="generated/asymptote/img_vectorfield1a_a.html" class="asymptote" title="A vector field of horizontal arrows: to the right above the x axis, and to the left below."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_vectorfield1a_a.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_vectorfield1a_a-2-description">
+<div class="para logical" id="fig_vectorfield1a_a-2-2-1">
+<div class="para">A two-dimensional vector field is plotted against <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes. Several things are notable in this image:</div>
+<ul class="disc" id="fig_vectorfield1a_a-2-2-1-3">
+<li id="fig_vectorfield1a_a-2-2-1-3-1">
+<div class="para" id="fig_vectorfield1a_a-2-2-1-3-1-1">All of the vectors in the vector field are horizontal<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="fig_vectorfield1a_a-2-2-1-3-2">
+<div class="para" id="fig_vectorfield1a_a-2-2-1-3-2-1">Vectors above the <span class="process-math">\(x\)</span> axis point to the right, and vectors below the <span class="process-math">\(x\)</span> axis point to the left.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="fig_vectorfield1a_a-2-2-1-3-3">
+<div class="para" id="fig_vectorfield1a_a-2-2-1-3-3-1">Near the <span class="process-math">\(x\)</span> axis, the magnitude of the vectors is very small, and the vector field vanishes completely along the <span class="process-math">\(x\)</span> axis. The vectors get larger as they get further from the <span class="process-math">\(x\)</span> axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_a-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 670(a)"><a tabindex="-1" href="#fig_vectorfield1a_a" title="Copy heading and permalink for Figure 670(a)" aria-label="Copy heading and permalink for Figure 670(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.076095449798%"><iframe src="generated/asymptote/img_vectorfield1a_b.html" class="asymptote" title="A rotational vector field. The vectors appear to describe counter-clockwise circular motion."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_vectorfield1a_b.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_vectorfield1a_b-2-description">
+<div class="para" id="fig_vectorfield1a_b-2-2-1">A two-dimensional vector field is plotted against <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes. The vectors in this vector field appear to describe circular motion. Each vector could be tangent to a circle centered at the origin, although no circles are depicted in the image. The directions of the vectors correspond to counter-clockwise motion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_vectorfield1a_b-2-2-2">The magnitudes of the vectors depend on their distance from the origin. Vectors near the centre of the image are small, while those near the edges are larger.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1a_b-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 670(b)"><a tabindex="-1" href="#fig_vectorfield1a_b" title="Copy heading and permalink for Figure 670(b)" aria-label="Copy heading and permalink for Figure 670(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">670<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The vector fields in parts 1 and 2 in <a href="sec_vector_fields-4.html#ex_vectorfield1" class="xref" data-knowl="./knowl/xref/ex_vectorfield1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 669: Computing divergence and curl of planar vector fields">Example 669</a><div class="autopermalink" aria-hidden="true" data-description="Figure 670"><a tabindex="-1" href="#fig_vectorfield1a" title="Copy heading and permalink for Figure 670" aria-label="Copy heading and permalink for Figure 670">🔗</a></div></figcaption>
+</figure>
+<div class="para logical">
+<div class="para">At any point on the <span class="process-math">\(x\)</span>-axis, arrows above it move to the right and arrows below it move to the left, indicating that a cork placed on the axis would spin clockwise. A cork placed anywhere above the <span class="process-math">\(x\)</span>-axis would have water above it moving to the right faster than the water below it, also creating a clockwise spin. A clockwise spin also appears to be created at points below the <span class="process-math">\(x\)</span>-axis. Thus it seems the curl should be negative (and not zero). Indeed, it is:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\curl \vec F = \nabla\times\vec F = N_x-M_y = \frac{\partial}{\partial x}(0) - \frac{\partial}{\partial y}(y) = -1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">It appears that all vectors that lie on a circle of radius <span class="process-math">\(r\text{,}\)</span> centered at the  origin, have the same length (and indeed this is true). That implies that the divergence should be zero: draw any box on the graph, and any fluid coming in will lie along a circle that takes the same amount of fluid out. Indeed, the divergence is zero, as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\divv\vec F = \nabla \cdot \vec F = M_x + N_y = \frac{\partial}{\partial x}(-y) + \frac{\partial}{\partial y}(x) = 0\text{.}
+\end{equation*}
+</div>
+<div class="para">Clearly this field moves objects in a circle, but would it induce a cork to spin? It appears that yes, it would: place a cork anywhere in the flow, and the point of the cork closest to the origin would feel less flow than the point on the cork farthest from the origin, which would induce a counterclockwise flow. Indeed, the curl is positive:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\curl \vec F = \nabla\times\vec F = N_x-M_y = \frac{\partial}{\partial x}(x) - \frac{\partial}{\partial y}(-y) = 1-(-1) = 2\text{.}
+\end{equation*}
+</div>
+<div class="para">Since the curl is constant, we conclude the induced spin is the same no matter where one is in this field.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">At the origin, there are many arrows pointing out but no arrows pointing in. We conclude that at the origin, the divergence must be positive (and not zero). If one were to draw a box anywhere in the field, the edges farther from the origin would have larger arrows passing through them than the edges close to the origin, indicating that more is going from a point than going in. This indicates a positive (and not zero) divergence. This is correct:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\divv\vec F = \nabla \cdot \vec F = M_x + N_y = \frac{\partial}{\partial x}(x) + \frac{\partial}{\partial y}(y) = 1+1=2\text{.}
+\end{equation*}
+</div>
+<div class="para">One may find this curl to be harder to determine visually than previous examples. One might note that any arrow that induces a clockwise spin on a cork will have an equally sized arrow inducing a counterclockwise spin on the other side, indicating no spin and no curl. This is correct, as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\curl \vec F = \nabla\times\vec F = N_x-M_y = \frac{\partial}{\partial x}(y) - \frac{\partial}{\partial y}(x) = 0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.076095449798%"><iframe src="generated/asymptote/img_vectorfield1b_a.html" class="asymptote" title="A radial vector field. Each vector points away from the origin, and vectors further from the origin are larger."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_vectorfield1b_a.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_vectorfield1b_a-2-description">
+<div class="para" id="fig_vectorfield1b_a-2-2-1">A two-dimensional vector field is plotted against <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes. The vectors in this vector field could be tangent to lines through the origin: each one points directly away from the origin, in the same direction as the line from the origin to the point where the vector is plotted.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1b_a-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_vectorfield1b_a-2-2-2">The magnitude of each vector depends on its distance from the origin. Those close to the origin are small, while those further out are larger.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1b_a-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 671(a)"><a tabindex="-1" href="#fig_vectorfield1b_a" title="Copy heading and permalink for Figure 671(a)" aria-label="Copy heading and permalink for Figure 671(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like"><div class="image-box">
+<div class="asymptote-box" style="padding-top: 100.076095449798%"><iframe src="generated/asymptote/img_vectorfield1b_b.html" class="asymptote" title="A vector field that appears to describe swirling motion, with several vortices."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_vectorfield1b_b.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_vectorfield1b_b-2-description">
+<div class="para" id="fig_vectorfield1b_b-2-2-1">A two-dimensional vector field is plotted against <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes. This vector field is quite chaotic, as one might expect given the oscillatory nature of the sine and cosine functions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1b_b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_vectorfield1b_b-2-2-2">There appear to be several “vortices”, where the vectors circulate around certain points. Between each vortex is an area where the vectors could be tangent to a hyperbola, like contour lines from a hyperbolic paraboloid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_vectorfield1b_b-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 671(b)"><a tabindex="-1" href="#fig_vectorfield1b_b" title="Copy heading and permalink for Figure 671(b)" aria-label="Copy heading and permalink for Figure 671(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">671<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The vector fields in parts 3 and 4 in <a href="sec_vector_fields-4.html#ex_vectorfield1" class="xref" data-knowl="./knowl/xref/ex_vectorfield1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 669: Computing divergence and curl of planar vector fields">Example 669</a><div class="autopermalink" aria-hidden="true" data-description="Figure 671"><a tabindex="-1" href="#fig_vectorfield1b" title="Copy heading and permalink for Figure 671" aria-label="Copy heading and permalink for Figure 671">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">One might find this divergence hard to determine visually as large arrows appear in close proximity to small arrows, each pointing in different directions. Instead of trying to rationalize a guess, we compute the divergence:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\divv\vec F = \nabla \cdot \vec F = M_x + N_y = \frac{\partial}{\partial x}(\cos(y)) + \frac{\partial}{\partial y}(\sin(x)) = 0\text{.}
+\end{equation*}
+</div>
+<div class="para">Perhaps surprisingly, the divergence is 0. With all the loops of different directions in the field, one is apt to reason the curl is variable. Indeed, it is:</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\curl \vec F = \nabla\times\vec F = N_x-M_y = \frac{\partial}{\partial x}(\sin(x)) - \frac{\partial}{\partial y}(\cos(y)) = \cos(x) + \sin(y)\text{.}
+\end{equation*}
+</div>
+<div class="para">Depending on the values of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> the curl may be positive, negative, or zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#ex_vectorfield1-3-1-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_vectorfield1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 669.1"><a tabindex="-1" href="#ex_vectorfield1-3" title="Copy heading and permalink for Solution 669.1" aria-label="Copy heading and permalink for Solution 669.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 669: Computing divergence and curl of planar vector fields"><a tabindex="-1" href="#ex_vectorfield1" title="Copy heading and permalink for Example 669: Computing divergence and curl of planar vector fields" aria-label="Copy heading and permalink for Example 669: Computing divergence and curl of planar vector fields">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_vector_fields-4.html#ex_vectorfield1">In Context</a></span>
+</body>
+</html>

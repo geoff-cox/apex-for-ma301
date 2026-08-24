@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-vector-magnitude-4" assembly-id="ex-vector-magnitude-4">
+  <static seed="16">
+    <statement><p><m>\vec u=\la 2,-3,6\ra\text{,}</m> <m>\vec v = \la 10,-15,30\ra\text{.}</m></p>
+<p><fillin characters="5" name="AnSwEr0001"/></p>
+<p><fillin characters="5" name="AnSwEr0002"/></p>
+<p><fillin characters="5" name="AnSwEr0003"/></p>
+<p><fillin characters="5" name="AnSwEr0004"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>7</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>35</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>42</m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>28</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_2-An_Introduction_to_Vectors/1_2-Exercises/1_2_20.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(1.2.20)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextForm.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstantFunctions=>0);
+$normu=Formula("7");
+$normv=Formula("35");
+$normupv=Formula("42");
+$normumv=Formula("28");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u}\text{,}`] [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec v}\text{,}`] [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u+\vec v}`] and [`\newcommand{\norm}[1]{\left\lVert#1\right\rVert}\norm{\vec u-\vec v}\text{.}`]
+
+[`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec u=\la 2,-3,6\ra\text{,}`] [`\newcommand{\la}{\left\langle}\newcommand{\ra}{\right\rangle}\vec v = \la 10,-15,30\ra\text{.}`]
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec u}\text{.}`]')@]**
+
+[_]{$normu}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec v}\text{.}`]')@]**
+
+[_]{$normv}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec{u} +\vec{v}}\text{.}`]')@]**
+
+[_]{$normupv}{5}
+
+[@KeyboardInstructions('Enter the value of [`\norm{\vec{u}-\vec{v}}\text{.}`]')@]**
+
+[_]{$normumv}{5}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

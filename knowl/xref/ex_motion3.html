@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">221</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Analyzing the motion of a whirling ball on a string.</span>
+</h2>
+<div class="para">A young boy whirls a ball, attached to a string, above his head in a counter-clockwise circle. The ball follows a circular path and makes 2 revolutions per second. The string has length <span class="quantity">2 ft</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical">
+<ol class="decimal" id="ex_motion3-2-2-1">
+<li>
+<div class="para">Find the position function <span class="process-math">\(\vec r(t)\)</span> that describes this situation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_motion3-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para">Find the acceleration of the ball and give a physical interpretation of it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_motion3-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">A tree stands <span class="quantity">10 ft</span> in front of the boy. At what <span class="process-math">\(t\)</span>-values should the boy release the string so that the ball hits the tree?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex_motion3-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical">
+<ol class="decimal" id="ex_motion3-3-1-1">
+<li>
+<div class="para logical">
+<div class="para">The ball whirls in a  circle. Since the string is 2ft long, the radius of the circle is 2. The position function <span class="process-math">\(\vrt = \la 2\cos(t) , 2\sin(t) \ra\)</span> describes a circle with radius 2, centered at the origin, but makes a full revolution every <span class="process-math">\(2\pi\)</span> seconds, not two revolutions per second. We modify the period of the trigonometric functions to be 1/2 by multiplying <span class="process-math">\(t\)</span> by <span class="process-math">\(4\pi\text{.}\)</span> The final position function is thus</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vrt = \la 2\cos(4\pi t), 2\sin(4\pi t)\ra\text{.}
+\end{equation*}
+</div>
+<div class="para">(Plot this for <span class="process-math">\(0\leq t\leq 1/2\)</span> to verify that one revolution is made in 1/2 a second.)</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_motion3-3-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li>
+<div class="para logical">
+<div class="para">To find <span class="process-math">\(\vat\text{,}\)</span> we take the derivative of <span class="process-math">\(\vrt\)</span> twice.</div>
+<div class="displaymath process-math">
+\begin{align*}
+\vvt = \vrp(t) \amp = \la -8\pi \sin(4\pi t), 8\pi \cos(4\pi t)\ra\\
+\vat =\vrp'(t) \amp = \la -32\pi^2 \cos(4\pi t), -32\pi^2 \sin(4\pi t) \ra\\
+\amp = -32\pi^2\la \cos(4\pi t), \sin(4\pi t)\ra\text{.}
+\end{align*}
+</div>
+<div class="para">Note how <span class="process-math">\(\vat\)</span> is parallel to <span class="process-math">\(\vrt\text{,}\)</span> but has a different magnitude and points in the opposite direction. Why is this?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Recall the classic physics equation, “Force <span class="process-math">\(=\)</span> mass <span class="times-sign">×</span> acceleration.” A force acting on a mass induces acceleration (i.e., the mass moves); a mass that is accelerating is being acted upon by a force. Thus force and acceleration are closely related. A moving ball “wants” to travel in a straight line. Why does the ball in our example move in a circle? It is attached to the boy’s hand by a string. The string applies a force to the ball, affecting its motion: the string <em class="emphasis">accelerates</em> the ball. This is not acceleration in the sense of “it travels faster;” rather, this acceleration is changing the velocity of the ball. In what direction is this force/acceleration being applied? In the direction of the string, towards the boy’s hand.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The magnitude of the acceleration is related to the speed at which the ball is traveling. A ball whirling quickly is rapidly changing direction/velocity. When velocity is changing rapidly, the acceleration must be “large.”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_motion3-3-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li>
+<div class="para">When the boy releases the string, the string no longer applies a force to the ball, meaning acceleration is <span class="process-math">\(\vec 0\)</span> and the ball can now move in a straight line in the direction of <span class="process-math">\(\vec v(t)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Let <span class="process-math">\(t=t_0\)</span> be the time when the boy lets go of the string. The ball will be at <span class="process-math">\(\vec r(t_0)\text{,}\)</span> traveling in the direction of <span class="process-math">\(\vec v(t_0)\text{.}\)</span> We want to find <span class="process-math">\(t_0\)</span> so that this line contains the point <span class="process-math">\((0,10)\)</span> (since the tree is <span class="quantity">10 ft</span> directly in front of the boy).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_motion3.svg" role="img" class="contained" alt="A diagram showing a coniferous tree, a circle, and a tangent line from the circle to the tree."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_motion3-2-description">
+<div class="para" id="fig_motion3-2-2-1">A large tree is at the top of the image; it appears to be pine or spruce. Below the tree, a circle is shown, with a diameter of <span class="process-math">\(2\)</span> feet labeled. A line is drawn, tangent to the circle, from the circle to a point on the trunk of the tree. The line is labeled with the vector <span class="process-math">\(\la 0, 10\ra - \vrp(t_0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_motion3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">222<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Modeling the flight of a ball in <a href="sec_vvf_motion-2.html#ex_motion3" class="xref" data-knowl="./knowl/xref/ex_motion3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 221: Analyzing the motion of a whirling ball on a string">Example 221</a><div class="autopermalink" aria-hidden="true" data-description="Figure 222"><a tabindex="-1" href="#fig_motion3" title="Copy heading and permalink for Figure 222" aria-label="Copy heading and permalink for Figure 222">🔗</a></div></figcaption>
+</figure>
+<div class="para logical">
+<div class="para">There are many ways to find this time value. We choose one that is relatively simple computationally. As shown in <a href="sec_vvf_motion-2.html#fig_motion3" class="xref" data-knowl="./knowl/xref/fig_motion3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 222">Figure 222</a>, the vector from the release point to the tree is <span class="process-math">\(\la 0,10\ra - \vec r(t_0)\text{.}\)</span> This line segment is tangent to the circle, which means it is also perpendicular to <span class="process-math">\(\vec r(t_0)\)</span> itself, so their dot product is 0.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_motion3.html">
+\begin{align*}
+\amp \vec r(t_0) \cdot \big(\la 0,10\ra - \vec r(t_0)\big) =0\\
+\amp \la 2\cos(4\pi t_0), 2\sin(4\pi t_0)\ra \cdot \la -2\cos(4\pi t_0),10-2\sin(4\pi t_0)\ra =0\\
+\amp -4\cos^2(4\pi t_0) + 20\sin(4\pi t_0)-4\sin^2(4\pi t_0) = 0\\
+\amp 20\sin(4\pi t_0) - 4 =0\\
+\amp \sin(4\pi t_0) =1/5\\
+\amp 4\pi t_0 = \sin^{-1}(1/5)\\
+\amp 4\pi t_0 \approx 0.2 + 2\pi n,
+\end{align*}
+</div>
+<div class="para intertext">where <span class="process-math">\(n\)</span> is an integer. Solving for <span class="process-math">\(t_0\)</span> we have:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig_motion3.html">
+\begin{align*}
+\amp t_0 \approx 0.016 + n/2
+\end{align*}
+</div>
+<div class="para">This is a wonderful formula. Every 1/2 second after <span class="process-math">\(t=0.016\,\text{s}\)</span> the boy can release the string (since the ball makes 2 revolutions per second, he has two chances each second to release the ball).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1-1-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#ex_motion3-3-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_motion3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 221.1"><a tabindex="-1" href="#ex_motion3-3" title="Copy heading and permalink for Solution 221.1" aria-label="Copy heading and permalink for Solution 221.1">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading"><span class="title">Video solution</span></h3>
+<div class="video-box" style="width: 98%;padding-top: 55.125%; margin-left: 1%; margin-right: 1%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/qrNYh5hmyLE?&amp;modestbranding=1&amp;rel=0" id="vid-vvf-motion-example-ball"></iframe></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 221.2: Video solution"><a tabindex="-1" href="#ex_motion3-4" title="Copy heading and permalink for Solution 221.2: Video solution" aria-label="Copy heading and permalink for Solution 221.2: Video solution">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 221: Analyzing the motion of a whirling ball on a string"><a tabindex="-1" href="#ex_motion3" title="Copy heading and permalink for Example 221: Analyzing the motion of a whirling ball on a string" aria-label="Copy heading and permalink for Example 221: Analyzing the motion of a whirling ball on a string">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_vvf_motion-2.html#ex_motion3">In Context</a></span>
+</body>
+</html>

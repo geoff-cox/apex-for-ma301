@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">146</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the equation of a plane.</span>
+</h2>
+<div class="para logical">
+<div class="para">Verify that lines <span class="process-math">\(\ell_1\)</span> and <span class="process-math">\(\ell_2\text{,}\)</span> whose parametric equations are given below, intersect, then give the equation of the plane that contains these two lines in general form.</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\ell_1: \begin{matrix} x\amp =\amp -5+2s \\ y\amp =\amp 1+s \\ z\amp =\amp -4+2s \end{matrix}  \qquad\qquad \ell_2: \begin{matrix} x \amp =\amp  2+3t\\ y\amp =\amp 1-2t \\ z\amp =\amp 1+t \end{matrix}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">The lines clearly are not parallel. If they do not intersect, they are skew, meaning there is not a plane that contains them both. If they do intersect, there is such a plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">To find their point of intersection, we set the <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\)</span> and <span class="process-math">\(z\)</span> equations equal to each other and solve for <span class="process-math">\(s\)</span> and <span class="process-math">\(t\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\begin{matrix} -5+2s \amp =\amp 2+3t \\ 1+s \amp =\amp  1-2t \\ -4+2s \amp =\amp  1+t \end{matrix}   \Rightarrow   s=2, t=-1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">When <span class="process-math">\(s=2\)</span> and <span class="process-math">\(t=-1\text{,}\)</span> the lines intersect at the point <span class="process-math">\(P= (-1,3,0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">Let <span class="process-math">\(\vec d_1 = \la 2,1,2\ra\)</span> and <span class="process-math">\(\vec d_2=\la 3,-2,1\ra\)</span> be the directions of lines <span class="process-math">\(\ell_1\)</span> and <span class="process-math">\(\ell_2\text{,}\)</span> respectively. A normal vector to the plane containing these the two lines will also be orthogonal to <span class="process-math">\(\vec d_1\)</span> and <span class="process-math">\(\vec d_2\text{.}\)</span> Thus we find a normal vector <span class="process-math">\(\vec n\)</span> by computing <span class="process-math">\(\vec n = \vec d_1 \times \vec d_2= \la 5,4-7\ra\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We can pick any point in the plane with which to write our equation; each line gives us infinite choices of points. We choose <span class="process-math">\(P\text{,}\)</span> the point of intersection. We follow <a href="sec_planes-2.html#def_planes" class="xref" data-knowl="./knowl/xref/def_planes.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 143: Equations of a Plane in Standard and General Forms">Definition 143</a> to write the plane’s equation in general form:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_planes.html">
+\begin{align*}
+5(x+1) +4(y-3) -7z \amp = 0\\
+5x + 5 + 4y-12 -7z \amp = 0\\
+5x+4y-7z \amp = 7\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The plane’s equation in general form is <span class="process-math">\(5x+4y-7z=7\text{;}\)</span> it is sketched in <a href="sec_planes-2.html#fig_planes2" class="xref" data-knowl="./knowl/xref/fig_planes2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 147">Figure 147</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_planes2-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 87.8571428571429%"><iframe src="generated/asymptote/img_planes2.html" class="asymptote" title="In three dimensions, two lines are plotted, intersecting at a point P, along with the plane containing both lines."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_planes2.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_planes2-2-description">
+<div class="para" id="fig_planes2-2-2-1">Three-dimensional coordinate axes are shown, with the points <span class="process-math">\((5,0,0)\text{,}\)</span> <span class="process-math">\((0,5,0)\text{,}\)</span> and <span class="process-math">\((0,0,-5)\)</span> indicated for scale. A point <span class="process-math">\(P\)</span> is plotted in space. Two lines <span class="process-math">\(\ell_1\)</span> and <span class="process-math">\(\ell_2\)</span> are shown intersecting at this point. The plane containing both lines is also plotted, along with a normal vector, located with its tail at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_planes2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">147<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Sketching the plane in <a href="sec_planes-2.html#ex_planes2" class="xref" data-knowl="./knowl/xref/ex_planes2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 146: Finding the equation of a plane">Example 146</a><div class="autopermalink" aria-hidden="true" data-description="Figure 147"><a tabindex="-1" href="#fig_planes2" title="Copy heading and permalink for Figure 147" aria-label="Copy heading and permalink for Figure 147">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Solution 146.1"><a tabindex="-1" href="#ex_planes2-3" title="Copy heading and permalink for Solution 146.1" aria-label="Copy heading and permalink for Solution 146.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 146: Finding the equation of a plane"><a tabindex="-1" href="#ex_planes2" title="Copy heading and permalink for Example 146: Finding the equation of a plane" aria-label="Copy heading and permalink for Example 146: Finding the equation of a plane">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_planes-2.html#ex_planes2">In Context</a></span>
+</body>
+</html>

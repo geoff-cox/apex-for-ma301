@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>APEX Critical Points of Functions of Two Variables</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: true,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta property="og:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta name="twitter:image:alt" content="Document Logo">
+<meta property="og:image:alt" content="Document Logo">
+<meta name="twitter:title" content="APEX Calculus (for MA 301)">
+<meta property="og:title" content="APEX Calculus (for MA 301)">
+<meta property="book:title" content="APEX Calculus (for MA 301)">
+<meta name="twitter:description" content="Vector Calculus">
+<meta property="og:description" content="Vector Calculus">
+<meta name="twitter:card" content="summary_large_image">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.49"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.49"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.2.7';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.7d3f08d51c2b60f8.bundle.js"></script><script src="_static/prefix-926.5c7038c8ef173faf.bundle.js"></script><script src="_static/prefix-runestone.bb5ac777721d4056.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-926.229729d09512acc9.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.efe427683fc41f98.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="_static/pretext/js/dist/pretext-webwork.js"></script><script src="https://webwork-ptx.aimath.org/webwork2_files/node_modules/iframe-resizer/js/iframeResizer.min.js"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="http://www.apexcalculus.com"><img src="external/images/APEX.png" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="apex-calculus.html"><span class="title">APEX Calculus (for MA 301)</span> <span class="subtitle">Vector Calculus</span></a></div>
+<p class="byline">Gregory Hartman, Ph.D., Sean Fitzpatrick, Ph.D. (Editor)</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="terminology-index.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button type="button" id="ptx-calculator-toggle" class="ptx-calculator-toggle button" title="Calculator"><span class="icon material-symbols-outlined" aria-hidden="true">&#xea5f;</span><span class="name">Calculator</span></button><dialog id="ptx-calculator-container" class="ptx-dialog ptx-calculator-container" aria-label="Calculator"><div id="ptx-geogebra-calculator" class="ptx-geogebra-calculator"></div>
+<script id="ptx-geogebra-calculator-params">
+let ggbParams = {
+    "appName": "graphing"
+};
+</script></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><span class="previous-button button disabled"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></span><a class="up-button button" href="sec_multi_extreme_values.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_multi_extreme_values-3.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{cancel}\newcommand\blank[2]{\,\colorbox{gray}{$\phantom{\rule{#1pt}{#2pt}}$}\,}
+\newcommand{\highlight}[1]{{\color{blue}{#1}}}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\fp}{f\hskip.75pt '}
+\newcommand{\fpp}{f\hskip.75pt ''}
+
+\newcommand{\lz}[2]{\frac{d#1}{d#2}}
+\newcommand{\lzn}[3]{\frac{d^{#1}#2}{d#3^{#1}}}
+\newcommand{\lzo}[1]{\frac{d}{d#1}}
+\newcommand{\lzoo}[2]{{\frac{d}{d#1}}{\left(#2\right)}}
+\newcommand{\lzon}[2]{\frac{d^{#1}}{d#2^{#1}}}
+\newcommand{\lzoa}[3]{\left.{\frac{d#1}{d#2}}\right|_{#3}}
+\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}
+\newcommand{\plzoa}[3]{\left.{\frac{\partial#1}{\partial#2}}\right|_{#3}}
+
+\newcommand{\inflim}[1][n]{\lim\limits_{#1 \to \infty}}
+
+\newcommand{\primeskip}{\hskip.75pt }
+\newcommand{\infser}[1][1]{\sum_{n=#1}^\infty}
+\newcommand{\Fp}{F\hskip.75pt '}
+\newcommand{\Fpp}{F\hskip.75pt ''}
+\newcommand{\yp}{y\hskip.75pt '}
+\newcommand{\gp}{g\hskip.75pt '}
+\newcommand{\dx}{\Delta x}
+\newcommand{\dy}{\Delta y}
+\newcommand{\ddz}{\Delta z}
+\newcommand{\thet}{\theta}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\vnorm}[1]{\left\lVert\vec #1\right\rVert}
+\newcommand{\snorm}[1]{\left|\left|\,#1\,\right|\right|}
+\newcommand{\la}{\left\langle}
+\newcommand{\ra}{\right\rangle}
+\newcommand{\dotp}[2]{\vec #1 \cdot \vec #2}
+\newcommand{\proj}[2]{\text{proj}_{\,\vec #2}{\,\vec #1}}
+\newcommand{\crossp}[2]{\vec #1 \times \vec #2}
+\newcommand{\veci}{\vec i}
+\newcommand{\vecj}{\vec j}
+\newcommand{\veck}{\vec k}
+\newcommand{\vecu}{\vec u}
+\newcommand{\vecv}{\vec v}
+\newcommand{\vecw}{\vec w}
+\newcommand{\vecx}{\vec x}
+\newcommand{\vecy}{\vec y}
+\newcommand{\vrp}{\vec r\hskip0.75pt '}
+\newcommand{\vrpp}{\vec r\hskip0.75pt ''}
+\newcommand{\vsp}{\vec s\hskip0.75pt '}
+\newcommand{\vrt}{\vec r(t)}
+\newcommand{\vst}{\vec s(t)}
+\newcommand{\vvt}{\vec v(t)}
+\newcommand{\vat}{\vec a(t)}
+\newcommand{\px}{\partial x}
+\newcommand{\py}{\partial y}
+\newcommand{\pz}{\partial z}
+\newcommand{\pf}{\partial f}
+\newcommand{\unittangent}{\vec{{}T}}
+\newcommand{\unitnormal}{\vec{N}}
+\newcommand{\unittangentprime}{\vec{{}T}\hskip0.75pt '}
+\newcommand{\R}{mathbb{R}}
+\newcommand{\mathN}{\mathbb{N}}
+\newcommand{\surfaceS}{\mathcal{S}}
+\newcommand{\zerooverzero}{\displaystyle \raisebox{8pt}{\text{``\ }}\frac{0}{0}\raisebox{8pt}{\textit{ ''}}}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\csch}{\operatorname{csch}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\divv}{\operatorname{div}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth3 focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="apex-preface.html" class="internal"><span class="title">Preface</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-history.html" class="internal"><span class="title">A Brief History of Calculus</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vectors.html" class="internal"><span class="codenumber">1</span> <span class="title">Vectors</span></a></div>
+<ul id="ptx-toc-group-chapter_vectors" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vectors-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_space_coord.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Introduction to Cartesian Coordinates in Space</span></a></div>
+<ul id="ptx-toc-group-sec_space_coord" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_space_coord-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-3.html" class="internal"><span class="title">Measuring Distances</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-4.html" class="internal"><span class="title">Spheres</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-planes-in-space.html" class="internal"><span class="title">Introduction to Planes in Space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-cylinders.html" class="internal"><span class="title">Cylinders</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-surface-revolution.html" class="internal"><span class="title">Surfaces of Revolution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-quadric.html" class="internal"><span class="title">Quadric Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_space_coord-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_intro.html" class="internal"><span class="codenumber">1.2</span> <span class="title">An Introduction to Vectors</span></a></div>
+<ul id="ptx-toc-group-sec_vector_intro" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_intro-59.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_dot_product.html" class="internal"><span class="codenumber">1.3</span> <span class="title">The Dot Product</span></a></div>
+<ul id="ptx-toc-group-sec_dot_product" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_dot_product-55.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cross_product.html" class="internal"><span class="codenumber">1.4</span> <span class="title">The Cross Product</span></a></div>
+<ul id="ptx-toc-group-sec_cross_product" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cross_product-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-3.html" class="internal"><span class="title">Properties of the Cross Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-4.html" class="internal"><span class="title">Applications of the Cross Product</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cross_product-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_lines.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Lines</span></a></div>
+<ul id="ptx-toc-group-sec_lines" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_lines-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_lines_space_def.html" class="internal"><span class="title">Lines in space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-lines-compare.html" class="internal"><span class="title">Parallel, Intersecting and Skew Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_lines-5.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_lines-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_planes.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Planes</span></a></div>
+<ul id="ptx-toc-group-sec_planes" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_planes-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_planes_distances.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_planes-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chap_vvf.html" class="internal"><span class="codenumber">2</span> <span class="title">Vector Valued Functions</span></a></div>
+<ul id="ptx-toc-group-chap_vvf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chap_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-eval-vvf.html" class="internal"><span class="title">Evaluating and Graphing Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf-4.html" class="internal"><span class="title">Algebra of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_displacement.html" class="internal"><span class="title">Displacement</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_calc.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Calculus and Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_limits.html" class="internal"><span class="title">Limits of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_continuity.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-5.html" class="internal"><span class="title">Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-6.html" class="internal"><span class="title">Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_calc-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_motion.html" class="internal"><span class="codenumber">2.3</span> <span class="title">The Calculus of Motion</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_motion" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_motion-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_projectile.html" class="internal"><span class="title">Projectile Motion</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_motion-4.html" class="internal"><span class="title">Distance Traveled</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_motion-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_tan_norm.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Unit Tangent and Normal Vectors</span></a></div>
+<ul id="ptx-toc-group-sec_tan_norm" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-2.html" class="internal"><span class="title">Unit Tangent Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-3.html" class="internal"><span class="title">Unit Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-4.html" class="internal"><span class="title">Application to Acceleration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_tan_norm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_curvature.html" class="internal"><span class="codenumber">2.5</span> <span class="title">The Arc Length Parameter and Curvature</span></a></div>
+<ul id="ptx-toc-group-sec_curvature" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-2.html" class="internal"><span class="title">The Arc Length Parametrization</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-3.html" class="internal"><span class="title">Curvature</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-4.html" class="internal"><span class="title">Curvature and Motion</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_curvature-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_multi_UL3.html" class="internal"><span class="codenumber">3</span> <span class="title">Introduction to Functions of Several Variables</span></a></div>
+<ul id="ptx-toc-group-chapter_multi_UL3" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL3-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Introduction to Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-3.html" class="internal"><span class="title">Graphing Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-4.html" class="internal"><span class="title">Level Curves</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-5.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-6.html" class="internal"><span class="title">Level Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_intro-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_limit.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity of Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_limit" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_limit-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multivariable-topology.html" class="internal"><span class="title">Open and Closed Subsets in Higher Dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-4.html" class="internal"><span class="title">Limits</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-5.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-6.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_limit-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_partial_derivatives.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_partial_derivatives" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_partial_derivatives-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-first-partial.html" class="internal"><span class="title">First-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-second-partial.html" class="internal"><span class="title">Second-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-6.html" class="internal"><span class="title">Understanding Second Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-7.html" class="internal"><span class="title">Partial Derivatives and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-8.html" class="internal"><span class="title">Higher Order Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_partial_derivatives-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="chapter_multi_UL4.html" class="internal"><span class="codenumber">4</span> <span class="title">Functions of Several Variables, Continued</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-chapter_multi_UL4">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL4-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_total_differential.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Differentiability and the Total Differential</span></a></div>
+<ul id="ptx-toc-group-sec_total_differential" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_total_differential-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-intro.html" class="internal"><span class="title">The Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-approx.html" class="internal"><span class="title">Approximating with the Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane-approximation.html" class="internal"><span class="title">Tangent Plane Approximation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-error-analysis-total-diff.html" class="internal"><span class="title">Error/Sensitivity Analysis</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-differentiable-three-var.html" class="internal"><span class="title">Differentiability of Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_total_differential-8.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_chain.html" class="internal"><span class="codenumber">4.2</span> <span class="title">The Multivariable Chain Rule</span></a></div>
+<ul id="ptx-toc-group-sec_multi_chain" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_chain-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-chain-intro.html" class="internal"><span class="title">Multivariable Chain Rule, Part I</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-implicit-diff.html" class="internal"><span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_chain-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_directional_derivative.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Directional Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_directional_derivative" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_directional_derivative-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-3.html" class="internal"><span class="title">Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-4.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_directional_derivative-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_tangent.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Tangent Lines, Normal Lines, and Tangent Planes</span></a></div>
+<ul id="ptx-toc-group-sec_multi_tangent" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-lines-surface.html" class="internal"><span class="title">Tangent Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-3.html" class="internal"><span class="title">Normal Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-4.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-5.html" class="internal"><span class="title">The Gradient and Normal Lines, Tangent Planes</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_tangent-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_multi_extreme_values.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Extreme Values</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-sec_multi_extreme_values">
+<li class="toc-item toc-subsection active"><div class="toc-title-box"><a href="subsec-multi-critical.html" class="internal"><span class="title">Critical Points of Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_extreme_values-3.html" class="internal"><span class="title">Constrained Optimization</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_extreme_values-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_deriv_matrix.html" class="internal"><span class="codenumber">4.6</span> <span class="title">The Derivative as a Linear Transformation</span></a></div>
+<ul id="ptx-toc-group-sec_deriv_matrix" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_deriv_matrix-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-derivative.html" class="internal"><span class="title">The Definition of the Derivative</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-real-valued.html" class="internal"><span class="title">Real-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-deriv-matrix.html" class="internal"><span class="title">Vector-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_chain_rule_general.html" class="internal"><span class="title">The General Chain Rule</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-multi_extreme_further.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Constrained Optimization and Lagrange Multipliers</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hessian.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Hessians and the General Second Derivative Test</span></a></div>
+<ul id="ptx-toc-group-sec-hessian" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec-hessian-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-taylor-poly-multi.html" class="internal"><span class="title">Taylor Polynomials in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-quadratic.html" class="internal"><span class="title">Quadratic Functions in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-hessian.html" class="internal"><span class="title">The Hessian Matrix of a Real-Valued Function</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_mult_int.html" class="internal"><span class="codenumber">5</span> <span class="title">Multiple Integration</span></a></div>
+<ul id="ptx-toc-group-chapter_mult_int" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_mult_int-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_iterated_integrals.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Iterated Integrals and Area</span></a></div>
+<ul id="ptx-toc-group-sec_iterated_integrals" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_iterated_integrals-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-iterated.html" class="internal"><span class="title">Iterated integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_iterated_integrals-4.html" class="internal"><span class="title">Area of a plane region</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-changing-order.html" class="internal"><span class="title">Changing Order of Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_iterated_integrals-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_volume.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Double Integration and Volume</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_volume" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_volume-50.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_polar.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Double Integration with Polar Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_polar" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_polar-24.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_center_of_mass.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Center of Mass</span></a></div>
+<ul id="ptx-toc-group-sec_center_of_mass" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_center_of_mass-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_center_of_mass-3.html" class="internal"><span class="title">Mass and Weight</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_center_of_mass-4.html" class="internal"><span class="title">Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_center_of_mass-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_area.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_surface_area" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_area-24.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_triple_int.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Volume Between Surfaces and Triple Integration</span></a></div>
+<ul id="ptx-toc-group-sec_triple_int" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-2.html" class="internal"><span class="title">Volume between surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-3.html" class="internal"><span class="title">Triple Integration and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-4.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_triple_int-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cylindrical_spherical.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Triple Integration with Cylindrical and Spherical Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_cylindrical_spherical" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cylindrical_spherical-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-3.html" class="internal"><span class="title">Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-4.html" class="internal"><span class="title">Spherical Coordinates</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cylindrical_spherical-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_transformations.html" class="internal"><span class="codenumber">5.8</span> <span class="title">Change of Variables in Multiple Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_transformations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_transformations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-sub-review.html" class="internal"><span class="title">Review of substitution techniques</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-general-transforms.html" class="internal"><span class="title">General transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsect-jacobian.html" class="internal"><span class="title">The Jacobian of a transformation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-change-variables-formula.html" class="internal"><span class="title">The Change of Variables Formula</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-understanding-transformation.html" class="internal"><span class="title">Understanding the change of variables formula</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vector_calc.html" class="internal"><span class="codenumber">6</span> <span class="title">Vector Analysis</span></a></div>
+<ul id="ptx-toc-group-chapter_vector_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vector_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_intro.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Introduction to Line Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-scalar.html" class="internal"><span class="title">Line Integrals of Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-4.html" class="internal"><span class="title">Properties of Line Integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-5.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_intro-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_fields.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_vector_fields" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vector_fields-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-3.html" class="internal"><span class="title">Vector Field Notation and Del Operator</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-4.html" class="internal"><span class="title">Divergence and Curl</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_fields-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_vf.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Line Integrals over Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_vf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_vf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-vector-eval.html" class="internal"><span class="title">Evaluating Line Integrals over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-4.html" class="internal"><span class="title">Properties of Line Integrals Over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-5.html" class="internal"><span class="title">The Fundamental Theorem of Line Integrals</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_vf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_greensthm.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Flow, Flux, Green’s Theorem and the Divergence Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_greensthm" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-2.html" class="internal"><span class="title">Flow and Flux</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-3.html" class="internal"><span class="title">Green’s Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-4.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_greensthm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_parametric_surfaces.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Parametrized Surfaces and Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_parametric_surfaces" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_parametric_surfaces-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-parametrized-surfaces.html" class="internal"><span class="title">Parametrizing surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_parametric_surfaces-4.html" class="internal"><span class="title">Surface Area</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_parametric_surfaces-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_integral.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Surface Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_surface_integral" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_surface_integral-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-surfint-scalar.html" class="internal"><span class="title">Surface integrals of scalar fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_surface_integral-4.html" class="internal"><span class="title">Flux</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_integral-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_stokes_divergence.html" class="internal"><span class="codenumber">6.7</span> <span class="title">The Divergence Theorem and Stokes’ Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_stokes_divergence" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-2.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-3.html" class="internal"><span class="title">Stokes’ Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-common-thread.html" class="internal"><span class="title">A Common Thread of Calculus</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_stokes_divergence-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-solutions"><div class="toc-title-box"><a href="selected-answers.html" class="internal"><span class="codenumber">A.</span> <span class="title">Answers to Selected Exercises</span></a></div></li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="appendix-reference.html" class="internal"><span class="codenumber">B.</span> <span class="title">Quick Reference</span></a></div>
+<ul id="ptx-toc-group-appendix-reference" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-derivatives.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Differentiation Formulas</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-integration.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Integration Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-trigonometry.html" class="internal"><span class="codenumber">B.3</span> <span class="title">Trigonometry Reference</span></a></div>
+<ul id="ptx-toc-group-reference-trigonometry" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-trigonometry-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-definitions.html" class="internal"><span class="title">Definitions of the Trigonometric Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-identities.html" class="internal"><span class="title">Common Trigonometric Identities</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-area-volume.html" class="internal"><span class="codenumber">B.4</span> <span class="title">Areas and Volumes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-algebra.html" class="internal"><span class="codenumber">B.5</span> <span class="title">Algebra</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-formulas.html" class="internal"><span class="codenumber">B.6</span> <span class="title">Additional Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-imported.html" class="internal"><span class="codenumber">B.7</span> <span class="title">Results Referenced from Earlier Calculus</span></a></div>
+<ul id="ptx-toc-group-reference-imported" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-imported-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-limits.html" class="internal"><span class="title">From Limits and Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-diff.html" class="internal"><span class="title">From Differential Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-int.html" class="internal"><span class="title">From Integral Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-parampolar.html" class="internal"><span class="title">From Parametric Equations and Polar Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="terminology-index.html" class="internal"><span class="title">Index</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="subsection" id="subsec-multi-critical">
+<h1 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Critical Points of Functions of Two Variables</span>
+</h1>
+<figure class="figure figure-like" id="vid-multi-extreme-intro"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/smAvod2dFsw?&amp;modestbranding=1&amp;rel=0" id="vid-multi-extreme-intro"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">400<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Introducing extreme values for functions of several variables<div class="autopermalink" aria-hidden="true" data-description="Figure 400"><a tabindex="-1" href="#vid-multi-extreme-intro" title="Copy heading and permalink for Figure 400" aria-label="Copy heading and permalink for Figure 400">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="subsec-multi-critical-3">Given a function <span class="process-math">\(f(x,y)\text{,}\)</span> we are often interested in points where <span class="process-math">\(z=f(x,y)\)</span> takes on the largest or smallest values. For instance, if <span class="process-math">\(f\)</span> represents a cost function, we would likely want to know what <span class="process-math">\((x,y)\)</span> values minimize the cost. If <span class="process-math">\(f\)</span> represents the ratio of a volume to surface area, we would likely want to know where <span class="process-math">\(f\)</span> is greatest. This leads to the following definition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def_multi_extrema"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">401</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Relative and Absolute Extrema.</span>
+</h2>
+<div class="para logical" id="def_multi_extrema-2-1">
+<div class="para">Let <span class="process-math">\(z=f(x,y)\)</span> be defined on a set <span class="process-math">\(S\)</span> containing the point <span class="process-math">\(P=(x_0,y_0)\text{.}\)</span> </div>
+<ol class="decimal" id="def_multi_extrema-2-1-10">
+<li id="def_multi_extrema-2-1-10-1">
+<div class="para" id="def_multi_extrema-2-1-10-1-1">If <span class="process-math">\(f(x_0,y_0)\geq f(x,y)\)</span> for all <span class="process-math">\((x,y)\)</span> in <span class="process-math">\(S\text{,}\)</span> then <span class="process-math">\(f\)</span> has an <dfn class="terminology">absolute maximum</dfn> at <span class="process-math">\(P\)</span> If <span class="process-math">\(f(x_0,y_0)\leq f(x,y)\)</span> for all <span class="process-math">\((x,y)\)</span> in <span class="process-math">\(S\text{,}\)</span> then <span class="process-math">\(f\)</span> has an <dfn class="terminology">absolute minimum</dfn> at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_extrema-2-1-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#def_multi_extrema-2-1-10-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="def_multi_extrema-2-1-10-2">
+<div class="para" id="def_multi_extrema-2-1-10-2-1">If there is an open disk <span class="process-math">\(D\)</span> containing <span class="process-math">\(P\)</span> such that <span class="process-math">\(f(x_0,y_0) \geq f(x,y)\)</span> for all points <span class="process-math">\((x,y)\)</span> that are in both <span class="process-math">\(D\)</span> and <span class="process-math">\(S\text{,}\)</span> then <span class="process-math">\(f\)</span> has a <dfn class="terminology">relative maximum</dfn> at <span class="process-math">\(P\text{.}\)</span> If there is an open disk <span class="process-math">\(D\)</span> containing <span class="process-math">\(P\)</span> such that <span class="process-math">\(f(x_0,y_0) \leq f(x,y)\)</span> for all points <span class="process-math">\((x,y)\)</span> that are in both <span class="process-math">\(D\)</span> and <span class="process-math">\(S\text{,}\)</span> then <span class="process-math">\(f\)</span> has a <dfn class="terminology">relative minimum</dfn> at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_extrema-2-1-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#def_multi_extrema-2-1-10-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="def_multi_extrema-2-1-10-3">
+<div class="para" id="def_multi_extrema-2-1-10-3-1">If <span class="process-math">\(f\)</span> has an absolute maximum or minimum at <span class="process-math">\(P\text{,}\)</span> then <span class="process-math">\(f\)</span> has an <dfn class="terminology">absolute extremum</dfn> at <span class="process-math">\(P\text{.}\)</span> If <span class="process-math">\(f\)</span> has a relative maximum or minimum at <span class="process-math">\(P\text{,}\)</span> then <span class="process-math">\(f\)</span> has a <dfn class="terminology">relative extremum</dfn> at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_extrema-2-1-10-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#def_multi_extrema-2-1-10-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_extrema-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 401: Relative and Absolute Extrema"><a tabindex="-1" href="#def_multi_extrema" title="Copy heading and permalink for Definition 401: Relative and Absolute Extrema" aria-label="Copy heading and permalink for Definition 401: Relative and Absolute Extrema">🔗</a></div>
+</article>
+<div class="para" id="subsec-multi-critical-5">If <span class="process-math">\(f\)</span> has a relative or absolute maximum at <span class="process-math">\((x_0,y_0)\text{,}\)</span> it means every curve on the graph of <span class="process-math">\(f\)</span> through <span class="process-math">\((x_0,y_0,f(x_0,y_0))\)</span> will also have a relative or absolute maximum at <span class="process-math">\(P\text{.}\)</span> Recalling what we learned about extreme values in single-variable calculus, the slopes of the tangent lines to these curves at <span class="process-math">\(P\)</span> must be 0 or undefined. Since directional derivatives are computed using <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\text{,}\)</span> we are led to the following definition and theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def_multi_critical_point"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">402</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Critical Point.</span>
+</h2>
+<div class="para logical" id="def_multi_critical_point-2-1">
+<div class="para">Let <span class="process-math">\(z = f(x,y)\)</span> be continuous on a set <span class="process-math">\(S\text{.}\)</span> A <dfn class="terminology">critical point</dfn> <span class="process-math">\(P=(x_0,y_0)\)</span> of <span class="process-math">\(f\)</span> is a point in <span class="process-math">\(S\)</span> such that, at <span class="process-math">\(P\text{,}\)</span> </div>
+<ul class="disc" id="def_multi_critical_point-2-1-9">
+<li id="def_multi_critical_point-2-1-9-1">
+<div class="para" id="def_multi_critical_point-2-1-9-1-1">
+<span class="process-math">\(f_x(x_0,y_0) = 0\)</span> and <span class="process-math">\(f_y(x_0,y_0) = 0\text{,}\)</span> or<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_critical_point-2-1-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def_multi_critical_point-2-1-9-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="def_multi_critical_point-2-1-9-2">
+<div class="para" id="def_multi_critical_point-2-1-9-2-1">
+<span class="process-math">\(f_x(x_0,y_0)\)</span> and/or <span class="process-math">\(f_y(x_0,y_0)\)</span> is undefined.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_critical_point-2-1-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#def_multi_critical_point-2-1-9-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_multi_critical_point-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 402: Critical Point"><a tabindex="-1" href="#def_multi_critical_point" title="Copy heading and permalink for Definition 402: Critical Point" aria-label="Copy heading and permalink for Definition 402: Critical Point">🔗</a></div>
+</article>
+<article class="theorem theorem-like" id="thm_multi_critical_point"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">403</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Critical Points and Relative Extrema.</span>
+</h2>
+<div class="para" id="thm_multi_critical_point-2-1">Let <span class="process-math">\(z=f(x,y)\)</span> be defined on an open set <span class="process-math">\(S\)</span> containing <span class="process-math">\(P=(x_0,y_0)\text{.}\)</span> If <span class="process-math">\(f\)</span> has a relative extrema at <span class="process-math">\(P\text{,}\)</span> then <span class="process-math">\(P\)</span> is a critical point of <span class="process-math">\(f\text{.}\)</span> <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_critical_point-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 403: Critical Points and Relative Extrema"><a tabindex="-1" href="#thm_multi_critical_point" title="Copy heading and permalink for Theorem 403: Critical Points and Relative Extrema" aria-label="Copy heading and permalink for Theorem 403: Critical Points and Relative Extrema">🔗</a></div>
+</article>
+<div class="para" id="subsec-multi-critical-8">Therefore, to find relative extrema, we find the critical points of <span class="process-math">\(f\)</span> and determine which correspond to relative maxima, relative minima, or neither. The following examples demonstrate this process.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="vid-multi-extreme-critical-point"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/smAvod2dFsw?&amp;modestbranding=1&amp;rel=0" id="vid-multi-extreme-critical-point"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">404<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding critical points<div class="autopermalink" aria-hidden="true" data-description="Figure 404"><a tabindex="-1" href="#vid-multi-extreme-critical-point" title="Copy heading and permalink for Figure 404" aria-label="Copy heading and permalink for Figure 404">🔗</a></div></figcaption>
+</figure>
+<article class="example example-like" id="ex_multi_extreme1"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">405</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding critical points and relative extrema.</span>
+</h2>
+<div class="para" id="ex_multi_extreme1-2-1">Let <span class="process-math">\(f(x,y) = x^2+y^2-xy-x-2\text{.}\)</span> Find the relative extrema of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_multi_extreme1-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_multi_extreme1-3-1">
+<div class="para">We start by computing the partial derivatives of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme1-3-1-2">
+\begin{equation*}
+f_x(x,y) = 2x-y-1 \qquad \text{ and } \qquad f_y(x,y) = 2y-x\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_multi_extreme1-3-2">
+<div class="para">Each is never undefined. A critical point occurs when <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\)</span> are simultaneously 0, leading us to solve the following system of linear equations:</div>
+<div class="displaymath process-math" id="ex_multi_extreme1-3-2-3">
+\begin{equation*}
+2x-y-1 = 0\qquad \text{ and } \qquad -x+2y = 0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme1-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme1-3-3">This solution to this system is <span class="process-math">\(x=2/3\text{,}\)</span> <span class="process-math">\(y=1/3\text{.}\)</span> (Check that at <span class="process-math">\((2/3,1/3)\text{,}\)</span> both <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\)</span> are 0.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme1-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_multi_extreme1"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_multi_extreme1.html" class="asymptote" title="A circular paraboloid plotted over a rectangular domain. It is bowl-shaped, with peaks at the corners of the domain."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_multi_extreme1.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_multi_extreme1-2-description">
+<div class="para" id="fig_multi_extreme1-2-2-1">The image shows a three-dimensional plot of the surface <span class="process-math">\(z = x^2+y^2-xy-x-2\text{.}\)</span> This is a circular paraboloid, opening upward. It is bowl-shaped, and because it is plotted over a rectangular domain, we see peaks at points on the surface over the four corners of the domain. The bottom of the bowl shape is the location of the absolute minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_multi_extreme1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">406<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surface in <a href="subsec-multi-critical.html#ex_multi_extreme1" class="xref" data-knowl="./knowl/xref/ex_multi_extreme1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 405: Finding critical points and relative extrema">Example 405</a> with its absolute minimum indicated<div class="autopermalink" aria-hidden="true" data-description="Figure 406"><a tabindex="-1" href="#fig_multi_extreme1" title="Copy heading and permalink for Figure 406" aria-label="Copy heading and permalink for Figure 406">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_multi_extreme1-3-5">The graph in <a href="subsec-multi-critical.html#fig_multi_extreme1" class="xref" data-knowl="./knowl/xref/fig_multi_extreme1.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 406">Figure 406</a> shows <span class="process-math">\(f\)</span> along with this critical point. It is clear from the graph that this is a relative minimum; further consideration of the function shows that this is actually the absolute minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme1-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 405.1"><a tabindex="-1" href="#ex_multi_extreme1-3" title="Copy heading and permalink for Solution 405.1" aria-label="Copy heading and permalink for Solution 405.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 405: Finding critical points and relative extrema"><a tabindex="-1" href="#ex_multi_extreme1" title="Copy heading and permalink for Example 405: Finding critical points and relative extrema" aria-label="Copy heading and permalink for Example 405: Finding critical points and relative extrema">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_multi_extreme2"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">407</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding critical points and relative extrema.</span>
+</h2>
+<div class="para" id="ex_multi_extreme2-2-1">Let <span class="process-math">\(f(x,y) = -\sqrt{x^2+y^2}+2\text{.}\)</span> Find the relative extrema of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_multi_extreme2-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_multi_extreme2-3-1">
+<div class="para">We start by computing the partial derivatives of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme2-3-1-2">
+\begin{equation*}
+f_x(x,y) = \frac{-x}{\sqrt{x^2+y^2}}\qquad \text{ and } \qquad f_y(x,y) = \frac{-y}{\sqrt{x^2+y^2}}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme2-3-2">It is clear that <span class="process-math">\(f_x=0\)</span> when <span class="process-math">\(x=0\)</span> &amp; <span class="process-math">\(y\neq0\text{,}\)</span> and that <span class="process-math">\(f_y=0\)</span> when <span class="process-math">\(y=0\)</span> &amp; <span class="process-math">\(x\neq0\text{.}\)</span> At <span class="process-math">\((0,0)\text{,}\)</span> both <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\)</span> are <em class="emphasis">not</em> <span class="process-math">\(0\text{,}\)</span> but rather undefined. The point <span class="process-math">\((0,0)\)</span> is still a critical point, though, because the partial derivatives are undefined. This is the only critical point of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_multi_extreme2"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_multi_extreme2.html" class="asymptote" title="An inverted cone, with a maximum corresponding to a sharp peak on the z axis."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_multi_extreme2.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_multi_extreme2-2-description">
+<div class="para" id="fig_multi_extreme2-2-2-1">The surface <span class="process-math">\(z = -\sqrt{x^2+y^2}+2\)</span> is an inverted circular cone. The image shows a plot of this graph over a rectangular domain. At the point <span class="process-math">\((0,0,2)\)</span> there is a sharp peak; this is an absolute maximum corresponding to a point where the partial derivatives are undefined.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_multi_extreme2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">408<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surface in <a href="subsec-multi-critical.html#ex_multi_extreme2" class="xref" data-knowl="./knowl/xref/ex_multi_extreme2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 407: Finding critical points and relative extrema">Example 407</a> with its absolute maximum indicated<div class="autopermalink" aria-hidden="true" data-description="Figure 408"><a tabindex="-1" href="#fig_multi_extreme2" title="Copy heading and permalink for Figure 408" aria-label="Copy heading and permalink for Figure 408">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_multi_extreme2-3-4">The graph of <span class="process-math">\(f\)</span> is plotted in <a href="subsec-multi-critical.html#fig_multi_extreme2" class="xref" data-knowl="./knowl/xref/fig_multi_extreme2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 408">Figure 408</a> along with the point <span class="process-math">\((0,0,2)\text{.}\)</span> The graph shows that this point is the absolute maximum of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 407.1"><a tabindex="-1" href="#ex_multi_extreme2-3" title="Copy heading and permalink for Solution 407.1" aria-label="Copy heading and permalink for Solution 407.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 407: Finding critical points and relative extrema"><a tabindex="-1" href="#ex_multi_extreme2" title="Copy heading and permalink for Example 407: Finding critical points and relative extrema" aria-label="Copy heading and permalink for Example 407: Finding critical points and relative extrema">🔗</a></div>
+</article>
+<div class="para" id="subsec-multi-critical-12">In each of the previous two examples, we found a critical point of <span class="process-math">\(f\)</span> and then determined whether or not it was a relative (or absolute) maximum or minimum by graphing. It would be nice to be able to determine whether a critical point corresponded to a max or a min without a graph. Before we develop such a test, we do one more example that sheds more light on the issues our test needs to consider.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="ex_multi_extreme3"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">409</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding critical points and relative extrema.</span>
+</h2>
+<div class="para" id="ex_multi_extreme3-2-1">Let <span class="process-math">\(f(x,y) = x^3-3x-y^2+4y\text{.}\)</span> Find the relative extrema of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_multi_extreme3-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_multi_extreme3-3-1">
+<div class="para">Once again we start by finding the partial derivatives of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme3-3-1-2">
+\begin{equation*}
+f_x(x,y) = 3x^2-3\qquad \text{ and }  \qquad f_y(x,y) = -2y+4\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_multi_extreme3-3-2">
+<div class="para">Each is always defined. Setting each equal to 0 and solving for <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> we find</div>
+<div class="displaymath process-math" id="ex_multi_extreme3-3-2-3">
+\begin{align*}
+f_x(x,y) = 0  \amp \Rightarrow x=\pm 1\\
+f_y(x,y) = 0 \amp \Rightarrow y = 2\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme3-3-3">We have two critical points: <span class="process-math">\((-1,2)\)</span> and <span class="process-math">\((1,2)\text{.}\)</span> To determine if they correspond to a relative maximum or minimum, we consider the graph of <span class="process-math">\(f\)</span> in <a href="subsec-multi-critical.html#fig_multi_extreme3" class="xref" data-knowl="./knowl/xref/fig_multi_extreme3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 410">Figure 410</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_multi_extreme3"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 66.7774086378738%"><iframe src="generated/asymptote/img_multi_extreme3.html" class="asymptote" title="The cubic surface studied in this example."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_multi_extreme3.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_multi_extreme3-2-description">
+<div class="para" id="fig_multi_extreme3-2-2-1">The surface plotted is the graph of the cubic function <span class="process-math">\(f(x,y) = x^3-3x-y^2+4y\text{.}\)</span> It shape is somewhat wave-like, with some interesting features worth noting. To the right (in the perspective used for the image) there is a peak; near this peak, the surface looks similar to a downward-opening elliptic paraboloid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_multi_extreme3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_multi_extreme3-2-2-2">To the left of the image, the surface dips down to what initially appears to be a minimum, if we are thinking of the graph of a cubic function in two dimensions. However, this is only the case if we view the surface along the <span class="process-math">\(y\)</span> axis. Rotating the image shows that while the surface curves upward in the <span class="process-math">\(x\)</span> direction, it curves downward in the <span class="process-math">\(y\)</span> direction. Near this point, the shape of the surface is more like the saddle surface defined by a hyperbolic paraboloid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_multi_extreme3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">410<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surface in <a href="subsec-multi-critical.html#ex_multi_extreme3" class="xref" data-knowl="./knowl/xref/ex_multi_extreme3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 409: Finding critical points and relative extrema">Example 409</a> with both critical points marked<div class="autopermalink" aria-hidden="true" data-description="Figure 410"><a tabindex="-1" href="#fig_multi_extreme3" title="Copy heading and permalink for Figure 410" aria-label="Copy heading and permalink for Figure 410">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_multi_extreme3-3-5">The critical point <span class="process-math">\((-1,2)\)</span> clearly corresponds to a relative maximum. However, the critical point at <span class="process-math">\((1,2)\)</span> is neither a maximum nor a minimum, displaying a different, interesting characteristic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme3-3-6">If one walks parallel to the <span class="process-math">\(y\)</span>-axis towards this critical point, then this point becomes a relative maximum along this path. But if one walks towards this point parallel to the <span class="process-math">\(x\)</span>-axis, this point becomes a relative minimum along this path. A point that seems to act as both a max and a min is a <em class="emphasis">saddle point</em>. A formal definition follows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme3-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 409.1"><a tabindex="-1" href="#ex_multi_extreme3-3" title="Copy heading and permalink for Solution 409.1" aria-label="Copy heading and permalink for Solution 409.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 409: Finding critical points and relative extrema"><a tabindex="-1" href="#ex_multi_extreme3" title="Copy heading and permalink for Example 409: Finding critical points and relative extrema" aria-label="Copy heading and permalink for Example 409: Finding critical points and relative extrema">🔗</a></div>
+</article>
+<article class="definition definition-like" id="def_saddle_point"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">411</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Saddle Point.</span>
+</h2>
+<div class="para" id="def_saddle_point-2-1">Let <span class="process-math">\(P=(x_0,y_0)\)</span> be in the domain of <span class="process-math">\(f\)</span> where <span class="process-math">\(f_x=0\)</span> and <span class="process-math">\(f_y=0\)</span> at <span class="process-math">\(P\text{.}\)</span> We say <span class="process-math">\(P\)</span> is a <dfn class="terminology">saddle point</dfn> of <span class="process-math">\(f\)</span> if, for every open disk <span class="process-math">\(D\)</span> containing <span class="process-math">\(P\text{,}\)</span> there are points <span class="process-math">\((x_1,y_1)\)</span> and <span class="process-math">\((x_2,y_2)\)</span> in <span class="process-math">\(D\)</span> such that <span class="process-math">\(f(x_0,y_0) \gt f(x_1,y_1)\)</span> and <span class="process-math">\(f(x_0,y_0)\lt f(x_2,y_2)\text{.}\)</span> <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_saddle_point-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 411: Saddle Point"><a tabindex="-1" href="#def_saddle_point" title="Copy heading and permalink for Definition 411: Saddle Point" aria-label="Copy heading and permalink for Definition 411: Saddle Point">🔗</a></div>
+</article>
+<div class="para" id="subsec-multi-critical-15">At a saddle point, the instantaneous rate of change in all directions is 0 and there are points nearby with <span class="process-math">\(z\)</span>-values both less than and greater than the <span class="process-math">\(z\)</span>-value of the saddle point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-multi-critical-16">Before <a href="subsec-multi-critical.html#ex_multi_extreme3" class="xref" data-knowl="./knowl/xref/ex_multi_extreme3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 409: Finding critical points and relative extrema">Example 409</a> we mentioned the need for a test to differentiate between relative maxima and minima. We now recognize that our test also needs to account for saddle points. To do so, we consider the second partial derivatives of <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-multi-critical-17">Recall that with single variable functions, such as <span class="process-math">\(y=f(x)\text{,}\)</span> if <span class="process-math">\(\fp'(c) \gt 0\text{,}\)</span> then <span class="process-math">\(f\)</span> is concave up at <span class="process-math">\(c\text{,}\)</span> and if <span class="process-math">\(\fp(c) =0\text{,}\)</span> then <span class="process-math">\(f\)</span> has a relative minimum at <span class="process-math">\(x=c\text{.}\)</span> (We called this the Second Derivative Test.) Note that at a saddle point, it seems the graph is “both” concave up and concave down, depending on which direction you are considering.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-multi-critical-18">It would be nice if the following were true:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(f_{xx}\)</span> and <span class="process-math">\(f_{yy}  \gt 0\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\Rightarrow\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">relative minimum</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(f_{xx}\)</span> and <span class="process-math">\(f_{yy} \lt 0\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\Rightarrow\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">relative maximum</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<span class="process-math">\(f_{xx}\)</span> and <span class="process-math">\(f_{yy}\)</span> have opposite signs</td>
+<td class="l m b0 r0 l0 t0 lines"><span class="process-math">\(\Rightarrow\)</span></td>
+<td class="l m b0 r0 l0 t0 lines">saddle point.</td>
+</tr>
+</table></div>
+<div class="para" id="subsec-multi-critical-20">However, this is not the case. Functions <span class="process-math">\(f\)</span> exist where <span class="process-math">\(f_{xx}\)</span> and <span class="process-math">\(f_{yy}\)</span> are both positive but a saddle point still exists. In such a case, while the concavity in the <span class="process-math">\(x\)</span>-direction is up (i.e., <span class="process-math">\(f_{xx} \gt 0\)</span>) and the concavity in the <span class="process-math">\(y\)</span>-direction is also up (i.e., <span class="process-math">\(f_{yy} \gt 0\)</span>), the concavity switches somewhere in between the <span class="process-math">\(x\)</span>- and <span class="process-math">\(y\)</span>-directions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-multi-critical-21">To account for this, consider <span class="process-math">\(D = f_{xx}f_{yy}-f_{xy}f_{yx}\text{.}\)</span> Since <span class="process-math">\(f_{xy}\)</span> and <span class="process-math">\(f_{yx}\)</span> are equal when continuous (refer back to <a href="subsec-second-partial.html#thm_mixed_partial" class="xref" data-knowl="./knowl/xref/thm_mixed_partial.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 323: Mixed Partial Derivatives">Theorem 323</a>), we can rewrite this as <span class="process-math">\(D = f_{xx}f_{yy}-f_{xy}^{\,2}\text{.}\)</span> <span class="process-math">\(D\)</span> can be used to test whether the concavity at a point changes depending on direction. If <span class="process-math">\(D \gt 0\text{,}\)</span> the concavity does not switch (i.e., at that point, the graph is concave up or down in all directions). If <span class="process-math">\(D\lt 0\text{,}\)</span> the concavity does switch. If <span class="process-math">\(D=0\text{,}\)</span> our test fails to determine whether concavity switches or not. We state the use of <span class="process-math">\(D\)</span> in the following theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-21" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm_multi_second_test"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">412</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Second Derivative Test.</span>
+</h2>
+<div class="para logical" id="thm_multi_second_test-2-1">
+<div class="para">Let <span class="process-math">\(R\)</span> be an open set on which a function <span class="process-math">\(z=f(x,y)\)</span> and all its first and second partial derivatives are defined, let <span class="process-math">\(P = (x_0,y_0)\)</span> be a critical point of <span class="process-math">\(f\)</span> in <span class="process-math">\(R\text{,}\)</span> and let </div>
+<div class="displaymath process-math" id="thm_multi_second_test-2-1-10">
+\begin{equation*}
+D = f_{xx}(x_0,y_0)f_{yy}(x_0,y_0)-f_{xy}^{\,2}(x_0,y_0)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="thm_multi_second_test-2-2">
+<ol class="decimal" id="thm_multi_second_test-2-2-1">
+<li id="thm_multi_second_test-2-2-1-1">
+<div class="para" id="thm_multi_second_test-2-2-1-1-1">If <span class="process-math">\(D \gt 0\)</span> and <span class="process-math">\(f_{xx}(x_0,y_0) \gt 0\text{,}\)</span> then <span class="process-math">\(f\)</span> has a relative minimum at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="thm_multi_second_test-2-2-1-2">
+<div class="para" id="thm_multi_second_test-2-2-1-2-1">If <span class="process-math">\(D \gt 0\)</span> and <span class="process-math">\(f_{xx}(x_0,y_0)\lt 0\text{,}\)</span> then <span class="process-math">\(f\)</span> has a relative maximum at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="thm_multi_second_test-2-2-1-3">
+<div class="para" id="thm_multi_second_test-2-2-1-3-1">If <span class="process-math">\(D\lt 0\text{,}\)</span> then <span class="process-math">\(f\)</span> has a saddle point at <span class="process-math">\(P\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="thm_multi_second_test-2-2-1-4">
+<div class="para" id="thm_multi_second_test-2-2-1-4-1">If <span class="process-math">\(D=0\text{,}\)</span> the test is inconclusive.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#thm_multi_second_test-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_multi_second_test-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 412: Second Derivative Test"><a tabindex="-1" href="#thm_multi_second_test" title="Copy heading and permalink for Theorem 412: Second Derivative Test" aria-label="Copy heading and permalink for Theorem 412: Second Derivative Test">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="vid-multi-extreme-second-derivative-test"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/xap1euIjzww?&amp;modestbranding=1&amp;rel=0" id="vid-multi-extreme-second-derivative-test"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">413<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Presenting the second derivative test<div class="autopermalink" aria-hidden="true" data-description="Figure 413"><a tabindex="-1" href="#vid-multi-extreme-second-derivative-test" title="Copy heading and permalink for Figure 413" aria-label="Copy heading and permalink for Figure 413">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="subsec-multi-critical-24">We first practice using this test with the function in the previous example, where we visually determined we had a relative maximum and a saddle point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-multi-critical-24" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="ex_multi_extreme4"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">414</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using the Second Derivative Test.</span>
+</h2>
+<div class="para" id="ex_multi_extreme4-2-1">Let <span class="process-math">\(f(x,y) = x^3-3x-y^2+4y\)</span> as in <a href="subsec-multi-critical.html#ex_multi_extreme3" class="xref" data-knowl="./knowl/xref/ex_multi_extreme3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 409: Finding critical points and relative extrema">Example 409</a>. Determine whether the function has a relative minimum, maximum, or saddle point at each critical point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_multi_extreme4-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_multi_extreme4-3-1">
+<div class="para">We determined previously that the critical points of <span class="process-math">\(f\)</span> are <span class="process-math">\((-1,2)\)</span> and <span class="process-math">\((1,2)\text{.}\)</span> To use the Second Derivative Test, we must find the second partial derivatives of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme4-3-1-5">
+\begin{equation*}
+f_{xx} = 6x;\qquad f_{yy} = -2;\qquad f_{xy} = 0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme4-3-2">Thus <span class="process-math">\(D(x,y) = -12x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme4-3-3">At <span class="process-math">\((-1,2)\text{:}\)</span> <span class="process-math">\(D(-1,2) = 12 \gt 0\text{,}\)</span> and <span class="process-math">\(f_{xx}(-1,2) = -6\text{.}\)</span> By the Second Derivative Test, <span class="process-math">\(f\)</span> has a relative maximum at <span class="process-math">\((-1,2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme4-3-4">At <span class="process-math">\((1,2)\text{:}\)</span> <span class="process-math">\(D(1,2) = -12 \lt 0\text{.}\)</span> The Second Derivative Test states that <span class="process-math">\(f\)</span> has a saddle point at <span class="process-math">\((1,2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme4-3-5">The Second Derivative Test confirmed what we determined visually.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme4-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 414.1"><a tabindex="-1" href="#ex_multi_extreme4-3" title="Copy heading and permalink for Solution 414.1" aria-label="Copy heading and permalink for Solution 414.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 414: Using the Second Derivative Test"><a tabindex="-1" href="#ex_multi_extreme4" title="Copy heading and permalink for Example 414: Using the Second Derivative Test" aria-label="Copy heading and permalink for Example 414: Using the Second Derivative Test">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_multi_extreme5"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">415</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Using the Second Derivative Test.</span>
+</h2>
+<div class="para" id="ex_multi_extreme5-2-1">Find the relative extrema of <span class="process-math">\(f(x,y) = x^2y+y^2+xy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_multi_extreme5-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_multi_extreme5-3-1">
+<div class="para">We start by finding the first and second partial derivatives of <span class="process-math">\(f\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme5-3-1-2">
+\begin{align*}
+f_x \amp = 2xy+y \amp  f_y \amp = x^2+2y+x\\
+f_{xx} \amp = 2y \amp  f_{yy} \amp = 2\\
+f_{xy} \amp = 2x+1	 \amp f_{yx} \amp = 2x+1\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_multi_extreme5-3-2">
+<div class="para">We find the critical points by finding where <span class="process-math">\(f_x\)</span> and <span class="process-math">\(f_y\)</span> are simultaneously 0 (they are both never undefined). Setting <span class="process-math">\(f_x=0\text{,}\)</span> we have:</div>
+<div class="displaymath process-math" id="ex_multi_extreme5-3-2-4">
+\begin{equation*}
+f_x=0  \Rightarrow  2xy+y=0 \Rightarrow  y(2x+1)=0\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-3">This implies that for <span class="process-math">\(f_x=0\text{,}\)</span> either <span class="process-math">\(y=0\)</span> or <span class="process-math">\(2x+1=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_multi_extreme5-3-4">
+<div class="para">Assume <span class="process-math">\(y=0\)</span> then consider <span class="process-math">\(f_y=0\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme5-3-4-3">
+\begin{align*}
+f_y \amp = 0\\
+x^2+2y+x \amp = 0,  \qquad \text{ and since \(y=0\), we have }\\
+x^2+x \amp = 0\\
+x(x+1) \amp  = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-5">Thus if <span class="process-math">\(y=0\text{,}\)</span> we have either <span class="process-math">\(x=0\)</span> or <span class="process-math">\(x=-1\text{,}\)</span> giving two critical points: <span class="process-math">\((-1,0)\)</span> and <span class="process-math">\((0,0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_multi_extreme5-3-6">
+<div class="para">Going back to <span class="process-math">\(f_x\text{,}\)</span> now assume <span class="process-math">\(2x+1=0\text{,}\)</span> i.e., that <span class="process-math">\(x=-1/2\text{,}\)</span> then consider <span class="process-math">\(f_y=0\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_multi_extreme5-3-6-6">
+\begin{align*}
+f_y \amp = 0\\
+x^2+2y+x \amp = 0,  \qquad \text{ and since \(x=-1/2\), we have }\\
+1/4+2y-1/2 \amp = 0\\
+y\amp = 1/8\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-7">Thus if <span class="process-math">\(x=-1/2\text{,}\)</span> <span class="process-math">\(y=1/8\)</span> giving the critical point <span class="process-math">\((-1/2,1/8)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-8">With <span class="process-math">\(D = 4y-(2x+1)^2\text{,}\)</span> we apply the Second Derivative Test to each critical point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-9">At <span class="process-math">\((-1,0)\text{,}\)</span> <span class="process-math">\(D \lt 0\text{,}\)</span> so <span class="process-math">\((-1,0)\)</span> is a saddle point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-10">At <span class="process-math">\((0,0)\text{,}\)</span> <span class="process-math">\(D\lt 0\text{,}\)</span> so <span class="process-math">\((0,0)\)</span> is also a saddle point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_multi_extreme5-3-11">At <span class="process-math">\((-1/2,1/8)\text{,}\)</span> <span class="process-math">\(D \gt 0\)</span> and <span class="process-math">\(f_{xx}  \gt  0\text{,}\)</span> so <span class="process-math">\((-1/2,1/8)\)</span> is a relative minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_multi_extreme5"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_multi_extreme5.html" class="asymptote" title="A plot of the graph of the function used in this example. It is a more complicated-looking surface."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_multi_extreme5.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_multi_extreme5-2-description">
+<div class="para" id="fig_multi_extreme5-2-2-1">The surface given by the graph of <span class="process-math">\(f(x,y)=x^2y+y^2+xy\)</span> in <a href="subsec-multi-critical.html#ex_multi_extreme5" class="xref" data-knowl="./knowl/xref/ex_multi_extreme5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 415: Using the Second Derivative Test">Example 415</a> is rather hard to describe. It resembles what one would obtain if one started with a rectangular sheet of metal (or some sufficiently flexible material), bent the two corners on one side upwards, and bent the two corners on the opposite side downwards. In the middle the surface appears to be relatively flat, although there are three points plotted there, where the critical points occur. At the point where the relative minimum occurs, it is very difficult to see that it is indeed a relative minimum.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_multi_extreme5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">416<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Graphing <span class="process-math">\(f\)</span> from <a href="subsec-multi-critical.html#ex_multi_extreme5" class="xref" data-knowl="./knowl/xref/ex_multi_extreme5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 415: Using the Second Derivative Test">Example 415</a> and its relative extrema<div class="autopermalink" aria-hidden="true" data-description="Figure 416"><a tabindex="-1" href="#fig_multi_extreme5" title="Copy heading and permalink for Figure 416" aria-label="Copy heading and permalink for Figure 416">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_multi_extreme5-3-13">
+<a href="subsec-multi-critical.html#fig_multi_extreme5" class="xref" data-knowl="./knowl/xref/fig_multi_extreme5.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 416">Figure 416</a> shows a graph of <span class="process-math">\(f\)</span> and the three critical points. Note how this function does not vary much near the critical points — that is, visually it is difficult to determine whether a point is a saddle point or relative minimum (or even a critical point at all!). This is one reason why the Second Derivative Test is so important to have.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_multi_extreme5-3-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 415.1"><a tabindex="-1" href="#ex_multi_extreme5-3" title="Copy heading and permalink for Solution 415.1" aria-label="Copy heading and permalink for Solution 415.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 415: Using the Second Derivative Test"><a tabindex="-1" href="#ex_multi_extreme5" title="Copy heading and permalink for Example 415: Using the Second Derivative Test" aria-label="Copy heading and permalink for Example 415: Using the Second Derivative Test">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="vid-multi-classify-critical-points"><div class="video-box" style="width: 100%;padding-top: 56.25%; margin-left: 0%; margin-right: 0%;"><iframe class="video" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/XysapWrA7eA?&amp;modestbranding=1&amp;rel=0" id="vid-multi-classify-critical-points"></iframe></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">417<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Two more examples with classification of critical points<div class="autopermalink" aria-hidden="true" data-description="Figure 417"><a tabindex="-1" href="#vid-multi-classify-critical-points" title="Copy heading and permalink for Figure 417" aria-label="Copy heading and permalink for Figure 417">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Subsection: Critical Points of Functions of Two Variables"><a tabindex="-1" href="#subsec-multi-critical" title="Copy heading and permalink for Subsection: Critical Points of Functions of Two Variables" aria-label="Copy heading and permalink for Subsection: Critical Points of Functions of Two Variables">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<span class="previous-button button disabled"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></span><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_multi_extreme_values-3.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

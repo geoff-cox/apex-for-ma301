@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">763</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Flux across surfaces with shared boundaries.</span>
+</h2>
+<div class="para">Let <span class="process-math">\(\surfaceS_1\)</span> be the unit disk in the <span class="process-math">\(xy\)</span>-plane, and let <span class="process-math">\(\surfaceS_2\)</span> be the paraboloid <span class="process-math">\(z=1-x^2-y^2\text{,}\)</span> for <span class="process-math">\(z\geq 0\text{,}\)</span> as graphed in <a href="sec_surface_integral-4.html#fig_surfflux2" class="xref" data-knowl="./knowl/xref/fig_surfflux2.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 764">Figure 764</a>. Note how these two surfaces each have the unit circle as a boundary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_surfflux2_3D.html" class="asymptote" title="A closed surface consisting of a downward-opening circular paraboloid, and a disc in the x,y plane."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_surfflux2_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_surfflux2-2-description">
+<div class="para" id="fig_surfflux2-2-2-1">The surface <span class="process-math">\(\surfaceS_2\)</span> is a circular paraboloid, opening downward, with its vertex on the <span class="process-math">\(z\)</span> axis at <span class="process-math">\((0,0,1)\text{.}\)</span> It intersects the <span class="process-math">\(xy\)</span> plane in the unit circle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfflux2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_surfflux2-2-2-2">The unit circle and its interior form the disk that is <span class="process-math">\(\surfaceS_1\text{.}\)</span> The two surfaces are therefore joined along the unit circle in the <span class="process-math">\(xy\)</span> plane, forming a closed surface like a dome or a hill.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_surfflux2-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">764<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The surfaces used in  <a href="sec_surface_integral-4.html#ex_surfflux2" class="xref" data-knowl="./knowl/xref/ex_surfflux2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 763: Flux across surfaces with shared boundaries">Example 763</a><div class="autopermalink" aria-hidden="true" data-description="Figure 764"><a tabindex="-1" href="#fig_surfflux2" title="Copy heading and permalink for Figure 764" aria-label="Copy heading and permalink for Figure 764">🔗</a></div></figcaption>
+</figure> 
+<div class="para">Let <span class="process-math">\(\vec F_1 = \langle 0,0,1\rangle\)</span> and <span class="process-math">\(\vec F_2 = \langle 0,0,z\rangle\text{.}\)</span> Using normal vectors for each surface that point “upward,” i.e., with a positive <span class="process-math">\(z\)</span>-component, find the flux of each field across each surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We begin by parametrizing each surface.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The boundary of the unit disk in the <span class="process-math">\(xy\)</span>-plane is the unit circle, which can be described with <span class="process-math">\(\langle \cos(u),\sin(u),0\rangle\text{,}\)</span> <span class="process-math">\(0\leq u\leq 2\pi\text{.}\)</span> To obtain the interior of the circle as well, we can scale by <span class="process-math">\(v\text{,}\)</span> giving</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r_1(u,v) = \langle v\cos(u),v\sin(u), 0\rangle,  0\leq u\leq 2\pi 0\leq v\leq 1\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">As the boundary of <span class="process-math">\(\surfaceS_2\)</span> is also the unit circle, the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> components of <span class="process-math">\(\vec r_2\)</span> will be the same as those of <span class="process-math">\(\vec r_1\text{;}\)</span> we just need a different <span class="process-math">\(z\)</span> component. With <span class="process-math">\(z = 1-x^2-y^2\text{,}\)</span> we have</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec r_2(u,v) = \langle v\cos(u),v\sin(u), 1-v^2\cos^2u-v^2\sin^2u\rangle = \langle v\cos(u),v\sin(u), 1-v^2\rangle\text{,}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(0\leq u\leq 2\pi\)</span> and <span class="process-math">\(0\leq v\leq 1\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We now compute the normal vectors <span class="process-math">\(\vec n_1\)</span> and <span class="process-math">\(\vec n_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">For <span class="process-math">\(\vec n_1\text{:}\)</span> <span class="process-math">\(\vec r_{1u}= \langle -v\sin(u), v\cos(u),0\rangle\text{,}\)</span> <span class="process-math">\(\vec r_{1v} = \langle \cos(u),\sin(u),0\rangle\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec n_1 = \vec r_{1u}\times \vec r_{1v} = \langle 0,0,-v\rangle\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">As this vector has a negative <span class="process-math">\(z\)</span>-component, we instead use</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec n_1 = \vec r_{1v}\times \vec r_{1u} = \langle 0,0,v\rangle\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Similarly, <span class="process-math">\(\vec n_2\text{:}\)</span> <span class="process-math">\(\vec r_{2u}= \langle -v\sin(u), v\cos(u),0\rangle\text{,}\)</span> <span class="process-math">\(\vec r_{2v} = \langle \cos(u),\sin(u),-2v\rangle\text{,}\)</span> so</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec n_2 = \vec r_{2u}\times \vec r_{2v} = \langle -2v^2\cos(u),-2v^2\sin(u),-v\rangle\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Again, this normal vector has a negative <span class="process-math">\(z\)</span>-component so we use</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\vec n_2 = \vec r_{2v}\times \vec r_{2u} = \langle 2v^2\cos(u),2v^2\sin(u),v\rangle\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We are now set to compute flux. Over field <span class="process-math">\(\vec F_1=\langle 0,0,1\rangle\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\text{ Flux across } \surfaceS_1  \amp = \iint_{\surfaceS_1} \vec F_1\cdot \vec n_1\, dS\\
+\amp = \iint_R\langle 0,0,1\rangle\cdot\langle 0,0,v\rangle\, dA\\
+\amp = \int_0^1\int_0^{2\pi} (v)\, du\, dv\\
+\amp = \pi\text{.}
+\end{align*}
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\text{ Flux across } \surfaceS_2  \amp = \iint_{\surfaceS_2} \vec F_1\cdot \vec n_2\, dS\\
+\amp = \iint_R\langle 0,0,1\rangle\cdot\langle 2v^2\cos(u),2v^2\sin(u),v\rangle\, dA\\
+\amp = \int_0^1\int_0^{2\pi} (v)\, du\, dv\\
+\amp = \pi\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">These two results are equal and positive. Each are positive because both normal vectors are pointing in the positive <span class="process-math">\(z\)</span>-directions, as does <span class="process-math">\(\vec F_1\text{.}\)</span> As the field passes through each surface in the direction of their normal vectors, the flux is measured as positive.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We can also intuitively understand why the results are equal. Consider <span class="process-math">\(\vec F_1\)</span> to represent the flow of air, and let each surface represent a filter. Since <span class="process-math">\(\vec F_1\)</span> is constant, and moving “straight up,” it makes sense that all air passing through <span class="process-math">\(\surfaceS_1\)</span> also passes through <span class="process-math">\(\surfaceS_2\text{,}\)</span> and vice-versa.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">If we treated the surfaces as creating one piecewise-smooth surface <span class="process-math">\(\surfaceS\text{,}\)</span> we would find the total flux across <span class="process-math">\(\surfaceS\)</span> by finding the flux across each piece, being sure that each normal vector pointed to the outside of the closed surface. Above, <span class="process-math">\(\vec n_1\)</span> does not point outside the surface, though <span class="process-math">\(\vec n_2\)</span> does. We would instead want to use <span class="process-math">\(-\vec n_1\)</span> in our computation. We would then find that the flux across <span class="process-math">\(\surfaceS_1\)</span> is <span class="process-math">\(-\pi\text{,}\)</span> and hence the total flux across <span class="process-math">\(\surfaceS\)</span> is <span class="process-math">\(-\pi + \pi = 0\text{.}\)</span> (As <span class="process-math">\(0\)</span> is a special number, we should wonder if this answer has special significance. It does, which is briefly discussed following this example and will be more fully developed in the next section.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">We now compute the flux across each surface with <span class="process-math">\(\vec F_2=\langle 0,0,z\rangle\text{:}\)</span>
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\text{ Flux across } \surfaceS_1  \amp = \iint_{\surfaceS_1} \vec F_2\cdot \vec n_1\, dS .
+\end{align*}
+</div>
+<div class="para intertext">Over <span class="process-math">\(\surfaceS_1\text{,}\)</span> <span class="process-math">\(\vec F_2 = \vec F_2\big(\vec r_2(u,v)\big) = \langle 0,0,0\rangle\text{.}\)</span> Therefore,</div>
+<div class="displaymath process-math">
+\begin{align*}
+\amp = \iint_R\langle 0,0,0\rangle\cdot\langle 0,0,v\rangle\, dA\\
+\amp = \int_0^1\int_0^{2\pi} (0)\, du\, dv\\
+\amp = 0\text{.}
+\end{align*}
+</div>
+<div class="displaymath process-math">
+\begin{align*}
+\text{ Flux across } \surfaceS_2  \amp = \iint_{\surfaceS_2} \vec F_2\cdot \vec n_2\, dS .
+\end{align*}
+</div>
+<div class="para intertext">Over <span class="process-math">\(\surfaceS_2\text{,}\)</span> <span class="process-math">\(\vec F_2 = \vec F_2\big(\vec r_2(u,v)\big) = \langle 0,0,1-v^2\rangle\text{.}\)</span> Therefore,</div>
+<div class="displaymath process-math">
+\begin{align*}
+\amp = \iint_R\langle 0,0,1-v^2\rangle\cdot\langle 2v^2\cos(u),2v^2\sin(u),v\rangle\, dA\\
+\amp = \int_0^1\int_0^{2\pi} (v^3-v)\, du\, dv\\
+\amp = \pi/2\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">This time the measurements of flux differ. Over <span class="process-math">\(\surfaceS_1\text{,}\)</span> the field <span class="process-math">\(\vec F_2\)</span> is just <span class="process-math">\(\vec 0\text{,}\)</span> hence there is no flux. Over <span class="process-math">\(\surfaceS_2\text{,}\)</span> the flux is again positive as <span class="process-math">\(\vec F_2\)</span> points in the positive <span class="process-math">\(z\)</span> direction over <span class="process-math">\(\surfaceS_2\text{,}\)</span> as does <span class="process-math">\(\vec n_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_surfflux2-3-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 763.1"><a tabindex="-1" href="#ex_surfflux2-3" title="Copy heading and permalink for Solution 763.1" aria-label="Copy heading and permalink for Solution 763.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 763: Flux across surfaces with shared boundaries"><a tabindex="-1" href="#ex_surfflux2" title="Copy heading and permalink for Example 763: Flux across surfaces with shared boundaries" aria-label="Copy heading and permalink for Example 763: Flux across surfaces with shared boundaries">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_surface_integral-4.html#ex_surfflux2">In Context</a></span>
+</body>
+</html>

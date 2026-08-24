@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-multi-chain-compute-evaluate-6" assembly-id="ex-multi-chain-compute-evaluate-6">
+  <static seed="183">
+    <statement><p><m>z=\cos(x) \sin(y)\text{,}</m> <m>x=\pi t\text{,}</m> and <m>y=2\pi t+\pi/2\text{;}</m> <m>t=3</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+<p><fillin characters="15" name="AnSwEr0002"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>-\sin\mathopen{}\left(x\right)\sin\mathopen{}\left(y\right)\pi +\cos\mathopen{}\left(x\right)\cos\mathopen{}\left(y\right)\cdot 2\pi </m>
+      </p>
+    </answer>
+    <answer>
+      <p>
+        <m>0</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_2-The_Multivariable_Chain_Rule/Exercises/12.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(12)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "contextFraction.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->variables->add(y=>'Real',t=>'Real');
+$x=Compute("pi t");
+$y=Compute("2pi t + pi/2");
+$dzdt=Compute("-sin(x) sin(y) (pi) + cos(x) cos(y) (2pi)");
+$reduced=$dzdt->substitute(x=>$x,y=>$y);
+$ev=$dzdt->cmp(checker => sub {
+  my ($correct,$student,$ansHash) = @_;
+  return 1 if ($correct == $student);
+  my $sreduced=$student->substitute(x=>$x,y=>$y);
+  Value::Error("Mathematically correct, but give the expression that the Multivariable Chair Rule would give if you did not substitute expressions for x and y") if ($reduced == $sreduced);
+  return 0;
+});
+Context("Fraction");
+$dzdt1=Fraction($reduced->eval(t=>3,x=>0,y=>0));
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Given the functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)\text{:}`]
+
+a.  Use the Multivariable Chain Rule to compute [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}\text{.}`]
+
+a.  Evaluate [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}`] at the indicated [`t`]-value.
+
+[`z=\cos(x) \sin(y)\text{,}`] [`x=\pi t\text{,}`] and [`y=2\pi t+\pi/2\text{;}`] [`t=3`]
+
+[@KeyboardInstructions('Use the Multivariable Chain Rule to compute [`\lz{z}{t}\text{.}`]')@]**
+
+[_]{$ev}{30}
+
+[@KeyboardInstructions('Evaluate [`\lz{z}{t}`] at the indicated [`t`]-value.')@]**
+
+[_]{$dzdt1}{15}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

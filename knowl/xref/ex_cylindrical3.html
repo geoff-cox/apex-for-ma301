@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">587</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass using cylindrical coordinates.</span>
+</h2>
+<div class="para">Find the center of mass of the solid with constant density whose base can be described by the polar curve <span class="process-math">\(r=\cos(3\theta)\)</span> and whose top is defined by the plane <span class="process-math">\(z=1-x+0.1y\text{,}\)</span> where distances are measured in feet, as seen in <a href="sec_cylindrical_spherical-3.html#fig_cylindrical3" class="xref" data-knowl="./knowl/xref/fig_cylindrical3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 588">Figure 588</a>. (The volume of this solid was found in <a href="sec_double_int_polar.html#ex_doublepol4" class="xref" data-knowl="./knowl/xref/ex_doublepol4.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 510: Finding the volume of a solid">Example 510</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_doublepol4_3D.html" class="asymptote" title="A solid whose cross-sections are like a three-leaf clover; it has been sliced at an angle."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_doublepol4_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_cylindrical3-2-description">
+<div class="para" id="fig_cylindrical3-2-2-1">A three-dimensional solid is shown, plotted against a set of three-dimensional coordinate axes. The base of the solid is a three-leaf rose curve.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_cylindrical3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_cylindrical3-2-2-2">The solid is a cylinder, except that it is cut at an angle, where it meets the plane <span class="process-math">\(z=1-x+0.1y\text{.}\)</span> We first saw this solid in <a href="sec_double_int_polar.html#fig_doublepol4" class="xref" data-knowl="./knowl/xref/fig_doublepol4.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 511">Figure 511</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_cylindrical3-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">588<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Visualizing the solid used in <a href="sec_cylindrical_spherical-3.html#ex_cylindrical3" class="xref" data-knowl="./knowl/xref/ex_cylindrical3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 587: Finding the center of mass using cylindrical coordinates">Example 587</a><div class="autopermalink" aria-hidden="true" data-description="Figure 588"><a tabindex="-1" href="#fig_cylindrical3" title="Copy heading and permalink for Figure 588" aria-label="Copy heading and permalink for Figure 588">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">We convert the equation of the plane to use cylindrical coordinates: <span class="process-math">\(z= 1-r\cos(\theta)+0.1r\sin(\theta)\text{.}\)</span> Thus the region is space is bounded by <span class="process-math">\(0 \leq z \leq 1-r\cos(\theta) + 0.1r\sin(\theta)\text{,}\)</span> <span class="process-math">\(0 \leq r \leq \cos(3\theta)\text{,}\)</span> <span class="process-math">\(0 \leq \theta \leq \pi\)</span> (recall that the rose curve <span class="process-math">\(r=\cos(3\theta)\)</span> is traced out once on <span class="process-math">\([0,\pi]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Since density is constant, we set <span class="process-math">\(\delta = 1\)</span> and finding the mass is equivalent to finding the volume of the solid. We set up the triple integral to compute this but do not evaluate it; we leave it to the reader to confirm it evaluates to the same result found in <a href="sec_double_int_polar.html#ex_doublepol4" class="xref" data-knowl="./knowl/xref/ex_doublepol4.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 510: Finding the volume of a solid">Example 510</a>.</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_doublepol4.html">
+\begin{equation*}
+M = \iiint_D\delta \, dV = \int_0^{\pi}\int_0^{\cos(3\theta)}\int_0^{1-r\cos(\theta)+0.1r\sin(\theta)} r\,dz\,dr\,d\theta = \frac{\pi}{4}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">From <a href="sec_triple_int-4.html#def_mass_3d" class="xref" data-knowl="./knowl/xref/def_mass_3d.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 573: Mass, Center of Mass of Solids">Definition 573</a> we set up the triple integrals to compute the moments about the three coordinate planes. The computation of each is left to the reader (using technology is recommended):</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_mass_3d.html">
+\begin{align*}
+M_{yz} = \iiint_D x\,dV \amp = \int_0^{\pi}\int_0^{\cos(3\theta)}\int_0^{1-r\cos(\theta)+0.1r\sin(\theta)} (r\cos(\theta)) r\,dz\,dr\,d\theta\\
+\amp = \frac{-3\pi}{64} \approx -0.147.
+\end{align*}
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/def_mass_3d.html">
+\begin{align*}
+M_{xz} = \iiint_D y\,dV \amp = \int_0^{\pi}\int_0^{\cos(3\theta)}\int_0^{1-r\cos(\theta)+0.1r\sin(\theta)} (r\sin(\theta)) r\,dz\,dr\,d\theta\\
+\amp = \frac{3\pi}{640} \approx 0.015.\\
+M_{xy} = \iiint_D z\,dV \amp = \int_0^{\pi}\int_0^{\cos(3\theta)}\int_0^{1-r\cos(\theta)+0.1r\sin(\theta)} (z) r\,dz\,dr\,d\theta\\
+\amp = \frac{1903\pi}{12800} \approx 0.467\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">The center of mass in rectangular coordinates, found by dividing the respective moments by the mass, is approximately located at <span class="process-math">\((-0.188,0.019,0.595)\text{,}\)</span> which lies outside the bounds of the solid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_cylindrical3-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 587.1"><a tabindex="-1" href="#ex_cylindrical3-3" title="Copy heading and permalink for Solution 587.1" aria-label="Copy heading and permalink for Solution 587.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 587: Finding the center of mass using cylindrical coordinates"><a tabindex="-1" href="#ex_cylindrical3" title="Copy heading and permalink for Example 587: Finding the center of mass using cylindrical coordinates" aria-label="Copy heading and permalink for Example 587: Finding the center of mass using cylindrical coordinates">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_cylindrical_spherical-3.html#ex_cylindrical3">In Context</a></span>
+</body>
+</html>

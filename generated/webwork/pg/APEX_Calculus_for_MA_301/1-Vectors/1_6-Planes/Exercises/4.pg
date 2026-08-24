@@ -1,0 +1,93 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(4)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Point");
+$points=List("(-2,9,0),(2,9,3)");
+$pev=$points->cmp(list_checker => sub {
+  my ($correct,$student,$ansHash,$value) = @_;
+  my $n = scalar(@$student);
+  my $score = 0;
+  my @errors = ();
+  my $i, $j;
+  for ($i = 0; $i < $n; $i++) {
+    my $ith = Value::List->NameForNumber($i+1);
+    my $p = $student->[$i];   # i-th student answer
+    if ($p->type ne "Point") {
+       push(@errors,"Your $ith entry is not a point");
+       next;
+    }
+    for ($j = 0, $used = 0; $j < $i; $j++) {
+      if ($student->[$j]->type eq "Point" and $student->[$j] == $p) {
+        push(@errors,"Your $ith point is the same as a previous one") unless $ansHash->{isPreview};
+        $used = 1; last;
+      }
+    }
+    if (!$used) {
+      my ($a,$b,$c) = $p->value;
+      if (3*($a+2)+5*($b-9)-4*$c==0) {$score++} else {
+        push(@errors,"Your $ith point is not correct") unless $ansHash->{isPreview}
+      }
+    }
+  }
+  if (!$ansHash->{isPreview}) {
+    push(@errors,"You need to provide more points") if $i < 2;
+    push(@errors,"You have given too many points") if $score > 2 and $i != $score;
+  }
+  return ($score,@errors);
+});
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give any two points in the given plane.
+
+List any two points in the plane with equation [`3(x+2)+5(y-9)-4z=0\text{.}`]
+
+[_]{$pev}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

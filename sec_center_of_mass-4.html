@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>APEX Center of Mass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<link href="_static/pretext/css/ol-markers.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: true,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta property="og:image" content="https://opentext.uleth.ca/apex-standard/external/images/APEX.png">
+<meta name="twitter:image:alt" content="Document Logo">
+<meta property="og:image:alt" content="Document Logo">
+<meta name="twitter:title" content="APEX Calculus (for MA 301)">
+<meta property="og:title" content="APEX Calculus (for MA 301)">
+<meta property="book:title" content="APEX Calculus (for MA 301)">
+<meta name="twitter:description" content="Vector Calculus">
+<meta property="og:description" content="Vector Calculus">
+<meta name="twitter:card" content="summary_large_image">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.49"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.49"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.2.7';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.7d3f08d51c2b60f8.bundle.js"></script><script src="_static/prefix-926.5c7038c8ef173faf.bundle.js"></script><script src="_static/prefix-runestone.bb5ac777721d4056.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-926.229729d09512acc9.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.efe427683fc41f98.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="_static/pretext/js/dist/pretext-webwork.js"></script><script src="https://webwork-ptx.aimath.org/webwork2_files/node_modules/iframe-resizer/js/iframeResizer.min.js"></script><script src="https://cdn.geogebra.org/apps/deployggb.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<a id="logo-link" class="logo-link" target="_blank" href="http://www.apexcalculus.com"><img src="external/images/APEX.png" alt="Logo image"></a><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="apex-calculus.html"><span class="title">APEX Calculus (for MA 301)</span> <span class="subtitle">Vector Calculus</span></a></div>
+<p class="byline">Gregory Hartman, Ph.D., Sean Fitzpatrick, Ph.D. (Editor)</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><a class="index-button button" href="terminology-index.html" title="Index"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Index</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button type="button" id="ptx-calculator-toggle" class="ptx-calculator-toggle button" title="Calculator"><span class="icon material-symbols-outlined" aria-hidden="true">&#xea5f;</span><span class="name">Calculator</span></button><dialog id="ptx-calculator-container" class="ptx-dialog ptx-calculator-container" aria-label="Calculator"><div id="ptx-geogebra-calculator" class="ptx-geogebra-calculator"></div>
+<script id="ptx-geogebra-calculator-params">
+let ggbParams = {
+    "appName": "graphing"
+};
+</script></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec_center_of_mass-3.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="sec_center_of_mass.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec_center_of_mass-5.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{cancel}\newcommand\blank[2]{\,\colorbox{gray}{$\phantom{\rule{#1pt}{#2pt}}$}\,}
+\newcommand{\highlight}[1]{{\color{blue}{#1}}}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\fp}{f\hskip.75pt '}
+\newcommand{\fpp}{f\hskip.75pt ''}
+
+\newcommand{\lz}[2]{\frac{d#1}{d#2}}
+\newcommand{\lzn}[3]{\frac{d^{#1}#2}{d#3^{#1}}}
+\newcommand{\lzo}[1]{\frac{d}{d#1}}
+\newcommand{\lzoo}[2]{{\frac{d}{d#1}}{\left(#2\right)}}
+\newcommand{\lzon}[2]{\frac{d^{#1}}{d#2^{#1}}}
+\newcommand{\lzoa}[3]{\left.{\frac{d#1}{d#2}}\right|_{#3}}
+\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}
+\newcommand{\plzoa}[3]{\left.{\frac{\partial#1}{\partial#2}}\right|_{#3}}
+
+\newcommand{\inflim}[1][n]{\lim\limits_{#1 \to \infty}}
+
+\newcommand{\primeskip}{\hskip.75pt }
+\newcommand{\infser}[1][1]{\sum_{n=#1}^\infty}
+\newcommand{\Fp}{F\hskip.75pt '}
+\newcommand{\Fpp}{F\hskip.75pt ''}
+\newcommand{\yp}{y\hskip.75pt '}
+\newcommand{\gp}{g\hskip.75pt '}
+\newcommand{\dx}{\Delta x}
+\newcommand{\dy}{\Delta y}
+\newcommand{\ddz}{\Delta z}
+\newcommand{\thet}{\theta}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\vnorm}[1]{\left\lVert\vec #1\right\rVert}
+\newcommand{\snorm}[1]{\left|\left|\,#1\,\right|\right|}
+\newcommand{\la}{\left\langle}
+\newcommand{\ra}{\right\rangle}
+\newcommand{\dotp}[2]{\vec #1 \cdot \vec #2}
+\newcommand{\proj}[2]{\text{proj}_{\,\vec #2}{\,\vec #1}}
+\newcommand{\crossp}[2]{\vec #1 \times \vec #2}
+\newcommand{\veci}{\vec i}
+\newcommand{\vecj}{\vec j}
+\newcommand{\veck}{\vec k}
+\newcommand{\vecu}{\vec u}
+\newcommand{\vecv}{\vec v}
+\newcommand{\vecw}{\vec w}
+\newcommand{\vecx}{\vec x}
+\newcommand{\vecy}{\vec y}
+\newcommand{\vrp}{\vec r\hskip0.75pt '}
+\newcommand{\vrpp}{\vec r\hskip0.75pt ''}
+\newcommand{\vsp}{\vec s\hskip0.75pt '}
+\newcommand{\vrt}{\vec r(t)}
+\newcommand{\vst}{\vec s(t)}
+\newcommand{\vvt}{\vec v(t)}
+\newcommand{\vat}{\vec a(t)}
+\newcommand{\px}{\partial x}
+\newcommand{\py}{\partial y}
+\newcommand{\pz}{\partial z}
+\newcommand{\pf}{\partial f}
+\newcommand{\unittangent}{\vec{{}T}}
+\newcommand{\unitnormal}{\vec{N}}
+\newcommand{\unittangentprime}{\vec{{}T}\hskip0.75pt '}
+\newcommand{\R}{mathbb{R}}
+\newcommand{\mathN}{\mathbb{N}}
+\newcommand{\surfaceS}{\mathcal{S}}
+\newcommand{\zerooverzero}{\displaystyle \raisebox{8pt}{\text{``\ }}\frac{0}{0}\raisebox{8pt}{\textit{ ''}}}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\csch}{\operatorname{csch}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\divv}{\operatorname{div}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth3 focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="colophon.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="apex-preface.html" class="internal"><span class="title">Preface</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-history.html" class="internal"><span class="title">A Brief History of Calculus</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vectors.html" class="internal"><span class="codenumber">1</span> <span class="title">Vectors</span></a></div>
+<ul id="ptx-toc-group-chapter_vectors" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vectors-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_space_coord.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Introduction to Cartesian Coordinates in Space</span></a></div>
+<ul id="ptx-toc-group-sec_space_coord" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_space_coord-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-3.html" class="internal"><span class="title">Measuring Distances</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_space_coord-4.html" class="internal"><span class="title">Spheres</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-planes-in-space.html" class="internal"><span class="title">Introduction to Planes in Space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-cylinders.html" class="internal"><span class="title">Cylinders</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-surface-revolution.html" class="internal"><span class="title">Surfaces of Revolution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-space-quadric.html" class="internal"><span class="title">Quadric Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_space_coord-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_intro.html" class="internal"><span class="codenumber">1.2</span> <span class="title">An Introduction to Vectors</span></a></div>
+<ul id="ptx-toc-group-sec_vector_intro" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_intro-59.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_dot_product.html" class="internal"><span class="codenumber">1.3</span> <span class="title">The Dot Product</span></a></div>
+<ul id="ptx-toc-group-sec_dot_product" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_dot_product-55.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cross_product.html" class="internal"><span class="codenumber">1.4</span> <span class="title">The Cross Product</span></a></div>
+<ul id="ptx-toc-group-sec_cross_product" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cross_product-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-3.html" class="internal"><span class="title">Properties of the Cross Product</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cross_product-4.html" class="internal"><span class="title">Applications of the Cross Product</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cross_product-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_lines.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Lines</span></a></div>
+<ul id="ptx-toc-group-sec_lines" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_lines-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_lines_space_def.html" class="internal"><span class="title">Lines in space</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-lines-compare.html" class="internal"><span class="title">Parallel, Intersecting and Skew Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_lines-5.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_lines-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_planes.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Planes</span></a></div>
+<ul id="ptx-toc-group-sec_planes" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_planes-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_planes_distances.html" class="internal"><span class="title">Distances</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_planes-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chap_vvf.html" class="internal"><span class="codenumber">2</span> <span class="title">Vector Valued Functions</span></a></div>
+<ul id="ptx-toc-group-chap_vvf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chap_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-eval-vvf.html" class="internal"><span class="title">Evaluating and Graphing Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf-4.html" class="internal"><span class="title">Algebra of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_displacement.html" class="internal"><span class="title">Displacement</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_calc.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Calculus and Vector-Valued Functions</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_limits.html" class="internal"><span class="title">Limits of Vector-Valued Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_continuity.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-5.html" class="internal"><span class="title">Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_calc-6.html" class="internal"><span class="title">Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_calc-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vvf_motion.html" class="internal"><span class="codenumber">2.3</span> <span class="title">The Calculus of Motion</span></a></div>
+<ul id="ptx-toc-group-sec_vvf_motion" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vvf_motion-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_vvf_projectile.html" class="internal"><span class="title">Projectile Motion</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vvf_motion-4.html" class="internal"><span class="title">Distance Traveled</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vvf_motion-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_tan_norm.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Unit Tangent and Normal Vectors</span></a></div>
+<ul id="ptx-toc-group-sec_tan_norm" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-2.html" class="internal"><span class="title">Unit Tangent Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-3.html" class="internal"><span class="title">Unit Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_tan_norm-4.html" class="internal"><span class="title">Application to Acceleration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_tan_norm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_curvature.html" class="internal"><span class="codenumber">2.5</span> <span class="title">The Arc Length Parameter and Curvature</span></a></div>
+<ul id="ptx-toc-group-sec_curvature" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-2.html" class="internal"><span class="title">The Arc Length Parametrization</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-3.html" class="internal"><span class="title">Curvature</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_curvature-4.html" class="internal"><span class="title">Curvature and Motion</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_curvature-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_multi_UL3.html" class="internal"><span class="codenumber">3</span> <span class="title">Introduction to Functions of Several Variables</span></a></div>
+<ul id="ptx-toc-group-chapter_multi_UL3" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL3-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_intro.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Introduction to Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-3.html" class="internal"><span class="title">Graphing Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-4.html" class="internal"><span class="title">Level Curves</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-5.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_intro-6.html" class="internal"><span class="title">Level Surfaces</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_intro-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_limit.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity of Multivariable Functions</span></a></div>
+<ul id="ptx-toc-group-sec_multi_limit" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_limit-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multivariable-topology.html" class="internal"><span class="title">Open and Closed Subsets in Higher Dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-4.html" class="internal"><span class="title">Limits</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-5.html" class="internal"><span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_limit-6.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_limit-7.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_partial_derivatives.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_partial_derivatives" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_partial_derivatives-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-first-partial.html" class="internal"><span class="title">First-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-second-partial.html" class="internal"><span class="title">Second-order partial derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-6.html" class="internal"><span class="title">Understanding Second Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-7.html" class="internal"><span class="title">Partial Derivatives and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_partial_derivatives-8.html" class="internal"><span class="title">Higher Order Partial Derivatives</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_partial_derivatives-9.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_multi_UL4.html" class="internal"><span class="codenumber">4</span> <span class="title">Functions of Several Variables, Continued</span></a></div>
+<ul id="ptx-toc-group-chapter_multi_UL4" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_multi_UL4-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_total_differential.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Differentiability and the Total Differential</span></a></div>
+<ul id="ptx-toc-group-sec_total_differential" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_total_differential-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-intro.html" class="internal"><span class="title">The Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-total-differential-approx.html" class="internal"><span class="title">Approximating with the Total Differential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-plane-approximation.html" class="internal"><span class="title">Tangent Plane Approximation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-error-analysis-total-diff.html" class="internal"><span class="title">Error/Sensitivity Analysis</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-differentiable-three-var.html" class="internal"><span class="title">Differentiability of Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_total_differential-8.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_chain.html" class="internal"><span class="codenumber">4.2</span> <span class="title">The Multivariable Chain Rule</span></a></div>
+<ul id="ptx-toc-group-sec_multi_chain" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_multi_chain-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-chain-intro.html" class="internal"><span class="title">Multivariable Chain Rule, Part I</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-implicit-diff.html" class="internal"><span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_chain-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_directional_derivative.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Directional Derivatives</span></a></div>
+<ul id="ptx-toc-group-sec_directional_derivative" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_directional_derivative-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-3.html" class="internal"><span class="title">Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_directional_derivative-4.html" class="internal"><span class="title">Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_directional_derivative-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_tangent.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Tangent Lines, Normal Lines, and Tangent Planes</span></a></div>
+<ul id="ptx-toc-group-sec_multi_tangent" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-tangent-lines-surface.html" class="internal"><span class="title">Tangent Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-3.html" class="internal"><span class="title">Normal Lines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-4.html" class="internal"><span class="title">Tangent Planes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_tangent-5.html" class="internal"><span class="title">The Gradient and Normal Lines, Tangent Planes</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_tangent-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_multi_extreme_values.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Extreme Values</span></a></div>
+<ul id="ptx-toc-group-sec_multi_extreme_values" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-critical.html" class="internal"><span class="title">Critical Points of Functions of Two Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_multi_extreme_values-3.html" class="internal"><span class="title">Constrained Optimization</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_multi_extreme_values-4.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_deriv_matrix.html" class="internal"><span class="codenumber">4.6</span> <span class="title">The Derivative as a Linear Transformation</span></a></div>
+<ul id="ptx-toc-group-sec_deriv_matrix" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_deriv_matrix-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-derivative.html" class="internal"><span class="title">The Definition of the Derivative</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-real-valued.html" class="internal"><span class="title">Real-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-deriv-matrix.html" class="internal"><span class="title">Vector-valued functions of several variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec_chain_rule_general.html" class="internal"><span class="title">The General Chain Rule</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-multi_extreme_further.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Constrained Optimization and Lagrange Multipliers</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-hessian.html" class="internal"><span class="codenumber">4.8</span> <span class="title">Hessians and the General Second Derivative Test</span></a></div>
+<ul id="ptx-toc-group-sec-hessian" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec-hessian-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-taylor-poly-multi.html" class="internal"><span class="title">Taylor Polynomials in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-multi-quadratic.html" class="internal"><span class="title">Quadratic Functions in Several Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-hessian.html" class="internal"><span class="title">The Hessian Matrix of a Real-Valued Function</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="chapter_mult_int.html" class="internal"><span class="codenumber">5</span> <span class="title">Multiple Integration</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-chapter_mult_int">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_mult_int-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_iterated_integrals.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Iterated Integrals and Area</span></a></div>
+<ul id="ptx-toc-group-sec_iterated_integrals" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_iterated_integrals-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-iterated.html" class="internal"><span class="title">Iterated integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_iterated_integrals-4.html" class="internal"><span class="title">Area of a plane region</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-changing-order.html" class="internal"><span class="title">Changing Order of Integration</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_iterated_integrals-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_volume.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Double Integration and Volume</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_volume" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_volume-50.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_double_int_polar.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Double Integration with Polar Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_double_int_polar" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_double_int_polar-24.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec_center_of_mass.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Center of Mass</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-sec_center_of_mass">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_center_of_mass-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_center_of_mass-3.html" class="internal"><span class="title">Mass and Weight</span></a></div></li>
+<li class="toc-item toc-subsection active"><div class="toc-title-box"><a href="sec_center_of_mass-4.html" class="internal"><span class="title">Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_center_of_mass-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_area.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_surface_area" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_area-24.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_triple_int.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Volume Between Surfaces and Triple Integration</span></a></div>
+<ul id="ptx-toc-group-sec_triple_int" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-2.html" class="internal"><span class="title">Volume between surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-3.html" class="internal"><span class="title">Triple Integration and Functions of Three Variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_triple_int-4.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_triple_int-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_cylindrical_spherical.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Triple Integration with Cylindrical and Spherical Coordinates</span></a></div>
+<ul id="ptx-toc-group-sec_cylindrical_spherical" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_cylindrical_spherical-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-3.html" class="internal"><span class="title">Cylindrical Coordinates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_cylindrical_spherical-4.html" class="internal"><span class="title">Spherical Coordinates</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_cylindrical_spherical-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_transformations.html" class="internal"><span class="codenumber">5.8</span> <span class="title">Change of Variables in Multiple Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_transformations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_transformations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-sub-review.html" class="internal"><span class="title">Review of substitution techniques</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-general-transforms.html" class="internal"><span class="title">General transformations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsect-jacobian.html" class="internal"><span class="title">The Jacobian of a transformation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-change-variables-formula.html" class="internal"><span class="title">The Change of Variables Formula</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-understanding-transformation.html" class="internal"><span class="title">Understanding the change of variables formula</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter_vector_calc.html" class="internal"><span class="codenumber">6</span> <span class="title">Vector Analysis</span></a></div>
+<ul id="ptx-toc-group-chapter_vector_calc" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter_vector_calc-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_intro.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Introduction to Line Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_intro" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_intro-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-scalar.html" class="internal"><span class="title">Line Integrals of Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-4.html" class="internal"><span class="title">Properties of Line Integrals</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_intro-5.html" class="internal"><span class="title">Mass and Center of Mass</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_intro-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_vector_fields.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_vector_fields" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_vector_fields-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-3.html" class="internal"><span class="title">Vector Field Notation and Del Operator</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_vector_fields-4.html" class="internal"><span class="title">Divergence and Curl</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_vector_fields-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_line_int_vf.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Line Integrals over Vector Fields</span></a></div>
+<ul id="ptx-toc-group-sec_line_int_vf" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_line_int_vf-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-line-int-vector-eval.html" class="internal"><span class="title">Evaluating Line Integrals over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-4.html" class="internal"><span class="title">Properties of Line Integrals Over Vector Fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_line_int_vf-5.html" class="internal"><span class="title">The Fundamental Theorem of Line Integrals</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_line_int_vf-6.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_greensthm.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Flow, Flux, Green’s Theorem and the Divergence Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_greensthm" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-2.html" class="internal"><span class="title">Flow and Flux</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-3.html" class="internal"><span class="title">Green’s Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_greensthm-4.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_greensthm-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_parametric_surfaces.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Parametrized Surfaces and Surface Area</span></a></div>
+<ul id="ptx-toc-group-sec_parametric_surfaces" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_parametric_surfaces-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-parametrized-surfaces.html" class="internal"><span class="title">Parametrizing surfaces</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_parametric_surfaces-4.html" class="internal"><span class="title">Surface Area</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_parametric_surfaces-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_surface_integral.html" class="internal"><span class="codenumber">6.6</span> <span class="title">Surface Integrals</span></a></div>
+<ul id="ptx-toc-group-sec_surface_integral" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="sec_surface_integral-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-surfint-scalar.html" class="internal"><span class="title">Surface integrals of scalar fields</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_surface_integral-4.html" class="internal"><span class="title">Flux</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_surface_integral-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec_stokes_divergence.html" class="internal"><span class="codenumber">6.7</span> <span class="title">The Divergence Theorem and Stokes’ Theorem</span></a></div>
+<ul id="ptx-toc-group-sec_stokes_divergence" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-2.html" class="internal"><span class="title">The Divergence Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec_stokes_divergence-3.html" class="internal"><span class="title">Stokes’ Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="subsec-common-thread.html" class="internal"><span class="title">A Common Thread of Calculus</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec_stokes_divergence-5.html" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Back Matter</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-solutions"><div class="toc-title-box"><a href="selected-answers.html" class="internal"><span class="codenumber">A.</span> <span class="title">Answers to Selected Exercises</span></a></div></li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="appendix-reference.html" class="internal"><span class="codenumber">B.</span> <span class="title">Quick Reference</span></a></div>
+<ul id="ptx-toc-group-appendix-reference" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-derivatives.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Differentiation Formulas</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-integration.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Integration Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-trigonometry.html" class="internal"><span class="codenumber">B.3</span> <span class="title">Trigonometry Reference</span></a></div>
+<ul id="ptx-toc-group-reference-trigonometry" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-trigonometry-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-definitions.html" class="internal"><span class="title">Definitions of the Trigonometric Functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-trig-identities.html" class="internal"><span class="title">Common Trigonometric Identities</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-area-volume.html" class="internal"><span class="codenumber">B.4</span> <span class="title">Areas and Volumes</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-algebra.html" class="internal"><span class="codenumber">B.5</span> <span class="title">Algebra</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="reference-formulas.html" class="internal"><span class="codenumber">B.6</span> <span class="title">Additional Formulas</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="reference-imported.html" class="internal"><span class="codenumber">B.7</span> <span class="title">Results Referenced from Earlier Calculus</span></a></div>
+<ul id="ptx-toc-group-reference-imported" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="reference-imported-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-limits.html" class="internal"><span class="title">From Limits and Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-diff.html" class="internal"><span class="title">From Differential Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-int.html" class="internal"><span class="title">From Integral Calculus</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="reference-imported-parampolar.html" class="internal"><span class="title">From Parametric Equations and Polar Coordinates</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="terminology-index.html" class="internal"><span class="title">Index</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="subsection" id="sec_center_of_mass-4">
+<h1 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Center of Mass</span>
+</h1>
+<div class="para" id="sec_center_of_mass-4-2">Consider a disk of radius 1 with uniform density. It is common knowledge that the disk will balance on a point if the point is placed at the center of the disk. What if the disk does not have a uniform density? Through trial-and-error, we should still be able to find a spot on the disk at which the disk will balance on a point. This balance point is referred to as the <em class="emphasis">center of mass</em>, or <em class="emphasis">center of gravity</em>. It is though all the mass is “centered” there. In fact, if the disk has a mass of <span class="quantity">3 kg</span>, the disk will behave physically as though it were a point-mass of <span class="quantity">3 kg</span> located at its center of mass. For instance, the disk will naturally spin with an axis through its center of mass (which is why it is important to “balance” the tires of your car: if they are “out of balance”, their center of mass will be outside of the axle and it will shake terribly). <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_center_of_mass-4-3">
+<div class="para">We find the center of mass based on the principle of a <em class="emphasis">weighted average</em>. Consider a college class in which your homework average is 90%, your test average is 73%, and your final exam grade is an 85%. Experience tells us that our final grade <em class="emphasis">is not</em> the <em class="emphasis">average</em> of these three grades: that is, it is not:</div>
+<div class="displaymath process-math" id="sec_center_of_mass-4-3-4">
+\begin{equation*}
+\frac{0.9+0.73+0.85}{3} \approx 0.837 = 83.7%\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_center_of_mass-4-4">
+<div class="para">That is, you are probably not pulling a B in the course. Rather, your grades are <em class="emphasis">weighted</em>. Let’s say the homework is worth 10% of the grade, tests are 60% and the exam is 30%. Then your final grade is:</div>
+<div class="displaymath process-math" id="sec_center_of_mass-4-4-2">
+\begin{equation*}
+(0.1)(0.9) + (0.6)(0.73)+(0.3)(0.85) = 0.783 = 78.3%\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-5">Each grade is multiplied by a <em class="emphasis">weight</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_center_of_mass-4-6">
+<div class="para">In general, given values <span class="process-math">\(x_1,x_2,\ldots,x_n\)</span> and weights <span class="process-math">\(w_1,w_2,\ldots,w_n\text{,}\)</span> the weighted average of the <span class="process-math">\(n\)</span> values is</div>
+<div class="displaymath process-math" id="sec_center_of_mass-4-6-4">
+\begin{equation*}
+\sum_{i=1}^n w_ix_i\Bigg/\sum_{i=1}^n w_i\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-7">In the grading example above, the sum of the weights 0.1, 0.6 and 0.3 is 1, so we don’t see the division by the sum of weights in that instance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-8">How this relates to center of mass is given in the following theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm_center_mass_points"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">521</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Center of Mass of Discrete Linear System.</span>
+</h2>
+<div class="para logical" id="thm_center_mass_points-2-1">
+<div class="para">Let point masses <span class="process-math">\(m_1,m_2,\ldots,m_n\)</span> be distributed along the <span class="process-math">\(x\)</span>-axis at locations <span class="process-math">\(x_1,x_2,\ldots,x_n\text{,}\)</span> respectively. The center of mass <span class="process-math">\(\overline{x}\)</span> of the system is located at </div>
+<div class="displaymath process-math" id="thm_center_mass_points-2-1-6">
+\begin{equation*}
+\overline{x} = \sum_{i=1}^nm_ix_i\Bigg/\sum_{i=1}^n m_i\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_mass_points-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 521: Center of Mass of Discrete Linear System"><a tabindex="-1" href="#thm_center_mass_points" title="Copy heading and permalink for Theorem 521: Center of Mass of Discrete Linear System" aria-label="Copy heading and permalink for Theorem 521: Center of Mass of Discrete Linear System">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_mass4"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">522</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a discrete linear system.</span>
+</h2>
+<div class="para logical" id="ex_mass4-2-1">
+<ol class="decimal" id="ex_mass4-2-1-1">
+<li id="ex_mass4-2-1-1-1">
+<div class="para" id="ex_mass4-2-1-1-1-1">Point masses of <span class="quantity">2 g</span> are located at <span class="process-math">\(x=-1\text{,}\)</span> <span class="process-math">\(x=2\)</span> and <span class="process-math">\(x=3\)</span> are connected by a thin rod of negligible weight. Find the center of mass of the system.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_mass4-2-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex_mass4-2-1-1-2">
+<div class="para" id="ex_mass4-2-1-1-2-1">Point masses of <span class="quantity">10 g</span>, <span class="quantity">2 g</span> and <span class="quantity">1 g</span> are located at <span class="process-math">\(x=-1\text{,}\)</span> <span class="process-math">\(x=2\)</span> and <span class="process-math">\(x=3\text{,}\)</span> respectively, are connected by a thin rod of negligible weight. Find the center of mass of the system.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_mass4-2-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_mass4-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_mass4-3-1">
+<ol class="decimal" id="ex_mass4-3-1-1">
+<li id="ex_mass4-3-1-1-1">
+<div class="para logical" id="ex_mass4-3-1-1-1-1">
+<div class="para">Following <a href="sec_center_of_mass-4.html#thm_center_mass_points" class="xref" data-knowl="./knowl/xref/thm_center_mass_points.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 521: Center of Mass of Discrete Linear System">Theorem 521</a>, we compute the center of mass as:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_center_mass_points.html ./knowl/xref/fig_mass4a.html" id="ex_mass4-3-1-1-1-1-2">
+\begin{equation*}
+\overline{x}=\frac{2(-1) + 2(2)+2(3)}{2+2+2} = \frac43 = 1.\overline{3}\text{.}
+\end{equation*}
+</div>
+<div class="para">So the system would balance on a point placed at <span class="process-math">\(x=4/3\text{,}\)</span> as illustrated in <a href="sec_center_of_mass-4.html#fig_mass4a" class="xref" data-knowl="./knowl/xref/fig_mass4a.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 523(a)">Figure 523(a)</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-3-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_mass4">
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:47% 47%;column-gap:6%;">
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig_mass4a"><div class="image-box">
+<img src="generated/latex-image/img_mass4a.svg" role="img" class="contained" alt="A number line with three points marked at -1, 2, and 3, and a marking for the center of mass."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass4a-2-description">
+<div class="para" id="fig_mass4a-2-2-1">A number line is marked as the <span class="process-math">\(x\)</span> axis. There are markings for <span class="process-math">\(x\)</span> values from <span class="process-math">\(x=-1\)</span> to <span class="process-math">\(x=3\text{.}\)</span> Solid dots are placed at <span class="process-math">\(x=-1\text{,}\)</span> <span class="process-math">\(x=2\text{,}\)</span> and <span class="process-math">\(x=3\)</span> to illustrate the presence of point masses.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass4a-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_mass4a-2-2-2">A small triangle marks the point <span class="process-math">\(4/3\text{,}\)</span> the location of the center of mass, which is also labeled as <span class="process-math">\(\overline{x}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass4a-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 523(a)"><a tabindex="-1" href="#fig_mass4a" title="Copy heading and permalink for Figure 523(a)" aria-label="Copy heading and permalink for Figure 523(a)">🔗</a></div></figcaption>
+</figure>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<figure class="figure figure-like" id="fig_mass4b"><div class="image-box">
+<img src="generated/latex-image/img_mass4b.svg" role="img" class="contained" alt="A number line with three points marked at -1, 2, and 3, and a marking for the center of mass."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass4b-2-description">
+<div class="para" id="fig_mass4b-2-2-1">A number line is marked as the <span class="process-math">\(x\)</span> axis. There are markings for <span class="process-math">\(x\)</span> values from <span class="process-math">\(x=-1\)</span> to <span class="process-math">\(x=3\text{.}\)</span> Solid dots are placed at <span class="process-math">\(x=-1\text{,}\)</span> <span class="process-math">\(x=2\text{,}\)</span> and <span class="process-math">\(x=3\)</span> to illustrate the presence of point masses. The dots have different sizes to represent the fact that the correspond to different masses.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass4b-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_mass4b-2-2-2">A small triangle just to the left of <span class="process-math">\(0\)</span> marks the location of the center of mass, which is also labeled as <span class="process-math">\(\overline{x}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass4b-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="codenumber">(b)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 523(b)"><a tabindex="-1" href="#fig_mass4b" title="Copy heading and permalink for Figure 523(b)" aria-label="Copy heading and permalink for Figure 523(b)">🔗</a></div></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">523<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Illustrating point masses along a thin rod and the center of mass<div class="autopermalink" aria-hidden="true" data-description="Figure 523"><a tabindex="-1" href="#fig_mass4" title="Copy heading and permalink for Figure 523" aria-label="Copy heading and permalink for Figure 523">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#ex_mass4-3-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="ex_mass4-3-1-1-2">
+<div class="para logical" id="ex_mass4-3-1-1-2-1">
+<div class="para">Again following <a href="sec_center_of_mass-4.html#thm_center_mass_points" class="xref" data-knowl="./knowl/xref/thm_center_mass_points.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 521: Center of Mass of Discrete Linear System">Theorem 521</a>, we find:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_center_mass_points.html ./knowl/xref/fig_mass4b.html" id="ex_mass4-3-1-1-2-1-2">
+\begin{equation*}
+\overline{x} = \frac{10(-1)+2(2)+1(3)}{10+2+1} = \frac{-3}{13} \approx -0.23\text{.}
+\end{equation*}
+</div>
+<div class="para">Placing a large weight at the left hand side of the system moves the center of mass left, as shown in <a href="sec_center_of_mass-4.html#fig_mass4b" class="xref" data-knowl="./knowl/xref/fig_mass4b.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 523(b)">Figure 523(b)</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-3-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#ex_mass4-3-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 522.1"><a tabindex="-1" href="#ex_mass4-3" title="Copy heading and permalink for Solution 522.1" aria-label="Copy heading and permalink for Solution 522.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 522: Finding the center of mass of a discrete linear system"><a tabindex="-1" href="#ex_mass4" title="Copy heading and permalink for Example 522: Finding the center of mass of a discrete linear system" aria-label="Copy heading and permalink for Example 522: Finding the center of mass of a discrete linear system">🔗</a></div>
+</article>
+<div class="para" id="sec_center_of_mass-4-11">In a discrete system (i.e., mass is located at individual points, not along a continuum) we find the center of mass by dividing the mass into a <em class="emphasis">moment</em> of the system. In general, a moment is a weighted measure of distance from a particular point or line. In the case described by <a href="sec_center_of_mass-4.html#thm_center_mass_points" class="xref" data-knowl="./knowl/xref/thm_center_mass_points.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 521: Center of Mass of Discrete Linear System">Theorem 521</a>, we are finding a weighted measure of distances from the <span class="process-math">\(y\)</span>-axis, so we refer to this as <em class="emphasis">the moment about the <span class="process-math">\(y\)</span>-axis</em>, represented by <span class="process-math">\(M_y\text{.}\)</span> Letting <span class="process-math">\(M\)</span> be the total mass of the system, we have <span class="process-math">\(\overline{x} = M_y/M\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-12">We can extend the concept of the center of mass of discrete points along a line to the center of mass of discrete points in the plane rather easily. To do so, we define some terms then give a theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def_moment"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">524</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Moments about the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> Axes.</span>
+</h2>
+<div class="para logical" id="def_moment-2-1">
+<div class="para">Let point masses <span class="process-math">\(m_1\text{,}\)</span> <span class="process-math">\(m_2,\ldots,m_n\)</span> be located at points</div>
+<div class="displaymath process-math" id="def_moment-2-1-3">
+\begin{equation*}
+(x_1,y_1), (x_2,y_2), \ldots, (x_n,y_n)\text{,}
+\end{equation*}
+</div>
+<div class="para">respectively, in the <span class="process-math">\(xy\)</span>-plane. </div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_moment-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="def_moment-2-2">
+<ol class="decimal" id="def_moment-2-2-1">
+<li id="def_moment-2-2-1-1">
+<div class="para" id="def_moment-2-2-1-1-1">The <em class="emphasis">moment about the <span class="process-math">\(y\)</span>-axis</em>, <span class="process-math">\(M_y\text{,}\)</span> is <span class="process-math">\(\ds M_y = \sum_{i=1}^n m_ix_i\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_moment-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#def_moment-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="def_moment-2-2-1-2">
+<div class="para" id="def_moment-2-2-1-2-1">The <em class="emphasis">moment about the <span class="process-math">\(x\)</span>-axis</em>, <span class="process-math">\(M_x\text{,}\)</span> is <span class="process-math">\(\ds M_x = \sum_{i=1}^n m_iy_i\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_moment-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#def_moment-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def_moment-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 524: Moments about the x and y Axes"><a tabindex="-1" href="#def_moment" title="Copy heading and permalink for Definition 524: Moments about the x and y Axes" aria-label="Copy heading and permalink for Definition 524: Moments about the x and y Axes">🔗</a></div>
+</article>
+<div class="para" id="sec_center_of_mass-4-14">One can think that these definitions are “backwards” as <span class="process-math">\(M_y\)</span> sums up “<span class="process-math">\(x\)</span>” distances. But remember, “<span class="process-math">\(x\)</span>” distances are measurements of distance from the <span class="process-math">\(y\)</span>-axis, hence defining the moment about the <span class="process-math">\(y\)</span>-axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-15">We now define the center of mass of discrete points in the plane.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm_center_mass_points_plane"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">525</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Center of Mass of Discrete Planar System.</span>
+</h2>
+<div class="para logical" id="thm_center_mass_points_plane-2-1">
+<div class="para">Let point masses <span class="process-math">\(m_1\text{,}\)</span> <span class="process-math">\(m_2,\ldots,m_n\)</span> be located at points</div>
+<div class="displaymath process-math" id="thm_center_mass_points_plane-2-1-3">
+\begin{equation*}
+(x_1,y_1), (x_2,y_2),\ldots,(x_n,y_n)\text{,}
+\end{equation*}
+</div>
+<div class="para">respectively, in the <span class="process-math">\(xy\)</span>-plane, and let <span class="process-math">\(\ds M = \sum_{i=1}^n m_i\text{.}\)</span> </div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_mass_points_plane-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="thm_center_mass_points_plane-2-2">
+<div class="para">The center of mass of the system is at <span class="process-math">\((\overline{x},\overline{y})\text{,}\)</span> where</div>
+<div class="displaymath process-math" id="thm_center_mass_points_plane-2-2-2">
+\begin{equation*}
+\overline{x}= \frac{M_y}{M} \text{ and }  \overline{y} = \frac{M_x}{M}\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_mass_points_plane-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 525: Center of Mass of Discrete Planar System"><a tabindex="-1" href="#thm_center_mass_points_plane" title="Copy heading and permalink for Theorem 525: Center of Mass of Discrete Planar System" aria-label="Copy heading and permalink for Theorem 525: Center of Mass of Discrete Planar System">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_mass5"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">526</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a discrete planar system.</span>
+</h2>
+<div class="para" id="ex_mass5-2-1">Let point masses of <span class="quantity">1 kg</span>, <span class="quantity">2 kg</span> and <span class="quantity">5 kg</span> be located at points <span class="process-math">\((2,0)\text{,}\)</span> <span class="process-math">\((1,1)\)</span> and <span class="process-math">\((3,1)\text{,}\)</span> respectively, and are connected by thin rods of negligible weight. Find the center of mass of the system.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_mass5-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="ex_mass5-3-1">We follow <a href="sec_center_of_mass-4.html#thm_center_mass_points_plane" class="xref" data-knowl="./knowl/xref/thm_center_mass_points_plane.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 525: Center of Mass of Discrete Planar System">Theorem 525</a> and <a href="sec_center_of_mass-4.html#def_moment" class="xref" data-knowl="./knowl/xref/def_moment.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 524: Moments about the x and y Axes">Definition 524</a> to find <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_mass5-3-2">
+<span class="process-math">\(M = 1+2+5 = 8\,\text{kg}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:0%;margin-right:0%;grid-template-columns:50% 50%;column-gap:0%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex_mass5-3-3-1">
+<div class="displaymath process-math" id="ex_mass5-3-3-1-1">
+\begin{align*}
+M_x \amp =  \sum_{i=1}^n m_iy_i\\
+\amp = 1(0) + 2(1) + 5(1)\\
+\amp = 7\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para logical" id="ex_mass5-3-3-2">
+<div class="displaymath process-math" id="ex_mass5-3-3-2-1">
+\begin{align*}
+M_y \amp =  \sum_{i=1}^n m_ix_i\\
+\amp = 1(2) + 2(1) + 5(3)\\
+\amp = 19\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+</div>
+</div>
+<figure class="figure figure-like" id="fig_mass5"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_mass5.svg" role="img" class="contained" alt="A triangle in the plane. The vertices are marked with dots of different sizes, and an interior point marks the center of mass."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass5-2-description">
+<div class="para" id="fig_mass5-2-2-1">The first quadrant in the plane is shown, with <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes. A triangle is plotted, with vertices at <span class="process-math">\((1,1)\text{,}\)</span> <span class="process-math">\((3,1)\text{,}\)</span> and <span class="process-math">\((2,0)\text{.}\)</span> Each vertex is marked with a dot, and the size of each dot corresponds to the mass it represents.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass5-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_mass5-2-2-2">The center of mass is also marked, as a point in the interior of the triangle, closest to the vertex <span class="process-math">\((3,1)\text{,}\)</span> where the largest of the three masses is located.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass5-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">527<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Illustrating the center of mass of a discrete planar system in <a href="sec_center_of_mass-4.html#ex_mass5" class="xref" data-knowl="./knowl/xref/ex_mass5.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 526: Finding the center of mass of a discrete planar system">Example 526</a><div class="autopermalink" aria-hidden="true" data-description="Figure 527"><a tabindex="-1" href="#fig_mass5" title="Copy heading and permalink for Figure 527" aria-label="Copy heading and permalink for Figure 527">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="ex_mass5-3-5">Thus the center of mass is <span class="process-math">\(\ds (\overline{x},\overline{y}) = \left(\frac{M_y}{M},\frac{M_x}M\right) = \left(\frac{{19}}8,\frac78\right) =(2.375,0.875)\text{,}\)</span> illustrated in <a href="sec_center_of_mass-4.html#fig_mass5" class="xref" data-knowl="./knowl/xref/fig_mass5.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 527">Figure 527</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass5-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 526.1"><a tabindex="-1" href="#ex_mass5-3" title="Copy heading and permalink for Solution 526.1" aria-label="Copy heading and permalink for Solution 526.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 526: Finding the center of mass of a discrete planar system"><a tabindex="-1" href="#ex_mass5" title="Copy heading and permalink for Example 526: Finding the center of mass of a discrete planar system" aria-label="Copy heading and permalink for Example 526: Finding the center of mass of a discrete planar system">🔗</a></div>
+</article>
+<div class="para" id="sec_center_of_mass-4-18">We finally arrive at our true goal of this section: finding the center of mass of a lamina with variable density. While the above measurement of center of mass is interesting, it does not directly answer more realistic situations where we need to find the center of mass of a contiguous region. However, understanding the discrete case allows us to approximate the center of mass of a planar lamina; using calculus, we can refine the approximation to an exact value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec_center_of_mass-4-19">
+<div class="para">We begin by representing a planar lamina with a region <span class="process-math">\(R\)</span> in the <span class="process-math">\(xy\)</span>-plane with density function <span class="process-math">\(\delta(x,y)\text{.}\)</span> Partition <span class="process-math">\(R\)</span> into <span class="process-math">\(n\)</span> subdivisions, each with area <span class="process-math">\(\Delta A_i\text{.}\)</span> As done before, we can approximate the mass of the <span class="process-math">\(i\)</span>th subregion with <span class="process-math">\(\delta(x_i,y_i)\Delta A_i\text{,}\)</span> where <span class="process-math">\((x_i,y_i)\)</span> is a point inside the <span class="process-math">\(i\)</span>th subregion. We can approximate the moment of this subregion about the <span class="process-math">\(y\)</span>-axis with <span class="process-math">\(x_i\delta(x_i,y_i)\Delta A_i\)</span> — that is, by multiplying the approximate mass of the region by its approximate distance from the <span class="process-math">\(y\)</span>-axis. Similarly, we can approximate the moment about the <span class="process-math">\(x\)</span>-axis with <span class="process-math">\(y_i\delta(x_i,y_i)\Delta A_i\text{.}\)</span> By summing over all subregions, we have:</div>
+<div class="displaymath process-math" id="sec_center_of_mass-4-19-17">
+\begin{align*}
+\text{ mass: }  M \amp \approx \sum_{i=1}^n \delta(x_i,y_i)\Delta A_i \text{ (as seen before) }\\
+\text{ moment about the \(x\)-axis: }  M_x \amp \approx \sum_{i=1}^n y_i\delta(x_i,y_i)\Delta A_i\\
+\text{ moment about the \(y\)-axis: }  M_y \amp \approx \sum_{i=1}^n x_i\delta(x_i,y_i)\Delta A_i
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-19" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec_center_of_mass-4-20">By taking limits, where size of each subregion shrinks to 0 in both the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> directions, we arrive at the double integrals given in the following theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm_center_of_mass"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">528</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Center of Mass of a Planar Lamina, Moments.</span>
+</h2>
+<div class="para" id="thm_center_of_mass-2-1">Let a planar lamina be represented by a closed, bounded region <span class="process-math">\(R\)</span> in the <span class="process-math">\(xy\)</span>-plane with density function <span class="process-math">\(\delta(x,y)\text{.}\)</span> <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="thm_center_of_mass-2-2">
+<ol class="decimal" id="thm_center_of_mass-2-2-1">
+<li id="thm_center_of_mass-2-2-1-1">
+<div class="para" id="thm_center_of_mass-2-2-1-1-1">
+<span class="process-math">\(\displaystyle \ds \text{ mass: } M = \iint_R\delta(x,y)\, dA\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="thm_center_of_mass-2-2-1-2">
+<div class="para" id="thm_center_of_mass-2-2-1-2-1">
+<span class="process-math">\(\displaystyle \ds \text{ moment about the \(x\)-axis: } M_x = \iint_Ry\delta(x,y)\, dA\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="thm_center_of_mass-2-2-1-3">
+<div class="para" id="thm_center_of_mass-2-2-1-3-1">
+<span class="process-math">\(\displaystyle \ds \text{ moment about the \(y\)-axis: } M_y = \iint_Rx\delta(x,y)\, dA\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+<li id="thm_center_of_mass-2-2-1-4">
+<div class="para logical" id="thm_center_of_mass-2-2-1-4-1">
+<div class="para">The center of mass  of the lamina is</div>
+<div class="displaymath process-math" id="thm_center_of_mass-2-2-1-4-1-1">
+\begin{equation*}
+(\overline{x},\overline{y}) = \left(\frac{M_y}{M},\frac{M_x}M\right)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#thm_center_of_mass-2-2-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm_center_of_mass-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 528: Center of Mass of a Planar Lamina, Moments"><a tabindex="-1" href="#thm_center_of_mass" title="Copy heading and permalink for Theorem 528: Center of Mass of a Planar Lamina, Moments" aria-label="Copy heading and permalink for Theorem 528: Center of Mass of a Planar Lamina, Moments">🔗</a></div>
+</article>
+<div class="para" id="sec_center_of_mass-4-22">We start our practice of finding centers of mass by revisiting some of the lamina used previously in this section when finding mass. We will just set up the integrals needed to compute <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\)</span> and leave the details of the integration to the reader.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-22" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="ex_mass6"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">529</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a lamina.</span>
+</h2>
+<div class="para" id="ex_mass6-2-1">Find the center mass of a square lamina, with side length 1, with a density of <span class="process-math">\(\delta = 3\,\text{g/cm}^2\text{.}\)</span> (Note: this is the lamina from <a href="sec_center_of_mass-3.html#ex_mass1" class="xref" data-knowl="./knowl/xref/ex_mass1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 515: Finding the mass of a lamina with constant density">Example 515</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_mass6-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="ex_mass6-3-1">We represent the lamina with a square region in the plane as shown in <a href="sec_center_of_mass-4.html#fig_mass6" class="xref" data-knowl="./knowl/xref/fig_mass6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 530">Figure 530</a> as done previously.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="fig_mass6"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_mass6.svg" role="img" class="contained" alt="The unit square in the first quadrant of the plane."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass6-2-description">
+<div class="para" id="fig_mass6-2-2-1">The unit square, given by <span class="process-math">\(0\leq x\leq 1\)</span> and <span class="process-math">\(0\leq y\leq 1\text{,}\)</span> plotted in the first quadrant, relative to <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> coordinate axes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass6-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">530<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>A region <span class="process-math">\(R\)</span> representing a lamina in <a href="sec_center_of_mass-3.html#ex_mass1" class="xref" data-knowl="./knowl/xref/ex_mass1.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 515: Finding the mass of a lamina with constant density">Example 515</a><div class="autopermalink" aria-hidden="true" data-description="Figure 530"><a tabindex="-1" href="#fig_mass6" title="Copy heading and permalink for Figure 530" aria-label="Copy heading and permalink for Figure 530">🔗</a></div></figcaption>
+</figure>
+<div class="para logical" id="ex_mass6-3-3">
+<div class="para">Following <a href="sec_center_of_mass-4.html#thm_center_of_mass" class="xref" data-knowl="./knowl/xref/thm_center_of_mass.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 528: Center of Mass of a Planar Lamina, Moments">Theorem 528</a>, we find <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_center_of_mass.html" id="ex_mass6-3-3-5">
+\begin{align*}
+M \amp = \iint_R 3\, dA = \int_0^1\int_0^1 3\, dx\, dy =3\,\text{g}\\
+M_x \amp = \iint_R 3y\, dA = \int_0^1\int_0^1 3y\, dx\, dy =3/2 = 1.5\\
+M_y \amp = \iint_R 3x\, dA = \int_0^1\int_0^1 3x\, dx\, dy =3/2 = 1.5\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass6-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_mass6-3-4">Thus the center of mass is <span class="process-math">\(\ds (\overline{x},\overline{y}) = \left(\frac{M_y}M,\frac{M_x}M\right) = (1.5/3,1.5/3) = (0.5,0.5)\text{.}\)</span> This is what we should have expected: the center of mass of a square with constant density is the center of the square.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass6-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 529.1"><a tabindex="-1" href="#ex_mass6-3" title="Copy heading and permalink for Solution 529.1" aria-label="Copy heading and permalink for Solution 529.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 529: Finding the center of mass of a lamina"><a tabindex="-1" href="#ex_mass6" title="Copy heading and permalink for Example 529: Finding the center of mass of a lamina" aria-label="Copy heading and permalink for Example 529: Finding the center of mass of a lamina">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_mass7"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">531</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a lamina.</span>
+</h2>
+<div class="para" id="ex_mass7-2-1">Find the center of mass of a square lamina, represented by the unit square with lower lefthand corner at the origin (see <a href="sec_center_of_mass-4.html#fig_mass6" class="xref" data-knowl="./knowl/xref/fig_mass6.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 530">Figure 530</a>), with variable density <span class="process-math">\(\delta(x,y) = (x+y+2)\,\text{g/cm}^2\text{.}\)</span> (Note: this is the lamina from <a href="sec_center_of_mass-3.html#ex_mass2" class="xref" data-knowl="./knowl/xref/ex_mass2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 517: Finding the mass of a lamina with variable density">Example 517</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_mass7-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_mass7-3-1">
+<div class="para">We follow <a href="sec_center_of_mass-4.html#thm_center_of_mass" class="xref" data-knowl="./knowl/xref/thm_center_of_mass.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 528: Center of Mass of a Planar Lamina, Moments">Theorem 528</a>, to find <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm_center_of_mass.html" id="ex_mass7-3-1-5">
+\begin{align*}
+M \amp = \iint_R (x+y+2)\, dA = \int_0^1\int_0^1 (x+y+2)\, dx\, dy =3\,\text{g}\\
+M_x \amp = \iint_R y(x+y+2)\, dA = \int_0^1\int_0^1 y(x+y+2)\, dx\, dy =\frac{19}{12}\\
+M_y \amp = \iint_R x(x+y+2)\, dA = \int_0^1\int_0^1 x(x+y+2)\, dx\, dy =\frac{19}{12}\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass7-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ex_mass7-3-2">
+<div class="para">Thus the center of mass is</div>
+<div class="displaymath process-math" id="ex_mass7-3-2-1">
+\begin{equation*}
+(\overline{x},\overline{y}) = \left(\frac{M_y}M,\frac{M_x}M\right) = \left(\frac{19}{36},\frac{19}{36}\right) \approx (0.528,0.528)\text{.}
+\end{equation*}
+</div>
+<div class="para">While the mass of this lamina is the same as the lamina in the previous example, the greater density found with greater <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> values pulls the center of mass from the center slightly towards the upper righthand corner.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass7-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 531.1"><a tabindex="-1" href="#ex_mass7-3" title="Copy heading and permalink for Solution 531.1" aria-label="Copy heading and permalink for Solution 531.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 531: Finding the center of mass of a lamina"><a tabindex="-1" href="#ex_mass7" title="Copy heading and permalink for Example 531: Finding the center of mass of a lamina" aria-label="Copy heading and permalink for Example 531: Finding the center of mass of a lamina">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_mass8"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">532</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a lamina.</span>
+</h2>
+<div class="para" id="ex_mass8-2-1">Find the center of mass of the lamina represented by the circle with radius <span class="quantity">2 ft</span>, centered at the origin, with density function <span class="process-math">\(\delta(x,y) = (x^2+y^2+1)\,\text{lb/ft}^2\text{.}\)</span> (Note: this is one of the lamina used in <a href="sec_center_of_mass-3.html#ex_mass3" class="xref" data-knowl="./knowl/xref/ex_mass3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 519: Finding the weight of a lamina with variable density">Example 519</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ex_mass8-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_mass8-3-1">
+<div class="para">As done in <a href="sec_center_of_mass-3.html#ex_mass3" class="xref" data-knowl="./knowl/xref/ex_mass3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 519: Finding the weight of a lamina with variable density">Example 519</a>, it is best to describe <span class="process-math">\(R\)</span> using polar coordinates. Thus when we compute <span class="process-math">\(M_y\text{,}\)</span> we will integrate not <span class="process-math">\(x\delta(x,y) = x(x^2+y^2+1)\text{,}\)</span> but rather <span class="process-math">\(\big(r\cos(\theta) \big)\delta(r\cos(\theta) ,r\sin(\theta) ) = \big(r\cos(\theta) \big)\big(r^2+1\big)\text{.}\)</span> We compute <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_mass3.html" id="ex_mass8-3-1-9">
+\begin{align*}
+M \amp = \int_0^{2\pi}\int_0^2 (r^2+1)r\, dr\, d\theta = 12\pi\approx 37.7\,\text{lb}\\
+M_x \amp = \int_0^{2\pi}\int_0^2 (r\sin(\theta) )(r^2+1)r \, dr\, d\theta = 0\\
+M_y \amp = \int_0^{2\pi}\int_0^2 (r\cos(\theta) )(r^2+1)r \, dr\, d\theta = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass8-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_mass8-3-2">Since <span class="process-math">\(R\)</span> and the density of <span class="process-math">\(R\)</span> are both symmetric about the <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> axes, it should come as no big surprise that the moments about each axis is 0. Thus the center of mass is <span class="process-math">\((\overline{x},\overline{y})=(0,0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass8-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 532.1"><a tabindex="-1" href="#ex_mass8-3" title="Copy heading and permalink for Solution 532.1" aria-label="Copy heading and permalink for Solution 532.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 532: Finding the center of mass of a lamina"><a tabindex="-1" href="#ex_mass8" title="Copy heading and permalink for Example 532: Finding the center of mass of a lamina" aria-label="Copy heading and permalink for Example 532: Finding the center of mass of a lamina">🔗</a></div>
+</article>
+<article class="example example-like" id="ex_mass9"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">533</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a lamina.</span>
+</h2>
+<div class="para" id="ex_mass9-2-1">Find the center of mass of the lamina represented by the region <span class="process-math">\(R\)</span> shown in <a href="sec_center_of_mass-4.html#fig_mass9" class="xref" data-knowl="./knowl/xref/fig_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 534">Figure 534</a>, half an annulus with outer radius <span class="quantity">6 ft</span> and inner radius <span class="quantity">5 ft</span>, with constant density <span class="quantity">2 <sup>lb</sup>⁄<sub>ft<sup>2</sup></sub></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like" id="fig_mass9"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<img src="generated/latex-image/img_mass9.svg" role="img" class="contained" alt="An annular region, between semi-circles of radii 5 and 6 in the upper half-plane."><details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_mass9-2-description">
+<div class="para" id="fig_mass9-2-2-1">A sketch of the region occupied by the lamina for this example. It is bounded between two semi-circles and the <span class="process-math">\(x\)</span> axis. The semi-circles have radii 5 and 6, and lie above the <span class="process-math">\(x\)</span> axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass9-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_mass9-2-2-2">The overall shape is that of a relatively thin arch. The center of mass is also marked in the diagram. What is interesting in this example is that the center of mass does not lie within the region of the lamina. Instead, it is located on the <span class="process-math">\(y\)</span> axis, below the region.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_mass9-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">534<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Illustrating the region <span class="process-math">\(R\)</span> in <a href="sec_center_of_mass-4.html#ex_mass9" class="xref" data-knowl="./knowl/xref/ex_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 533: Finding the center of mass of a lamina">Example 533</a><div class="autopermalink" aria-hidden="true" data-description="Figure 534"><a tabindex="-1" href="#fig_mass9" title="Copy heading and permalink for Figure 534" aria-label="Copy heading and permalink for Figure 534">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like" id="ex_mass9-3">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="ex_mass9-3-1">
+<div class="para">Once again it will be useful to represent <span class="process-math">\(R\)</span> in polar coordinates. Using the description of <span class="process-math">\(R\)</span> and/or the illustration, we see that <span class="process-math">\(R\)</span> is bounded by <span class="process-math">\(5\leq r\leq 6\)</span> and <span class="process-math">\(0\leq\theta\leq\pi\text{.}\)</span> As the lamina is symmetric about the <span class="process-math">\(y\)</span>-axis, we should expect <span class="process-math">\(M_y=0\text{.}\)</span> We compute <span class="process-math">\(M\text{,}\)</span> <span class="process-math">\(M_x\)</span> and <span class="process-math">\(M_y\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="ex_mass9-3-1-11">
+\begin{align*}
+M \amp = \int_0^{\pi}\int_5^6 (2)r\, dr\, d\theta = 11\pi\,\text{lb}\\
+M_x \amp = \int_0^{\pi}\int_5^6 (r\sin(\theta) )(2)r\, dr\, d\theta = \frac{364}3\approx 121.33\\
+M_y \amp = \int_0^{\pi}\int_5^6 (r\cos(\theta) )(2)r\, dr\, d\theta = 0\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ex_mass9-3-2">Thus the center of mass is <span class="process-math">\((\overline{x},\overline{y}) = \left(0,\frac{364}{33\pi}\right) \approx (0,3.51)\text{.}\)</span> The center of mass is indicated in <a href="sec_center_of_mass-4.html#fig_mass9" class="xref" data-knowl="./knowl/xref/fig_mass9.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 534">Figure 534</a>; note how it lies outside of <span class="process-math">\(R\text{!}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_mass9-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 533.1"><a tabindex="-1" href="#ex_mass9-3" title="Copy heading and permalink for Solution 533.1" aria-label="Copy heading and permalink for Solution 533.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 533: Finding the center of mass of a lamina"><a tabindex="-1" href="#ex_mass9" title="Copy heading and permalink for Example 533: Finding the center of mass of a lamina" aria-label="Copy heading and permalink for Example 533: Finding the center of mass of a lamina">🔗</a></div>
+</article>
+<div class="para" id="sec_center_of_mass-4-27">This section has shown us another use for iterated integrals beyond finding area or signed volume under the curve. While there are many uses for iterated integrals, we give one more application in the following section: computing surface area.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec_center_of_mass-4-27" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Center of Mass"><a tabindex="-1" href="#sec_center_of_mass-4" title="Copy heading and permalink for Subsection: Center of Mass" aria-label="Copy heading and permalink for Subsection: Center of Mass">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec_center_of_mass-3.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec_center_of_mass-5.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>

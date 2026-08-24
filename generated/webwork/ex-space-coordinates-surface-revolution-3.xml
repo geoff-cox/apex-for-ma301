@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-space-coordinates-surface-revolution-3" assembly-id="ex-space-coordinates-surface-revolution-3">
+  <static seed="7">
+    <statement><p>Give the equation of the surface formed by revolving <m>z=x^2</m> in the <m>xz</m>-plane about the <m>z</m>-axis.</p>
+<p><fillin characters="40" name="AnSwEr0001"/></p>
+</statement>
+    <answer>
+      <p>
+        <m>x^{2}+y^{2} = z</m>
+      </p>
+    </answer>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/1-Vectors/1_1-Introduction_to_Cartesian_Coordinates_in_Space/Exercises/21.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(21)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "parserImplicitEquation.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("ImplicitEquation");
+Context()->variables->are(x=>'Real',y=>'Real',z=>'Real');
+$eq=ImplicitEquation("x^2+y^2=z");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Give the equation of the surface of revolution described.
+
+Give the equation of the surface formed by revolving [`z=x^2`] in the [`xz`]-plane about the [`z`]-axis.
+
+[_]{$eq}{40}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

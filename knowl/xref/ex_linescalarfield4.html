@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">649</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Evaluating a line integral: area under a curve in space.</span>
+</h2>
+<div class="para">Find the area above the <span class="process-math">\(xy\)</span>-plane and below the helix parametrized by <span class="process-math">\(\vrt = \langle \cos(t),2\sin(t),t/\pi\rangle\text{,}\)</span> for <span class="process-math">\(0\leq t\leq 2\pi\text{,}\)</span> as shown in <a href="subsec-line-int-scalar.html#fig_linescalarfield4" class="xref" data-knowl="./knowl/xref/fig_linescalarfield4.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 650">Figure 650</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100.497512437811%"><iframe src="generated/asymptote/img_linescalarfield4_3D.html" class="asymptote" title="A helical ramp in space."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_linescalarfield4_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_linescalarfield4-2-description">
+<div class="para" id="fig_linescalarfield4-2-2-1">A cylindrical surface that lies between the <span class="process-math">\(xy\)</span> plane and a circular helix. The surface looks somewhat like a spiral staircase that makes one revolution.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_linescalarfield4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">650<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding area under a curve in <a href="subsec-line-int-scalar.html#ex_linescalarfield4" class="xref" data-knowl="./knowl/xref/ex_linescalarfield4.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 649: Evaluating a line integral: area under a curve in space">Example 649</a><div class="autopermalink" aria-hidden="true" data-description="Figure 650"><a tabindex="-1" href="#fig_linescalarfield4" title="Copy heading and permalink for Figure 650" aria-label="Copy heading and permalink for Figure 650">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">Note how this is problem is different than the previous examples: here, the height is not given by a surface, but by the curve itself.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">We use the given vector-valued function <span class="process-math">\(\vec r(t)\)</span> to determine the curve <span class="process-math">\(C\)</span> in the <span class="process-math">\(xy\)</span>-plane by simply using the first two components of \vec r(t): <span class="process-math">\(\vec c(t) = \langle \cos(t),2\sin(t)\rangle\text{.}\)</span> Thus <span class="process-math">\(ds = \norm{\vec c\,'(t)}\,dt = \sqrt{\sin^2t + 4\cos^2t}\,dt\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">The height is not found by evaluating a surface over <span class="process-math">\(C\text{,}\)</span> but rather it is given directly by the third component of \vec r(t): <span class="process-math">\(t/\pi\text{.}\)</span> Thus</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\oint_C f(s)\, ds = \int_0^{2\pi} \frac{t}{\pi}\sqrt{\sin^2t + 4\cos^2t}\,dt \approx 9.69\text{,}
+\end{equation*}
+</div>
+<div class="para">where the approximation was obtained using numerical methods.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_linescalarfield4-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 649.1"><a tabindex="-1" href="#ex_linescalarfield4-3" title="Copy heading and permalink for Solution 649.1" aria-label="Copy heading and permalink for Solution 649.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 649: Evaluating a line integral: area under a curve in space"><a tabindex="-1" href="#ex_linescalarfield4" title="Copy heading and permalink for Example 649: Evaluating a line integral: area under a curve in space" aria-label="Copy heading and permalink for Example 649: Evaluating a line integral: area under a curve in space">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="subsec-line-int-scalar.html#ex_linescalarfield4">In Context</a></span>
+</body>
+</html>

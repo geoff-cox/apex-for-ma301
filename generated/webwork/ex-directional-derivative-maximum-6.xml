@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<webwork-reps version="2" webwork2_major_version="2" webwork2_minor_version="20" xml:id="extracted-ex-directional-derivative-maximum-6" assembly-id="ex-directional-derivative-maximum-6">
+  <static seed="202">
+    <introduction><p>Given <m>f(x,y) = x^2y^3-2x\text{,}</m> <m>P = (1,1)\text{:}</m></p>
+</introduction>
+    <task>
+      <statement><p>Find the direction of maximal increase of <m>f</m> at <m>P\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0001"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\left&lt;0,3\right&gt;</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>What is the maximal value of <m>D_{\vec u}\,f</m> at <m>P\text{?}</m></p>
+<p><fillin characters="30" name="AnSwEr0002"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>3</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>Find the direction of maximal decrease in <m>f</m> at <m>P\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0003"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\left&lt;0,-3\right&gt;</m>
+        </p>
+      </answer>
+    </task>
+    <task>
+      <statement><p>Give a direction <m>\vec u</m> such that <m>D_{\vec u}\,f=0</m> at <m>P\text{.}</m></p>
+<p><fillin characters="30" name="AnSwEr0004"/></p>
+</statement>
+      <answer>
+        <p>
+          <m>\left&lt;1,0\right&gt;</m>
+        </p>
+      </answer>
+    </task>
+  </static>
+  <rendering-data problemSource="APEX_Calculus_for_MA_301/4-Functions_of_Several_Variables_Continued/4_3-Directional_Derivatives/Exercises/24.pg" origin="generated" domain="https://webwork-ptx.aimath.org" course-id="anonymous" user-id="anonymous" passwd="anonymous" language="en-US"/>
+  <pg><![CDATA[
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(24)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "scaffold.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+COMMENT('This problem is scaffolded with multiple parts');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context("Vector2D");
+Context()->flags->set(reduceConstants=>0,redcuceConstantFunctions=>0);
+$maxdir=Compute("<0, 3>");
+$maxdirev=$maxdir->cmp(parallel=>1,sameDirection=>1);
+$maxval=Compute("3");
+$mindir=Compute("<0,-3>");
+$mindirev=$mindir->cmp(parallel=>1,sameDirection=>1);
+$nochange=Compute("<1,0>");
+$nochangeev=$nochange->cmp(parallel=>1);
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+A function [`f(x,y)`] and a point [`P`] are given. Investigate the directions of maximal increase and decrease, as indicated.
+
+Note: these are the same functions and points as in Exercises[$NBSP]*13[$NDASH]*18.
+
+Given [`f(x,y) = x^2y^3-2x\text{,}`] [`P = (1,1)\text{:}`]
+
+END_PGML
+
+############################################################
+# Scaffold
+############################################################
+Scaffold::Begin(numbered => 1,is_open => "correct_or_first_incorrect",can_open => always,);
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find the direction of maximal increase of [`f`] at [`P\text{.}`]
+
+[_]{$maxdirev}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+What is the maximal value of [`D_{\vec u}\,f`] at [`P\text{?}`]
+
+[_]{$maxval}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Find the direction of maximal decrease in [`f`] at [`P\text{.}`]
+
+[_]{$mindirev}{30}
+
+END_PGML
+
+Section::End();
+
+############################################################
+# Section
+############################################################
+Section::Begin("");
+
+BEGIN_PGML
+Give a direction [`\vec u`] such that [`D_{\vec u}\,f=0`] at [`P\text{.}`]
+
+[_]{$nochangeev}{30}
+
+END_PGML
+
+Section::End();
+
+Scaffold::End();
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
+]]></pg>
+</webwork-reps>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body class="ignore-math">
+<article class="example example-like"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">576</span><span class="period heading-divison-mark heading-divison-mark__period">.</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding the center of mass of a solid.</span>
+</h2>
+<div class="para">Find the center of mass of the solid represented by the region bounded by the planes <span class="process-math">\(z=0\)</span> and <span class="process-math">\(z=-y\)</span> and the cylinder <span class="process-math">\(x^2+y^2=1\text{,}\)</span> shown in <a href="sec_triple_int-4.html#fig_trip8_3D" class="xref" data-knowl="./knowl/xref/fig_trip8_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 577">Figure 577</a>, with density function <span class="process-math">\(\delta(x,y,z) = 10+x^2+5y-5z\text{.}\)</span> (Note: this space region was used in <a href="sec_triple_int-2.html#ex_trip3" class="xref" data-knowl="./knowl/xref/ex_trip3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 559: Finding the volume of a space region with triple integration">Example 559</a>.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like"><div class="image-box" style="width: 47%; margin-left: 26.5%; margin-right: 26.5%;">
+<div class="asymptote-box" style="padding-top: 100%"><iframe src="generated/asymptote/img_trip8_3D.html" class="asymptote" title="A cylindrical wedge in space, resembling a wedge cut from a tree."></iframe></div>
+<div class="asymptote-fullsize-link"><a href="https://opentext.uleth.ca/apex-standard/generated/asymptote/img_trip8_3D.html">Link to full-sized image</a></div>
+<details class="image-description" aria-live="polite"><summary title="details"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span></summary><div id="fig_trip8_3D-2-description">
+<div class="para" id="fig_trip8_3D-2-2-1">This is the same solid in space that was depicted in <a href="sec_triple_int-2.html#fig_trip3a1_3D" class="xref" data-knowl="./knowl/xref/fig_trip3a1_3D.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 560(a)">Figure 560(a)</a>. We repeat the description that was given there.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip8_3D-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip8_3D-2-2-2">An illustration of the region of integration in <a href="sec_triple_int-4.html#ex_trip8" class="xref" data-knowl="./knowl/xref/ex_trip8.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 576: Finding the center of mass of a solid">Example 576</a>. The region is a three-dimensional solid cut from a cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip8_3D-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="fig_trip8_3D-2-2-3">The plane <span class="process-math">\(z=-y\)</span> meets the <span class="process-math">\(xy\)</span> plane along the <span class="process-math">\(x\)</span> axis. The region that lies between these planes, and within the cylinder <span class="process-math">\(x^2+y^2=1\text{,}\)</span> is a semi-circular wedge. It resembles the shape of a piece cut from a tree that is being cut down.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#fig_trip8_3D-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div></details>
+</div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">577<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Finding the center of mass of the solid in <a href="sec_triple_int-4.html#ex_trip8" class="xref" data-knowl="./knowl/xref/ex_trip8.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 576: Finding the center of mass of a solid">Example 576</a><div class="autopermalink" aria-hidden="true" data-description="Figure 577"><a tabindex="-1" href="#fig_trip8_3D" title="Copy heading and permalink for Figure 577" aria-label="Copy heading and permalink for Figure 577">🔗</a></div></figcaption>
+</figure>
+<div class="solution solution-like">
+<h3 class="heading">
+<span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para">As we start, consider the density function. It is symmetric about the <span class="process-math">\(yz\)</span>-plane, and the farther one moves from this plane, the denser the object is. The symmetry indicates that <span class="process-math">\(\overline x\)</span> should be 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip8-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para">As one moves away from the origin in the <span class="process-math">\(y\)</span> or <span class="process-math">\(z\)</span> directions, the object becomes less dense, though there is more volume in these regions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip8-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Though none of the integrals needed to compute the center of mass are particularly hard, they do require a number of steps. We emphasize here the importance of knowing how to set up the proper integrals; in complex situations we can appeal to technology for a good approximation, if not the exact answer. We use the order of integration <span class="process-math">\(dz\, dy\, dx\text{,}\)</span> using the bounds found in <a href="sec_triple_int-2.html#ex_trip3" class="xref" data-knowl="./knowl/xref/ex_trip3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 559: Finding the volume of a space region with triple integration">Example 559</a>. (As these are the same for all four triple integrals, we explicitly show the bounds only for <span class="process-math">\(M\text{.}\)</span>)</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ex_trip3.html">
+\begin{align*}
+M \amp = \iiint_D \big(10+x^2+5y-5z\big)\, dV\\
+\amp = \int_{-1}^1\int_{-\sqrt{1-x^2}}^0\int_0^{-y} \big(10+x^2+5y-5z\big)\, dV\\
+\amp = \frac{64}5-\frac{15\pi}{16} \approx 3.855.\\
+M_{yz}  \amp = \iiint_D x\big(10+x^2+5y-5z\big)\, dV\\
+\amp =0.\\
+M_{xz} \amp = \iiint_D y\big(10+x^2+5y-5z\big)\, dV\\
+\amp = 2-\frac{61\pi}{48}\approx -1.99.\\
+M_{xy}  \amp = \iiint_D z\big(10+x^2+5y-5z\big)\, dV\\
+\amp = \frac{61\pi}{96}-\frac{10}9\approx 0.885\text{.}
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip8-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical">
+<div class="para">Note how <span class="process-math">\(M_{yz}=0\text{,}\)</span> as expected. The center of mass is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\big(\overline{x},\overline{y},\overline{z}\big) = \left(0,\frac{-1.99}{3.855},\frac{0.885}{3.855}\right) \approx \big(0,-0.516, 0.230\big)\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex_trip8-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 576.1"><a tabindex="-1" href="#ex_trip8-3" title="Copy heading and permalink for Solution 576.1" aria-label="Copy heading and permalink for Solution 576.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 576: Finding the center of mass of a solid"><a tabindex="-1" href="#ex_trip8" title="Copy heading and permalink for Example 576: Finding the center of mass of a solid" aria-label="Copy heading and permalink for Example 576: Finding the center of mass of a solid">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="sec_triple_int-4.html#ex_trip8">In Context</a></span>
+</body>
+</html>

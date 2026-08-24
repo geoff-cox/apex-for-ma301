@@ -1,0 +1,64 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(28)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PCCmacros.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context('Numeric');
+$dzdt=Compute("0");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Find [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}\text{,}`] or [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{s}`] and [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{t}\text{,}`] using the supplied information.
+
+[`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{x} = 1\text{,}`] [`\newcommand{\plz}[2]{\frac{\partial#1}{\partial#2}}\plz{z}{y} = -3\text{,}`] [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{x}{t} = 6\text{,}`] and [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{y}{t} = 2\text{.}`]
+
+[@KeyboardInstructions('Find [`\lz{z}{t}\text{:}`]')@]**
+
+[_]{$dzdt}{20}
+
+END_PGML
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();

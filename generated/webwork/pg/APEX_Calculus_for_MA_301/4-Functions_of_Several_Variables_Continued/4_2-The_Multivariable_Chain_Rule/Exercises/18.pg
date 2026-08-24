@@ -1,0 +1,124 @@
+#############################################
+###       Generated from PreTeXt source      
+###                                          
+###         https://pretextbook.org          
+###                                          
+#############################################
+## DBsubject()
+## DBchapter()
+## DBsection()
+## Level()
+## KEYWORDS()
+## TitleText1()
+## EditionText1()
+## AuthorText1()
+## Section1(not reported)
+## Problem1(18)
+## Author()
+## Institution()
+## Language(en-US)
+
+DOCUMENT();
+
+############################################################
+# Load Macros
+############################################################
+loadMacros(
+  "PGstandard.pl",
+  "PGML.pl",
+  "AnswerFormatHelp.pl",
+  "PGcourse.pl",
+);
+COMMENT('Authored in PreTeXt');
+
+############################################################
+# Header
+############################################################
+
+############################################################
+# PG Setup Code
+############################################################
+Context()->flags->set(reduceConstants=>0,reduceConstantFunctions=>0);
+$zeros=Compute("0, 1/pi*arctan(sqrt(5)), 1- 1/pi*arctan(sqrt(5)), 1, 1+1/pi*arctan(sqrt(5)), 2-1/pi*arctan(sqrt(5))");
+
+############################################################
+# Body
+############################################################
+
+BEGIN_PGML
+Functions [`z=f(x,y)\text{,}`] [`x=g(t)`] and [`y=h(t)`] are given. Find the values of [`t`] where [`\frac{dz}{dt}=0\text{.}`] Note: these are the same surfaces/curves as found in Exercises[$NBSP]*7[$NDASH]*12.
+
+Given [`z=\cos(x) \sin(y)\text{,}`] [`x=\pi t\text{,}`] and [`y=2\pi t+\pi/2\text{,}`] at what values of [`t`] in [`[0,2)`] does [`\newcommand{\lz}[2]{\frac{d#1}{d#2}}\lz{z}{t}=0\text{?}`]
+
+[_]{$zeros}{50}
+
+END_PGML
+
+############################################################
+# Solution
+############################################################
+
+BEGIN_PGML_SOLUTION
+We find that
+
+[```
+                    \frac{dz}{dt} = -\pi\sin(\pi t)\sin(2\pi t+\pi/2)+2\pi\cos(\pi t)\cos(2\pi t+\pi/2)
+                  \text{.}```]
+
+One can "easily" see that when [`t`] is an integer, [`\sin(\pi t) =0`] and [`\cos(2\pi t+\pi/2)=0\text{,}`] hence [`\frac{dz}{dt}=0`] when [`t`] is an integer. There are other places where [`z`] has a relative max/min that require more work. First, verify that [`\sin(2\pi t+\pi/2) = \cos(2\pi t)\text{,}`] and [`\cos(2\pi t+\pi/2) = -\sin(2\pi t)\text{.}`] This lets us rewrite [`\frac{dz}{dt} = 0`] as
+
+[```
+                    -\sin(\pi t)\cos(2\pi t)-2\cos(\pi t)\sin(2\pi t)=0
+                  \text{.}```]
+
+By bringing one term to the other side of the equality then dividing, we can get
+
+[```
+                    2\tan(2\pi t) = -\tan(\pi t)
+                  \text{.}```]
+
+Using the angle sum/difference formula for tangent, we know
+
+[```
+                    \tan(2\pi t) = \tan(\pi t + \pi t) = \frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)}
+                  \text{.}```]
+
+Thus we write
+
+[```
+                    2\frac{\tan(\pi t)+\tan(\pi t)}{1-\tan^2(\pi t)} = -\tan(\pi t)
+                  \text{.}```]
+
+Solving for [`\tan^2(\pi t)\text{,}`] we find
+
+[```
+                    \tan^2(\pi t) = 5  \implies  \tan(\pi t) = \pm\sqrt{5}
+                  \text{,}```]
+
+and so
+
+[```
+                    \pi t = \tan^{-1}(\pm\sqrt{5}) = \pm\tan^{-1}(\sqrt{5})
+                  \text{.}```]
+
+Since the period of tangent is [`\pi\text{,}`] we can adjust our answer to be
+
+[```
+                    \pi t = \pm\tan^{-1}(\sqrt{5})+ n\pi,\text{ where \(n\) is an integer. }
+                  ```]
+
+Dividing by [`\pi\text{,}`] we find
+
+[```
+                    t = \pm\frac1\pi\tan^{-1}(\sqrt{5})+ n,\text{ where \(n\) is an integer. }
+                  ```]
+
+So the solutions in [`[0,2)`] are [`0\text{,}`] [`\frac{1}{pi}\arctan(sqrt{5})\text{,}`] [`1-\frac{1}{pi}\arctan(sqrt{5})\text{,}`] [`1\text{,}`] [`1+\frac{1}{pi}\arctan(sqrt{5})\text{,}`] and [`2-\frac{1}{pi}\arctan(sqrt{5})\text{.}`]
+
+END_PGML_SOLUTION
+
+############################################################
+# End Problem
+############################################################
+
+ENDDOCUMENT();
