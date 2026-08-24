@@ -146,12 +146,25 @@ jobs:
         with:
           node-version: '22.x'
 
+      # Assert the VERSION, not just presence.  If setup-node does not take
+      # effect inside the container (PATH not updated, tool-cache mismatch),
+      # an older node can still be on PATH -- and a presence-only check would
+      # pass here and let the build die twelve minutes later with the same
+      # blank "Unable to extract some dynamic exercise substitutions:".  That
+      # is precisely the failure this step exists to pre-empt, so it applies
+      # the same >= 22.10 test the gate above uses.
       - name: Confirm node is usable
         shell: bash
         run: |
           command -v node >/dev/null 2>&1 \
             || { echo "::error::node still unavailable; dynamic-substitution extraction will fail the build"; exit 1; }
-          echo "node $(node -v), npm $(npm -v 2>/dev/null || echo 'absent')"
+          v=$(node -v); v=${v#v}
+          maj=${v%%.*}; rest=${v#*.}; min=${rest%%.*}
+          if [ "$maj" -lt 22 ] || { [ "$maj" -eq 22 ] && [ "$min" -lt 10 ]; }; then
+            echo "::error::node $v is older than the 22.10 that dynamic-substitution extraction requires"
+            exit 1
+          fi
+          echo "node $v, npm $(npm -v 2>/dev/null || echo 'absent')"
 
       # The `grep` only tidies the log. `set -o pipefail` keeps the step's
       # exit status tied to `pretext`, not to grep, and the `|| true` is
