@@ -27,14 +27,14 @@
 		keeps individual worksheets small enough to edit comfortably
 		and lets you re-order class meetings by re-ordering includes.
 		-->
-	<!-- Class worksheet 1: Review of multivariable function notation -->
-	<xi:include href="./notes/ws-function-notation.ptx"/>
-	<!-- Class worksheet 2: Vectors -->
+	<!-- Class worksheet 1: Vectors -->
 	<xi:include href="./notes/ws-vectors.ptx"/>
-	<!-- Class worksheet 3: The dot product -->
+	<!-- Class worksheet 2: The dot product -->
 	<xi:include href="./notes/ws-dot-product.ptx"/>
-	<!-- Class worksheet 4: The cross product -->
+	<!-- Class worksheet 3: The cross product -->
 	<xi:include href="./notes/ws-cross-product.ptx"/>
+	<!-- Class worksheet 4: Review of multivariable function notation -->
+	<xi:include href="./notes/ws-function-notation.ptx"/>
 	<!-- Class worksheet 5: Curves and vector-valued functions -->
 	<xi:include href="./notes/ws-curves.ptx"/>
 	<!-- Class worksheet 6: The gradient and directional derivatives -->
