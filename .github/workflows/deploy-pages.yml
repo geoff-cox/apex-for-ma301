@@ -1,7 +1,7 @@
 # .github/workflows/deploy-pages.yml   (v2)
 #
-# Builds the PreTeXt site and publishes it to GitHub Pages so the
-# instructor can review rendered HTML from a phone.
+# Builds the PreTeXt site, and publishes it to GitHub Pages when the
+# build is of main. Pull requests build without publishing.
 #
 # v2 change: instead of a hardcoded TARGETS list, this uses the PreTeXt
 # CLI's own deploy machinery — `pretext build --deploys` builds every
@@ -12,12 +12,29 @@
 # Task E1 is now just "confirm the deploy targets in project.ptx".
 #
 # Triggers:
-#   * push to main         -> deploys the merged state (the "real" site)
-#   * PR labeled `preview` -> deploys THAT BRANCH's build (one Pages site
-#                             per repo, so a preview temporarily replaces
-#                             the main deployment; restored on merge or by
-#                             re-running on main; fine for a solo repo)
-#   * workflow_dispatch    -> manual run on any branch
+#   * push to main         -> builds AND deploys the merged state (the site)
+#   * pull_request         -> builds only, never deploys (see below)
+#   * workflow_dispatch    -> manual run on any branch; deploys
+#
+# Branch previews were removed in August 2026. They existed so the
+# instructor could review a branch's rendered HTML from a phone while
+# travelling; that need ended, and the mechanism had a sharp edge --
+# there is one Pages site per repo, so a preview REPLACED the live
+# deployment until the PR merged or the workflow was re-run on main.
+#
+# What replaced it: this workflow's `build` job now runs on EVERY pull
+# request, ungated, and the `deploy` job is fenced off from pull
+# requests entirely. So a PR gets the real `pretext build --deploys`
+# check -- the mandatory gate in CLAUDE.md section 4, and the one a
+# contributor most often cannot run locally, since it needs TeX and
+# Asymptote -- while the live site only ever moves on a push to main.
+#
+# Note this is strictly MORE PR coverage than the preview scheme gave.
+# Under that scheme both jobs sat behind the `preview` label, so an
+# unlabelled PR built nothing at all: this is the repo's only workflow
+# that compiles the project (claude.yml just answers comments and
+# reviews), and a PR nobody labelled reached review with no build
+# behind it.
 #
 # One-time setup: Settings -> Pages -> Source: "GitHub Actions".
 # NOTE: this replaced BOTH auto-generated PreTeXt workflows, which have
@@ -34,7 +51,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    types: [labeled, synchronize, reopened]
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 permissions:
@@ -42,28 +59,30 @@ permissions:
   pages: write
   id-token: write
 
-# Workflow-level concurrency is claimed BEFORE the job `if:` below is
-# evaluated, so a pull_request run on an unlabeled branch -- which skips
-# both jobs and does nothing at all -- still joined `pages` and, with
-# cancel-in-progress, killed whatever deploy was running. That is exactly
-# how run 127 (a skipped PR run on claude/worksheet-formatting-consistency)
-# cancelled run 126, main's deploy of the #55 merge, six minutes in and
-# with no verdict.
+# Concurrency is claimed at workflow level, BEFORE any job `if:` is
+# evaluated, so every PR run joins the group even though PR runs no
+# longer deploy. On a single shared group with cancel-in-progress, that
+# is enough to kill a running deploy: run 127 (a PR run that skipped
+# both jobs and did nothing at all) cancelled run 126, main's deploy of
+# the #55 merge, six minutes in and with no verdict.
 #
-# Keying PR runs per branch means a PR can never cancel a push to main,
-# and a preview PR still supersedes its own earlier runs. Two different
-# labeled previews no longer cancel each other; with one Pages site the
-# later deployment wins, which is the replacement behaviour this workflow
-# already documents above.
+# Keying PR runs per branch is what prevents that. A PR can never cancel
+# a push to main, and successive pushes to one PR still supersede that
+# PR's own earlier runs -- which is what you want, since the only thing
+# a PR run produces is a build verdict on its head commit.
+#
+# This still matters now that PRs never deploy: they DO still build, on
+# every push, so without per-branch keying they would go on cancelling
+# main's deploys for a job whose output is only a check mark.
 concurrency:
   group: pages-${{ github.event_name == 'pull_request' && github.ref || 'push-deploy' }}
   cancel-in-progress: true
 
 jobs:
+  # No `if:` here on purpose -- the build runs on every event this
+  # workflow accepts, pull requests included. It is the project's build
+  # gate, so it must not be opt-in.
   build:
-    if: >-
-      github.event_name != 'pull_request' ||
-      contains(github.event.pull_request.labels.*.name, 'preview')
     runs-on: ubuntu-latest
     # Full PreTeXt image: includes TeX, so <latex-image> assets and any
     # print/PDF deploy targets build without extra setup.
@@ -223,7 +242,7 @@ jobs:
           STAGE=$(python3 -c "from pretext.project import Project; from pathlib import Path; print(Project.parse(Path('.')).stage_abspath())" 2>/dev/null) || STAGE=""
           [ -n "$STAGE" ] || { echo "::error::could not resolve the stage directory from project.ptx"; exit 1; }
           test -d "$STAGE" || { echo "::error::pretext deploy produced no $STAGE — check the 'stage' attribute in project.ptx"; exit 1; }
-          # Stamp the build so previews are unambiguous when reviewing.
+          # Stamp the build so a deployed site names the ref it came from.
           echo "Built from ${GITHUB_REF_NAME} @ ${GITHUB_SHA} on $(date -u '+%Y-%m-%d %H:%M UTC')" > "$STAGE/build-info.txt"
           echo "STAGE_DIR=$STAGE" >> "$GITHUB_ENV"
 
@@ -232,11 +251,11 @@ jobs:
         with:
           path: ${{ env.STAGE_DIR }}
 
+  # Pull requests build but never publish: there is one Pages site per
+  # repo, so deploying from a branch would overwrite the live site.
   deploy:
     needs: build
-    if: >-
-      github.event_name != 'pull_request' ||
-      contains(github.event.pull_request.labels.*.name, 'preview')
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
