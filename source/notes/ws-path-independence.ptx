@@ -17,15 +17,35 @@
 	worksheets 7 and 9: a field with curl F = 0 is conservative, and its
 	line integrals collapse to a difference of potentials.
 
-	Authored to the SHARED worksheet conventions
-	(checklists/worksheet-conventions.md): paired component="stu"/"key"
-	reading checks and exercises; one True/False misconception check; one
-	read-along TikZ figure; one modern application. Standard notation
-	(macros from source/notes/bookends/docinfo.ptx); no new macros.
-	Divergence/curl use the del operator (\nabla\cdot, \nabla\times).
-	Math-valued answer keys are underlined directly (\underline{...});
-	only plain-word answers are bolded, so the pdf-key (LaTeX) build stays
-	clean.
+	Formatting follows ws-vectors.ptx and ws-dot-product.ptx, the two
+	model worksheets for this repo's house format (CLAUDE.md 3a):
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title carries the heading, replacing the old roman-numeral
+		  <p><term>I. ...</term></p> headers, so the worksheet reads as a
+		  sequence of named boxes rather than a numbered outline.
+		- Reading-check answers use the shared-conventions split: each
+		  paragraph carrying <fillin/> blanks is <p component="stu">,
+		  immediately followed by a <p component="key"> with the answers
+		  set as \underline{...} math.  Math-valued answers are underlined
+		  directly; only plain-word answers are bolded, so a LaTeX build
+		  stays clean.
+		- Exercises are built the same way as in ws-vectors.ptx and
+		  ws-dot-product.ptx: the <statement> carries the shared prompt,
+		  then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  Neither
+		  duplicated <exercise component="stu"/"key"> pairs nor <solution>
+		  elements are used: the student/instructor split is carried
+		  entirely by the component attributes, so it does not depend on
+		  the publication files' <exercise-worksheet @solution>.
+		- Blanks are always <fillin characters="N"/>, in prose and inside
+		  <m>/<md> alike.
+
+	One True/False misconception check; one read-along TikZ figure; one
+	modern application.  Standard notation (macros from
+	source/bookends/docinfo.ptx); no new macros.  Content is unchanged by
+	the reformatting: same boards, same problems, same answers, same
+	<page> breaks.
 -->
 <worksheet xml:id="ws-path-independence">
 	<title>Path Independence and Conservative Fields</title>
@@ -41,23 +61,41 @@
 
 	<!-- ==== Page 1: Path independence and the Fundamental Theorem ==== -->
 	<page>
-		<p><term>I. Path independence and the Fundamental Theorem.</term></p>
+		<assemblage xml:id="block-pathind-ftli">
+			<title>Path Independence and the Fundamental Theorem</title>
 
-		<p>
-			Does the work a force field does on a particle from <m>A</m> to
-			<m>B</m> depend on the <em>route</em> taken? For most fields, yes.
-			But a field <m>\vF</m> is called <term>conservative</term> when it
-			is the gradient of some scalar <term>potential function</term>
-			<m>f</m>, that is <m>\vF = \nabla f</m>. For such fields the work
-			is <term>path independent</term>, and the
-			<term>Fundamental Theorem of Line Integrals</term> evaluates it
-			from the endpoints alone:
-			<md>
-				\int_C \vF\cdot d\vr = \int_C \nabla f\cdot d\vr = f(B) - f(A) .
-			</md>
-			In particular, around any <em>closed</em> curve
-			(<m>A = B</m>) the work is <m>0</m>.
-		</p>
+			<p>
+				Does the work a force field does on a particle from <m>A</m> to
+				<m>B</m> depend on the <em>route</em> taken? For most fields, yes.
+				But a field <m>\vF</m> is called <term>conservative</term> when it
+				is the gradient of some scalar <term>potential function</term>
+				<m>f</m>, that is <m>\vF = \nabla f</m>. For such fields the work
+				is <term>path independent</term>, and the
+				<term>Fundamental Theorem of Line Integrals</term> evaluates it
+				from the endpoints alone:
+				<md>
+					\int_C \vF\cdot d\vr = \int_C \nabla f\cdot d\vr = f(B) - f(A) .
+				</md>
+				In particular, around any <em>closed</em> curve
+				(<m>A = B</m>) the work is <m>0</m>.
+			</p>
+
+			<p component="stu">
+				If <m>\vF = \nabla f</m>, the Fundamental Theorem of Line
+				Integrals gives <m>\int_C \vF\cdot d\vr = </m>
+				<fillin characters="10"/>, so the work depends only on the
+				<fillin characters="9"/> <nbsp/>of <m>C</m>. Around a closed curve
+				the work equals <fillin characters="2"/>.
+			</p>
+			<p component="key">
+				If <m>\vF = \nabla f</m>, the Fundamental Theorem of Line
+				Integrals gives
+				<m>\int_C \vF\cdot d\vr = \underline{f(B) - f(A)}</m>, so the work
+				depends only on the <m>\underline{\textbf{endpoints}}</m> of
+				<m>C</m>. Around a closed curve the work equals
+				<m>\underline{0}</m>.
+			</p>
+		</assemblage>
 
 		<figure xml:id="ws-pathind-fig-twopaths">
 			<caption>Two different paths from <m>A</m> to <m>B</m>. For a
@@ -84,26 +122,7 @@
 				</latex-image>
 			</image>
 		</figure>
-
-		<!-- reading-check pair 1 -->
-		<p component="stu">
-			If <m>\vF = \nabla f</m>, the Fundamental Theorem of Line
-			Integrals gives <m>\int_C \vF\cdot d\vr = </m>
-			<fillin characters="10"/>, so the work depends only on the
-			<fillin characters="9"/> <nbsp/>of <m>C</m>. Around a closed curve
-			the work equals <fillin characters="2"/>.
-		</p>
-		<p component="key">
-			If <m>\vF = \nabla f</m>, the Fundamental Theorem of Line
-			Integrals gives
-			<m>\int_C \vF\cdot d\vr = \underline{f(B) - f(A)}</m>, so the work
-			depends only on the <m>\underline{\textbf{endpoints}}</m> of
-			<m>C</m>. Around a closed curve the work equals
-			<m>\underline{0}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					The field <m>\vF = [\,2xy,\; x^2,\; 3z^2\,]</m> is
@@ -111,19 +130,8 @@
 					work done by <m>\vF</m> along any curve from
 					<m>A(0,0,0)</m> to <m>B(1,2,1)</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					The field <m>\vF = [\,2xy,\; x^2,\; 3z^2\,]</m> is
-					conservative with potential <m>f = x^2 y + z^3</m>. Find the
-					work done by <m>\vF</m> along any curve from
-					<m>A(0,0,0)</m> to <m>B(1,2,1)</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					By the Fundamental Theorem of Line Integrals we only need
 					the endpoints:
 					<md>
@@ -135,62 +143,52 @@
 					parametrization of <m>C</m> was needed <ndash/> any path
 					from <m>A</m> to <m>B</m> gives the same answer.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 2: The conservative test ==== -->
 	<page>
-		<p><term>II. Testing whether a field is conservative.</term></p>
+		<assemblage xml:id="block-pathind-test">
+			<title>Testing Whether a Field Is Conservative</title>
 
-		<p>
-			Hunting for a potential is a poor way to <em>decide</em> whether
-			one exists. Fortunately there is a quick test. Because
-			<m>\nabla\times(\nabla f) = \vzero</m> always (worksheet 9), a
-			conservative field must have zero curl. On a domain with no holes
-			the converse holds too, giving the
-			<term>conservative test</term>: <m>\vF = [\,M,N,P\,]</m> is
-			conservative exactly when
-			<md>
-				\nabla\times\vF = \vzero,
-				\qquad\text{i.e.}\qquad
-				P_y = N_z, \quad M_z = P_x, \quad N_x = M_y .
-			</md>
-		</p>
+			<p>
+				Hunting for a potential is a poor way to <em>decide</em> whether
+				one exists. Fortunately there is a quick test. Because
+				<m>\nabla\times(\nabla f) = \vzero</m> always (worksheet 9), a
+				conservative field must have zero curl. On a domain with no holes
+				the converse holds too, giving the
+				<term>conservative test</term>: <m>\vF = [\,M,N,P\,]</m> is
+				conservative exactly when
+				<md>
+					\nabla\times\vF = \vzero,
+					\qquad\text{i.e.}\qquad
+					P_y = N_z, \quad M_z = P_x, \quad N_x = M_y .
+				</md>
+			</p>
 
-		<!-- reading-check pair 2 -->
-		<p component="stu">
-			A field <m>\vF = [\,M,N,P\,]</m> is conservative exactly when its
-			curl is <fillin characters="3"/>; equivalently
-			<m>P_y = </m> <fillin characters="4"/>, <m>M_z = </m>
-			<fillin characters="4"/>, and <m>N_x = </m>
-			<fillin characters="4"/>.
-		</p>
-		<p component="key">
-			A field <m>\vF = [\,M,N,P\,]</m> is conservative exactly when its
-			curl is <m>\underline{\vzero}</m>; equivalently
-			<m>P_y = \underline{N_z}</m>, <m>M_z = \underline{P_x}</m>, and
-			<m>N_x = \underline{M_y}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+			<p component="stu">
+				A field <m>\vF = [\,M,N,P\,]</m> is conservative exactly when its
+				curl is <fillin characters="3"/>; equivalently
+				<m>P_y = </m> <fillin characters="4"/>, <m>M_z = </m>
+				<fillin characters="4"/>, and <m>N_x = </m>
+				<fillin characters="4"/>.
+			</p>
+			<p component="key">
+				A field <m>\vF = [\,M,N,P\,]</m> is conservative exactly when its
+				curl is <m>\underline{\vzero}</m>; equivalently
+				<m>P_y = \underline{N_z}</m>, <m>M_z = \underline{P_x}</m>, and
+				<m>N_x = \underline{M_y}</m>.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Determine whether <m>\vF = [\,2xy^3,\; 3x^2 y^2,\; 1\,]</m>
 					is conservative.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Determine whether <m>\vF = [\,2xy^3,\; 3x^2 y^2,\; 1\,]</m>
-					is conservative.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					With <m>M = 2xy^3</m>, <m>N = 3x^2 y^2</m>, <m>P = 1</m>,
 					check the three equalities:
 					<md>
@@ -202,29 +200,17 @@
 					<m>\vF</m> <em>is</em> conservative. (We will build its
 					potential on the next page.)
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2in">
+		<exercise>
 			<statement>
 				<p>
 					Determine whether <m>\vF = [\,y,\; 3x,\; 0\,]</m> is
 					conservative.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Determine whether <m>\vF = [\,y,\; 3x,\; 0\,]</m> is
-					conservative.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2in"/>
+				<p component="key">
 					Here <m>M = y</m>, <m>N = 3x</m>, <m>P = 0</m>. The first
 					two equalities hold (<m>P_y = 0 = N_z</m> and
 					<m>M_z = 0 = P_x</m>), but the third fails:
@@ -235,57 +221,47 @@
 					so <m>\vF</m> is <em>not</em> conservative <ndash/> no
 					potential function exists.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 3: Recovering a potential function ==== -->
 	<page>
-		<p><term>III. Recovering a potential function.</term></p>
+		<assemblage xml:id="block-pathind-potential">
+			<title>Recovering a Potential Function</title>
 
-		<p>
-			Once a field passes the test, we can build its potential. Writing
-			<m>\nabla f = \vF = [\,M,N,P\,]</m> means
-			<m>f_x = M</m>, <m>f_y = N</m>, <m>f_z = P</m>. Antidifferentiate
-			<m>f_x = M</m> in <m>x</m> (the <q>constant</q> of integration is
-			a function <m>g(y,z)</m>), then differentiate that result in
-			<m>y</m> and match <m>N</m> to pin down <m>g</m>, and finally
-			match <m>P</m> to finish. Each step recovers a little more of
-			<m>f</m>.
-		</p>
+			<p>
+				Once a field passes the test, we can build its potential. Writing
+				<m>\nabla f = \vF = [\,M,N,P\,]</m> means
+				<m>f_x = M</m>, <m>f_y = N</m>, <m>f_z = P</m>. Antidifferentiate
+				<m>f_x = M</m> in <m>x</m> (the <q>constant</q> of integration is
+				a function <m>g(y,z)</m>), then differentiate that result in
+				<m>y</m> and match <m>N</m> to pin down <m>g</m>, and finally
+				match <m>P</m> to finish. Each step recovers a little more of
+				<m>f</m>.
+			</p>
 
-		<!-- reading-check pair 3 -->
-		<p component="stu">
-			To recover <m>f</m> from <m>\nabla f = \vF</m> we take partial
-			<fillin characters="14"/> <nbsp/>one variable at a time,
-			introducing at each step an unknown
-			<fillin characters="8"/> <nbsp/>of the remaining variables.
-		</p>
-		<p component="key">
-			To recover <m>f</m> from <m>\nabla f = \vF</m> we take partial
-			<m>\underline{\textbf{antiderivatives}}</m> one variable at a
-			time, introducing at each step an unknown
-			<m>\underline{\textbf{function}}</m> of the remaining variables.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="3in">
+			<p component="stu">
+				To recover <m>f</m> from <m>\nabla f = \vF</m> we take partial
+				<fillin characters="14"/> <nbsp/>one variable at a time,
+				introducing at each step an unknown
+				<fillin characters="8"/> <nbsp/>of the remaining variables.
+			</p>
+			<p component="key">
+				To recover <m>f</m> from <m>\nabla f = \vF</m> we take partial
+				<m>\underline{\textbf{antiderivatives}}</m> one variable at a
+				time, introducing at each step an unknown
+				<m>\underline{\textbf{function}}</m> of the remaining variables.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Find a potential function for the (conservative) field
 					<m>\vF = [\,2xy^3,\; 3x^2 y^2,\; 1\,]</m> from page 2.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Find a potential function for the (conservative) field
-					<m>\vF = [\,2xy^3,\; 3x^2 y^2,\; 1\,]</m> from page 2.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="3in"/>
+				<p component="key">
 					We need <m>f</m> with <m>f_x = 2xy^3</m>,
 					<m>f_y = 3x^2 y^2</m>, <m>f_z = 1</m>. Antidifferentiate the
 					first in <m>x</m>:
@@ -302,29 +278,17 @@
 					</md>
 					A quick check: <m>\nabla f = [\,2xy^3,\,3x^2y^2,\,1\,] = \vF</m>.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="3in">
+		<exercise>
 			<statement>
 				<p>
 					Verify that <m>\vF = [\,y+2x,\; x+z,\; y\,]</m> is
 					conservative, then find a potential function for it.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Verify that <m>\vF = [\,y+2x,\; x+z,\; y\,]</m> is
-					conservative, then find a potential function for it.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="3in"/>
+				<p component="key">
 					With <m>M = y+2x</m>, <m>N = x+z</m>, <m>P = y</m>:
 					<m>P_y = 1 = N_z</m>, <m>M_z = 0 = P_x</m>,
 					<m>N_x = 1 = M_y</m>, so <m>\vF</m> is conservative.
@@ -338,26 +302,24 @@
 						f = x^2 + xy + yz .
 					</md>
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
-		<p><term>IV. A caution and an application.</term></p>
 
-		<!-- misconception check: single exercise, solution instructor-only -->
 		<exercise xml:id="ws-pathind-tf-parametrize">
+			<title>True or False</title>
 			<statement>
 				<p>
-					<alert>True or False.</alert> To compute
+					To compute
 					<m>\int_C \vF\cdot d\vr</m> for a conservative field
 					<m>\vF</m>, you must first find a parametrization of the
 					path <m>C</m>. Explain.
 				</p>
-			</statement>
-			<solution component="key">
-				<p>
+				<p component="stu" workspace="1.5in"/>
+				<p component="key">
 					<term>False.</term> That is exactly the advantage of a
 					conservative field. Once <m>\vF = \nabla f</m>, the
 					Fundamental Theorem gives
@@ -368,13 +330,10 @@
 					depends on the path, and then a parametrization is
 					required.)
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>An application.</term></p>
-
-		<!-- application (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Near the ground, gravity on a mass <m>m</m> is the constant
@@ -383,20 +342,8 @@
 					gravity does as the mass moves from height <m>z = 0</m> to
 					height <m>z = h</m> along <em>any</em> path.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Near the ground, gravity on a mass <m>m</m> is the constant
-					field <m>\vF = [\,0,\,0,\,-mg\,]</m>. Show it is
-					conservative by exhibiting a potential, and find the work
-					gravity does as the mass moves from height <m>z = 0</m> to
-					height <m>z = h</m> along <em>any</em> path.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					Take <m>f = -mgz</m>; then
 					<m>\nabla f = [\,0,\,0,\,-mg\,] = \vF</m>, so gravity is
 					conservative. By the Fundamental Theorem, moving from a
@@ -412,7 +359,7 @@
 					<m>m = 70</m> kg and <m>h = 100</m> m, gravity does about
 					<m>-6.9\times 10^4</m> J of work.)
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
 		<p>
