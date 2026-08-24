@@ -6,8 +6,9 @@
 # v2 change: instead of a hardcoded TARGETS list, this uses the PreTeXt
 # CLI's own deploy machinery — `pretext build --deploys` builds every
 # target marked for deployment in project.ptx, and
-# `pretext deploy --stage-only` assembles the site in output/stage
-# exactly as the project defines it. No target-name drift possible;
+# `pretext deploy --stage-only` assembles the site in the project's
+# stage directory exactly as the project defines it. No target-name
+# drift possible and no staging-path drift either;
 # Task E1 is now just "confirm the deploy targets in project.ptx".
 #
 # Triggers:
@@ -83,17 +84,30 @@ jobs:
       # PreTeXt locates it by PATH lookup (there is no tracked
       # executables.ptx). Never fail here -- the build step below is the
       # honest signal.
+      #
+      # dvisvgm is installed explicitly and is NOT optional: asy shells out
+      # to it for every html/svg diagram, and without it all 275 coursebook
+      # asymptote diagrams die with
+      #   Cannot execute dvisvgm
+      #   plain_shipout.asy: 116.11: runtime: shipout failed
+      # It is not among asymptote's Depends or Recommends, so relaxing
+      # --no-install-recommends would not pull it in; it has to be named.
       - name: Ensure Asymptote is available
         shell: bash
         run: |
-          if command -v asy >/dev/null 2>&1; then
-            echo "asy found at $(command -v asy)"
+          need=""
+          command -v asy      >/dev/null 2>&1 || need="$need asymptote"
+          command -v dvisvgm  >/dev/null 2>&1 || need="$need dvisvgm"
+          if [ -z "$need" ]; then
+            echo "asy at $(command -v asy); dvisvgm at $(command -v dvisvgm)"
           else
-            echo "asy not on PATH; attempting install"
-            { apt-get update -qq && apt-get install -y --no-install-recommends asymptote; } || true
-            command -v asy >/dev/null 2>&1 \
-              || echo "::warning::asymptote unavailable; asymptote assets will fail to generate"
+            echo "installing:$need"
+            { apt-get update -qq && apt-get install -y --no-install-recommends $need; } || true
           fi
+          command -v asy >/dev/null 2>&1 \
+            || echo "::warning::asymptote unavailable; asymptote assets will fail to generate"
+          command -v dvisvgm >/dev/null 2>&1 \
+            || echo "::warning::dvisvgm unavailable; every asymptote html/svg diagram will fail"
 
       # The `grep` only tidies the log. `set -o pipefail` keeps the step's
       # exit status tied to `pretext`, not to grep, and the `|| true` is
@@ -129,19 +143,24 @@ jobs:
           exit 1
 
       - name: Stage site
+        shell: bash
         run: |
           pretext deploy --stage-only
-          # `pretext deploy` stages into the directory named by the `stage`
-          # attribute on <project> in project.ptx (here: pretext-output/deployed),
-          # NOT the PreTeXt default output/stage. Keep this path in sync with it.
-          test -d pretext-output/deployed || { echo "::error::pretext deploy produced no pretext-output/deployed — check the 'stage' attribute in project.ptx"; exit 1; }
+          # Where `pretext deploy --stage-only` actually staged: the `stage`
+          # attribute on <project> in project.ptx, defaulting to output/stage.
+          # This path was hardcoded here and has drifted from project.ptx
+          # twice, so ask the CLI where it staged instead of restating it.
+          STAGE=$(python3 -c "from pretext.project import Project; from pathlib import Path; print(Project.parse(Path('.')).stage_abspath())" 2>/dev/null) || STAGE=""
+          [ -n "$STAGE" ] || { echo "::error::could not resolve the stage directory from project.ptx"; exit 1; }
+          test -d "$STAGE" || { echo "::error::pretext deploy produced no $STAGE — check the 'stage' attribute in project.ptx"; exit 1; }
           # Stamp the build so previews are unambiguous when reviewing.
-          echo "Built from ${GITHUB_REF_NAME} @ ${GITHUB_SHA} on $(date -u '+%Y-%m-%d %H:%M UTC')" > pretext-output/deployed/build-info.txt
+          echo "Built from ${GITHUB_REF_NAME} @ ${GITHUB_SHA} on $(date -u '+%Y-%m-%d %H:%M UTC')" > "$STAGE/build-info.txt"
+          echo "STAGE_DIR=$STAGE" >> "$GITHUB_ENV"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: pretext-output/deployed
+          path: ${{ env.STAGE_DIR }}
 
   deploy:
     needs: build

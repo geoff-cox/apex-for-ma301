@@ -118,12 +118,26 @@
     \usepackage[dvipsnames]{xcolor}
     \usepackage{pgfplots}
     \usepackage{tikz-cd}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image does not ship tkz-euclide:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir.
 
-    \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
-    \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
+         Probing all 188 figures for each library's syntax: arrows.meta
+         (250 hits), fillbetween (21) and calc (5) are used. positioning,
+         matrix, shapes, decorations, shadows, fadings, plotmarks and
+         polar are not, and no tkz-euclide command appears anywhere.
 
-    \usepackage{tkz-euclide}
+         decorations.softclip is dropped even though 12 figures use
+         `soft clip={...}` 19 times: that key is defined by the
+         fillbetween library, which is kept, not by decorations.softclip
+         (see tikzlibrarypgfplots.fillbetween.code.tex). All 12 build
+         clean without it. Re-add a library when a figure needs one, and
+         check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
+    \usepgfplotslibrary{fillbetween}
     %\usetkzobj{all}
     %%% uncomment above line if on TeXLive 2017 or earlier %%%
 
@@ -239,12 +253,26 @@
   <latex-image-preamble component="print">
     \usepackage{pgfplots}
     \usepackage{tikz-cd}
-    \usetikzlibrary{positioning,matrix,arrows,arrows.meta}
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image does not ship tkz-euclide:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir.
 
-    \usetikzlibrary{shapes,decorations,shadows,fadings,plotmarks}
-    \usepgfplotslibrary{fillbetween,decorations.softclip,polar}
+         Probing all 188 figures for each library's syntax: arrows.meta
+         (250 hits), fillbetween (21) and calc (5) are used. positioning,
+         matrix, shapes, decorations, shadows, fadings, plotmarks and
+         polar are not, and no tkz-euclide command appears anywhere.
 
-    \usepackage{tkz-euclide}
+         decorations.softclip is dropped even though 12 figures use
+         `soft clip={...}` 19 times: that key is defined by the
+         fillbetween library, which is kept, not by decorations.softclip
+         (see tikzlibrarypgfplots.fillbetween.code.tex). All 12 build
+         clean without it. Re-add a library when a figure needs one, and
+         check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
+    \usepgfplotslibrary{fillbetween}
     %\usetkzobj{all}
     %%% uncomment above line if on TeXLive 2017 or earlier %%%
 
