@@ -335,7 +335,7 @@
 				off the component perpendicular to <m>\vb</m>
 				(<m>\norm{\va}\sin\theta</m>).</caption>
 			<image width="55%">
-				<shortdescription>Vectors a and b from a common origin, with a split by a right angle into a component along b and one perpendicular to b.</shortdescription>
+				<shortdescription>Vectors a and b from a common origin; a right angle splits vector a into components along b and perpendicular to b.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.6,>=stealth,
 		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
