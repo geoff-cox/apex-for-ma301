@@ -90,7 +90,7 @@
           \va \cdot \vb
 					= [a_1, a_2, a_3] \cdot [b_1, b_2, b_3]
 					=
-          <fillin characters="24"/>
+          <fillin characters="16"/>
         </md>
       </p>
 
@@ -120,8 +120,6 @@
       for <m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m> lives in
       <fillin characters="6"/> <nbsp/> and is a <fillin characters="8"/> <nbsp/>
       rather than a vector.
-      (For this reason the dot product is also called the
-      <term>scalar product</term>.)
     </p>
 
     <p component="key">
@@ -129,27 +127,22 @@
       for <m>\va, \vb \in \R^3</m> the dot product <m>\va \cdot \vb</m> lives in
       <m>\underline{\R}</m> and is a <m>\underline{\textbf{scalar}}</m> rather
       than a vector.
-      (For this reason the dot product is also called the
-      <term>scalar product</term>.)
     </p>
 
     <exercise xml:id="ex-dp-compute">
       <introduction>
         <p>
-          Let 
+          Given the vectors, compute the dot products that follow. 
 					<md>
 						<mrow>\va = [1, 2, 3],\quad \vb = [-2, 0, 5],\quad \vr = [3, -1, 2],\quad \vs = [4, 5, 1]</mrow>,
 						<mrow>\vu = 2\vi - \vj + 3\vk, \quad\text{and}\quad \vv = \vi + 4\vj - \vk</mrow>
 					</md>.
         </p>
-				<p>
-					Compute the following.
-				</p>
       </introduction>
 
       <task xml:id="task-dp-a">
         <statement>
-          <p component="stu" workspace="1in"><m>\va \cdot \vb =</m></p>
+          <p component="stu" workspace="0.25in"><m>\va \cdot \vb =</m></p>
           <p component="key">
             <m>\va \cdot \vb = (1)(-2) + (2)(0) + (3)(5) = -2 + 0 + 15 = 13.</m>
           </p>
@@ -158,16 +151,16 @@
 
       <task xml:id="task-dp-b">
         <statement>
-          <p component="stu" workspace="1in"><m>\vr \cdot \vs =</m></p>
+          <p component="stu" workspace="0.25in"><m>\vr \cdot \vs =</m></p>
           <p component="key">
             <m>\vr \cdot \vs = (3)(4) + (-1)(5) + (2)(1) = 12 - 5 + 2 = 9</m>.
           </p>
         </statement>
       </task>
 
-      <task xml:id="task-dp-c" workspace="1in">
+      <task xml:id="task-dp-c">
         <statement>
-          <p component="stu" workspace="1in"><m>\vu \cdot \vv =</m></p>
+          <p component="stu" workspace="0.25in"><m>\vu \cdot \vv =</m></p>
           <p component="key">
             <m>\vu \cdot \vv = (2)(1) + (-1)(4) + (3)(-1) = 2 - 4 - 3 = -5</m>.
           </p>
@@ -218,7 +211,7 @@
 				\times (\text{length of } \vb)</m>.
       </caption>
 
-      <image width="65%">
+      <image width="40%">
         <shortdescription>
           Two vectors a and b drawn in three-dimensional space from the origin
           with the angle theta between them.
@@ -267,6 +260,29 @@
       </image>
     </figure>
 
+    <exercise xml:id="ex-dp-angle">
+      <statement>
+        <p>
+          Find the angle between <m>\va = [1, 0, 1]</m> and <m>\vb = [0, 1, 1]</m>.
+        </p>
+        <p workspace="1.5in" component="stu"/>
+        <p component="key">
+          <md>
+            <mrow>
+							\cos\theta
+							\amp = \frac{\va \cdot \vb}
+										{\norm{\va}\,\norm{\vb}}
+								 = \frac{0 + 0 + 1}
+										{\sqrt{2}\,\sqrt{2}}	</mrow>
+            <mrow>
+							\amp = \frac{1}{2}.				  </mrow>
+          </md>
+          So <m>\theta = \dfrac{\pi}{3}</m>; the vectors are sixty degrees
+          apart.
+        </p>
+      </statement>
+    </exercise>
+
     <assemblage xml:id="thm-orthogonal">
       <title>Orthogonality Test</title>
 
@@ -290,41 +306,19 @@
       </p>
     </assemblage>
 
-    <exercise xml:id="ex-dp-angle">
-      <statement>
-        <p workspace="1.5in" component="stu">
-          Find the angle between <m>\va = [1, 0, 1]</m> and
-          <m>\vb = [0, 1, 1]</m>.
-        </p>
-        <p component="key">
-          <md>
-            <mrow>
-							\cos\theta
-							\amp = \frac{\va \cdot \vb}
-										{\norm{\va}\,\norm{\vb}}
-								 = \frac{0 + 0 + 1}
-										{\sqrt{2}\,\sqrt{2}}	</mrow>
-            <mrow>
-							\amp = \frac{1}{2}.				  </mrow>
-          </md>
-          So <m>\theta = \dfrac{\pi}{3}</m>; the vectors are sixty degrees
-          apart.
-        </p>
-      </statement>
-    </exercise>
-
     <exercise xml:id="exer-dp-ortho">
       <introduction>
         <p>
-          Use the orthogonality test.
+          Answer the following questions about orthogonality.
         </p>
       </introduction>
 
-      <task xml:id="task-ortho-a" workspace="1in">
+      <task xml:id="task-ortho-a">
         <statement>
-          <p workspace="1in" component="stu">
+          <p>
             Are <m>\va = [1, 2, -1]</m> and <m>\vb = [3, -1, 1]</m> orthogonal?
           </p>
+          <p workspace="0.5in" component="stu"/>
           <p component="key">
             <m>\va \cdot \vb = 3 - 2 - 1 = 0</m>, so yes; the two vectors meet
             at a right angle.
@@ -332,12 +326,13 @@
         </statement>
       </task>
 
-      <task xml:id="task-ortho-b" workspace="1in">
+      <task xml:id="task-ortho-b">
         <statement>
-          <p workspace="1in" component="stu">
+          <p>
             Find a value of <m>c</m> for which <m>[2, c, -3]</m> and
             <m>[4, 1, c]</m> are orthogonal.
           </p>
+          <p workspace="1in" component="stu"/>
           <p component="key">
             Set the dot product to zero: <m>8 + c - 3c = 0</m>, i.e.
             <m>8 - 2c = 0</m>, so <m>c = 4</m>.
@@ -388,12 +383,13 @@
       </p>
     </assemblage>
 
-    <exercise xml:id="ex-dp-proj" workspace="2in">
+    <exercise xml:id="ex-dp-proj">
       <statement>
-        <p workspace="2in" component="stu">
+        <p>
           Find <m>\comp_{\vb}\va</m> and <m>\operatorname{proj}_{\vb}\va</m> for
           <m>\va = [3, 4, 0]</m> and <m>\vb = [2, 0, 0]</m>.
         </p>
+        <p workspace="2in" component="stu"/>
         <p component="key">
           Here <m>\va \cdot \vb = 6</m> and <m>\norm{\vb} = 2</m>, so
           <md>
@@ -472,14 +468,14 @@
         <m>\va \cdot \vb</m>.
       </p>
     </assemblage>
-    <exercise xml:id="ex-prove-protery-a" workspace="2in">
+    <exercise xml:id="ex-prove-protery-a">
       <statement>
         <p>Prove property (a).</p>				
         <p workspace="2in" component="stu"/>
         <p component="key">
 					Start by writing out both sides of the equation in components:
 				</p>
-				<sidebyside widths="42% 16% 42%" valign="bottom">
+				<sidebyside widths="42% 16% 42%" valign="bottom" component="key">
 					<p>
 						<md>
 							<mrow>\va \cdot \va</mrow>
@@ -498,7 +494,7 @@
 						</md>
 					</p>
 				</sidebyside>
-				<p>
+				<p component="key">
 					Therefore, <m>\va \cdot \va = \norm{\va}^2</m>.
         </p>
       </statement>
@@ -549,7 +545,7 @@
 		     so page 4 has an <exercise> to go with its two <assemblage>s, and it
 		     derives the triangle inequality from Cauchy-Schwarz.  Cut it if the
 		     page runs long in print. -->
-    <exercise xml:id="ex-dp-expand" workspace="2in">
+    <exercise xml:id="ex-dp-expand">
 			<introduction>
 				<p>
 					The triangle inequality is a consequence of the Cauchy-Schwarz
@@ -561,6 +557,7 @@
 					<p>
 						Prove the Cauchy-Schwarz inequality for vectors in <m>\R^3</m>.
 					</p>				
+          <p workspace="2in" component="stu"/>
 					<p component="key">
 						Since
 						<md>
@@ -578,15 +575,8 @@
 				<statement>
 					<p>
 						Prove the triangle inequality for vectors in <m>\R^3</m>.
-					</p>				
-					<p workspace="2in" component="stu">
-						Use <m>\norm{\vv}^2 = \vv \cdot \vv</m> together with the commutative
-						and distributive properties to expand <m>\norm{\va + \vb}^2</m> in
-						terms of <m>\norm{\va}</m>, <m>\norm{\vb}</m>, and
-						<m>\va \cdot \vb</m>.
-						Then explain why your answer makes the triangle inequality look like
-						the Cauchy-Schwarz inequality in disguise.
 					</p>
+          <p workspace="2in" component="stu"/>
 					<p component="key">
 						<md>
 							<mrow>
@@ -763,12 +753,13 @@
         </p>
       </introduction>
 
-      <task xml:id="task-work-a" workspace="1.25in">
+      <task xml:id="task-work-a">
         <statement>
-          <p workspace="1.25in" component="stu">
+          <p>
             A wagon is pulled by a constant force <m>\vF = [-5, 10]</m> newtons
             while its displacement is <m>\vr = [-4, 0]</m> metres.
           </p>
+          <p workspace="1.25in" component="stu"/>
           <p component="key">
             <md>
               <mrow>
@@ -785,12 +776,13 @@
         </statement>
       </task>
 
-      <task xml:id="task-work-b" workspace="1.25in">
+      <task xml:id="task-work-b">
         <statement>
-          <p workspace="1.25in" component="stu">
+          <p>
             A constant force <m>\vF = [3, 4]</m> newtons moves an object along
             the displacement <m>\vr = [10, 0]</m> metres.
           </p>
+          <p workspace="1.25in" component="stu"/>
           <p component="key">
             <m>\text{Work} = \vF \cdot \vr
 						= (3)(10) + (4)(0) = 30</m> N
@@ -799,12 +791,13 @@
         </statement>
       </task>
 
-      <task xml:id="task-work-c" workspace="1.25in">
+      <task xml:id="task-work-c">
         <statement>
-          <p workspace="1.25in" component="stu">
+          <p>
             A force of magnitude <m>50</m> N is applied at <m>60^\circ</m> above
             the horizontal to drag a crate <m>8</m> m horizontally.
           </p>
+          <p workspace="1.25in" component="stu"/>
           <p component="key">
             Using
             <m>\text{Work} = \norm{\vF}\,\norm{\vr}\cos\theta
