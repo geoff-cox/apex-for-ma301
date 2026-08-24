@@ -27,13 +27,18 @@ Track C; **each C2 PR flips its row's `status`**
   (shared byte-identical with `diff-eqs-course`) for the student/
   instructor split, plus **CLAUDE.md §3a** for this repo's page format
   (titled `<assemblage>` boards each followed by an `<exercise>`, TikZ
-  figures, no roman-numeral headers). All worksheets now follow both,
-  so any of them is a usable model. `<commentary>` is gone from the
-  repo (Task **M6**, complete) and must not be reintroduced.
+  figures, no roman-numeral headers). Worksheets 1-7 follow both, so
+  any of them is a usable model; `ws-vectors` and `ws-dot-product` are
+  the reference implementations. The Section 2 worksheets
+  (`ws-line-integrals` onward) are still on the older layout
+  (roman-numeral `<term>` headers, duplicated
+  `<exercise component="stu"/"key">` pairs) and are the remaining
+  sweep. `<commentary>` is gone from the repo (Task **M6**, complete)
+  and must not be reintroduced.
 
 ## Status legend
 
-- `done` — drafted and wired into the notes build. (Worksheets 1–4 are
+- `done` — drafted and wired into the notes build. (Worksheets 1–7 are
   also refactored to the CLAUDE.md §3a page format and migrated to the
   `component="stu"`/`component="key"` split; Task M6 is complete.)
 - `in-review` — a C2 PR is open for it.
