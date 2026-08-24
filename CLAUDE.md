@@ -132,10 +132,15 @@ from **titled `<assemblage>` boards, each followed by an `<exercise>`**.
   style roman-numeral headers, and do not use `<definition>` or
   `<theorem>` for guided-notes boards — an assemblage that students can
   see is the whole point.
-- **Each board is followed by an `<exercise>`.** A single problem is an
-  `<exercise>` with `<statement>`/`<solution>` and a `@workspace`; a set
-  of problems is one `<exercise>` with an `<introduction>` and one
-  `<task>` per problem, each with its own `@workspace`. Put the shared
+- **Boards are normally followed by an `<exercise>`** (a board that
+  only introduces notation may stand alone). A single problem is one
+  `<exercise>` whose `<statement>` holds the prompt, then a
+  `<p component="stu" workspace="Xin"/>`, then a `<p component="key">`
+  with the answer — never a `<solution>`, and never a duplicated
+  `<exercise component="stu">`/`<exercise component="key">` pair (see
+  the shared conventions, mechanism 2). A set of problems is one
+  `<exercise>` with an `<introduction>` and one `<task>` per problem,
+  each task's `<statement>` built the same way. Put the shared
   instruction in the `<introduction>`, not in every task.
 - **Blanks are always `<fillin characters="N"/>`**, in prose and inside
   `<m>`/`<md>` alike. The `\fillin[N]` spelling is not used here.
@@ -160,9 +165,13 @@ conventions. Task M6 finished the job: every commented-out
 answers now reach the instructor copy instead of neither build. **No
 `<commentary>` element remains anywhere in `source/`, live or commented
 out, and none may be added** — the element is dead in this repo, not
-merely legacy. Every worksheet is now a model for the split; for the
-canonical shape see any of the four, or
-`source/notes/ws-review-triple-integrals.ptx`. MA 311's
+merely legacy. For the canonical shape see `ws-vectors.ptx` or
+`ws-dot-product.ptx` — those two are the models, and `ws-curves.ptx`,
+`ws-gradient.ptx` and `ws-vector-fields.ptx` now match them.
+`ws-function-notation.ptx`, the four `ws-review-*` worksheets and the
+seven Section 2 worksheets are NOT yet models: they still carry `<solution>`
+elements, duplicated `component="stu"`/`"key"` exercise pairs, or
+roman-numeral `<alert>` headers, and are the remaining sweep. MA 311's
 `source/notes/ws-what-is-a-de.ptx` in `geoff-cox/diff-eqs-course`
 remains the cross-repo reference.
 
@@ -195,7 +204,8 @@ remains the cross-repo reference.
 4. **Xref integrity** (Task B especially) — the build log must contain
    zero unresolved cross-reference warnings.
 5. **Visibility split** (worksheets) — pick a sentinel phrase that exists
-   only in `<solution>` or `component="key"` prose, then:
+   only in `component="key"` prose (worksheets carry no `<solution>`),
+   then:
    `grep -c "SENTINEL" output/stu/<file>.html`  -> must be 0
    `grep -c "SENTINEL" output/key/<file>.html`  -> must be >= 1
    Structural tags are unreliable sentinels; use answer-specific prose.
