@@ -3,22 +3,22 @@
 
 PRETEXT = pretext build
 
-.PHONY: all homepage notes book deploys clean
+.PHONY: all homepage key book deploys clean
 
-# Default: everything that deploys (homepage + both HTML notes builds)
-all: homepage notes
+# Default: both flavours of the deployed document
+all: homepage key
 
+# Student copy (output/stu)
 homepage:
 	$(PRETEXT) homepage
 
-# All three guided-lecture-notes builds (student HTML, key HTML, key PDF)
-notes:
-	$(PRETEXT) web-stu
-	$(PRETEXT) web-key
-	$(PRETEXT) pdf-key
+# Instructor key (output/key) -- same source, key publication file
+key:
+	$(PRETEXT) key
 
+# Coursebook (output/book); the target is named `text` in project.ptx
 book:
-	$(PRETEXT) book
+	$(PRETEXT) text
 
 # Exactly what CI builds for GitHub Pages (targets with a deploy-dir)
 deploys:

@@ -77,7 +77,8 @@ from a Beamer deck).
    schema, build, xrefs, visibility split), with literal command output
    pasted in the PR.
 3. `source/syllabus/common/` and anything under
-   `outdated-material/` (the old notes, tests, syllabus, homework, and
+   the `legacy/` directories (the old notes, tests, homework, formula
+   sheets, and
    figures) are never modified.
 4. Improvements are welcome and encouraged — new examples, better
    explanations, corrections — but every one is itemized in the PR's
@@ -100,7 +101,7 @@ Copy-paste starters for the phone:
 - `@claude Do Task E1.`
 - `@claude Do Task A1, then A2 in the same PR if A1 raises no blockers.`
 - `@claude Do Task B1 and attach the audit report to the PR.`
-- `@claude Do Task C2 for the section "The Dot Product". Old deck: outdated-material/notes/01--functions-vectors/01_02_Dot_Product.tex.`
+- `@claude Do Task C2 for the section "The Dot Product". Old deck: source/notes/legacy/01--functions-vectors/01_02_Dot_Product.tex.`
 - `@claude Address my review comments on PR #12 and re-run all verification gates.`
 - `@claude Run Task D2 and report, but only open a PR if fixes are needed.`
 - `@claude Do Task B5a (spherical-convention definitional core).`

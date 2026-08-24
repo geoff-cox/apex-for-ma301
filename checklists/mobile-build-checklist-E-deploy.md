@@ -33,7 +33,7 @@ lists all targets with a correct ref/sha stamp.
    labels, say so in the PR body so the instructor taps it — one tap on
    mobile re-triggers the deploy via the `labeled` event).
 2. In the PR body, link the Actions run and the pages that changed
-   (deep links, e.g. `.../notes-student/ws-dot-product.html`), so review
+   (deep links, e.g. `.../stu/ws-dot-product.html`), so review
    is one tap per page.
 3. After merge, confirm the `main` push re-deploy went green; if the
    site is left showing a stale preview, dispatch the workflow on

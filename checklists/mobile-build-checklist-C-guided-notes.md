@@ -1,9 +1,9 @@
 # Track C — Guided Lecture Notes (GLN)
 
 **Goal:** one PreTeXt `<worksheet>` per course section, in
-`source/worksheets/`, blending three inputs:
+`source/notes/`, blending three inputs:
 
-1. the old Beamer decks in `outdated-material/notes/` (structure, examples,
+1. the old Beamer decks in `source/notes/legacy/` (structure, examples,
    the reveal pattern `\ON<1>{\B{...}}` marks what becomes a blank or a
    hidden solution),
 2. the corresponding `keep_chpts` coursebook sections (definitions,
@@ -21,7 +21,7 @@ a usable model. `<commentary>` is gone from the repo — never add one.
 
 ## Task C1 — Worksheet roadmap (once, before any C2)
 
-1. Inventory `outdated-material/notes/` (decks) and map each deck to the
+1. Inventory `source/notes/legacy/` (decks) and map each deck to the
    coursebook section(s) covering the same material, and to the topic
    list from Task A1's `docs/ma301-syllabus-2015.md`.
 2. Where the course covers a topic that has no old deck (or the deck is

@@ -1,21 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- This file, the project manifest, provides the overall configuration for your PreTeXt project. The document entry points are `source/homepage.ptx`, `source/notes.ptx`, and `source/book.ptx` (see the target list below). See https://pretextbook.org/doc/guide/html/processing-CLI.html#cli-project-manifest. -->
+<!-- This file, the project manifest, provides the overall configuration for your PreTeXt project. The document entry points are `source/homepage.ptx` (which includes `source/notes.ptx` as a chapter) and `source/book.ptx` (see the target list below). See https://pretextbook.org/doc/guide/html/processing-CLI.html#cli-project-manifest. -->
 <!--
   Deployment (Task E1): .github/workflows/deploy-pages.yml runs
   `pretext build` with the deploys flag, then stages via `pretext
   deploy` in stage-only mode, so a target is published iff it carries
   a `deploy-dir` attribute here.
-  The workflow stamps and uploads `output/stage`, which is why
-  @output-dir and @stage below must stay the CLI defaults.
+  The workflow stamps and uploads the project's stage directory: the
+  `stage` attribute on <project> if set, otherwise the CLI default
+  `output/stage`.  No `stage` attribute is set below, so the default
+  applies; the workflow resolves it from this file rather than
+  hardcoding it, so changing it here needs no workflow edit.
   The root landing page is the static `site/` directory, copied over
   the stage last; it must link every deployed target.
   Student/instructor visibility: paired component="stu" / component="key"
   elements per the shared worksheet conventions
   (checklists/worksheet-conventions.md), selected by the publication
-  files' <version include="..."/> lists — publication-stu.ptx includes
-  "stu", publication-key.ptx includes "key" (plus "instructor" for any
-  legacy component="instructor" content, pending Task M6 migration of
-  the legacy worksheets).  The historical `commentary` stringparam is
+  files' <version include="..."/> lists — homepage-pub.ptx includes
+  "html stu", key-pub.ptx includes "html key".  Neither carries
+  "instructor": Task M6 migrated the last of that content, and no
+  component="instructor" remains in source/.  The historical
+  `commentary` stringparam is
   deprecated and NON-FUNCTIONAL in PreTeXt 2.43.1 (deprecation
   2024-02-16), so it is deliberately NOT set here.
 -->
@@ -38,12 +42,12 @@
             output-dir="key"
             deploy-dir="key"
       />
-    <!-- Not yet marked for deploy: the coursebook is the full APEX
-         source until Task B2 prunes it to the MA 301 chapter subset.
-         Building it in CI on every push is minutes of wasted work for
-         content that is not course-ready.  After B2, add
-         deploy-dir="book" here and re-enable the Coursebook card in
-         site/index.html. -->
+    <!-- Deployed since Task B2 pruned the coursebook to the MA 301
+         chapter subset (six chapters; the appendix now lives inline in
+         source/book/bookends/backmatter.ptx).  Its Coursebook card in
+         site/index.html is enabled.  Note this makes every CI run build
+         the book too, including its 188 latex-images, 275 asymptote
+         diagrams and 732 <webwork> elements. -->
     <target name="text"
             format="html"
             source="book.ptx"

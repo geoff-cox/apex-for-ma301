@@ -1,6 +1,6 @@
 # MA 301 Syllabus — 2015 Archive Transcription
 
-Plain-text transcription of `outdated-material/syllabus/MA301_Syllabus_S2015.docx`
+Plain-text transcription of the 2015 syllabus `MA301_Syllabus_S2015.docx`
 (Spring 2015). This is the durable, mobile-readable reference for the
 authoritative 2015 course facts used to rebuild the PreTeXt syllabus
 (Task A1). Section order, the topic list, grading weights, and exam
@@ -23,8 +23,10 @@ document.
 - **Webpage:** www.geoffsmathpages.com/Teaching/ma-301
 - **Office Hours:** By Appointment; Open Door Policy
 
-> NOTE (stale): The current inherited instructor block
-> (`syllabus/common/instructor-info.ptx`) lists Office **MA 425**, email
+> NOTE (stale): The current instructor block
+> (`source/syllabus.ptx`, mirrored in `source/bookends/frontmatter.ptx`;
+> there is no longer a `syllabus/common/instructor-info.ptx`)
+> lists Office **MA 425**, email
 > **coxgeoff@vmi.edu**, and office hours **MWF 1430-1600, By Appointment**.
 > The 2015 office (433 Mallory Hall), phone, and `coxgw10@vmi.edu` address
 > differ. The common include is inherited unchanged, so the syllabus page
