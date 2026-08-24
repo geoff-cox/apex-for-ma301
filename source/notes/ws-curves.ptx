@@ -5,7 +5,7 @@
 	Curves and Vector-Valued Functions.
 
 	Ported from the Beamer deck 01_04_Curves.tex (in
-	outdated-material/notes/, functions-vectors folder):
+	source/notes/legacy/, functions-vectors folder):
 	parametric curves, parametrizing lines/segments, the derivative
 	as velocity, and arclength; book concepts tracked from
 	sec_vvf / sec_vvf_calc / sec_tan_norm; example equations are NOT

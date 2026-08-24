@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- Publication file for the Guided Lecture Notes (INSTRUCTOR).
+<!-- Publication file for the deployed document, INSTRUCTOR KEY
+	(target `key`, output/deploy dir `key`).
 	Difference from the student copy: worksheet exercise solutions are
 	SHOWN here (exercise-worksheet solution="yes"), and this file's
-	<source><version include="notes key"/> keeps component="key"
+	<source><version include="html key"/> keeps component="key"
 	(instructor-only) elements while dropping component="stu" elements.
 	See CLAUDE.md section 4 for the stu/key pairing conventions.
 -->

@@ -5,7 +5,7 @@
 	Path Independence and Conservative Fields.
 
 	Ported from the Beamer deck 02_03_PathIndependence.tex (in
-	outdated-material/notes/, line-integrals folder): path independence,
+	source/notes/legacy/, line-integrals folder): path independence,
 	conservative fields, potential functions, the Fundamental Theorem of
 	Line Integrals, work around closed curves, recovering a potential by
 	partial antidifferentiation, and the curl test for conservativity.

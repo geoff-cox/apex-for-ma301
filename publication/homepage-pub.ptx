@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- Publication file for the Guided Lecture Notes (INSTRUCTOR).
-	Difference from the student copy: worksheet exercise solutions are
-	SHOWN here (exercise-worksheet solution="yes"), and this file's
-	<source><version include="notes key"/> keeps component="key"
-	(instructor-only) elements while dropping component="stu" elements.
+<!-- Publication file for the deployed document, STUDENT copy
+	(target `homepage`, output/deploy dir `stu`).
+	Worksheet exercise solutions are HIDDEN here
+	(exercise-worksheet solution="no"), and this file's
+	<source><version include="html stu"/> keeps component="stu"
+	elements while dropping component="key" (instructor-only) ones.
 	See CLAUDE.md section 4 for the stu/key pairing conventions.
 -->
 <publication>

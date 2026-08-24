@@ -12,12 +12,20 @@ single-instructor repo, and restored on merge).
 1. Read `project.ptx`. The workflow runs `pretext build --deploys` then
    `pretext deploy --stage-only`, so what gets published is exactly what
    project.ptx marks for deployment — no workflow edit needed.
-2. Verify the deploy configuration in `project.ptx` covers every HTML
-   target worth publishing (homepage, book, notes student + instructor)
-   and that a landing page ties them together. If a needed target is
-   missing (e.g., no web notes target), add it, following the existing
-   publication-file pattern (`stu` in the student `<version include>`
-   list, `key` in the instructor one) and mark it for deploy.
+2. Verify the deploy configuration in `project.ptx` still covers every
+   HTML target worth publishing and that a landing page ties them
+   together. As of the August restructuring there are three, all
+   carrying a `deploy-dir`:
+
+   | Target     | deploy-dir | What it is                              |
+   |------------|------------|-----------------------------------------|
+   | `homepage` | `stu`      | Homepage + syllabus + notes, student     |
+   | `key`      | `key`      | The same document, instructor key        |
+   | `text`     | `book`     | Coursebook                               |
+
+   There is **no** standalone notes target and none is needed — the
+   guided notes are a chapter of `source/homepage.ptx`, so they ship
+   inside `homepage` and `key`. Do not add one.
 3. Confirm one-time settings in the PR body as reviewer to-dos:
    Settings → Pages → Source = "GitHub Actions"; create the `preview`
    label if it doesn't exist.

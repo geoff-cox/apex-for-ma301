@@ -5,7 +5,7 @@
 	worksheet 12: Parametrized Surfaces and Surface Integrals.
 
 	Ported from the Beamer deck 03_01_SurfaceIntegrals.tex (in
-	outdated-material/notes/, surface-integrals folder): parametrizing a
+	source/notes/legacy/, surface-integrals folder): parametrizing a
 	surface r(u,v), the tangent vectors r_u and r_v, the normal
 	N = r_u x r_v, surface area, and the flux integral. Book concepts
 	tracked from sec_parametric_surfaces / sec_surface_area /

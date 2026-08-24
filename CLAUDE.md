@@ -64,7 +64,9 @@ replaced it.
 │   ├── syllabus/common/               <- shared VMI policies: NEVER edit
 │   ├── book.ptx                       <- coursebook entry point (Task B)
 │   ├── book/bookends/                 <- book docinfo (APEX macros), front/backmatter
-│   ├── book/ptx/                      <- chapters, appendices
+│   ├── book/ptx/                      <- chapters and their sections (the
+│   │                                     reference appendix lives inline in
+│   │                                     book/bookends/backmatter.ptx)
 │   ├── notes.ptx                      <- GLN chapter: <xi:include>s the
 │   │                                     worksheets, included by homepage.ptx
 │   ├── notes/                         <- GLN worksheets (Task C), plus

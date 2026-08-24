@@ -17,7 +17,7 @@ Track C; **each C2 PR flips its row's `status`**
   PDF target.
 - **Structure:** `source/notes.ptx` is a single `<chapter>` titled
   *Guided Lecture Notes* that `<xi:include>`s every worksheet directly,
-  in teaching order, as `./worksheets/<slug>.ptx`. The per-section
+  in teaching order, as `./notes/<slug>.ptx`. The per-section
   `sec-*.ptx` container files described in earlier revisions of this
   roadmap were never created and are **not** part of the design; the
   "Container:" lines that used to head each section table have been

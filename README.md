@@ -64,9 +64,17 @@ Targets are defined in `project.ptx` (read it — don't assume names):
 All three carry a `deploy-dir`, so all three are built and published on
 every deploy. There is no PDF target.
 
+> **The instructor key is published to a public URL.** `key` deploys to
+> `…/key/`, and `site/index.html` deliberately does not link it — but an
+> unlisted GitHub Pages path is not a protected one. Anyone who guesses
+> or is told the URL gets the full answer key. If that is not intended,
+> drop `deploy-dir` from the `key` target and build it locally instead.
+
 ```
-pretext build homepage       # or: make homepage / make key / make book
-pretext build --deploys      # or: make deploys — exactly what CI builds
+pretext build homepage       # student copy   (make homepage)
+pretext build key            # instructor key (make key)
+pretext build text           # coursebook     (make book)
+pretext build --deploys      # exactly what CI builds (make deploys)
 pretext view homepage        # open the most recent build
 ```
 

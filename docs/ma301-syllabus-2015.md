@@ -168,11 +168,13 @@ use is determined by the instructor per course.
 - **WeBWorK:** `euler.vmi.edu/webwork2`, section `MA_301_S15` → dead
   host / dead section id.
 - **Instructor block:** 2015 office/phone/email differ from the current
-  inherited `common/instructor-info.ptx`; page shows the current values.
+  values in `source/syllabus.ptx` (mirrored in
+  `source/bookends/frontmatter.ptx`); page shows the current values.
+  There is no longer a `common/instructor-info.ptx`.
 - **Department Head rank:** "LTC Troy Siemers" (2015) vs "COL Troy
   Siemers" (current template).
 - **Disability Services contact:** 2015 director/phone/email are dated;
-  now carried by `common/accessibility.ptx`.
+  now carried by `source/syllabus/common/accessibility.ptx`.
 - **Meeting time/room:** none given in the 2015 document — must be set for
   the current term (placeholder in the PreTeXt syllabus).
 - **Instructor webpage:** `www.geoffsmathpages.com/Teaching/ma-301` —

@@ -8,10 +8,20 @@
 > `xml:id`s. The file paths under `del_chpts` and most of
 > `docs/xref-audit.md` therefore describe work already done — they are
 > kept as the record of what was removed and why, not as a to-do list.
-> B4 has landed too: the reference appendix no longer lives in
+>
+> **Two caveats, so this is not read as a clean bill of health.**
+> First, B3 did not land exactly as B1 planned it: the appendix holds
+> **20** `xml:id="imported-…"` items against the audit's **23** IMPORT
+> rows, and `imported-ex_shell4`, `imported-ex_abc4` and
+> `imported-ex_implicit5` are absent — those three references were
+> evidently reworded rather than imported. The build is xref-clean
+> either way, but a zero-xref build does not prove every audited item
+> was carried across. Second, of B4 only the *relocation* is
+> confirmed here: the reference appendix moved out of
 > `source/book/ptx/appendix_back_reference.ptx` (removed in `639ddb7`)
-> but inline in `source/book/bookends/backmatter.ptx`, as
-> `<appendix xml:id="appendix-reference">`.
+> and is now inline in `source/book/bookends/backmatter.ptx` as
+> `<appendix xml:id="appendix-reference">`. Whether its subsections were
+> pruned to B4's acceptance criteria has not been re-verified.
 
 **Goal:** align `source/book.ptx` (APEX Calculus adaptation, CC BY-NC)
 with the MA 301 topics: keep six chapters, delete ten, keep only the
@@ -130,8 +140,11 @@ must exactly match the B1 audit list (nothing new broke).
    needed fact; itemize each.
 
 **Verification:** gates 1–3 plus
-`grep -c 'imported-' source/book/bookends/backmatter.ptx` matches
-the B1 `IMPORT` count; spot-check three rerouted links on the Pages
+`grep -c 'xml:id="imported-' source/book/bookends/backmatter.ptx` matches
+the B1 `IMPORT` count. Use that exact pattern, not a bare
+`grep -c 'imported-'`: the loose one also counts the four
+`reference-imported*` section ids and reports 24 where the real item
+count is 20; spot-check three rerouted links on the Pages
 preview.
 
 ## Task B4 — Prune the appendix
@@ -221,9 +234,9 @@ per `CLAUDE.md` §5).**
   `<answer>`/`<solution>` from the affected spherical exercises
   (statements stay).
 
-**Verification.** Gates 1–3 on the `book` target (the coursebook is not a
-deploy target — building it in CI is optional per the note in
-`project.ptx`). Sanity-check each re-derived spherical integral by hand
+**Verification.** Gates 1–3 on the `text` target (the coursebook target
+is named `text` and now carries `deploy-dir="book"`, so CI builds it on
+every run — it is not optional). Sanity-check each re-derived spherical integral by hand
 (e.g. a ball of radius `r` must give `\tfrac43\pi r^3`); grep that no
 `\cos\varphi` volume element or `-\pi/2` bound survives in exposition; and
 confirm each stripped exercise keeps its statement and carries no orphaned

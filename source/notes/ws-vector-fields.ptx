@@ -6,7 +6,7 @@
 
 	Sourced from the coursebook sec_vector_fields (there is no dedicated
 	deck; vector-field material appears inside the gradient deck
-	01_05_Gradient.tex in outdated-material/notes/, functions-vectors
+	01_05_Gradient.tex in source/notes/legacy/, functions-vectors
 	folder). Concepts tracked from sec_vector_fields: the definition of a
 	vector field, the del operator, divergence, and curl. Example
 	equations are NOT reused from the coursebook or the deck.

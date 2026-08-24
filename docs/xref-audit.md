@@ -1,12 +1,23 @@
 # Coursebook Cross-Boundary Reference Audit (Task B1)
 
-> **Historical record (as of 2026-08-24).** B2 and B3 have landed: the
-> ten chapters catalogued here are deleted and their inbound references
-> resolved. A whole-book scan now reports **0 unresolved `<xref>`
-> targets**. Every `chapter_*.ptx` / `sec_*.ptx` filename below that is
-> not one of the six kept chapters no longer exists in the tree — the
-> paths are deliberately left as written so the audit still reads as the
-> snapshot it was taken from.
+> **Historical record (as of 2026-08-24).** B2 has landed and the ten
+> chapters catalogued here are deleted; a whole-book scan reports **0
+> unresolved `<xref>` targets**. Every `chapter_*.ptx` / `sec_*.ptx`
+> filename below that is not one of the six kept chapters no longer
+> exists in the tree — the paths are deliberately left as written so
+> the audit still reads as the snapshot it was taken from.
+>
+> **B3 did not land exactly as planned here.** The appendix now holds
+> **20** `xml:id="imported-…"` items against the **23** IMPORT rows in
+> the table below; `ex_shell4`, `ex_abc4` and `ex_implicit5` have no
+> `imported-` counterpart, so those three were reworded rather than
+> imported. The zero-xref result does not contradict that — a rewritten
+> reference resolves by having no `<xref>` left. Treat the three rows as
+> open dispositions rather than completed imports.
+>
+> The appendix itself has also moved: it is inline in
+> `source/book/bookends/backmatter.ptx` now, not
+> `source/book/ptx/appendix_back_reference.ptx`.
 
 **Read-only.** This report changes no source files. It catalogs every
 cross-reference from the six **kept** MA 301 chapters (and the appendix)
