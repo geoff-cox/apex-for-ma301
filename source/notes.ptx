@@ -20,21 +20,7 @@
 -->
 <chapter xml:id="ma301-notes" xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<title>Guided Lecture Notes</title>
-	<!-- Multivariable Calculus Review (prerequisite).
-		Short review worksheets for the prerequisite multivariable topics
-		that MA 301's vector analysis most depends on: functions of several
-		variables, partial derivatives, and double and triple integration.
-		One <worksheet> per file, pulled in with <xi:include/>. See
-		docs/gln-roadmap.md, Section 0.
-		-->
-	<!-- Review worksheet R1: partial derivatives -->
-	<xi:include href="./notes/ws-review-partial-derivatives.ptx"/>
-	<!-- Review worksheet R2: double integrals -->
-	<xi:include href="./notes/ws-review-double-integrals.ptx"/>
-	<!-- Review worksheet R3: triple integrals -->
-	<xi:include href="./notes/ws-review-triple-integrals.ptx"/>
-	<!-- Review worksheet R4: graphs and level sets -->
-	<xi:include href="./notes/ws-review-multivariable-functions.ptx"/>
+
 	<!-- Functions, Vectors, and Vector Fields.
 		A section is a container; each class meeting gets its own
 		<worksheet> file, which we pull in with <xi:include/>.  This

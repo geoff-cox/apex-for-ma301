@@ -37,11 +37,6 @@
       </li>
 
       <li>
-        Test two vectors for equality and use equality to solve for unknown
-        components.
-      </li>
-
-      <li>
         Add vectors and multiply vectors by scalars, both algebraically and
         geometrically.
       </li>
@@ -49,11 +44,6 @@
       <li>
         Compute the length (norm) of a vector and produce a unit vector in a
         prescribed direction.
-      </li>
-
-      <li>
-        Apply vector addition to find a resultant force and test a system of
-        forces for equilibrium.
       </li>
     </ul>
   </objectives>
@@ -63,7 +53,7 @@
 			<title>Vector Definition and Notation</title>
 			<p component="stu">
 				A <term>vector</term> <m>\vv</m> is a mathematical object that has both
-				<fillin characters="20"/> <nbsp/> and <fillin characters="20"/>.
+				<fillin characters="24"/> <nbsp/> and <fillin characters="20"/>.
 				<ul>
 					<li>
 						A vector is written in <term>bold</term> or with an
@@ -92,7 +82,7 @@
 							\vw =
 							<fillin characters="8"/>
 							=
-							<fillin characters="18"/>
+							<fillin characters="15"/>
 						</md>
 					</li>
 				</ul>
@@ -101,8 +91,6 @@
 				A <term>vector</term> <m>\vv</m> is a mathematical object that has both
 				<m>\ul{\textbf{magnitude}}</m> (or length) and
 				<m>\ul{\textbf{direction}}</m>.
-			</p>
-			<p component="key">
 				<ul>
 					<li>
 						A vector is written in <term>bold</term> or with an
@@ -324,10 +312,11 @@
 					<m>\;\va = [2, 5]</m>,
 					<m>\;\vb = [-3, 4]</m>,
 					<m>\;\vu = [3, -3, 9]</m>,
-					<m>\;\vv = [-5, 5, -15]</m>, and
-					<m>\;\vr = 3\vi - \vj + 2\vk</m>.
-					Compute:
+					<m>\;\vv = [-5, 5, -15]</m>,
+					<m>\;\vr = 3\vi - \vj + 2\vk</m>, and
+					<m>\;\vs = -\vi + 4\vj + \vk</m>.
 				</p>
+				<p>Compute:</p>
 			</introduction>
 			<task xml:id="task-add-a">
 				<statement>

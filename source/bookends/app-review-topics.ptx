@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+	Review topics appendix for MA 301 Guided Lecture Notes.
+	Contains review worksheets for the prerequisite multivariable topics
+	that MA 301's vector analysis most depends on: functions of several
+	variables, partial derivatives, and double and triple integration.
+-->
+<appendix xml:id="review-topics" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Calculus 3 Review Topics</title>
+
+  <!-- Multivariable Calculus Review (prerequisite).
+		Short review worksheets for the prerequisite multivariable topics
+		that MA 301's vector analysis most depends on: functions of several
+		variables, partial derivatives, and double and triple integration.
+		One <worksheet> per file, pulled in with <xi:include/>. See
+		docs/gln-roadmap.md, Section 0.
+		-->
+  <!-- Review worksheet R1: partial derivatives -->
+  <xi:include href="ws-review-partial-derivatives.ptx"/>
+  <!-- Review worksheet R2: double integrals -->
+  <xi:include href="ws-review-double-integrals.ptx"/>
+  <!-- Review worksheet R3: triple integrals -->
+  <xi:include href="ws-review-triple-integrals.ptx"/>
+  <!-- Review worksheet R4: graphs and level sets -->
+  <xi:include href="ws-review-multivariable-functions.ptx"/>
+</appendix>

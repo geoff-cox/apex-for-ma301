@@ -1,4 +1,4 @@
-<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="syllabus-ma301">
+<appendix xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="syllabus-ma301">
 	<title>Syllabus</title>
 
 	<section label="ma301-general-info">
@@ -353,14 +353,14 @@
 			</p>
 		</subsection>
 
-		<xi:include href="./syllabus/common/merc.ptx" />
-		<xi:include href="./syllabus/common/policy-grade-disputes.ptx" />
-		<xi:include href="./syllabus/common/policy-classroom-behavior.ptx" />
+		<xi:include href="syllabus/common/merc.ptx" />
+		<xi:include href="syllabus/common/policy-grade-disputes.ptx" />
+		<xi:include href="syllabus/common/policy-classroom-behavior.ptx" />
 
 	</section>
 
-	<xi:include href="./syllabus/common/workforgrade.ptx" />
-	<xi:include href="./syllabus/common/attendance.ptx" />
-	<xi:include href="./syllabus/common/accessibility.ptx" />
+	<xi:include href="syllabus/common/workforgrade.ptx" />
+	<xi:include href="syllabus/common/attendance.ptx" />
+	<xi:include href="syllabus/common/accessibility.ptx" />
 
-</chapter>
+</appendix>

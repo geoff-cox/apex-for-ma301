@@ -4,10 +4,12 @@
   <xi:include href="./bookends/docinfo.ptx"/>
   <book xml:id="ma301-homepage">
     <title>MA 301</title>
-
     <subtitle>Advanced Mathematics for Scientists and Engineers</subtitle>
+    
     <xi:include href="bookends/frontmatter.ptx"/>
-    <xi:include href="syllabus.ptx"/>
-		<xi:include href="notes.ptx"/>
+    <xi:include href="notes.ptx"/>
+		<xi:include href="bookends/app-syllabus.ptx"/>
+		<xi:include href="bookends/app-review-topics.ptx"/>
+
   </book>
 </pretext>
