@@ -16,14 +16,35 @@
 	vanishes and the circulation is 0 (worksheet 10); and Green's Theorem
 	is a third way to evaluate the line integrals of worksheet 8.
 
-	Authored to the SHARED worksheet conventions
-	(checklists/worksheet-conventions.md): paired component="stu"/"key"
-	reading checks and exercises; one True/False misconception check; one
-	read-along TikZ figure; one modern application. Standard notation
-	(macros from source/notes/bookends/docinfo.ptx); no new macros.
-	Math-valued answer keys are underlined directly (\underline{...});
-	only plain-word answers are bolded, so the pdf-key (LaTeX) build stays
-	clean.
+	Formatting follows ws-vectors.ptx and ws-dot-product.ptx, the two
+	model worksheets for this repo's house format (CLAUDE.md 3a):
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title carries the heading, replacing the old roman-numeral
+		  <p><term>I. ...</term></p> headers, so the worksheet reads as a
+		  sequence of named boxes rather than a numbered outline.
+		- Reading-check answers use the shared-conventions split: each
+		  paragraph carrying <fillin/> blanks is <p component="stu">,
+		  immediately followed by a <p component="key"> with the answers
+		  set as \underline{...} math.  Math-valued answers are underlined
+		  directly; only plain-word answers are bolded, so a LaTeX build
+		  stays clean.
+		- Exercises are built the same way as in ws-vectors.ptx and
+		  ws-dot-product.ptx: the <statement> carries the shared prompt,
+		  then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  Neither
+		  duplicated <exercise component="stu"/"key"> pairs nor <solution>
+		  elements are used: the student/instructor split is carried
+		  entirely by the component attributes, so it does not depend on
+		  the publication files' <exercise-worksheet @solution>.
+		- Blanks are always <fillin characters="N"/>, in prose and inside
+		  <m>/<md> alike.
+
+	One True/False misconception check; one read-along TikZ figure; one
+	modern application.  Standard notation (macros from
+	source/bookends/docinfo.ptx); no new macros.  Content is unchanged by
+	the reformatting: same boards, same problems, same answers, same
+	<page> breaks.
 -->
 <worksheet xml:id="ws-greens-theorem">
 	<title>Green's Theorem</title>
@@ -39,24 +60,41 @@
 
 	<!-- ==== Page 1: Green's Theorem ==== -->
 	<page>
-		<p><term>I. Green's Theorem.</term></p>
+		<assemblage xml:id="block-greens-statement">
+			<title>Green's Theorem</title>
 
-		<p>
-			A <term>simple closed curve</term> <m>C</m> (one that does not
-			cross itself and ends where it starts) bounds a planar region
-			<m>R</m>. <term>Green's Theorem</term> converts a line integral
-			around <m>C</m> into a double integral over <m>R</m>: if
-			<m>\vF = [\,M,\,N\,]</m> has continuous partials on <m>R</m>, then
-			<md>
-				\oint_C \vF\cdot d\vr = \oint_C M\,dx + N\,dy
-				= \iint_R \left(N_x - M_y\right)\,dA ,
-			</md>
-			provided <m>C</m> is traversed <term>counterclockwise</term> (the
-			positive orientation, keeping <m>R</m> on the left). The integrand
-			<m>N_x - M_y</m> is exactly the scalar curl of <m>\vF</m> from
-			worksheet 9, so Green's Theorem says: the circulation around the
-			boundary equals the total curl swept out inside.
-		</p>
+			<p>
+				A <term>simple closed curve</term> <m>C</m> (one that does not
+				cross itself and ends where it starts) bounds a planar region
+				<m>R</m>. <term>Green's Theorem</term> converts a line integral
+				around <m>C</m> into a double integral over <m>R</m>: if
+				<m>\vF = [\,M,\,N\,]</m> has continuous partials on <m>R</m>, then
+				<md>
+					\oint_C \vF\cdot d\vr = \oint_C M\,dx + N\,dy
+					= \iint_R \left(N_x - M_y\right)\,dA ,
+				</md>
+				provided <m>C</m> is traversed <term>counterclockwise</term> (the
+				positive orientation, keeping <m>R</m> on the left). The integrand
+				<m>N_x - M_y</m> is exactly the scalar curl of <m>\vF</m> from
+				worksheet 9, so Green's Theorem says: the circulation around the
+				boundary equals the total curl swept out inside.
+			</p>
+
+			<p component="stu">
+				Green's Theorem says
+				<m>\oint_C M\,dx + N\,dy = \iint_R</m> <fillin characters="8"/>
+				<m>\,dA</m>, with <m>C</m> the counterclockwise boundary of
+				<m>R</m>. That integrand is the scalar <fillin characters="4"/>
+				<nbsp/>of <m>\vF</m>.
+			</p>
+			<p component="key">
+				Green's Theorem says
+				<m>\oint_C M\,dx + N\,dy = \iint_R \underline{N_x - M_y}\,dA</m>,
+				with <m>C</m> the counterclockwise boundary of <m>R</m>. That
+				integrand is the scalar <m>\underline{\textbf{curl}}</m> of
+				<m>\vF</m>.
+			</p>
+		</assemblage>
 
 		<figure xml:id="ws-greens-fig-region">
 			<caption>A region <m>R</m> with its boundary curve <m>C</m>
@@ -78,25 +116,7 @@
 				</latex-image>
 			</image>
 		</figure>
-
-		<!-- reading-check pair 1 -->
-		<p component="stu">
-			Green's Theorem says
-			<m>\oint_C M\,dx + N\,dy = \iint_R</m> <fillin characters="8"/>
-			<m>\,dA</m>, with <m>C</m> the counterclockwise boundary of
-			<m>R</m>. That integrand is the scalar <fillin characters="4"/>
-			<nbsp/>of <m>\vF</m>.
-		</p>
-		<p component="key">
-			Green's Theorem says
-			<m>\oint_C M\,dx + N\,dy = \iint_R \underline{N_x - M_y}\,dA</m>,
-			with <m>C</m> the counterclockwise boundary of <m>R</m>. That
-			integrand is the scalar <m>\underline{\textbf{curl}}</m> of
-			<m>\vF</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Use Green's Theorem to evaluate <m>\oint_C \vF\cdot d\vr</m>
@@ -104,19 +124,8 @@
 					boundary of the unit square <m>0\le x\le 1</m>,
 					<m>0\le y\le 1</m>, oriented counterclockwise.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Use Green's Theorem to evaluate <m>\oint_C \vF\cdot d\vr</m>
-					for <m>\vF = [\,xy,\; x^2\,]</m>, where <m>C</m> is the
-					boundary of the unit square <m>0\le x\le 1</m>,
-					<m>0\le y\le 1</m>, oriented counterclockwise.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					Here <m>M = xy</m> and <m>N = x^2</m>, so
 					<m>N_x = 2x</m> and <m>M_y = x</m>, giving integrand
 					<m>N_x - M_y = 2x - x = x</m>. Green's Theorem turns the
@@ -130,41 +139,40 @@
 					separate line integrals <ndash/> Green's Theorem does it in
 					one.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 2: The conservative special case, and a triangle ==== -->
 	<page>
-		<p><term>II. The conservative case, and a worked region.</term></p>
+		<assemblage xml:id="block-greens-conservative">
+			<title>The Conservative Case, and a Worked Region</title>
 
-		<p>
-			Green's Theorem makes the conservative story from the last
-			worksheet obvious. If <m>\vF</m> is conservative then
-			<m>N_x = M_y</m> (the curl test), so the integrand
-			<m>N_x - M_y</m> is zero everywhere and
-			<m>\oint_C \vF\cdot d\vr = \iint_R 0\,dA = 0</m> around
-			<em>every</em> closed curve <ndash/> exactly the closed-loop
-			result we saw before. For a <em>non</em>-conservative field the
-			integrand is nonzero, and the double integral does real work.
-		</p>
+			<p>
+				Green's Theorem makes the conservative story from the last
+				worksheet obvious. If <m>\vF</m> is conservative then
+				<m>N_x = M_y</m> (the curl test), so the integrand
+				<m>N_x - M_y</m> is zero everywhere and
+				<m>\oint_C \vF\cdot d\vr = \iint_R 0\,dA = 0</m> around
+				<em>every</em> closed curve <ndash/> exactly the closed-loop
+				result we saw before. For a <em>non</em>-conservative field the
+				integrand is nonzero, and the double integral does real work.
+			</p>
 
-		<!-- reading-check pair 2 -->
-		<p component="stu">
-			If <m>\vF</m> is conservative then <m>N_x = M_y</m>, so Green's
-			integrand <m>N_x - M_y</m> is <fillin characters="5"/>
-			<nbsp/>everywhere, and the circulation around any closed loop is
-			<fillin characters="2"/>.
-		</p>
-		<p component="key">
-			If <m>\vF</m> is conservative then <m>N_x = M_y</m>, so Green's
-			integrand <m>N_x - M_y</m> is <m>\underline{\textbf{zero}}</m>
-			everywhere, and the circulation around any closed loop is
-			<m>\underline{0}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2in">
+			<p component="stu">
+				If <m>\vF</m> is conservative then <m>N_x = M_y</m>, so Green's
+				integrand <m>N_x - M_y</m> is <fillin characters="5"/>
+				<nbsp/>everywhere, and the circulation around any closed loop is
+				<fillin characters="2"/>.
+			</p>
+			<p component="key">
+				If <m>\vF</m> is conservative then <m>N_x = M_y</m>, so Green's
+				integrand <m>N_x - M_y</m> is <m>\underline{\textbf{zero}}</m>
+				everywhere, and the circulation around any closed loop is
+				<m>\underline{0}</m>.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Without integrating around the curve, explain why
@@ -172,19 +180,8 @@
 					<m>\vF = [\,2xy,\; x^2 + 3\,]</m> around any closed curve
 					<m>C</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Without integrating around the curve, explain why
-					<m>\oint_C \vF\cdot d\vr = 0</m> for
-					<m>\vF = [\,2xy,\; x^2 + 3\,]</m> around any closed curve
-					<m>C</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2in"/>
+				<p component="key">
 					With <m>M = 2xy</m> and <m>N = x^2 + 3</m>,
 					<m>N_x = 2x = M_y</m>, so <m>\vF</m> is conservative (it has
 					potential <m>f = x^2 y + 3y</m>). Green's integrand
@@ -195,13 +192,10 @@
 					for every closed <m>C</m> <ndash/> no computation over the
 					curve required.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="3in">
+		<exercise>
 			<statement>
 				<p>
 					Use Green's Theorem to evaluate <m>\oint_C \vF\cdot d\vr</m>
@@ -209,19 +203,8 @@
 					counterclockwise boundary of the triangle with vertices
 					<m>(0,0)</m>, <m>(1,0)</m>, and <m>(1,1)</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Use Green's Theorem to evaluate <m>\oint_C \vF\cdot d\vr</m>
-					for <m>\vF = [\,y,\; x^2\,]</m>, where <m>C</m> is the
-					counterclockwise boundary of the triangle with vertices
-					<m>(0,0)</m>, <m>(1,0)</m>, and <m>(1,1)</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="3in"/>
+				<p component="key">
 					Here <m>M = y</m>, <m>N = x^2</m>, so
 					<m>N_x - M_y = 2x - 1</m>. The triangle is
 					<m>0\le x\le 1</m>, <m>0\le y\le x</m>, so
@@ -233,43 +216,42 @@
 						= \tfrac23 - \tfrac12 = \tfrac16 .
 					</md>
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 3: Area via Green's Theorem ==== -->
 	<page>
-		<p><term>III. Area from the boundary.</term></p>
+		<assemblage xml:id="block-greens-area">
+			<title>Area from the Boundary</title>
 
-		<p>
-			Green's Theorem runs backwards too. Choose a field whose curl is
-			the constant <m>1</m> <ndash/> for example <m>M = -\tfrac12 y</m>,
-			<m>N = \tfrac12 x</m>, so <m>N_x - M_y = 1</m>. Then the double
-			integral is just the area of <m>R</m>, and Green's Theorem gives a
-			formula for area purely from a trip around the boundary:
-			<md>
-				A = \iint_R 1\,dA = \frac12\oint_C \left(x\,dy - y\,dx\right) .
-			</md>
-			We can measure a region's area without ever looking inside it
-			<ndash/> only by tracing its edge.
-		</p>
+			<p>
+				Green's Theorem runs backwards too. Choose a field whose curl is
+				the constant <m>1</m> <ndash/> for example <m>M = -\tfrac12 y</m>,
+				<m>N = \tfrac12 x</m>, so <m>N_x - M_y = 1</m>. Then the double
+				integral is just the area of <m>R</m>, and Green's Theorem gives a
+				formula for area purely from a trip around the boundary:
+				<md>
+					A = \iint_R 1\,dA = \frac12\oint_C \left(x\,dy - y\,dx\right) .
+				</md>
+				We can measure a region's area without ever looking inside it
+				<ndash/> only by tracing its edge.
+			</p>
 
-		<!-- reading-check pair 3 -->
-		<p component="stu">
-			The area of <m>R</m> can be computed from its boundary as
-			<m>A = \tfrac12\oint_C</m> <nbsp/><fillin characters="10"/>,
-			where the boundary <m>C</m> is traced
-			<fillin characters="15"/>.
-		</p>
-		<p component="key">
-			The area of <m>R</m> can be computed from its boundary as
-			<m>A = \tfrac12\oint_C \underline{(x\,dy - y\,dx)}</m>, where the
-			boundary <m>C</m> is traced
-			<m>\underline{\textbf{counterclockwise}}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="3in">
+			<p component="stu">
+				The area of <m>R</m> can be computed from its boundary as
+				<m>A = \tfrac12\oint_C</m> <nbsp/><fillin characters="10"/>,
+				where the boundary <m>C</m> is traced
+				<fillin characters="15"/>.
+			</p>
+			<p component="key">
+				The area of <m>R</m> can be computed from its boundary as
+				<m>A = \tfrac12\oint_C \underline{(x\,dy - y\,dx)}</m>, where the
+				boundary <m>C</m> is traced
+				<m>\underline{\textbf{counterclockwise}}</m>.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Use the area formula
@@ -278,20 +260,8 @@
 					<m>\vr(t) = [\,3\cos t,\; 2\sin t\,]</m>,
 					<m>0\le t\le 2\pi</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Use the area formula
-					<m>A = \tfrac12\oint_C (x\,dy - y\,dx)</m> to find the area
-					enclosed by the ellipse
-					<m>\vr(t) = [\,3\cos t,\; 2\sin t\,]</m>,
-					<m>0\le t\le 2\pi</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="3in"/>
+				<p component="key">
 					With <m>x = 3\cos t</m>, <m>y = 2\sin t</m>, we have
 					<m>dx = -3\sin t\,dt</m> and <m>dy = 2\cos t\,dt</m>, so
 					<md>
@@ -305,13 +275,10 @@
 					</md>
 					matching the familiar ellipse area <m>\pi ab = \pi(3)(2) = 6\pi</m>.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Use the same area formula to find the area enclosed by the
@@ -319,19 +286,8 @@
 					<m>0\le t\le 2\pi</m>, and check it against
 					<m>\pi r^2</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Use the same area formula to find the area enclosed by the
-					circle <m>\vr(t) = [\,4\cos t,\; 4\sin t\,]</m>,
-					<m>0\le t\le 2\pi</m>, and check it against
-					<m>\pi r^2</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					Here <m>x\,dy - y\,dx
 					= (4\cos t)(4\cos t)\,dt - (4\sin t)(-4\sin t)\,dt
 					= 16\,dt</m>, so
@@ -340,27 +296,25 @@
 					</md>
 					This agrees with <m>\pi r^2 = \pi(4)^2 = 16\pi</m>.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
-		<p><term>IV. A caution and an application.</term></p>
 
-		<!-- misconception check: single exercise, solution instructor-only -->
 		<exercise xml:id="ws-greens-tf-closed">
+			<title>True or False</title>
 			<statement>
 				<p>
-					<alert>True or False.</alert> Green's Theorem
+					Green's Theorem
 					<m>\oint_C \vF\cdot d\vr = \iint_R (N_x - M_y)\,dA</m>
 					applies to any curve <m>C</m>, including a path that runs
 					from a point <m>A</m> to a different point <m>B</m>.
 					Explain.
 				</p>
-			</statement>
-			<solution component="key">
-				<p>
+				<p component="stu" workspace="1.5in"/>
+				<p component="key">
 					<term>False.</term> Green's Theorem requires <m>C</m> to be
 					a <em>simple closed</em> curve bounding the region
 					<m>R</m>, traversed counterclockwise; the region <m>R</m>
@@ -372,13 +326,10 @@
 					instead. Reversing the orientation to clockwise would also
 					flip the sign.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>An application.</term></p>
-
-		<!-- application (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Applying the area formula to a polygon with straight edges
@@ -392,25 +343,8 @@
 					Use it to find the area of the triangle with vertices
 					<m>(0,0)</m>, <m>(4,0)</m>, and <m>(1,3)</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Applying the area formula to a polygon with straight edges
-					yields the <term>shoelace formula</term> used in surveying
-					and computer graphics: a triangle with vertices
-					<m>(x_1,y_1)</m>, <m>(x_2,y_2)</m>, <m>(x_3,y_3)</m> has area
-					<md>
-						A = \tfrac12\left| x_1(y_2 - y_3) + x_2(y_3 - y_1)
-						+ x_3(y_1 - y_2) \right| .
-					</md>
-					Use it to find the area of the triangle with vertices
-					<m>(0,0)</m>, <m>(4,0)</m>, and <m>(1,3)</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					Substituting the vertices in order,
 					<md>
 						A = \tfrac12\left| 0(0 - 3) + 4(3 - 0) + 1(0 - 0)\right|
@@ -421,7 +355,7 @@
 					program computes the area of a plot of land from just its
 					corner coordinates, without any interior measurement.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
 		<p>
