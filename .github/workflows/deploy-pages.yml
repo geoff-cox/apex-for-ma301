@@ -42,8 +42,21 @@ permissions:
   pages: write
   id-token: write
 
+# Workflow-level concurrency is claimed BEFORE the job `if:` below is
+# evaluated, so a pull_request run on an unlabeled branch -- which skips
+# both jobs and does nothing at all -- still joined `pages` and, with
+# cancel-in-progress, killed whatever deploy was running. That is exactly
+# how run 127 (a skipped PR run on claude/worksheet-formatting-consistency)
+# cancelled run 126, main's deploy of the #55 merge, six minutes in and
+# with no verdict.
+#
+# Keying PR runs per branch means a PR can never cancel a push to main,
+# and a preview PR still supersedes its own earlier runs. Two different
+# labeled previews no longer cancel each other; with one Pages site the
+# later deployment wins, which is the replacement behaviour this workflow
+# already documents above.
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'push-deploy' }}
   cancel-in-progress: true
 
 jobs:
