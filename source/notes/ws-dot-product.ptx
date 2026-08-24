@@ -134,9 +134,9 @@
         <p>
           Given the vectors, compute the dot products that follow. 
 					<md>
-						<mrow>\va = [1, 2, 3],\quad \vb = [-2, 0, 5],\quad \vr = [3, -1, 2],\quad \vs = [4, 5, 1]</mrow>,
-						<mrow>\vu = 2\vi - \vj + 3\vk, \quad\text{and}\quad \vv = \vi + 4\vj - \vk</mrow>
-					</md>.
+						<mrow>\va = [1, 2, 3],\quad \vb = [-2, 0, 5],\quad \vr = [3, -1, 2],\quad \vs = [4, 5, 1],</mrow>
+						<mrow>\vu = 2\vi - \vj + 3\vk, \quad\text{and}\quad \vv = \vi + 4\vj - \vk.</mrow>
+					</md>
         </p>
       </introduction>
 
