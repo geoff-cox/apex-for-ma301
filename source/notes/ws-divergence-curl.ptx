@@ -19,15 +19,35 @@
 	physical reading of the two operators. The full conservative-field /
 	path-independence story is deferred to worksheet 10.
 
-	Authored to the SHARED worksheet conventions
-	(checklists/worksheet-conventions.md): paired component="stu"/"key"
-	reading checks and exercises; one True/False misconception check; one
-	read-along TikZ figure; one modern application. Standard notation
-	(macros from source/notes/bookends/docinfo.ptx); no new macros.
-	Divergence and curl are written with the del operator as
-	\nabla\cdot\vF and \nabla\times\vF. Math-valued answer keys are
-	underlined directly (\underline{...}); only plain-word answers are
-	bolded, so the pdf-key (LaTeX) build stays clean.
+	Formatting follows ws-vectors.ptx and ws-dot-product.ptx, the two
+	model worksheets for this repo's house format (CLAUDE.md 3a):
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title carries the heading, replacing the old roman-numeral
+		  <p><term>I. ...</term></p> headers, so the worksheet reads as a
+		  sequence of named boxes rather than a numbered outline.
+		- Reading-check answers use the shared-conventions split: each
+		  paragraph carrying <fillin/> blanks is <p component="stu">,
+		  immediately followed by a <p component="key"> with the answers
+		  set as \underline{...} math.  Math-valued answers are underlined
+		  directly; only plain-word answers are bolded, so a LaTeX build
+		  stays clean.
+		- Exercises are built the same way as in ws-vectors.ptx and
+		  ws-dot-product.ptx: the <statement> carries the shared prompt,
+		  then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  Neither
+		  duplicated <exercise component="stu"/"key"> pairs nor <solution>
+		  elements are used: the student/instructor split is carried
+		  entirely by the component attributes, so it does not depend on
+		  the publication files' <exercise-worksheet @solution>.
+		- Blanks are always <fillin characters="N"/>, in prose and inside
+		  <m>/<md> alike.
+
+	One True/False misconception check; one read-along TikZ figure; one
+	modern application.  Standard notation (macros from
+	source/bookends/docinfo.ptx); no new macros.  Content is unchanged by
+	the reformatting: same boards, same problems, same answers, same
+	<page> breaks.
 -->
 <worksheet xml:id="ws-divergence-curl">
 	<title>Divergence and Curl</title>
@@ -43,54 +63,43 @@
 
 	<!-- ==== Page 1: Divergence and curl in space; two new words ==== -->
 	<page>
-		<p><term>I. Divergence, curl, and two new words.</term></p>
+		<assemblage xml:id="block-divcurl-operators">
+			<title>Divergence, Curl, and Two New Words</title>
 
-		<p>
-			Recall from the vector-fields worksheet that the del operator
-			produces two derivatives of a field
-			<m>\vF = [\,M,\,N,\,P\,]</m>: the scalar <term>divergence</term>
-			<m>\nabla\cdot\vF = M_x + N_y + P_z</m> and the vector
-			<term>curl</term>
-			<m>\nabla\times\vF = [\,P_y-N_z,\; M_z-P_x,\; N_x-M_y\,]</m>. Two
-			names attach to the fields where these vanish: <m>\vF</m> is
-			<term>incompressible</term> (or <term>solenoidal</term>) when
-			<m>\nabla\cdot\vF = 0</m>, and <term>irrotational</term> when
-			<m>\nabla\times\vF = \vzero</m>.
-		</p>
+			<p>
+				Recall from the vector-fields worksheet that the del operator
+				produces two derivatives of a field
+				<m>\vF = [\,M,\,N,\,P\,]</m>: the scalar <term>divergence</term>
+				<m>\nabla\cdot\vF = M_x + N_y + P_z</m> and the vector
+				<term>curl</term>
+				<m>\nabla\times\vF = [\,P_y-N_z,\; M_z-P_x,\; N_x-M_y\,]</m>. Two
+				names attach to the fields where these vanish: <m>\vF</m> is
+				<term>incompressible</term> (or <term>solenoidal</term>) when
+				<m>\nabla\cdot\vF = 0</m>, and <term>irrotational</term> when
+				<m>\nabla\times\vF = \vzero</m>.
+			</p>
 
-		<!-- reading-check pair 1 -->
-		<p component="stu">
-			A field <m>\vF</m> is <em>incompressible</em> when its divergence
-			<m>\nabla\cdot\vF = </m> <fillin characters="3"/>, and
-			<em>irrotational</em> when its curl <m>\nabla\times\vF = </m>
-			<fillin characters="3"/>.
-		</p>
-		<p component="key">
-			A field <m>\vF</m> is <em>incompressible</em> when its divergence
-			<m>\nabla\cdot\vF = \underline{0}</m>, and <em>irrotational</em>
-			when its curl <m>\nabla\times\vF = \underline{\vzero}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="3in">
+			<p component="stu">
+				A field <m>\vF</m> is <em>incompressible</em> when its divergence
+				<m>\nabla\cdot\vF = </m> <fillin characters="3"/>, and
+				<em>irrotational</em> when its curl <m>\nabla\times\vF = </m>
+				<fillin characters="3"/>.
+			</p>
+			<p component="key">
+				A field <m>\vF</m> is <em>incompressible</em> when its divergence
+				<m>\nabla\cdot\vF = \underline{0}</m>, and <em>irrotational</em>
+				when its curl <m>\nabla\times\vF = \underline{\vzero}</m>.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Let <m>\vF = [\,x^2 y,\; y^2 z,\; z^2 x\,]</m>. Find
 					<m>\nabla\cdot\vF</m> and <m>\nabla\times\vF</m>, then
 					evaluate both at <m>P(1,1,1)</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Let <m>\vF = [\,x^2 y,\; y^2 z,\; z^2 x\,]</m>. Find
-					<m>\nabla\cdot\vF</m> and <m>\nabla\times\vF</m>, then
-					evaluate both at <m>P(1,1,1)</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="3in"/>
+				<p component="key">
 					With <m>M = x^2 y</m>, <m>N = y^2 z</m>, <m>P = z^2 x</m>,
 					<md>
 						\nabla\cdot\vF = M_x + N_y + P_z = 2xy + 2yz + 2zx .
@@ -106,67 +115,57 @@
 					<m>\nabla\times\vF = [\,-1,\,-1,\,-1\,]</m>. The field is
 					neither incompressible nor irrotational there.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 2: The Laplacian and two identities ==== -->
 	<page>
-		<p><term>II. The Laplacian and two identities.</term></p>
+		<assemblage xml:id="block-divcurl-laplacian">
+			<title>The Laplacian and Two Identities</title>
 
-		<p>
-			Applying divergence to a <em>gradient</em> gives the
-			<term>Laplacian</term> of a scalar function,
-			<md>
-				\nabla^2 f = \nabla\cdot(\nabla f) = f_{xx} + f_{yy} + f_{zz} .
-			</md>
-			Two identities hold for <em>every</em> twice-differentiable
-			field, and they are worth memorizing:
-			<md>
-				\nabla\times(\nabla f) = \vzero
-				\qquad\text{and}\qquad
-				\nabla\cdot(\nabla\times\vF) = 0 .
-			</md>
-			In words: gradient fields are always irrotational, and curl
-			fields are always incompressible. The first is the reason curl
-			will detect conservative fields in the next worksheet.
-		</p>
+			<p>
+				Applying divergence to a <em>gradient</em> gives the
+				<term>Laplacian</term> of a scalar function,
+				<md>
+					\nabla^2 f = \nabla\cdot(\nabla f) = f_{xx} + f_{yy} + f_{zz} .
+				</md>
+				Two identities hold for <em>every</em> twice-differentiable
+				field, and they are worth memorizing:
+				<md>
+					\nabla\times(\nabla f) = \vzero
+					\qquad\text{and}\qquad
+					\nabla\cdot(\nabla\times\vF) = 0 .
+				</md>
+				In words: gradient fields are always irrotational, and curl
+				fields are always incompressible. The first is the reason curl
+				will detect conservative fields in the next worksheet.
+			</p>
 
-		<!-- reading-check pair 2 -->
-		<p component="stu">
-			The Laplacian is <m>\nabla^2 f = f_{xx} + </m>
-			<fillin characters="4"/> <m>+</m> <fillin characters="4"/>. The
-			curl of a gradient is <m>\nabla\times(\nabla f) = </m>
-			<fillin characters="3"/>, and the divergence of a curl is
-			<m>\nabla\cdot(\nabla\times\vF) = </m> <fillin characters="3"/>.
-		</p>
-		<p component="key">
-			The Laplacian is
-			<m>\nabla^2 f = f_{xx} + \underline{f_{yy}} + \underline{f_{zz}}</m>.
-			The curl of a gradient is
-			<m>\nabla\times(\nabla f) = \underline{\vzero}</m>, and the
-			divergence of a curl is
-			<m>\nabla\cdot(\nabla\times\vF) = \underline{0}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+			<p component="stu">
+				The Laplacian is <m>\nabla^2 f = f_{xx} + </m>
+				<fillin characters="4"/> <m>+</m> <fillin characters="4"/>. The
+				curl of a gradient is <m>\nabla\times(\nabla f) = </m>
+				<fillin characters="3"/>, and the divergence of a curl is
+				<m>\nabla\cdot(\nabla\times\vF) = </m> <fillin characters="3"/>.
+			</p>
+			<p component="key">
+				The Laplacian is
+				<m>\nabla^2 f = f_{xx} + \underline{f_{yy}} + \underline{f_{zz}}</m>.
+				The curl of a gradient is
+				<m>\nabla\times(\nabla f) = \underline{\vzero}</m>, and the
+				divergence of a curl is
+				<m>\nabla\cdot(\nabla\times\vF) = \underline{0}</m>.
+			</p>
+		</assemblage>
+		<exercise>
 			<statement>
 				<p>
 					Verify the identity <m>\nabla\times(\nabla f) = \vzero</m>
 					for <m>f(x,y,z) = x^2 y z</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Verify the identity <m>\nabla\times(\nabla f) = \vzero</m>
-					for <m>f(x,y,z) = x^2 y z</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					The gradient is
 					<m>\nabla f = [\,2xyz,\; x^2 z,\; x^2 y\,]</m>. Taking the
 					curl of this field
@@ -181,31 +180,18 @@
 					<ndash/> that cancellation is the whole content of the
 					identity.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Verify the identity <m>\nabla\cdot(\nabla\times\vF) = 0</m>
 					for the field <m>\vF = [\,x^2 y,\; y^2 z,\; z^2 x\,]</m>
 					from page 1.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Verify the identity <m>\nabla\cdot(\nabla\times\vF) = 0</m>
-					for the field <m>\vF = [\,x^2 y,\; y^2 z,\; z^2 x\,]</m>
-					from page 1.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					On page 1 we found
 					<m>\nabla\times\vF = [\,-y^2,\; -z^2,\; -x^2\,]</m>. Its
 					divergence is
@@ -219,25 +205,40 @@
 					Each component of the curl is free of the variable it gets
 					differentiated by, so the identity holds.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 3: A design problem and the physical picture ==== -->
 	<page>
-		<p><term>III. Designing a field, and what the operators mean.</term></p>
+		<assemblage xml:id="block-divcurl-designing">
+			<title>Designing a Field, and What the Operators Mean</title>
 
-		<p>
-			Divergence and curl also read backwards: we can ask what a field
-			must look like to be incompressible or irrotational. And each
-			operator has a physical meaning. <term>Divergence</term> at a
-			point measures net outflow: where <m>\nabla\cdot\vF &gt; 0</m>
-			more fluid leaves a tiny box than enters (a <term>source</term>);
-			where <m>\nabla\cdot\vF &lt; 0</m> the reverse holds (a
-			<term>sink</term>). <term>Curl</term> measures local rotation; by
-			the right-hand rule its direction is the axis a paddlewheel would
-			spin about.
-		</p>
+			<p>
+				Divergence and curl also read backwards: we can ask what a field
+				must look like to be incompressible or irrotational. And each
+				operator has a physical meaning. <term>Divergence</term> at a
+				point measures net outflow: where <m>\nabla\cdot\vF &gt; 0</m>
+				more fluid leaves a tiny box than enters (a <term>source</term>);
+				where <m>\nabla\cdot\vF &lt; 0</m> the reverse holds (a
+				<term>sink</term>). <term>Curl</term> measures local rotation; by
+				the right-hand rule its direction is the axis a paddlewheel would
+				spin about.
+			</p>
+
+			<p component="stu">
+				A point where <m>\nabla\cdot\vF &gt; 0</m> behaves as a
+				<fillin characters="7"/> <nbsp/>(more flow out than in); a point
+				where <m>\nabla\cdot\vF &lt; 0</m> behaves as a
+				<fillin characters="5"/>.
+			</p>
+			<p component="key">
+				A point where <m>\nabla\cdot\vF &gt; 0</m> behaves as a
+				<m>\underline{\textbf{source}}</m> (more flow out than in); a
+				point where <m>\nabla\cdot\vF &lt; 0</m> behaves as a
+				<m>\underline{\textbf{sink}}</m>.
+			</p>
+		</assemblage>
 
 		<figure xml:id="ws-divcurl-fig-sourcesink">
 			<caption>A source (<m>\nabla\cdot\vF &gt; 0</m>, net outflow, left)
@@ -266,39 +267,14 @@
 				</latex-image>
 			</image>
 		</figure>
-
-		<!-- reading-check pair 3 -->
-		<p component="stu">
-			A point where <m>\nabla\cdot\vF &gt; 0</m> behaves as a
-			<fillin characters="7"/> <nbsp/>(more flow out than in); a point
-			where <m>\nabla\cdot\vF &lt; 0</m> behaves as a
-			<fillin characters="5"/>.
-		</p>
-		<p component="key">
-			A point where <m>\nabla\cdot\vF &gt; 0</m> behaves as a
-			<m>\underline{\textbf{source}}</m> (more flow out than in); a
-			point where <m>\nabla\cdot\vF &lt; 0</m> behaves as a
-			<m>\underline{\textbf{sink}}</m>.
-		</p>
-
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Find the general form of the middle component <m>N</m> for
 					which <m>\vF = [\,xy,\; N,\; yz\,]</m> is incompressible.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Find the general form of the middle component <m>N</m> for
-					which <m>\vF = [\,xy,\; N,\; yz\,]</m> is incompressible.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					Incompressible means <m>\nabla\cdot\vF = 0</m>:
 					<md>
 						\nabla\cdot\vF
@@ -314,31 +290,18 @@
 					(those are constants as far as <m>\partial/\partial y</m> is
 					concerned).
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Is <m>\vF = [\,2xy,\; x^2+z,\; y\,]</m> incompressible?
 					Irrotational? Compute both <m>\nabla\cdot\vF</m> and
 					<m>\nabla\times\vF</m> to decide.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Is <m>\vF = [\,2xy,\; x^2+z,\; y\,]</m> incompressible?
-					Irrotational? Compute both <m>\nabla\cdot\vF</m> and
-					<m>\nabla\times\vF</m> to decide.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					With <m>M = 2xy</m>, <m>N = x^2+z</m>, <m>P = y</m>,
 					<md>
 						\nabla\cdot\vF = 2y + 0 + 0 = 2y ,
@@ -353,24 +316,22 @@
 					so <m>\nabla\times\vF = \vzero</m>: the field <em>is</em>
 					irrotational. A field can be one without the other.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
-		<p><term>IV. A caution and an application.</term></p>
 
-		<!-- misconception check: single exercise, solution instructor-only -->
 		<exercise xml:id="ws-divcurl-tf-independent">
+			<title>True or False</title>
 			<statement>
 				<p>
-					<alert>True or False.</alert> A vector field is
+					A vector field is
 					incompressible if and only if it is irrotational. Explain.
 				</p>
-			</statement>
-			<solution component="key">
-				<p>
+				<p component="stu" workspace="1.5in"/>
+				<p component="key">
 					<term>False.</term> Incompressible
 					(<m>\nabla\cdot\vF = 0</m>) and irrotational
 					(<m>\nabla\times\vF = \vzero</m>) are <em>independent</em>
@@ -384,13 +345,10 @@
 					(incompressible, not irrotational). The divergence and the
 					curl measure different things.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>An application.</term></p>
-
-		<!-- application (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise>
 			<statement>
 				<p>
 					Gauss's law for magnetism states that every magnetic field
@@ -399,20 +357,8 @@
 					that <m>\mathbf{B} = [\,x,\; y,\; -2z\,]</m> is consistent with
 					this law, and find <m>\nabla\times\mathbf{B}</m>.
 				</p>
-			</statement>
-		</exercise>
-		<exercise component="key">
-			<statement>
-				<p>
-					Gauss's law for magnetism states that every magnetic field
-					<m>\mathbf{B}</m> satisfies <m>\nabla\cdot\mathbf{B} = 0</m> (there are no
-					magnetic monopoles), making <m>\mathbf{B}</m> solenoidal. Verify
-					that <m>\mathbf{B} = [\,x,\; y,\; -2z\,]</m> is consistent with
-					this law, and find <m>\nabla\times\mathbf{B}</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					The divergence is
 					<md>
 						\nabla\cdot\mathbf{B}
@@ -433,7 +379,7 @@
 					<em>no magnetic monopoles</em> term to supply a nonzero
 					source.)
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
 		<p>
