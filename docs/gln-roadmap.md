@@ -28,22 +28,18 @@ Track C; **each C2 PR flips its row's `status`**
   instructor split, plus **CLAUDE.md §3a** for this repo's page format
   (titled `<assemblage>` boards, TikZ figures, no roman-numeral
   headers).
-- **Where the two disagree, §3a wins in this repo.** The shared file's
-  mechanism 2 (*Worked problems*) documents a **paired**
+- **The two agree as of the mechanism-2 rewrite.** The shared file
+  used to prescribe a *paired*
   `<exercise component="stu" workspace="Xin">` /
-  `<exercise component="key">` carrying a `<solution>`. No Section 1
-  worksheet uses that shape. A worked problem here is a **single**
-  `<exercise>` whose `<statement>` holds the prompt, then a
+  `<exercise component="key">` carrying a `<solution>` — the shape no
+  Section 1 worksheet used. It now prescribes what this repo actually
+  does: one `<exercise>` whose `<statement>` holds the prompt, then a
   `<p component="stu" workspace="Xin"/>`, then a `<p component="key">`
-  with the answer; there are no `<solution>` elements at all, so
-  visibility does not depend on the publication files'
-  `<exercise-worksheet @solution>`. Mechanism 3 (True/False via a
-  bare `<solution component="key">`) is superseded by that same
-  paragraph pattern; mechanisms 1 (reading-check `<fillin>` pairs) and
-  4 still apply as written. The shared file
-  cannot be corrected from this repo alone — any change must be PR'd
-  to `diff-eqs-course` in the same round — so the contradiction is
-  recorded here rather than patched.
+  with the answer, and no `<solution>` anywhere, so visibility does not
+  depend on the publication files' `<exercise-worksheet @solution>`.
+  `geoff-cox/diff-eqs-course` moved all 15 of its worksheets onto the
+  same mechanism in the paired PR, so the file stays byte-identical in
+  both repos. Never change it in one repo alone.
 - **Models:** worksheets 1–7 follow §3a; `ws-vectors` and
   `ws-dot-product` are the reference implementations. The Section 2
   worksheets (`ws-line-integrals` onward) are still on the older layout
