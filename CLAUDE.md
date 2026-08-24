@@ -168,8 +168,8 @@ out, and none may be added** — the element is dead in this repo, not
 merely legacy. For the canonical shape see `ws-vectors.ptx` or
 `ws-dot-product.ptx` — those two are the models, and `ws-curves.ptx`,
 `ws-gradient.ptx` and `ws-vector-fields.ptx` now match them.
-`ws-function-notation.ptx` and the five `ws-review-*` /
-Section 2 worksheets are NOT yet models: they still carry `<solution>`
+`ws-function-notation.ptx`, the four `ws-review-*` worksheets and the
+seven Section 2 worksheets are NOT yet models: they still carry `<solution>`
 elements, duplicated `component="stu"`/`"key"` exercise pairs, or
 roman-numeral `<alert>` headers, and are the remaining sweep. MA 311's
 `source/notes/ws-what-is-a-de.ptx` in `geoff-cox/diff-eqs-course`
