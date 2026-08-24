@@ -20,11 +20,16 @@
 		  numbered outline.
 		- <fillin characters="N"/> draws a blank in every build, in text
 		  and inside <m>/<md> alike (the \fillin[N] spelling is not used).
-		- Every board is followed by an <exercise>: a single problem is an
-		  <exercise> with <statement>/<solution> and a @workspace, and a
-		  set of problems is one <exercise> with an <introduction> and one
-		  <task> per problem.  Solution visibility is controlled by the
-		  publication files' <exercise-worksheet @solution="..."/>.
+		- Every board is followed by an <exercise>, built the same way as
+		  in ws-vectors.ptx / ws-dot-product.ptx: the <statement> carries
+		  the shared prompt, then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  A set of problems
+		  is one <exercise> with an <introduction> and one <task> per
+		  problem, each task's <statement> built the same way.  No
+		  <solution> elements are used: the student/instructor split is
+		  carried entirely by the component attributes, so it does not
+		  depend on the publication files' <exercise-worksheet @solution>.
 		- Reading-check answers use the shared-conventions split (Task M6,
 		  done): each paragraph carrying <fillin/> blanks is
 		  <p component="stu">, immediately followed by a
@@ -192,14 +197,13 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-cp-a" workspace="1.5in">
+			<task xml:id="task-cp-a">
 				<statement>
 					<p>
 						<m>\va = [1, 2, 3]</m>; <m>\vb = [4, 5, 6]</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						Expanding along the first row,
 						<md>
 							<mrow>
@@ -221,17 +225,16 @@
 						= (1)(-3) + (2)(6) + (3)(-3) = 0</m>, confirming the
 						result is perpendicular to <m>\va</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-cp-b" workspace="1.5in">
+			<task xml:id="task-cp-b">
 				<statement>
 					<p>
 						<m>\va = [2, 0, -1]</m>; <m>\vb = [1, 3, 1]</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						<md>
 							<mrow>
 								\va \times \vb \amp =
@@ -243,18 +246,17 @@
 									 = [3, -3, 6].				  </mrow>
 						</md>
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-cp-c" workspace="1.5in">
+			<task xml:id="task-cp-c">
 				<statement>
 					<p>
 						<m>\vi \times \vj</m>.  What basis vector do you
 						get?
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						With <m>\vi = [1,0,0]</m> and
 						<m>\vj = [0,1,0]</m>,
 						<md>
@@ -268,7 +270,7 @@
 						<m>\vi</m> to <m>\vj</m> points the thumb along
 						<m>\vk</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -431,16 +433,15 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-cpa-a" workspace="1.5in">
+			<task xml:id="task-cpa-a">
 				<statement>
 					<p>
 						Find the area of the parallelogram with adjacent
 						sides <m>\va = [1, 2, 3]</m> and
 						<m>\vb = [4, 5, 6]</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						From <xref ref="task-cp-a"/>,
 						<m>\va \times \vb = [-3, 6, -3]</m>, so the area is
 						<md>
@@ -449,19 +450,18 @@
 							= \sqrt{54} = 3\sqrt{6}.
 						</md>
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-cpa-b" workspace="1.5in">
+			<task xml:id="task-cpa-b">
 				<statement>
 					<p>
 						Find the area of the triangle with vertices
 						<m>P=(0,0,0)</m>, <m>Q=(2,0,-1)</m>, and
 						<m>R=(1,3,1)</m>.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						The triangle is half the parallelogram on
 						<m>\overrightarrow{PQ} = [2,0,-1]</m> and
 						<m>\overrightarrow{PR} = [1,3,1]</m>.  By
@@ -473,7 +473,7 @@
 							= \tfrac12\sqrt{54} = \tfrac{3\sqrt{6}}{2}.
 						</md>
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 	</page>
@@ -513,7 +513,7 @@
 			</p>
 		</assemblage>
 
-		<exercise xml:id="ex-cp-parallel" workspace="1.5in">
+		<exercise xml:id="ex-cp-parallel">
 			<statement>
 				<p>
 					Show that <m>\va = [2, -1, 3]</m> and
@@ -521,9 +521,8 @@
 					<m>\va \times \vb</m>.  Why does the result make
 					sense?
 				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="1.5in"/>
+				<p component="key">
 					<md>
 						<mrow>
 							\va \times \vb \amp =
@@ -540,7 +539,7 @@
 					<m>\sin\theta = 0</m>: parallel vectors span no
 					parallelogram.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
 		<assemblage xml:id="block-cp-properties">
@@ -641,7 +640,7 @@
 				</p>
 			</introduction>
 
-			<task xml:id="task-cpt-a" workspace="1.5in">
+			<task xml:id="task-cpt-a">
 				<statement>
 					<p>
 						A force of magnitude <m>20</m> lb is applied to the
@@ -649,9 +648,8 @@
 						<m>70^\circ</m> to the wrench.  Find the magnitude of
 						the torque about the bolt.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						<md>
 							\norm{\boldsymbol{\tau}}
 							= \norm{\vr}\,\norm{\vF}\sin\theta
@@ -664,10 +662,10 @@
 						<m>[0,0,-1]</m>, so
 						<m>\boldsymbol{\tau} \approx [0, 0, -56.4]</m>.
 					</p>
-				</solution>
+				</statement>
 			</task>
 
-			<task xml:id="task-cpt-b" workspace="1.5in">
+			<task xml:id="task-cpt-b">
 				<statement>
 					<p>
 						A force <m>\vF = [0, 0, 10]</m> N is applied at
@@ -676,9 +674,8 @@
 						the torque <m>\boldsymbol{\tau} = \vr \times \vF</m>
 						and its magnitude.
 					</p>
-				</statement>
-				<solution>
-					<p>
+					<p component="stu" workspace="1.5in"/>
+					<p component="key">
 						<md>
 							<mrow>
 								\boldsymbol{\tau} = \vr \times \vF
@@ -691,7 +688,7 @@
 						with magnitude
 						<m>\norm{\boldsymbol{\tau}} = 20</m> N<m>\cdot</m>m.
 					</p>
-				</solution>
+				</statement>
 			</task>
 		</exercise>
 
