@@ -11,16 +11,38 @@
 	vector field, the del operator, divergence, and curl. Example
 	equations are NOT reused from the coursebook or the deck.
 
-	Authored to the SHARED worksheet conventions
-	(checklists/worksheet-conventions.md): paired component="stu"/"key"
-	reading checks and exercises; one True/False misconception check; one
-	read-along TikZ figure; one modern application. Standard notation
-	(macros from source/notes/bookends/docinfo.ptx); no new macros.
-	Divergence and curl are written with the del operator as
+	Formatting follows ws-vectors.ptx and ws-dot-product.ptx, the two
+	model worksheets for this repo's house format (CLAUDE.md 3a):
+		- Each board of theory is a titled <assemblage>.  The assemblage
+		  title carries the heading, replacing the old
+		  "I. A vector field attaches a vector to each point." <term>
+		  headers, so the worksheet reads as a sequence of named boxes
+		  rather than a numbered outline.
+		- Reading-check answers use the shared-conventions split: each
+		  paragraph carrying <fillin/> blanks is <p component="stu">,
+		  immediately followed by a <p component="key"> with the answers
+		  set as \underline{...} math.  Math-valued answers are underlined
+		  directly; only plain-word answers are bolded, so a LaTeX build
+		  stays clean.
+		- Every board is followed by an <exercise>, built the same way as
+		  in ws-vectors.ptx / ws-dot-product.ptx: the <statement> carries
+		  the shared prompt, then a <p component="stu" workspace="Xin"/>
+		  reserving write-in space on the student copy, then a
+		  <p component="key"> holding the worked answer.  A set of
+		  problems is one <exercise> with an <introduction> and one
+		  <task> per problem, each task's <statement> built the same way.
+		  Neither duplicated <exercise component="stu"/"key"> pairs nor
+		  <solution> elements are used: the student/instructor split is
+		  carried entirely by the component attributes, so it does not
+		  depend on the publication files' <exercise-worksheet @solution>.
+		- Blanks are always <fillin characters="N"/>, in prose and inside
+		  <m>/<md> alike.
+
+	Standard notation (macros from source/bookends/docinfo.ptx); no new
+	macros.  Divergence and curl are written with the del operator as
 	\nabla\cdot\vF and \nabla\times\vF, so no \divv / \curl macros are
-	needed. Math-valued answer keys are underlined directly
-	(\underline{...}); only plain-word answers are bolded, so the pdf-key
-	(LaTeX) build stays clean.
+	needed.  Content is unchanged by the reformatting: same boards, same
+	problems, same answers, same <page> breaks.
 -->
 <worksheet xml:id="ws-vector-fields">
 	<title>Vector Fields</title>
@@ -36,36 +58,37 @@
 
 	<!-- ==== Page 1: What is a vector field? ==== -->
 	<page>
-		<p><term>I. A vector field attaches a vector to each point.</term></p>
+		<assemblage xml:id="block-vf-definition">
+			<title>A Vector Field Attaches a Vector to Each Point</title>
 
-		<p>
-			So far a scalar function such as <m>f(x,y)</m> takes in a point
-			and returns a <em>number</em>. A <term>vector field</term> takes
-			in a point and returns a <em>vector</em>:
-			<md>
-				\vF(x,y) = [\,M(x,y),\; N(x,y)\,], \qquad
-				\vF(x,y,z) = [\,M(x,y,z),\; N(x,y,z),\; P(x,y,z)\,].
-			</md>
-			We picture <m>\vF</m> by drawing, at each point <m>(x,y)</m>, the
-			arrow <m>\vF(x,y)</m> with its tail at that point. The result is a
-			<q>field of arrows</q> <ndash/> a wind map, the flow of water, or
-			the pull of gravity are all vector fields.
-		</p>
+			<p>
+				So far a scalar function such as <m>f(x,y)</m> takes in a point
+				and returns a <em>number</em>. A <term>vector field</term> takes
+				in a point and returns a <em>vector</em>:
+				<md>
+					\vF(x,y) = [\,M(x,y),\; N(x,y)\,], \qquad
+					\vF(x,y,z) = [\,M(x,y,z),\; N(x,y,z),\; P(x,y,z)\,].
+				</md>
+				We picture <m>\vF</m> by drawing, at each point <m>(x,y)</m>, the
+				arrow <m>\vF(x,y)</m> with its tail at that point. The result is a
+				<q>field of arrows</q> <ndash/> a wind map, the flow of water, or
+				the pull of gravity are all vector fields.
+			</p>
 
-		<!-- reading-check pair 1 -->
-		<p component="stu">
-			A vector field takes a point as input and returns a
-			<fillin characters="7"/> <nbsp/>as output. To graph
-			<m>\vF</m> we draw the arrow <m>\vF(x,y)</m> with its
-			<fillin characters="5"/> <nbsp/>at the point <m>(x,y)</m>.
-		</p>
+			<p component="stu">
+				A vector field takes a point as input and returns a
+				<fillin characters="7"/> <nbsp/>as output. To graph
+				<m>\vF</m> we draw the arrow <m>\vF(x,y)</m> with its
+				<fillin characters="5"/> <nbsp/>at the point <m>(x,y)</m>.
+			</p>
 
-		<p component="key">
-			A vector field takes a point as input and returns a
-			<m>\underline{\textbf{vector}}</m> as output. To graph
-			<m>\vF</m> we draw the arrow <m>\vF(x,y)</m> with its
-			<m>\underline{\textbf{tail}}</m> at the point <m>(x,y)</m>.
-		</p>
+			<p component="key">
+				A vector field takes a point as input and returns a
+				<m>\underline{\textbf{vector}}</m> as output. To graph
+				<m>\vF</m> we draw the arrow <m>\vF(x,y)</m> with its
+				<m>\underline{\textbf{tail}}</m> at the point <m>(x,y)</m>.
+			</p>
+		</assemblage>
 
 		<figure xml:id="ws-vf-fig-rotational">
 			<caption>The field <m>\vF(x,y) = [\,-y,\;x\,]</m>: each arrow is
@@ -96,27 +119,15 @@
 			</image>
 		</figure>
 
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2in">
+		<exercise xml:id="ws-vf-ex-evaluate">
 			<statement>
 				<p>
 					Let <m>\vF(x,y) = [\,xy,\; y-x\,]</m>. Compute
 					<m>\vF(3,1)</m> and <m>\vF(1,3)</m>, and state the arrow you
 					would draw at each of those two points.
 				</p>
-			</statement>
-		</exercise>
-
-		<exercise component="key">
-			<statement>
-				<p>
-					Let <m>\vF(x,y) = [\,xy,\; y-x\,]</m>. Compute
-					<m>\vF(3,1)</m> and <m>\vF(1,3)</m>, and state the arrow you
-					would draw at each of those two points.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2in"/>
+				<p component="key">
 					Substitute the coordinates into each component:
 					<md>
 						\vF(3,1) = [\,(3)(1),\; 1-3\,] = [\,3,\,-2\,], \qquad
@@ -128,246 +139,209 @@
 					is the whole point: the vector attached to a point changes
 					from place to place.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 2: The del operator and divergence ==== -->
 	<page>
-		<p><term>II. The del operator and divergence.</term></p>
+		<assemblage xml:id="block-vf-divergence">
+			<title>The Del Operator and Divergence</title>
 
-		<p>
-			The <term>del operator</term>
-			<md>
-				\nabla = \left[\,\tfrac{\partial}{\partial x},\;
-				\tfrac{\partial}{\partial y},\;
-				\tfrac{\partial}{\partial z}\,\right]
-			</md>
-			is a vector whose components are <q>take a partial derivative</q>
-			instructions. Applied to a scalar function it gives the gradient
-			<m>\nabla f = [\,f_x,f_y,f_z\,]</m> from the last worksheet.
-			<em>Dotted</em> into a vector field it gives the
-			<term>divergence</term>, a scalar that measures how much the field
-			spreads out from a point:
-			<md>
-				\nabla\cdot\vF = M_x + N_y \quad\text{(plane)}, \qquad
-				\nabla\cdot\vF = M_x + N_y + P_z \quad\text{(space)}.
-			</md>
-			If <m>\vF</m> is a fluid velocity, a positive divergence means
-			more fluid leaves a tiny box than enters it (expansion, a source);
-			a negative divergence means net inflow (compression, a sink); zero
-			divergence means the fluid is <term>incompressible</term>.
-		</p>
+			<p>
+				The <term>del operator</term>
+				<md>
+					\nabla = \left[\,\tfrac{\partial}{\partial x},\;
+					\tfrac{\partial}{\partial y},\;
+					\tfrac{\partial}{\partial z}\,\right]
+				</md>
+				is a vector whose components are <q>take a partial derivative</q>
+				instructions. Applied to a scalar function it gives the gradient
+				<m>\nabla f = [\,f_x,f_y,f_z\,]</m> from the last worksheet.
+				<em>Dotted</em> into a vector field it gives the
+				<term>divergence</term>, a scalar that measures how much the field
+				spreads out from a point:
+				<md>
+					\nabla\cdot\vF = M_x + N_y \quad\text{(plane)}, \qquad
+					\nabla\cdot\vF = M_x + N_y + P_z \quad\text{(space)}.
+				</md>
+				If <m>\vF</m> is a fluid velocity, a positive divergence means
+				more fluid leaves a tiny box than enters it (expansion, a source);
+				a negative divergence means net inflow (compression, a sink); zero
+				divergence means the fluid is <term>incompressible</term>.
+			</p>
 
-		<!-- reading-check pair 2 -->
-		<p component="stu">
-			The divergence of <m>\vF = [M,N]</m> is the
-			<fillin characters="6"/> <nbsp/><m>\nabla\cdot\vF = </m>
-			<fillin characters="4"/> <m>+</m> <fillin characters="4"/>.
-			A positive divergence at a point means the fluid is
-			<fillin characters="10"/> <nbsp/>there.
-		</p>
+			<p component="stu">
+				The divergence of <m>\vF = [M,N]</m> is the
+				<fillin characters="6"/> <nbsp/><m>\nabla\cdot\vF = </m>
+				<fillin characters="4"/> <m>+</m> <fillin characters="4"/>.
+				A positive divergence at a point means the fluid is
+				<fillin characters="10"/> <nbsp/>there.
+			</p>
 
-		<p component="key">
-			The divergence of <m>\vF = [M,N]</m> is the
-			<m>\underline{\textbf{scalar}}</m> <m>\nabla\cdot\vF =
-			\underline{M_x} + \underline{N_y}</m>. A positive divergence at a
-			point means the fluid is <m>\underline{\textbf{expanding}}</m>
-			there.
-		</p>
+			<p component="key">
+				The divergence of <m>\vF = [M,N]</m> is the
+				<m>\underline{\textbf{scalar}}</m> <m>\nabla\cdot\vF =
+				\underline{M_x} + \underline{N_y}</m>. A positive divergence at a
+				point means the fluid is <m>\underline{\textbf{expanding}}</m>
+				there.
+			</p>
+		</assemblage>
 
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2in">
-			<statement>
+		<exercise xml:id="ws-vf-ex-divergence">
+			<introduction>
 				<p>
-					Find the divergence of the planar field
-					<m>\vF = [\,x^2 y,\; xy^2\,]</m>.
+					Find the divergence of each field.
 				</p>
-			</statement>
-		</exercise>
+			</introduction>
 
-		<exercise component="key">
-			<statement>
-				<p>
-					Find the divergence of the planar field
-					<m>\vF = [\,x^2 y,\; xy^2\,]</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
-					Here <m>M = x^2 y</m> and <m>N = xy^2</m>, so
-					<md>
-						\nabla\cdot\vF = M_x + N_y
-						= \frac{\partial}{\partial x}\big(x^2 y\big)
-						+ \frac{\partial}{\partial y}\big(xy^2\big)
-						= 2xy + 2xy = 4xy.
-					</md>
-					The divergence is positive in the first and third quadrants
-					(where <m>xy&gt;0</m>) and negative in the second and fourth.
-				</p>
-			</solution>
-		</exercise>
+			<task xml:id="ws-vf-task-divergence-a">
+				<statement>
+					<p>
+						The planar field <m>\vF = [\,x^2 y,\; xy^2\,]</m>.
+					</p>
+					<p component="stu" workspace="2in"/>
+					<p component="key">
+						Here <m>M = x^2 y</m> and <m>N = xy^2</m>, so
+						<md>
+							\nabla\cdot\vF = M_x + N_y
+							= \frac{\partial}{\partial x}\big(x^2 y\big)
+							+ \frac{\partial}{\partial y}\big(xy^2\big)
+							= 2xy + 2xy = 4xy.
+						</md>
+						The divergence is positive in the first and third quadrants
+						(where <m>xy&gt;0</m>) and negative in the second and fourth.
+					</p>
+				</statement>
+			</task>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2in">
-			<statement>
-				<p>
-					Find the divergence of the space field
-					<m>\vG = [\,xz,\; y^2,\; yz\,]</m>.
-				</p>
-			</statement>
-		</exercise>
-
-		<exercise component="key">
-			<statement>
-				<p>
-					Find the divergence of the space field
-					<m>\vG = [\,xz,\; y^2,\; yz\,]</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
-					With <m>M = xz</m>, <m>N = y^2</m>, and <m>P = yz</m>,
-					<md>
-						\nabla\cdot\vG = M_x + N_y + P_z
-						= \frac{\partial}{\partial x}(xz)
-						+ \frac{\partial}{\partial y}\big(y^2\big)
-						+ \frac{\partial}{\partial z}(yz)
-						= z + 2y + y = z + 3y.
-					</md>
-					(We will compute the <em>curl</em> of this same field
-					<m>\vG</m> on the next page.)
-				</p>
-			</solution>
+			<task xml:id="ws-vf-task-divergence-b">
+				<statement>
+					<p>
+						The space field <m>\vG = [\,xz,\; y^2,\; yz\,]</m>.
+					</p>
+					<p component="stu" workspace="2in"/>
+					<p component="key">
+						With <m>M = xz</m>, <m>N = y^2</m>, and <m>P = yz</m>,
+						<md>
+							\nabla\cdot\vG = M_x + N_y + P_z
+							= \frac{\partial}{\partial x}(xz)
+							+ \frac{\partial}{\partial y}\big(y^2\big)
+							+ \frac{\partial}{\partial z}(yz)
+							= z + 2y + y = z + 3y.
+						</md>
+						(We will compute the <em>curl</em> of this same field
+						<m>\vG</m> on the next page.)
+					</p>
+				</statement>
+			</task>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 3: Curl ==== -->
 	<page>
-		<p><term>III. Curl measures rotation.</term></p>
+		<assemblage xml:id="block-vf-curl">
+			<title>Curl Measures Rotation</title>
 
-		<p>
-			<em>Crossing</em> the del operator into a field gives the
-			<term>curl</term>, which measures the field's spin: drop a tiny
-			paddlewheel into the flow and ask which way it turns. In space the
-			curl is a <em>vector</em> pointing along the axis of rotation,
-			<md>
-				\nabla\times\vF
-				= [\,P_y - N_z,\; M_z - P_x,\; N_x - M_y\,].
-			</md>
-			In the plane <m>\vF = [M,N]</m> only the last component survives,
-			so the curl collapses to the single <em>scalar</em>
-			<m>N_x - M_y</m>: positive means counterclockwise spin, negative
-			means clockwise, and zero means the field is
-			<term>irrotational</term>.
-		</p>
+			<p>
+				<em>Crossing</em> the del operator into a field gives the
+				<term>curl</term>, which measures the field's spin: drop a tiny
+				paddlewheel into the flow and ask which way it turns. In space the
+				curl is a <em>vector</em> pointing along the axis of rotation,
+				<md>
+					\nabla\times\vF
+					= [\,P_y - N_z,\; M_z - P_x,\; N_x - M_y\,].
+				</md>
+				In the plane <m>\vF = [M,N]</m> only the last component survives,
+				so the curl collapses to the single <em>scalar</em>
+				<m>N_x - M_y</m>: positive means counterclockwise spin, negative
+				means clockwise, and zero means the field is
+				<term>irrotational</term>.
+			</p>
 
-		<!-- reading-check pair 3 -->
-		<p component="stu">
-			For a planar field <m>\vF = [M,N]</m>, the curl is the scalar
-			<m>\nabla\times\vF = </m> <fillin characters="8"/>. For a space
-			field the curl is the vector
-			<m>\nabla\times\vF = [\,P_y - N_z,\;</m>
-			<fillin characters="8"/> <m>,\;</m> <fillin characters="8"/>
-			<m>\,]</m>.
-		</p>
+			<p component="stu">
+				For a planar field <m>\vF = [M,N]</m>, the curl is the scalar
+				<m>\nabla\times\vF = </m> <fillin characters="8"/>. For a space
+				field the curl is the vector
+				<m>\nabla\times\vF = [\,P_y - N_z,\;</m>
+				<fillin characters="8"/> <m>,\;</m> <fillin characters="8"/>
+				<m>\,]</m>.
+			</p>
 
-		<p component="key">
-			For a planar field <m>\vF = [M,N]</m>, the curl is the scalar
-			<m>\nabla\times\vF = \underline{N_x - M_y}</m>. For a space field
-			the curl is the vector
-			<m>\nabla\times\vF = [\,P_y - N_z,\; \underline{M_z - P_x},\;
-			\underline{N_x - M_y}\,]</m>.
-		</p>
+			<p component="key">
+				For a planar field <m>\vF = [M,N]</m>, the curl is the scalar
+				<m>\nabla\times\vF = \underline{N_x - M_y}</m>. For a space field
+				the curl is the vector
+				<m>\nabla\times\vF = [\,P_y - N_z,\; \underline{M_z - P_x},\;
+				\underline{N_x - M_y}\,]</m>.
+			</p>
+		</assemblage>
 
-		<!-- worked problem (paired) -->
-		<exercise component="stu" workspace="2.5in">
-			<statement>
+		<exercise xml:id="ws-vf-ex-curl">
+			<introduction>
 				<p>
-					Find the curl of the space field
-					<m>\vG = [\,xz,\; y^2,\; yz\,]</m> (the same field whose
-					divergence you found on page 2).
+					Find the curl of each field.
 				</p>
-			</statement>
-		</exercise>
+			</introduction>
 
-		<exercise component="key">
-			<statement>
-				<p>
-					Find the curl of the space field
-					<m>\vG = [\,xz,\; y^2,\; yz\,]</m> (the same field whose
-					divergence you found on page 2).
-				</p>
-			</statement>
-			<solution>
-				<p>
-					With <m>M = xz</m>, <m>N = y^2</m>, and <m>P = yz</m>,
-					compute the three components in turn:
-					<md>
-						<mrow>P_y - N_z \amp = \tfrac{\partial}{\partial y}(yz) - \tfrac{\partial}{\partial z}\big(y^2\big) = z - 0 = z,</mrow>
-						<mrow>M_z - P_x \amp = \tfrac{\partial}{\partial z}(xz) - \tfrac{\partial}{\partial x}(yz) = x - 0 = x,</mrow>
-						<mrow>N_x - M_y \amp = \tfrac{\partial}{\partial x}\big(y^2\big) - \tfrac{\partial}{\partial y}(xz) = 0 - 0 = 0.</mrow>
-					</md>
-					So <m>\nabla\times\vG = [\,z,\; x,\; 0\,]</m>. The rotation
-					axis tips from point to point, and there is no spin about
-					the <m>z</m>-axis anywhere.
-				</p>
-			</solution>
-		</exercise>
+			<task xml:id="ws-vf-task-curl-a">
+				<statement>
+					<p>
+						The space field <m>\vG = [\,xz,\; y^2,\; yz\,]</m> (the same
+						field whose divergence you found on page 2).
+					</p>
+					<p component="stu" workspace="2.5in"/>
+					<p component="key">
+						With <m>M = xz</m>, <m>N = y^2</m>, and <m>P = yz</m>,
+						compute the three components in turn:
+						<md>
+							<mrow>P_y - N_z \amp = \tfrac{\partial}{\partial y}(yz) - \tfrac{\partial}{\partial z}\big(y^2\big) = z - 0 = z,</mrow>
+							<mrow>M_z - P_x \amp = \tfrac{\partial}{\partial z}(xz) - \tfrac{\partial}{\partial x}(yz) = x - 0 = x,</mrow>
+							<mrow>N_x - M_y \amp = \tfrac{\partial}{\partial x}\big(y^2\big) - \tfrac{\partial}{\partial y}(xz) = 0 - 0 = 0.</mrow>
+						</md>
+						So <m>\nabla\times\vG = [\,z,\; x,\; 0\,]</m>. The rotation
+						axis tips from point to point, and there is no spin about
+						the <m>z</m>-axis anywhere.
+					</p>
+				</statement>
+			</task>
 
-		<p><term>Your turn.</term></p>
-
-		<!-- practice problem (paired) -->
-		<exercise component="stu" workspace="2in">
-			<statement>
-				<p>
-					Find the (scalar) curl of the planar field
-					<m>\vF = [\,x^2 y,\; xy^2\,]</m>.
-				</p>
-			</statement>
-		</exercise>
-
-		<exercise component="key">
-			<statement>
-				<p>
-					Find the (scalar) curl of the planar field
-					<m>\vF = [\,x^2 y,\; xy^2\,]</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
-					With <m>M = x^2 y</m> and <m>N = xy^2</m>,
-					<md>
-						\nabla\times\vF = N_x - M_y
-						= \frac{\partial}{\partial x}\big(xy^2\big)
-						- \frac{\partial}{\partial y}\big(x^2 y\big)
-						= y^2 - x^2.
-					</md>
-					The spin reverses across the lines <m>y = \pm x</m>: it is
-					counterclockwise where <m>\lvert y\rvert &gt; \lvert x\rvert</m>
-					and clockwise where <m>\lvert x\rvert &gt; \lvert y\rvert</m>.
-				</p>
-			</solution>
+			<task xml:id="ws-vf-task-curl-b">
+				<statement>
+					<p>
+						The planar field <m>\vF = [\,x^2 y,\; xy^2\,]</m> (give the
+						scalar curl).
+					</p>
+					<p component="stu" workspace="2in"/>
+					<p component="key">
+						With <m>M = x^2 y</m> and <m>N = xy^2</m>,
+						<md>
+							\nabla\times\vF = N_x - M_y
+							= \frac{\partial}{\partial x}\big(xy^2\big)
+							- \frac{\partial}{\partial y}\big(x^2 y\big)
+							= y^2 - x^2.
+						</md>
+						The spin reverses across the lines <m>y = \pm x</m>: it is
+						counterclockwise where <m>\lvert y\rvert &gt; \lvert x\rvert</m>
+						and clockwise where <m>\lvert x\rvert &gt; \lvert y\rvert</m>.
+					</p>
+				</statement>
+			</task>
 		</exercise>
 	</page>
 
 	<!-- ==== Page 4: A misconception, an application, and looking ahead ==== -->
 	<page>
-		<p><term>IV. A caution and an application.</term></p>
-
-		<!-- misconception check: single exercise, solution instructor-only -->
 		<exercise xml:id="ws-vf-tf-scalar">
+			<title>True or False</title>
 			<statement>
 				<p>
-					<alert>True or False.</alert> For every vector field, the
-					divergence <m>\nabla\cdot\vF</m> and the curl
-					<m>\nabla\times\vF</m> are both scalar quantities. Explain.
+					For every vector field, the divergence <m>\nabla\cdot\vF</m>
+					and the curl <m>\nabla\times\vF</m> are both scalar
+					quantities. Explain.
 				</p>
-			</statement>
-			<solution component="key">
-				<p>
+				<p component="stu" workspace="1.5in"/>
+				<p component="key">
 					<term>False.</term> The divergence is always a scalar. The
 					curl, however, is only a scalar for a field <em>in the
 					plane</em>; the curl of a field in space is a
@@ -378,13 +352,10 @@
 					is exactly what lets us dot and cross <m>\nabla</m> with a
 					field in the first place.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
-		<p><term>An application.</term></p>
-
-		<!-- application (paired) -->
-		<exercise component="stu" workspace="2.5in">
+		<exercise xml:id="ws-vf-ex-flow">
 			<statement>
 				<p>
 					A thin sheet of fluid flows with velocity field
@@ -392,20 +363,8 @@
 					meters per second). Find the divergence and the scalar curl,
 					then interpret both at the point <m>(1,1)</m>.
 				</p>
-			</statement>
-		</exercise>
-
-		<exercise component="key">
-			<statement>
-				<p>
-					A thin sheet of fluid flows with velocity field
-					<m>\vF(x,y) = [\,x^2,\; xy\,]</m> (a simplified model, in
-					meters per second). Find the divergence and the scalar curl,
-					then interpret both at the point <m>(1,1)</m>.
-				</p>
-			</statement>
-			<solution>
-				<p>
+				<p component="stu" workspace="2.5in"/>
+				<p component="key">
 					With <m>M = x^2</m> and <m>N = xy</m>,
 					<md>
 						\nabla\cdot\vF = M_x + N_y = 2x + x = 3x, \qquad
@@ -418,7 +377,7 @@
 					both expands and rotates <ndash/> divergence and curl capture
 					those two effects separately.
 				</p>
-			</solution>
+			</statement>
 		</exercise>
 
 		<p>
