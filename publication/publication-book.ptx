@@ -13,7 +13,7 @@
       private-solutions="private-solutions.xml">
   -->
   <source>
-    <directories generated="book/generated-assets"/>
+    <directories generated="../generated-assets"/>
     <version include="main color video taypoly-early video-early web"/>
   </source>
   <common>

@@ -1,27 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
-  <xi:include href="./book/bookends/docinfo.ptx"/>
-
+  <xi:include href="./bookends/docinfo.ptx"/>
   <book xml:id="apex-calculus" label="apex-calculus">
     <title>APEX Calculus (for MA 301)</title>
+
     <subtitle>Vector Calculus</subtitle>
-
-    <xi:include href="./book/bookends/frontmatter.ptx" />
-
-    <xi:include href="./book/ptx/chapter_vectors.ptx"/>
-
-    <xi:include href="./book/ptx/chapter_vvf.ptx"/>
-
-    <xi:include href="./book/ptx/chapter_multi_UL3.ptx"/>
-
-    <xi:include href="./book/ptx/chapter_multi_UL4.ptx"/>
-
-    <xi:include href="./book/ptx/chapter_mult_int_UL.ptx"/>
-
-    <xi:include href="./book/ptx/chapter_vector_calc.ptx"/>
-
-    <xi:include href="./book/bookends/backmatter.ptx" />
-
+    <xi:include href="./bookends/frontmatter.ptx"/>
+    <xi:include href="./ptx/chapter_vectors.ptx"/>
+    <xi:include href="./ptx/chapter_vvf.ptx"/>
+    <xi:include href="./ptx/chapter_multi_UL3.ptx"/>
+    <xi:include href="./ptx/chapter_multi_UL4.ptx"/>
+    <xi:include href="./ptx/chapter_mult_int_UL.ptx"/>
+    <xi:include href="./ptx/chapter_vector_calc.ptx"/>
+    <xi:include href="./bookends/backmatter.ptx"/>
   </book>
 </pretext>

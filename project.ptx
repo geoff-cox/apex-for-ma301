@@ -1,47 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- This file, the project manifest, provides the overall configuration for your PreTeXt project. The document entry points are `source/homepage.ptx` (which includes `source/notes.ptx` as a chapter) and `source/book.ptx` (see the target list below). See https://pretextbook.org/doc/guide/html/processing-CLI.html#cli-project-manifest. -->
-<!--
-  Deployment (Task E1): .github/workflows/deploy-pages.yml runs
-  `pretext build` with the deploys flag, then stages via `pretext
-  deploy` in stage-only mode, so a target is published iff it carries
-  a `deploy-dir` attribute here.
-  The workflow stamps and uploads the project's stage directory: the
-  `stage` attribute on <project> if set, otherwise the CLI default
-  `output/stage`.  No `stage` attribute is set below, so the default
-  applies; the workflow resolves it from this file rather than
-  hardcoding it, so changing it here needs no workflow edit.
-  The root landing page is the static `site/` directory, copied over
-  the stage last; it must link every deployed target.
-  Student/instructor visibility: paired component="stu" / component="key"
-  elements per the shared worksheet conventions
-  (checklists/worksheet-conventions.md), selected by the publication
-  files' <version include="..."/> lists — homepage-pub.ptx includes
-  "html stu", key-pub.ptx includes "html key".  Neither carries
-  "instructor": Task M6 migrated the last of that content, and no
-  component="instructor" remains in source/.  The historical
-  `commentary` stringparam is
-  deprecated and NON-FUNCTIONAL in PreTeXt 2.43.1 (deprecation
-  2024-02-16), so it is deliberately NOT set here.
--->
 <project
   ptx-version="2"
   output-dir="output"
 >
   <targets>
-    <target name="homepage" 
-            format="html" 
-            source="homepage.ptx"
-            publication="homepage-pub.ptx"
-            output-dir="stu"
-            deploy-dir="stu"
-      />
-    <!-- <target name="key"
-            format="html"
-            source="homepage.ptx"
-            publication="key-pub.ptx"
-            output-dir="key"
-            deploy-dir="key"
-      /> -->
     <!-- Deployed since Task B2 pruned the coursebook to the MA 301
          chapter subset (six chapters; the appendix now lives inline in
          source/book/bookends/backmatter.ptx).  Its Coursebook card in
@@ -52,8 +15,6 @@
             format="html"
             source="book.ptx"
             publication="publication-book.ptx"
-            output-dir="book"
-            deploy-dir="book"
       />
   </targets>
 </project>

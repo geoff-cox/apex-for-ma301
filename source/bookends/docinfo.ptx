@@ -1,55 +1,28 @@
-<!-- The docinfo block is the analogue to the latex preamble -->
-<!-- This is where you can define macros and other book-wide -->
-<!-- settings. -->
 <docinfo>
-  <!-- A unique name for the book in a catalog; for example, see https://pretextbook.org/catalog.html and https://runestone.academy/ns/books/index. It contains a simple lowercase string with no dashes or other special characters. See https://pretextbook.org/doc/guide/html/sec-publishing-to-runestone-academy.html for more information. -->
-  <!--<document-id>MATH12345-Spring2037</document-id>-->
+  
+  <initialism>APEX</initialism>
+  <rename element="inlineexercise">Exercise</rename>
+  <rename element="task">Part</rename>
+  <rename element="reading-questions">Discussion Questions</rename>
+  <rename element="insight" xml:lang="en-US">Key Idea</rename>
 
-  <!-- The next three lines are likely for mature projects only: -->
-
-  <!-- <brandlogo url="" source="cover.png"/> -->
-  <!-- <covers front="front.pdf" back="back.pdf"/> -->
-  <!-- <document-id>unique-book-id</document-id> -->
-
-  <!-- macros for defining latex math shortcuts. It is good practice -->
-  <!-- to define these semantically, so that the macro relates to what-->
-  <!-- it defines. -->
-
-  <directories external="../assets" />
-
-  <rename element="reading-questions">🧑🏻‍💻 Class Activities </rename>
-	<rename element="objectives">🗝️ Learning Objectives... </rename>
-  <rename element="project" xml:lang="en-US">Phase</rename>
-  <rename element="aside">Note</rename>
+  <!-- <document-id edition="5" component="proteus-id">APEXPROTEUS</document-id>
+  <document-id edition="5" component="main">APEX</document-id>
+  <document-id edition="5" component="playground-id">APEXplayground</document-id> -->
+  
+  <!-- <blurb shelf="Mathematics">
+    A traditional calculus textbook with many exercises and few proofs,
+    covering calculus from limits to vector calculus.
+  </blurb> -->
 
   <math-package latex-name="cancel" mathjax-name="cancel"/>
 
   <macros>
-    \newcommand{\R}{\mathbb{R}}
-    \newcommand{\vF}{\mathbf{F}}
-    \newcommand{\vG}{\mathbf{G}}
-    \newcommand{\va}{\mathbf{a}}
-    \newcommand{\vb}{\mathbf{b}}
-    \newcommand{\vc}{\mathbf{c}}
-    \newcommand{\vu}{\mathbf{u}}
-    \newcommand{\vv}{\mathbf{v}}
-    \newcommand{\vw}{\mathbf{w}}
-    \newcommand{\vr}{\mathbf{r}}
-    \newcommand{\vs}{\mathbf{s}}
-    \newcommand{\vn}{\mathbf{n}}
-    \newcommand{\vi}{\mathbf{i}}
-    \newcommand{\vj}{\mathbf{j}}
-    \newcommand{\vk}{\mathbf{k}}
-    \newcommand{\vzero}{\mathbf{0}}
-    \DeclareMathOperator{\dom}{dom}
-    \DeclareMathOperator{\range}{range}
-    \DeclareMathOperator{\comp}{comp}
     \newcommand\blank[2]{\,\colorbox{gray}{$\phantom{\rule{#1pt}{#2pt}}$}\,}
     \newcommand{\highlight}[1]{{\color{blue}{#1}}}
     \newcommand{\ds}{\displaystyle}
     \newcommand{\fp}{f\hskip.75pt '}
     \newcommand{\fpp}{f\hskip.75pt ''}
-    \newcommand{\ul}[1]{\underline{#1}}
 
     %  Leibniz notation
     %  Usage: \lz{y}{x}
@@ -129,6 +102,7 @@
     \newcommand{\unittangent}{\vec{{}T}}
     \newcommand{\unitnormal}{\vec{N}}
     \newcommand{\unittangentprime}{\vec{{}T}\hskip0.75pt '}
+    \newcommand{\R}{mathbb{R}}
     \newcommand{\mathN}{\mathbb{N}}
     \newcommand{\surfaceS}{\mathcal{S}}
     \newcommand{\zerooverzero}{\displaystyle \raisebox{8pt}{\text{``\ }}\frac{0}{0}\raisebox{8pt}{\textit{ ''}}}
@@ -140,43 +114,33 @@
     \newcommand{\Hess}{\operatorname{Hess}}
   </macros>
 
-  <latex-image-preamble>
-
-    <!-- No \documentclass here: PreTeXt wraps every <latex-image> in its
-         own standalone document and inserts this preamble after that
-         \documentclass, so a second one is a hard LaTeX error ("Two
-         \documentclass or \documentstyle commands") that fails every
-         latex-image in the project. -->
-    \PassOptionsToPackage{dvipsnames}{xcolor}
-    \usepackage{graphicx}   % For scalebox
-    \usepackage{xfrac}
-    \usepackage{mathtools}
-    \usepackage{ulem}
-    \usepackage{ifthen}
-    \usepackage{xcolor}
-    
-    \usepackage{tikz}
-    \usepackage{pgfplots, pgfplotstable}
-    \pgfplotsset{compat=1.18}
+  <latex-image-preamble component="color">
+    \usepackage[dvipsnames]{xcolor}
+    \usepackage{pgfplots}
     \usepackage{tikz-cd}
-    % No tkz-euclide: nothing in the homepage/notes stream uses it, and the
-    % oscarlevin/pretext-full image does not ship it, so loading it aborted
-    % EVERY latex-image in the project with "File `tkz-euclide.sty' not found".
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image does not ship tkz-euclide:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir.
 
-    <!-- Load only what this stream's figures actually use. A tikz library
-         missing from the build image aborts EVERY latex-image in the
-         project, exactly as a missing package does, and the image does
-         not ship tikzmark:
-           ! Package tikz Error: I did not find the tikz library 'tikzmark'.
-         Fifteen tikz libraries and three pgfplots libraries were loaded
-         here; this stream's 28 figures use two of them. arrows.meta is
-         kept because the pgfplotsset styles below name its arrow tips
-         ({Kite}, {Circle}, {Bracket}). Both survivors are pgf 3.0 core, so
-         they are present wherever pgf is. Re-add a library when a figure
-         needs one, and check the build image ships it. -->
+         Probing all 188 figures for each library's syntax: arrows.meta
+         (250 hits), fillbetween (21) and calc (5) are used. positioning,
+         matrix, shapes, decorations, shadows, fadings, plotmarks and
+         polar are not, and no tkz-euclide command appears anywhere.
+
+         decorations.softclip is dropped even though 12 figures use
+         `soft clip={...}` 19 times: that key is defined by the
+         fillbetween library, which is kept, not by decorations.softclip
+         (see tikzlibrarypgfplots.fillbetween.code.tex). All 12 build
+         clean without it. Re-add a library when a figure needs one, and
+         check the build image ships it. -->
     \usetikzlibrary{arrows.meta,calc}
-    \usepackage{tikz-3dplot}
-    
+    \usepgfplotslibrary{fillbetween}
+    %\usetkzobj{all}
+    %%% uncomment above line if on TeXLive 2017 or earlier %%%
+
     \definecolor{magenta}{rgb}{0.79216,0.12156,0.48236} 
     \colorlet{firstcolor}{blue}
     \colorlet{secondcolor}{red}
@@ -286,7 +250,141 @@
     \makeatother
   </latex-image-preamble>
 
-  <asymptote-preamble>
+  <latex-image-preamble component="print">
+    \usepackage{pgfplots}
+    \usepackage{tikz-cd}
+    <!-- Load only what the coursebook's figures actually use. A missing
+         package or tikz library aborts EVERY latex-image in the project,
+         and the build image does not ship tkz-euclide:
+           ! LaTeX Error: File `tkz-euclide.sty' not found.
+         That error took out all 188 book figures the moment the text
+         target gained a deploy-dir.
+
+         Probing all 188 figures for each library's syntax: arrows.meta
+         (250 hits), fillbetween (21) and calc (5) are used. positioning,
+         matrix, shapes, decorations, shadows, fadings, plotmarks and
+         polar are not, and no tkz-euclide command appears anywhere.
+
+         decorations.softclip is dropped even though 12 figures use
+         `soft clip={...}` 19 times: that key is defined by the
+         fillbetween library, which is kept, not by decorations.softclip
+         (see tikzlibrarypgfplots.fillbetween.code.tex). All 12 build
+         clean without it. Re-add a library when a figure needs one, and
+         check the build image ships it. -->
+    \usetikzlibrary{arrows.meta,calc}
+    \usepgfplotslibrary{fillbetween}
+    %\usetkzobj{all}
+    %%% uncomment above line if on TeXLive 2017 or earlier %%%
+
+    \colorlet{firstcolor}{black}
+    \colorlet{secondcolor}{black!50!white}
+    \colorlet{thirdcolor}{black!30!white}
+    \colorlet{treestump}{black!25!white}
+    \colorlet{treetop}{black!50!white}
+    \colorlet{yellowcolfill}{black!10!white}
+    \pgfplotsset{firstcurvestyle/.style={color=firstcolor,mark=none,thick,-,solid,fill=firstcolor!50,fill=none}}
+    \pgfplotsset{secondcurvestyle/.style={color=secondcolor,mark=none,thick,-,dashdotted,fill=secondcolor!50,fill=none}}
+    \pgfplotsset{thirdcurvestyle/.style={color=thirdcolor,mark=none,thick,-,dashdotdotted,fill=thirdcolor!50,fill=none}}
+    \pgfplotsset{areastyle/.style={fill,opacity=0.5,draw=none}}
+    \pgfplotsset{tangentline/.style={color=black,mark=none,thick,{Kite}-{Kite},solid}}
+    \pgfplotsset{tangentlineseg/.style={color=black,mark=none,thick,-,solid}}
+    \pgfplotsset{lineseg/.style={color=black,mark=none,solid}}
+    \pgfplotsset{normalline/.style={color=black,mark=none,thick,{Kite}-{Kite},dashed}}
+    \pgfplotsset{normallineseg/.style={color=black,mark=none,thick,-,dashed}}
+    \pgfplotsset{secantline/.style={color=black,mark=none,thin,{Kite}-{Kite},dashed}}
+    \pgfplotsset{secantlineseg/.style={color=black,mark=none,thin,-,dashed}}
+    \pgfplotsset{asymptote/.style={color=black,mark=none,thick,{Kite}-{Kite},dashed}}
+    \pgfplotsset{guideline/.style={color=black,mark=none,-}}
+    \pgfplotsset{symmetryline/.style={color=black,mark=none,-,dashed}}
+    \pgfplotsset{openinterval/.style={color=black,mark=none,ultra thick,shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Parenthesis}-{Parenthesis}}}
+    \pgfplotsset{closedinterval/.style={color=black,mark=none,ultra thick,shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Bracket}-{Bracket}}}
+
+    \pgfplotscreateplotcyclelist{curvestylelist}{%
+      firstcurvestyle\\%
+      secondcurvestyle\\%
+      thirdcurvestyle\\%
+    }
+
+    %To disable arrows, edit these and the above lines accordingly
+    \pgfplotsset{leftarrow/.style={{Kite}-}}
+    \pgfplotsset{rightarrow/.style={-{Kite}}}
+
+    % Redefine these to be empty to turn off axis discontinuities
+    \pgfplotsset{xdiscontinuity/.style={axis x discontinuity=parallel}}
+    \pgfplotsset{ydiscontinuity/.style={axis y discontinuity=crunch}}
+
+    \pgfplotsset{hollowdot/.style={color=firstcolor,fill=white,only marks,mark size=2.4pt,mark=*}}
+    \pgfplotsset{soliddot/.style={color=firstcolor,fill=firstcolor,only marks,mark size=2.4pt,mark=*}}
+    \pgfplotsset{squaremark/.style={color=black,fill=black,only marks,mark size=6pt,mark=square*}}
+
+    \pgfplotsset{open/.style={shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Circle[open]}-{Circle[open]}}}
+    \pgfplotsset{openclosed/.style={shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Circle[open]}-{Circle}}}
+    \pgfplotsset{closed/.style={shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Circle}-{Circle}}}
+    \pgfplotsset{closedopen/.style={shorten &lt;=-2.4pt,shorten &gt;=-2.4pt,{Circle}-{Circle[open]}}}
+    \pgfplotsset{infiniteopen/.style={shorten &gt;=-2.4pt,{Kite}-{Circle[open]}}}
+    \pgfplotsset{openinfinite/.style={shorten &lt;=-2.4pt,{Circle[open]}-{Kite}}}
+    \pgfplotsset{infiniteclosed/.style={shorten &gt;=-2.4pt,{Kite}-{Circle}}}
+    \pgfplotsset{closedinfinite/.style={shorten &lt;=-2.4pt,{Circle}-{Kite}}}
+    \pgfplotsset{infinite/.style={{Kite}-{Kite}}}
+    \pgfplotsset{infiniteleft/.style={{Kite}-}}
+    \pgfplotsset{infiniteright/.style={-{Kite}}}
+    \pgfplotsset{openleft/.style={shorten &lt;=-2.4pt,{Circle[open]}-}}
+    \pgfplotsset{openright/.style={shorten &gt;=-2.4pt,-{Circle[open]}}}
+    \pgfplotsset{closedleft/.style={shorten &lt;=-2.4pt,{Circle}-}}
+    \pgfplotsset{closedright/.style={shorten &gt;=-2.4pt,-{Circle}}}
+
+    \pgfplotsset{every axis/.append style = {
+      cycle list name = curvestylelist,
+      %tick label style = {font = \scriptsize},
+      axis x line = middle,
+      axis y line = middle,
+      xlabel = {$x$},
+      ylabel = {$y$},
+      %x label style = {font = \scriptsize},
+      %y label style = {font = \scriptsize},
+      minor x tick num = 1,
+      minor y tick num = 1,
+      %width = {ifthenelse(.9\linewidth&gt;240pt,240pt,.9\linewidth)},
+      name=myplot,
+    }}
+
+    \pgfplotsset{numberline/.style = {
+      xmin=-10,xmax=10,
+      minor xtick={-11,-10,...,11},
+      xtick={-10,-5,...,10},
+      axis y line=none,
+      every axis x label/.style={at={(current axis.right of origin)},anchor=west},
+      y=15pt,
+      axis lines=middle,
+      enlarge x limits,
+      xlabel={},
+      grid=none,
+      clip=false,
+      axis background/.style={},
+    }}
+    %%temporary fix to get circles working right in TexLive 2019
+
+    \makeatletter
+    \def\pgfplots@install@path@replacements{%
+        \ifpgfplots@path@replace@ellipse
+            \let\tikz@do@circle=\pgfplots@path@@tikz@do@circle
+            \let\tikz@do@ellipse=\pgfplots@path@@tikz@do@circle
+            \expandafter\def\expandafter\pgfinterruptpicture\expandafter{\pgfinterruptpicture
+                \let\tikz@do@circle=\pgfplots@path@@tikz@do@circle@orig
+                \let\tikz@do@ellipse=\pgfplots@path@@tikz@do@ellipse@orig
+            }%
+        \fi
+    }%
+    \let\pgfplots@path@@tikz@do@circle@orig=\tikz@do@circle
+    \let\pgfplots@path@@tikz@do@ellipse@orig=\tikz@do@ellipse
+
+    \let\pgfplots@path@@tikz@do@circle@oldandbroken=\pgfplots@path@@tikz@do@circle
+    \def\pgfplots@path@@tikz@do@circle#1{\pgfplots@path@@tikz@do@circle@oldandbroken{#1}{#1}}
+    \def\pgfplots@path@@tikz@do@ellipse#1#2{\pgfplots@path@@tikz@do@circle@oldandbroken{#1}{#2}}
+    \makeatother
+  </latex-image-preamble>
+
+  <asymptote-preamble component="color">
     import graph3;
     bool incolor;
     incolor = true;
@@ -312,8 +410,31 @@
     pen darksurfacepen=rgb(.2,.2,1)+opacity(.7);
     if(settings.outformat == "html") currentlight.background=opacity(0.0);
   </asymptote-preamble>
-
-  <!-- Specify the default type of cross reference: -->
-  <!-- <cross-references text="type-global" /> -->
+  
+  <asymptote-preamble component="print">
+    import graph3;
+    bool incolor;
+    incolor = false;
+    pen apexmeshpen=rgb(0,0,0)+.2mm;
+    pen blackmeshpen=rgb(0,0,0);
+    material surfacepen=emissive(white+opacity(.6));
+    material surfacepen2=emissive(gray+opacity(1));
+    material simplesurfacepen=emissive(gray+opacity(.8));
+    material simplesurfacepen2=emissive(gray+opacity(.6));
+    material simplesurfacepen3=emissive(gray+opacity(.4));
+    pen bluepen=rgb(.1,.1,.1);
+    pen bluemeshpen=bluepen+.2mm;
+    pen bluecurvepen=bluepen+.4mm;
+    pen dotblue=rgb(.6,.6,.6);
+    pen redpen=rgb(.3,.3,.3);
+    pen redmeshpen=redpen+.2mm;
+    pen redmeshpen2=redpen+.2mm;
+    pen redcurvepen=redpen+.4mm;
+    pen greenmeshpen=rgb(.5,.5,.5)+.2mm;
+    pen greencurvepen=rgb(.5,.5,.5)+.4mm;
+    pen curvepen=.4mm+bluepen;
+    pen curvepen2=.4mm+redpen;
+    pen darksurfacepen=rgb(.1,.1,.1)+opacity(.7);
+  </asymptote-preamble>
 
 </docinfo>
