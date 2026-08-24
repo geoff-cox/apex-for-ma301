@@ -64,7 +64,7 @@
 				integral around <m>C</m> for a double integral over
 				<m>R</m>.</caption>
 			<image width="42%">
-				<shortdescription>A shaded disk labeled R bounded by a circle labeled C, with an arrowhead on the circle indicating counterclockwise orientation.</shortdescription>
+				<shortdescription>A shaded disk R bounded by a circle C, with an arrowhead on the circle indicating counterclockwise orientation.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.0,>=stealth]
 	\fill[blue!8] (0,0) circle (1.6);

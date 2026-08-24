@@ -335,7 +335,7 @@
 				off the component perpendicular to <m>\vb</m>
 				(<m>\norm{\va}\sin\theta</m>).</caption>
 			<image width="55%">
-				<shortdescription>Two vectors a and b drawn in three-dimensional space from the origin with the angle theta between them. The perpendicular dropped from the tip of a splits a into the two legs of a right triangle: the component along b, of length the norm of a times cosine theta, and the component perpendicular to b, of length the norm of a times sine theta.</shortdescription>
+				<shortdescription>Vectors a and b from a common origin, with a split by a right angle into a component along b and one perpendicular to b.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.6,>=stealth,
 		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]
@@ -395,7 +395,7 @@
 				<m>\vb</m>, and <m>\va \times \vb</m> stands
 				perpendicular to it.</caption>
 			<image width="60%">
-				<shortdescription>Vectors a and b drawn from the origin in a horizontal plane, spanning a shaded parallelogram with the angle theta marked between them. The cross product a cross b rises vertically from the origin, perpendicular to that plane, in the direction given by the right-hand rule.</shortdescription>
+				<shortdescription>Vectors a and b spanning a shaded parallelogram in a plane, with a cross b rising perpendicular to that plane.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.5,>=stealth,
 		x={(-0.72cm,-0.42cm)}, y={(1cm,-0.28cm)}, z={(0cm,1cm)}]

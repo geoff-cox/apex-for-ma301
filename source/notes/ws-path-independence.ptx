@@ -65,7 +65,7 @@
 				<m>f(B) - f(A)</m> <ndash/> the route does not matter, only the
 				endpoints.</caption>
 			<image width="55%">
-				<shortdescription>Two points A and B in the plane joined by two different curved paths, one bowing upward and one bowing downward, both labeled as giving the same value f(B) minus f(A).</shortdescription>
+				<shortdescription>Points A and B joined by two curved paths, one bowing up and one down, both labeled as giving f(B) minus f(A).</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.1,>=stealth]
 	\coordinate (A) at (0,0);

@@ -96,7 +96,7 @@
 				counterclockwise. This kind of rotation is exactly what
 				<term>curl</term> measures (page 3).</caption>
 			<image width="52%">
-				<shortdescription>Eight arrows arranged around the origin, each perpendicular to the radius at its base and pointing counterclockwise, illustrating a rotational vector field.</shortdescription>
+				<shortdescription>Eight arrows around the origin, each perpendicular to its radius and pointing counterclockwise around it.</shortdescription>
 				<latex-image>
 	\begin{tikzpicture}[scale=1.15,>=stealth]
 	% axes
