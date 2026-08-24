@@ -35,13 +35,13 @@
             output-dir="stu"
             deploy-dir="stu"
       />
-    <target name="key"
+    <!-- <target name="key"
             format="html"
             source="homepage.ptx"
             publication="key-pub.ptx"
             output-dir="key"
             deploy-dir="key"
-      />
+      /> -->
     <!-- Deployed since Task B2 pruned the coursebook to the MA 301
          chapter subset (six chapters; the appendix now lives inline in
          source/book/bookends/backmatter.ptx).  Its Coursebook card in
